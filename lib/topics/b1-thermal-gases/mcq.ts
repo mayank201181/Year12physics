@@ -65,7 +65,7 @@ export const mcqPapers: Paper[] = [
         options: ["{{1/8}}", "{{1/4}}", "{{1/2}}", "{{1}}"],
         answerIndex: 1,
         explanation:
-          "For a spherical black body, {{L = σ (4 pi R^2) T^4}}, so {{L ∝ R^2 T^4}}. Therefore {{L_X / L_Y = (R_X/R_Y)^2 (T_X/T_Y)^4 = 2^2 * (1/2)^4 = 4 * (1/16) = 1/4}}. Getting {{1/2}} comes from forgetting to raise the temperature ratio to the fourth power.",
+          "For a spherical black body, {{L = σ (4 pi R^2) T^4}}, so {{L ∝ R^2 T^4}}. Therefore {{L_X / L_Y = (R_X/R_Y)^2 (T_X/T_Y)^4 = 2^2 * (1/2)^4 = 4 * (1/16) = 1/4}}. Getting {{1/8}} comes from forgetting to square the radius ratio, while {{1}} comes from squaring the temperature ratio instead of raising it to the fourth power.",
         hints: [
           "How does spherical surface area {{A}} depend on radius {{R}}?",
           "Substitute {{R_X = 2 R_Y}} and {{T_X = (1/2) T_Y}} into {{L ∝ R^2 T^4}}.",
@@ -194,7 +194,7 @@ export const mcqPapers: Paper[] = [
         options: ["75 kPa", "150 kPa", "200 kPa", "300 kPa"],
         answerIndex: 3,
         explanation:
-          "From the combined gas law {{P_1 V_1 / T_1 = P_2 V_2 / T_2}}, {{P_2 = P_1 (V_1/V_2)(T_2/T_1) = 100 * (0.040/0.020) * (450/300) = 100 * 2 * 1.5 = 300}} kPa. Getting 75 kPa or 150 kPa results from inverting one of the volume or temperature ratios.",
+          "From the combined gas law {{P_1 V_1 / T_1 = P_2 V_2 / T_2}}, {{P_2 = P_1 (V_1/V_2)(T_2/T_1) = 100 * (0.040/0.020) * (450/300) = 100 * 2 * 1.5 = 300}} kPa. Getting 75 kPa results from inverting the volume ratio, while 150 kPa ignores the volume change and 200 kPa ignores the temperature change.",
         hints: [
           "Use {{P_1 V_1 / T_1 = P_2 V_2 / T_2}} since the number of moles is fixed.",
           "Halving {{V}} multiplies {{P}} by 2; raising {{T}} from 300 K to 450 K multiplies {{P}} by 1.5.",
@@ -2273,7 +2273,7 @@ export const mcqPapers: Paper[] = [
         options: ["0.50", "1.41", "1.00", "2.00"],
         answerIndex: 2,
         explanation:
-          "From {{σ T^4 = ((1 - α) S) / 4}} with {{S ∝ L / d^2}}, we have {{(T_2 / T_1)^4 = ((1 - α_2) L_2) / ((1 - α_1) L_1)}}. Computing absorbed fractions gives {{1 - 0.84 = 0.16}} and {{1 - 0.36 = 0.64}}, so {{(T_2 / T_1)^4 = (0.16 * 4) / (0.64 * 1) = 0.64 / 0.64 = 1.00}}, yielding {{T_2 / T_1 = 1.00}}. Getting 1.41 or 2.00 forgets to take {{(1 - α)}} instead of {{α}}.",
+          "From {{σ T^4 = ((1 - α) S) / 4}} with {{S ∝ L / d^2}}, we have {{(T_2 / T_1)^4 = ((1 - α_2) L_2) / ((1 - α_1) L_1)}}. Computing absorbed fractions gives {{1 - 0.84 = 0.16}} and {{1 - 0.36 = 0.64}}, so {{(T_2 / T_1)^4 = (0.16 * 4) / (0.64 * 1) = 0.64 / 0.64 = 1.00}}, yielding {{T_2 / T_1 = 1.00}}. Getting 1.41 ignores the albedo difference (taking only {{4^(1/4)}}), while 2.00 takes the square root of the luminosity ratio instead of the fourth root.",
         hints: [
           "Evaluate both absorbed fractions: {{1 - 0.36}} and {{1 - 0.84}}.",
           "Multiply the absorbed-fraction ratio by the stellar luminosity ratio {{4 / 1}} before taking the fourth root.",

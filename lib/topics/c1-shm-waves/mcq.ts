@@ -184,7 +184,7 @@ export const mcqPapers: Paper[] = [
           "Evaluate {{72 / (5.0 * 10^(-3)) = 14400}}, then take the square root.",
         ],
         explanation:
-          "Using {{v = sqrt(F_T / μ) = sqrt(72 / 0.0050) = sqrt(14400) = 120}} m s⁻¹. Dividing by {{0.0050}} is equivalent to multiplying by {{200}}, and forgetting to take the exact root leads to {{144}} m s⁻¹.",
+          "Using {{v = sqrt(F_T / μ) = sqrt(72 / 0.0050) = sqrt(14400) = 120}} m s⁻¹. Dividing by {{0.0050}} is equivalent to multiplying by {{200}}, and {{144}} m s⁻¹ comes from misplacing the decimal point in {{14400}} rather than taking its square root.",
       },
       {
         id: "c1-shm-waves-m1-q09",
@@ -1886,7 +1886,7 @@ export const mcqPapers: Paper[] = [
           "Evaluate {{x_0^2 = 0.32 / (0.5 * 0.25 * 8.0^2)}} and take the square root.",
         ],
         explanation:
-          "Substituting into {{E_T = 1/2 m ω^2 x_0^2}} gives {{0.32 = 0.5 * 0.25 * 64 * x_0^2 = 8.0 x_0^2}}, so {{x_0^2 = 0.040}} m² and {{x_0 = 0.20}} m. Selecting {{0.040}} m forgets to take the square root of {{x_0^2}}, while {{0.40}} m forgets the factor of {{1/2}} inside {{E_T}}.",
+          "Substituting into {{E_T = 1/2 m ω^2 x_0^2}} gives {{0.32 = 0.5 * 0.25 * 64 * x_0^2 = 8.0 x_0^2}}, so {{x_0^2 = 0.040}} m² and {{x_0 = 0.20}} m. Selecting {{0.040}} m forgets to take the square root of {{x_0^2}}, while {{0.40}} m is double the correct amplitude.",
       },
       {
         id: "c1-shm-waves-m5-q05",
@@ -2087,7 +2087,7 @@ export const mcqPapers: Paper[] = [
           "Substitute {{f -> 2f}} and {{A -> A / 2}} into {{v_max = 2π f A}}.",
         ],
         explanation:
-          "Each string particle oscillates in SHM with maximum transverse speed {{v_max = ω A = 2π f A}}. Doubling {{f}} and halving {{A}} gives {{v'_max = 2π (2f)(A / 2) = 2π f A = v_max}}, leaving maximum particle speed unchanged. Choosing {{2 v_max}} or {{4 v_max}} mistakenly applies the acceleration formula {{(2πf)^2 A}} instead of {{2πfA}}.",
+          "Each string particle oscillates in SHM with maximum transverse speed {{v_max = ω A = 2π f A}}. Doubling {{f}} and halving {{A}} gives {{v'_max = 2π (2f)(A / 2) = 2π f A = v_max}}, leaving maximum particle speed unchanged. Choosing {{2 v_max}} mistakenly applies the acceleration formula {{(2πf)^2 A}} instead of {{2πfA}}.",
       },
       {
         id: "c1-shm-waves-m5-q14",

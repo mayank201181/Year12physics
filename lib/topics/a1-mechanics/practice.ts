@@ -1017,7 +1017,7 @@ export const practice: TopicPractice = {
             "Downhill weight component: {{mg sin 5.74° = 1200 * 9.81 * 0.100 = 1177.2}} N.",
             "Required driving force: {{F_drive = 1177.2 + 420 = 1597.2}} N.",
             "Useful output power: {{P_out = 1597.2 * 15.0 = 23 958}} W = 23.96 kW.",
-            "Electrical input power: {{P_in = 23.96 / 0.80 = 29.95}} kW ≈ 29.9 kW.",
+            "Electrical input power: {{P_in = 23.958 / 0.80 = 29.947}} kW ≈ 29.9 kW.",
           ],
         },
         {

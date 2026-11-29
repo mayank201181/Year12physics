@@ -1552,7 +1552,7 @@ export const mcqPapers: Paper[] = [
         strategy: "Centripetal acceleration from orbital period",
         question:
           "A blood sample in a laboratory centrifuge moves in a horizontal circle of radius {{0.120}} m with a period of rotation of {{0.0400}} s. What is the magnitude of its centripetal acceleration?",
-        options: ["118 m s⁻²", "474 m s⁻²", "750 m s⁻²", "2960 m s⁻²"],
+        options: ["118 m s⁻²", "474 m s⁻²", "740 m s⁻²", "2960 m s⁻²"],
         answerIndex: 3,
         hints: [
           "Use the IB Data Booklet expression a = (4 π² r) / T².",

@@ -2403,7 +2403,7 @@ export const mcqPapers: Paper[] = [
         options: [
           "Inside the steady main-sequence cores of Sun-like stars via the proton–proton chain.",
           "Inside cooling carbon–oxygen white dwarfs stabilized by electron degeneracy pressure.",
-          "During catastrophic core-collapse (Type II) supernovae of massive stars, where immense energy drives endothermic fusion.",
+          "During core-collapse (Type II) supernovae of massive stars, where intense neutron fluxes drive rapid neutron capture onto lighter seed nuclei.",
           "Inside expanding planetary nebulae after low-mass red giants gently eject their outer envelopes.",
         ],
         answerIndex: 2,
@@ -2412,7 +2412,7 @@ export const mcqPapers: Paper[] = [
           "Which violent stellar event releases enough surplus energy to forge heavy nuclei past iron and scatter them across space?",
         ],
         explanation:
-          "Because forming nuclei heavier than ⁵⁶Fe requires an input of energy (descending past the binding-energy peak), heavy elements like gold and uranium cannot be forged in steady stellar cores. They are synthesized during violent **Type II supernovae** of high-mass stars and dispersed into space to seed future planets. Main-sequence stars only fuse H into He.",
+          "Because forming nuclei heavier than ⁵⁶Fe requires an input of energy (descending past the binding-energy peak), heavy elements like gold and uranium cannot be forged in steady stellar cores. They are built up mainly by rapid neutron capture (the r-process) during violent **Type II supernovae** of high-mass stars (and in neutron-star mergers) and dispersed into space to seed future planets. Main-sequence stars only fuse H into He.",
       },
       {
         id: "e2-nuclear-stars-m5-q20",

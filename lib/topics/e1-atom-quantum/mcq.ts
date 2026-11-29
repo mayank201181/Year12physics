@@ -72,7 +72,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         explanation:
-          "The energy difference is ΔE = −0.85 − (−3.40) = 2.55 eV = 2.55 × 1.60 × 10⁻¹⁹ = 4.08 × 10⁻¹⁹ J. Dividing by Planck's constant gives f = ΔE / h = (4.08 × 10⁻¹⁹) / (6.63 × 10⁻³⁴) = 6.15 × 10¹⁴ Hz. Using only −0.85 eV or forgetting the eV-to-J conversion leads to the distractors.",
+          "The energy difference is ΔE = −0.85 − (−3.40) = 2.55 eV = 2.55 × 1.60 × 10⁻¹⁹ = 4.08 × 10⁻¹⁹ J. Dividing by Planck's constant gives f = ΔE / h = (4.08 × 10⁻¹⁹) / (6.63 × 10⁻³⁴) = 6.15 × 10¹⁴ Hz. Using only the −3.40 eV level instead of the energy gap gives the 8.20 × 10¹⁴ Hz distractor.",
         hints: [
           "First find the positive energy gap ΔE = E_upper − E_lower in eV.",
           "Convert ΔE into joules (× 1.60 × 10⁻¹⁹), then divide by h = 6.63 × 10⁻³⁴ J s.",
@@ -1058,7 +1058,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         explanation:
-          "Observable diffraction requires λ to be comparable to the aperture/spacing d. Because a tennis ball has huge momentum p = mv, its de Broglie wavelength λ = h/p (~10⁻³⁴ m) is utterly minuscule compared with a ~1 m doorway, making diffraction angles zero.",
+          "Observable diffraction requires λ to be comparable to the aperture/spacing d. Because a tennis ball has huge momentum p = mv, its de Broglie wavelength λ = h/p (~10⁻³³ m) is utterly minuscule compared with a ~1 m doorway, making diffraction angles zero.",
         hints: [
           "Estimate the order of magnitude of {{λ = h/(mv)}} for a 0.06 kg ball at 10 m s⁻¹.",
           "Compare that wavelength with a 1 m doorway.",
@@ -1999,7 +1999,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 1,
         explanation:
-          "Each photon must supply both the work function and the maximum kinetic energy: E = Φ + e V_s = 2.30 + 1.20 = 3.50 eV = 3.50 × 1.60 × 10⁻¹⁹ = 5.60 × 10⁻¹⁹ J. Thus λ = hc / E = (1.989 × 10⁻²⁵) / (5.60 × 10⁻¹⁹) = 3.55 × 10⁻⁷ m = 355 nm. Subtracting 2.30 − 1.20 = 1.10 eV gives ~1130 nm, while using 2.30 eV alone gives the threshold wavelength 540 nm.",
+          "Each photon must supply both the work function and the maximum kinetic energy: E = Φ + e V_s = 2.30 + 1.20 = 3.50 eV = 3.50 × 1.60 × 10⁻¹⁹ = 5.60 × 10⁻¹⁹ J. Thus λ = hc / E = (1.989 × 10⁻²⁵) / (5.60 × 10⁻¹⁹) = 3.55 × 10⁻⁷ m = 355 nm. Using 1.20 eV alone (ignoring the work function) gives ~1040 nm, while using 2.30 eV alone gives the threshold wavelength 540 nm.",
         hints: [
           "Use {{E = Φ + e V_s}} to find the total photon energy needed in eV.",
           "Convert that energy to joules and solve {{λ = hc / E}}.",

@@ -311,7 +311,7 @@ export const mcqPapers: Paper[] = [
           "Evaluate {{P = τ ω}} directly since {{ω}} is already in rad s⁻¹.",
         ],
         explanation:
-          "Rotational mechanical power is {{P = ΔW / Δt = τ(Δθ/Δt) = τω = 20 * 15 = 300 W}}. Multiplying by {{2π}} (mistakenly treating rad s⁻¹ as rev s⁻¹) gives {{1885 W}}, while inserting a factor of {{1/2}} gives {{150 W}}.",
+          "Rotational mechanical power is {{P = ΔW / Δt = τ(Δθ/Δt) = τω = 20 * 15 = 300 W}}. Multiplying by {{2π}} (mistakenly treating rad s⁻¹ as rev s⁻¹) gives {{1885 W ≈ 1880 W}}, while inserting a factor of {{1/2}} gives {{150 W}}.",
       },
       {
         id: "a2-rotational-relativity-m1-q16",

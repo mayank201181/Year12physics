@@ -1079,7 +1079,7 @@ export const mcqPapers: Paper[] = [
         options: [
           "Clockwise, to oppose decreasing inward flux",
           "Anticlockwise, to oppose decreasing inward flux",
-          "Clockwise, to oppose increasing outward flux",
+          "Anticlockwise, to oppose the inward flux itself",
           "Zero, because the two loops do not touch",
         ],
         answerIndex: 0,
@@ -1345,7 +1345,7 @@ export const mcqPapers: Paper[] = [
           "Rearrange for speed: {{v = ε / (B L)}}.",
         ],
         explanation:
-          "Rearranging {{ε = B v L}} gives {{v = 1.5 / (0.80 * 0.25) = 1.5 / 0.20 = 7.5 m s^(-1)}}. Multiplying {{ε * B * L}} instead of dividing gives the trap {{0.30 m s^(-1)}}, while using {{L = 0.50 m}} instead of {{0.25 m}} halves the speed to {{3.0 m s^(-1)}}.",
+          "Rearranging {{ε = B v L}} gives {{v = 1.5 / (0.80 * 0.25) = 1.5 / 0.20 = 7.5 m s^(-1)}}. Multiplying {{ε * B * L}} instead of dividing gives the trap {{0.30 m s^(-1)}}, while wrongly rearranging to {{v = ε L / B}} gives {{0.47 m s^(-1)}}.",
       },
       {
         id: "d2-induction-m4-q05",

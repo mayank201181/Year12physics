@@ -609,7 +609,7 @@ export const practice: TopicPractice = {
           question:
             "Evaluate high-energy electron diffraction and α-particle closest-approach scattering as experimental methods for measuring nuclear radius.",
           modelAnswer:
-            "Distance-of-closest-approach scattering using moderate-energy α-particles is conceptually simple (equating E_k to Coulomb PE), but it provides only an upper bound on nuclear radius because Coulomb repulsion halts the α-particle outside the nucleus, and at higher energies the short-range strong nuclear force distorts pure-Coulomb trajectories. High-energy electron diffraction gives a far more accurate, direct measure of nuclear diameter via sin θ ≈ λ/D because electrons are leptons unaffected by the strong nuclear force and can be accelerated to de Broglie wavelengths around 1 fm. However, electron diffraction requires costly high-energy particle accelerators (hundreds of MeV) and produces weak diffraction minima that are challenging to resolve cleanly.",
+            "Distance-of-closest-approach scattering using moderate-energy α-particles is conceptually simple (equating E_k to Coulomb PE), but it provides only an upper bound on nuclear radius because Coulomb repulsion halts the α-particle outside the nucleus, and at higher energies the short-range strong nuclear force distorts pure-Coulomb trajectories. High-energy electron diffraction gives a far more accurate, direct measure of nuclear diameter via sin θ ≈ λ/D because electrons are leptons unaffected by the strong nuclear force and can be accelerated to de Broglie wavelengths of a few femtometres, comparable to nuclear diameters. However, electron diffraction requires costly high-energy particle accelerators (hundreds of MeV) and produces weak diffraction minima that are challenging to resolve cleanly.",
           markScheme: [
             {
               point: "α-scattering closest approach yields only an upper bound at low energy and suffers strong-force distortion at high energy.",
@@ -620,7 +620,7 @@ export const practice: TopicPractice = {
               keywords: ["leptons", "unaffected", "electromagnetically"],
             },
             {
-              point: "High-energy electrons achieve λ ~ 1 fm matching nuclear diameter D so sin θ ≈ λ/D resolves nuclear radius accurately.",
+              point: "High-energy electrons achieve λ of a few fm, comparable to nuclear diameter D, so sin θ ≈ λ/D resolves nuclear radius accurately.",
               keywords: ["1 fm", "λ/d", "accurate"],
             },
             {
@@ -636,7 +636,7 @@ export const practice: TopicPractice = {
           hints: [
             "Why is α-closest-approach only an upper limit unless you push into the strong-force regime?",
             "Why do electrons bypass the strong nuclear force?",
-            "Include a practical limitation of electron diffraction (energy needed to get λ ~ 1 fm).",
+            "Include a practical limitation of electron diffraction (energy needed to get λ of a few fm).",
           ],
         },
         {
@@ -1350,7 +1350,7 @@ export const practice: TopicPractice = {
       question:
         "Combine Coulomb's centripetal force law with de Broglie's standing-wave orbit condition {{2π r = n λ}} for a hydrogen atom to show that orbital radius scales as {{r_n ∝ n^2}} and total electron energy scales as {{E_n ∝ -1/n^2}}. Use this scaling to explain why Lyman transitions are ultraviolet while Balmer transitions lie in the visible spectrum.",
       modelAnswer:
-        "For circular motion under Coulomb attraction, m_e v²/r = ke²/r², so m_e v²r = ke² and kinetic energy is E_k = (1/2)m_e v² = ke²/(2r). Combining electrostatic potential energy E_p = −ke²/r gives total mechanical energy E = E_k + E_p = −ke²/(2r). From de Broglie's standing-wave condition 2πr = nλ = nh/(m_e v), we obtain Bohr's rule v = nh/(2π m_e r). Substituting v into m_e v²r = ke² yields m_e (n²h²)/(4π² m_e² r²) · r = ke², which solves to r_n = n²h² / (4π² m_e k e²), proving r_n ∝ n². Substituting r_n back into E = −ke²/(2r_n) gives E_n = −(2π² m_e k² e⁴ / h²)(1/n²) = −13.6/n² eV, proving E_n ∝ −1/n². Because levels converge rapidly as 1/n², transitions down to n = 1 (Lyman) span huge gaps (≥ 10.2 eV, λ ≤ 122 nm, ultraviolet), whereas transitions down to n = 2 (Balmer) span smaller gaps (1.89–3.40 eV, 365–656 nm, visible light).",
+        "For circular motion under Coulomb attraction, m_e v²/r = ke²/r², so m_e v²r = ke² and kinetic energy is E_k = (1/2)m_e v² = ke²/(2r). Combining electrostatic potential energy E_p = −ke²/r gives total mechanical energy E = E_k + E_p = −ke²/(2r). From de Broglie's standing-wave condition 2πr = nλ = nh/(m_e v), we obtain Bohr's rule v = nh/(2π m_e r). Substituting v into m_e v²r = ke² yields m_e (n²h²)/(4π² m_e² r²) · r = ke², which solves to r_n = n²h² / (4π² m_e k e²), proving r_n ∝ n². Substituting r_n back into E = −ke²/(2r_n) gives E_n = −(2π² m_e k² e⁴ / h²)(1/n²) = −13.6/n² eV, proving E_n ∝ −1/n². Because levels converge rapidly as 1/n², transitions down to n = 1 (Lyman) span huge gaps (≥ 10.2 eV, λ ≤ 122 nm, ultraviolet), whereas transitions down to n = 2 (Balmer) span smaller gaps (1.89–3.40 eV, 656 nm down to the 365 nm series limit, so the main lines are visible).",
       markScheme: [
         {
           point: "Sets Coulomb force equal to centripetal force m_e v²/r = ke²/r² to find E_k = ke²/(2r).",

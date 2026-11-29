@@ -194,7 +194,7 @@ export const mcqPapers: Paper[] = [
         options: ["0.80 m", "0.40 m", "0.64 m", "1.60 m"],
         answerIndex: 0,
         explanation:
-          "Five nodes enclose 4 half-wavelength loops ({{n = 4}}). Each loop has length {{λ / 2 = 1.60 / 4 = 0.40}} m, so the full wavelength is {{λ = 0.80}} m. Dividing 1.60 m by 5 nodes mistakenly gives 0.64 m.",
+          "Five nodes enclose 4 half-wavelength loops ({{n = 4}}). Each loop has length {{λ / 2 = 1.60 / 4 = 0.40}} m, so the full wavelength is {{λ = 0.80}} m. Treating the 5 nodes as 5 half-wavelength loops ({{λ = 2L / 5}}) mistakenly gives 0.64 m.",
         hints: [
           "Sketch 5 nodes along the string and count how many antinode loops fit between them.",
           "Each loop equals {{λ / 2}}, so {{L = 4 (λ / 2) = 2 λ}}.",

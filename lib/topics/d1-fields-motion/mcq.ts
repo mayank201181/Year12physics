@@ -623,7 +623,7 @@ export const mcqPapers: Paper[] = [
           "Rearrange for {{I = m g / (B L)}}.",
         ],
         explanation:
-          "Equating {{B I L = m g}} gives {{I = (0.040 * 9.81) / (0.20 * 0.50) = 0.3924 / 0.10 = 3.92}} A. Forgetting to multiply by {{g}} gives the {{0.40}} A scale error, while omitting {{L = 0.50}} m gives {{1.96}} A.",
+          "Equating {{B I L = m g}} gives {{I = (0.040 * 9.81) / (0.20 * 0.50) = 0.3924 / 0.10 = 3.92}} A. Forgetting to divide {{m g}} by {{B L}} gives the {{0.39}} A distractor, while omitting {{L = 0.50}} m gives {{1.96}} A.",
       },
       {
         id: "d1-fields-motion-m2-q08",
