@@ -314,6 +314,116 @@ export const mcqPapers: Paper[] = [
         explanation:
           "{{η = (P_useful / P_total) * 100% = (520 / 800) * 100% = 65%}}. The remaining {{35%}} ({{280}} W) is the wasted fraction dissipated mainly as thermal energy.",
       },
+      {
+        id: "a1-mechanics-m1-q16",
+        kind: "mcq",
+        difficulty: "warmup",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "kinematics-projectiles",
+        strategy: "Distance vs displacement on curved paths",
+        question:
+          "A runner completes exactly one half-lap around a circular athletics track of radius {{50.0}} m, moving from one end of a diameter to the opposite end. What are the total distance travelled and the magnitude of the runner's displacement?",
+        options: [
+          "Distance 100 m and displacement 100 m",
+          "Distance 157 m and displacement 0 m",
+          "Distance 314 m and displacement 100 m",
+          "Distance 157 m and displacement 100 m",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Distance is the curved arc length travelled along the semicircle: π r.",
+          "Displacement is the straight-line vector connecting start to finish (one diameter = 2r).",
+        ],
+        explanation:
+          "One half-lap covers a semicircular arc of length {{pi r = pi * 50.0 = 157}} m (distance), while the straight-line chord from start to finish is the diameter {{2 r = 100}} m (displacement). Giving displacement as {{0}} m applies to a full lap, whereas {{314}} m is the full circumference.",
+      },
+      {
+        id: "a1-mechanics-m1-q17",
+        kind: "mcq",
+        difficulty: "warmup",
+        level: "SL",
+        commandTerm: "Identify",
+        guideRef: "forces-newton-friction",
+        strategy: "Newton's 3rd Law in asymmetric collisions",
+        question:
+          "A fully loaded {{12 000}} kg lorry collides head-on with a {{1200}} kg compact car on a level road. During the instant of impact, how does the magnitude of the contact force exerted by the lorry on the car compare with that exerted by the car on the lorry?",
+        options: [
+          "They have the exact same magnitude throughout the collision",
+          "The lorry exerts a force ten times greater because of its mass",
+          "The car exerts a smaller force because it decelerates more",
+          "The lorry exerts a larger force only while moving faster",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Think about Newton's third law of motion for two interacting bodies.",
+          "Do equal forces produce equal accelerations when masses differ by a factor of 10?",
+        ],
+        explanation:
+          "By Newton's third law, the contact forces between lorry and car form an action–reaction pair and are ALWAYS equal in magnitude and opposite in direction at every instant, regardless of mass or speed. A common misconception confuses force with acceleration: the lighter car suffers ten times greater acceleration ({{a = F/m}}), not ten times greater force.",
+      },
+      {
+        id: "a1-mechanics-m1-q18",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Compare",
+        guideRef: "momentum-circular",
+        strategy: "Rebound vs sticking impulse",
+        question:
+          "A rubber ball and a soft clay ball of identical mass {{m}} are thrown horizontally at the same speed {{v}} straight toward a rigid brick wall. The rubber ball rebounds elastically at speed {{v}}, whereas the clay ball sticks to the wall. How do the magnitudes of the impulses exerted by the wall on the two balls compare?",
+        options: [
+          "Both balls receive the same impulse of magnitude mv",
+          "The clay ball receives twice the impulse of the rubber ball",
+          "The rubber ball receives twice the impulse of the clay ball",
+          "The rubber ball receives zero impulse because speed is unchanged",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Impulse is the vector change in momentum: J = m(v_final − v_initial).",
+          "Compute |Δp| for stopping from +v to 0 versus reversing from +v to −v.",
+        ],
+        explanation:
+          "Stopping the clay ball changes momentum by {{|0 - mv| = mv}}, whereas reversing the rubber ball from {{+v}} to {{-v}} changes momentum by {{|-mv - mv| = 2mv}} — twice as large. Claiming zero impulse for the rubber ball confuses scalar speed with vector velocity.",
+      },
+      {
+        id: "a1-mechanics-m1-q19",
+        kind: "mcq",
+        difficulty: "warmup",
+        level: "SL",
+        commandTerm: "Determine",
+        guideRef: "work-energy-power",
+        strategy: "Work done by a perpendicular normal reaction",
+        question:
+          "A {{4.0}} kg crate slides {{5.0}} m down a smooth ramp inclined at {{30°}} to the horizontal ({{g = 9.81}} m s⁻²). How much mechanical work is done on the crate by the normal reaction force from the ramp?",
+        options: ["196 J", "170 J", "98.1 J", "0 J"],
+        answerIndex: 3,
+        hints: [
+          "Identify the angle θ between the normal reaction force and the displacement down the ramp.",
+          "Apply W = F s cos θ.",
+        ],
+        explanation:
+          "The normal reaction force acts strictly perpendicular ({{θ = 90°}}) to the ramp surface along which the crate moves, so {{W = F_N s cos 90° = 0}} J. Multiplying {{F_N = mg cos 30°}} by {{5.0}} m mistakenly gives {{170}} J, while {{98.1}} J is the work done by gravity.",
+      },
+      {
+        id: "a1-mechanics-m1-q20",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "work-energy-power",
+        strategy: "Sankey diagram power balance",
+        question:
+          "A Sankey diagram for an industrial water pump shows an electrical input arrow of {{1200}} W splitting into a straight useful mechanical output arrow, a curved thermal-loss arrow of {{420}} W, and a curved sound-loss arrow of {{60}} W. What is the efficiency of the pump?",
+        options: ["40%", "60%", "65%", "35%"],
+        answerIndex: 1,
+        hints: [
+          "Conservation of energy requires total input power to equal useful output plus all wasted powers.",
+          "Find P_useful first, then compute η = (P_useful / P_total) × 100%.",
+        ],
+        explanation:
+          "Total wasted power is {{420 + 60 = 480}} W, leaving useful mechanical output {{P_useful = 1200 - 480 = 720}} W. Efficiency is {{(720 / 1200) * 100% = 60%}}. Taking {{480 / 1200 = 40%}} gives the wasted percentage, while ignoring the {{60}} W sound branch yields the trap value {{65%}}.",
+      },
     ],
   },
 
@@ -614,6 +724,101 @@ export const mcqPapers: Paper[] = [
         ],
         explanation:
           "Combined velocity is {{v = (1.0 * 6.0)/(1.0 + 2.0) = 2.0}} m s⁻¹. Initial {{E_k = (1/2)(1.0)(6.0)^2 = 18.0}} J and final {{E_k = (1/2)(3.0)(2.0)^2 = 6.0}} J, so {{12.0}} J is dissipated: {{(12.0 / 18.0) * 100% = 66.7%}}. Writing 33.3% gives the fraction *retained* rather than lost.",
+      },
+      {
+        id: "a1-mechanics-m2-q16",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "kinematics-projectiles",
+        strategy: "Thinking distance plus uniform braking distance",
+        question:
+          "A car travels along a straight highway at {{20.0}} m s⁻¹ when a hazard appears ahead. The driver has a reaction time of {{0.60}} s before applying the brakes, which then produce a constant deceleration of {{5.0}} m s⁻². What is the car's total stopping distance?",
+        options: ["40.0 m", "46.0 m", "52.0 m", "92.0 m"],
+        answerIndex: 2,
+        hints: [
+          "During the 0.60 s reaction time, the car continues at constant speed 20.0 m s⁻¹.",
+          "Add thinking distance (u t_react) to braking distance (u² / (2|a|)).",
+        ],
+        explanation:
+          "Thinking distance is {{20.0 * 0.60 = 12.0}} m. Braking distance is {{u^2 / (2|a|) = 20.0^2 / (2 * 5.0) = 40.0}} m. Total stopping distance is {{12.0 + 40.0 = 52.0}} m. Omitting the reaction phase gives {{40.0}} m, while forgetting the factor of 2 in {{v^2 = u^2 + 2as}} gives {{92.0}} m.",
+      },
+      {
+        id: "a1-mechanics-m2-q17",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "forces-newton-friction",
+        strategy: "Atwood machine system acceleration",
+        question:
+          "A {{4.0}} kg mass and a {{6.0}} kg mass hang vertically on opposite sides of a light, frictionless pulley connected by a light inextensible string ({{g = 9.81}} m s⁻²). What is the magnitude of the acceleration of the masses after release?",
+        options: ["1.96 m s⁻²", "3.27 m s⁻²", "4.91 m s⁻²", "9.81 m s⁻²"],
+        answerIndex: 0,
+        hints: [
+          "Treat both masses as a single connected system of total mass 10.0 kg.",
+          "Net driving force equals the difference in weights: (m_2 − m_1)g.",
+        ],
+        explanation:
+          "Net force on the two-mass system is {{(6.0 - 4.0) * 9.81 = 19.62}} N, accelerating total mass {{6.0 + 4.0 = 10.0}} kg, so {{a = 19.62 / 10.0 = 1.96}} m s⁻². Dividing by only the {{6.0}} kg mass wrongly gives {{3.27}} m s⁻², while dividing by {{4.0}} kg gives {{4.91}} m s⁻².",
+      },
+      {
+        id: "a1-mechanics-m2-q18",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "forces-newton-friction",
+        strategy: "Floating equilibrium with Archimedes' principle",
+        question:
+          "A uniform wooden block of density {{650}} kg m⁻³ floats motionless in fresh water of density {{1000}} kg m⁻³. What percentage of the block's total volume lies submerged below the water surface?",
+        options: ["35%", "50%", "75%", "65%"],
+        answerIndex: 3,
+        hints: [
+          "For a floating object in equilibrium, upward buoyancy F_b equals total weight mg.",
+          "Write ρ_water V_sub g = ρ_wood V_total g and solve for the ratio V_sub / V_total.",
+        ],
+        explanation:
+          "Equating buoyancy to weight gives {{ρ_water V_sub g = ρ_wood V_total g}}, so {{V_sub / V_total = ρ_wood / ρ_water = 650 / 1000 = 0.65 = 65%}}. Choosing {{35%}} gives the fraction floating *above* the waterline rather than submerged.",
+      },
+      {
+        id: "a1-mechanics-m2-q19",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "momentum-circular",
+        strategy: "Vertical circular crest contact limit",
+        question:
+          "A car drives over the highest crest of a circular humpback bridge of radius {{40.0}} m ({{g = 9.81}} m s⁻²). What is the maximum speed at which the car can pass the crest without its tyres losing contact with the road?",
+        options: ["14.0 m s⁻¹", "28.0 m s⁻¹", "19.8 m s⁻¹", "39.6 m s⁻¹"],
+        answerIndex: 2,
+        hints: [
+          "At the crest, weight points downwards (toward the circle centre) while normal force F_N points upwards (away from the centre).",
+          "Write mg − F_N = mv²/r and set F_N = 0 for the threshold of losing contact.",
+        ],
+        explanation:
+          "At the threshold of leaving the road, {{F_N = 0}}, so weight alone supplies centripetal force: {{m g = (m v^2)/r}} ⇒ {{v_max = sqrt(g r) = sqrt(9.81 * 40.0) = sqrt(392.4) = 19.8}} m s⁻¹. Including an extra factor of 2 inside the square root wrongly gives {{28.0}} m s⁻¹.",
+      },
+      {
+        id: "a1-mechanics-m2-q20",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "work-energy-power",
+        strategy: "Work–energy theorem during deceleration",
+        question:
+          "A {{1200}} kg car decelerates uniformly along a flat road from {{20.0}} m s⁻¹ to {{10.0}} m s⁻¹ over a straight distance of {{50.0}} m. What is the magnitude of the average resultant braking force acting on the car?",
+        options: ["1200 N", "3600 N", "4800 N", "7200 N"],
+        answerIndex: 1,
+        hints: [
+          "Compute the initial and final kinetic energies separately — do not square (20.0 − 10.0)!",
+          "Equate magnitude of net work F_net s to |ΔE_k| = ½m(u² − v²).",
+        ],
+        explanation:
+          "Initial kinetic energy is {{(1/2)(1200)(20.0)^2 = 240 000}} J and final kinetic energy is {{(1/2)(1200)(10.0)^2 = 60 000}} J, so {{|ΔE_k| = 180 000}} J. Dividing by {{50.0}} m gives {{F = 180 000 / 50.0 = 3600}} N. Computing {{(1/2)m(u - v)^2 / s}} commits a classic algebra error and yields {{1200}} N.",
       },
     ],
   },
@@ -967,6 +1172,1374 @@ export const mcqPapers: Paper[] = [
         ],
         explanation:
           "In a 1D elastic collision of equal masses, the balls exchange velocities: {{v_1 = 0}} and {{v_2 = u}}, which uniquely satisfies both {{p = mu}} and {{E_k = (1/2)m u^2}}. Sticking together at {{u/2}} conserves momentum but loses half the kinetic energy.",
+      },
+      {
+        id: "a1-mechanics-m3-q16",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Determine",
+        guideRef: "kinematics-projectiles",
+        strategy: "Signed area under an a–t graph",
+        diagram: `<svg viewBox="0 0 360 185" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Acceleration-time graph showing +3.0 m/s^2 from t=0 to t=4.0 s and -2.0 m/s^2 from t=4.0 s to t=7.0 s">
+  <rect x="0" y="0" width="360" height="185" fill="#ffffff"/>
+  <line x1="52" y1="110" x2="335" y2="110" stroke="#334155" stroke-width="1.8"/>
+  <line x1="52" y1="18" x2="52" y2="170" stroke="#334155" stroke-width="1.8"/>
+  <rect x="52" y="38" width="144" height="72" fill="#dbeafe" fill-opacity="0.8"/>
+  <rect x="196" y="110" width="108" height="48" fill="#fee2e2" fill-opacity="0.8"/>
+  <polyline points="52,38 196,38 196,158 304,158" fill="none" stroke="#2563eb" stroke-width="2.6"/>
+  <text x="44" y="42" font-size="11" font-weight="700" text-anchor="end" fill="#1e293b">+3.0</text>
+  <text x="44" y="114" font-size="11" font-weight="700" text-anchor="end" fill="#1e293b">0</text>
+  <text x="44" y="162" font-size="11" font-weight="700" text-anchor="end" fill="#1e293b">−2.0</text>
+  <text x="196" y="102" font-size="11" font-weight="700" text-anchor="middle" fill="#1e293b">4.0</text>
+  <text x="304" y="102" font-size="11" font-weight="700" text-anchor="middle" fill="#1e293b">7.0</text>
+  <text x="336" y="126" font-size="11" font-weight="700" text-anchor="end" fill="#334155">t / s</text>
+  <text x="60" y="22" font-size="11" font-weight="700" fill="#334155">a / m s⁻²</text>
+</svg>`,
+        question:
+          "An object moving along a straight line has an initial velocity of {{+2.0}} m s⁻¹ at {{t = 0}}. Its acceleration–time graph shows {{+3.0}} m s⁻² from {{t = 0}} to {{4.0}} s and {{-2.0}} m s⁻² from {{t = 4.0}} s to {{7.0}} s. What is the object's velocity at {{t = 7.0}} s?",
+        options: ["+8.0 m s⁻¹", "+6.0 m s⁻¹", "+20.0 m s⁻¹", "−4.0 m s⁻¹"],
+        answerIndex: 0,
+        hints: [
+          "The signed area under an a–t graph equals the CHANGE in velocity Δv, not the final velocity directly.",
+          "Add Δv from both rectangles to the initial velocity u = +2.0 m s⁻¹.",
+        ],
+        explanation:
+          "Signed area gives {{Δv = (3.0)(4.0) + (-2.0)(3.0) = +12.0 - 6.0 = +6.0}} m s⁻¹. Adding the initial velocity gives {{v = u + Δv = 2.0 + 6.0 = +8.0}} m s⁻¹. Reporting {{+6.0}} m s⁻¹ forgets the initial velocity, while summing unsigned areas yields {{+20.0}} m s⁻¹.",
+      },
+      {
+        id: "a1-mechanics-m3-q17",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "forces-newton-friction",
+        strategy: "Horizontal normal force supporting vertical weight",
+        question:
+          "A {{2.0}} kg textbook is pressed horizontally against a rough vertical wall where the coefficient of static friction is {{μ_s = 0.40}} ({{g = 9.81}} m s⁻²). What minimum horizontal pushing force is needed to stop the textbook from sliding downwards?",
+        options: ["7.85 N", "19.6 N", "24.5 N", "49.1 N"],
+        answerIndex: 3,
+        hints: [
+          "The normal reaction F_N from the wall equals the horizontal pushing force F (NOT mg!).",
+          "For vertical equilibrium at the slip threshold, upward static friction μ_s F_N must balance weight mg.",
+        ],
+        explanation:
+          "Horizontally, {{F_N = F}}. Vertically, maximum static friction must balance weight: {{μ_s F = m g}} ⇒ {{F = (2.0 * 9.81) / 0.40 = 49.05}} N ≈ 49.1 N. Multiplying weight by {{0.40}} gives the classic trap {{7.85}} N (confusing {{F_N}} with {{mg}}).",
+      },
+      {
+        id: "a1-mechanics-m3-q18",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "momentum-circular",
+        strategy: "Continuous mass-transfer momentum rate",
+        question:
+          "Dry sand falls vertically onto a horizontal conveyor belt at a steady rate of {{4.0}} kg s⁻¹. The belt moves horizontally at a constant velocity of {{3.5}} m s⁻¹. What extra horizontal driving force must the belt motor supply to accelerate the arriving sand to belt speed?",
+        options: ["7.0 N", "14.0 N", "28.0 N", "39.2 N"],
+        answerIndex: 1,
+        hints: [
+          "Apply Newton's second law in momentum-rate form: F = Δp/Δt = (Δm/Δt) Δv.",
+          "Each kilogram of sand starts with zero horizontal velocity and accelerates to 3.5 m s⁻¹.",
+        ],
+        explanation:
+          "The belt imparts horizontal momentum at rate {{F = (Δm/Δt) v = 4.0 * 3.5 = 14.0}} N. Including an unnecessary factor of {{1/2}} (confusing momentum with kinetic energy) yields {{7.0}} N, while multiplying mass rate by {{g}} yields {{39.2}} N.",
+      },
+      {
+        id: "a1-mechanics-m3-q19",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "work-energy-power",
+        strategy: "Work to extend an already stretched spring",
+        question:
+          "A Hookean spring of spring constant {{400}} N m⁻¹ is already stretched by {{0.10}} m from its natural length. How much additional mechanical work is required to stretch it further to a total extension of {{0.30}} m?",
+        options: ["16.0 J", "8.00 J", "18.0 J", "32.0 J"],
+        answerIndex: 0,
+        hints: [
+          "Work done equals the CHANGE in elastic potential energy: W = E_H(final) − E_H(initial).",
+          "Compute ½k(0.30² − 0.10²) — do NOT compute ½k(0.30 − 0.10)²!",
+        ],
+        explanation:
+          "Additional work equals {{ΔE_H = (1/2)k(x_2^2 - x_1^2) = (1/2)(400)(0.09 - 0.01) = 200 * 0.08 = 16.0}} J. Computing {{(1/2)k(Δx)^2 = 8.00}} J ignores that the spring tension is already {{40}} N at {{0.10}} m, while {{18.0}} J is the total work from zero extension.",
+      },
+      {
+        id: "a1-mechanics-m3-q20",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Determine",
+        guideRef: "work-energy-power",
+        strategy: "Momentum comparison at equal kinetic energy",
+        question:
+          "Two trolleys X and Y of masses {{m}} and {{4m}} respectively move along a track with **identical kinetic energies**. What is the ratio of their linear momentum magnitudes, {{p_X : p_Y}}?",
+        options: ["1 : 4", "2 : 1", "1 : 2", "4 : 1"],
+        answerIndex: 2,
+        hints: [
+          "Rearrange E_k = p²/(2m) to express momentum magnitude p in terms of m and E_k.",
+          "Since p = √(2 m E_k), compare p for mass m versus mass 4m at constant E_k.",
+        ],
+        explanation:
+          "From {{E_k = p^2/(2m)}}, {{p = sqrt(2 m E_k)}} is proportional to {{sqrt(m)}} at fixed kinetic energy. Thus {{p_X / p_Y = sqrt(m) / sqrt(4m) = 1 / 2}} (ratio 1 : 2). Choosing {{1 : 4}} forgets the square root, while {{2 : 1}} reverses which mass has greater momentum.",
+      },
+    ],
+  },
+
+  // ===========================================================================
+  // PAPER 4: MCQ PAPER 4 (answerIndex spread: 5, 5, 5, 5)
+  // ===========================================================================
+  {
+    id: "a1-mechanics-m4",
+    title: "MCQ Paper 4",
+    level: "SL",
+    questions: [
+      {
+        id: "a1-mechanics-m4-q01",
+        kind: "mcq",
+        difficulty: "warmup",
+        level: "SL",
+        commandTerm: "Identify",
+        guideRef: "kinematics-projectiles",
+        strategy: "Validity condition for SUVAT equations",
+        question:
+          "In which of the following physical situations are the uniform-acceleration (SUVAT) equations **invalid**?",
+        options: [
+          "A steel sphere falling freely inside an evacuated glass tube",
+          "A skydiver falling through air as drag grows toward weight",
+          "A wooden block sliding down a smooth inclined plane",
+          "A car braking along a flat road under constant net force",
+        ],
+        answerIndex: 1,
+        hints: [
+          "SUVAT equations require acceleration to remain strictly constant throughout the motion.",
+          "Check which scenario has a net force that changes with speed.",
+        ],
+        explanation:
+          "As a skydiver speeds up through air, upward fluid drag increases with speed, so net force {{mg - F_d}} and acceleration decrease continuously — making SUVAT invalid. Free fall in vacuum, sliding on a smooth slope, and constant-force braking all have uniform acceleration.",
+      },
+      {
+        id: "a1-mechanics-m4-q02",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Describe",
+        guideRef: "kinematics-projectiles",
+        strategy: "Interpreting curvature on an s–t graph",
+        question:
+          "On a displacement–time ({{s}}–{{t}}) graph, the curve rises steeply at {{t = 0}} and bends smoothly downwards so its positive gradient steadily approaches zero without becoming negative. What motion does this represent?",
+        options: [
+          "Moving in the positive direction at constant speed",
+          "Moving in the negative direction while speeding up",
+          "Moving in the positive direction while speeding up",
+          "Moving in the positive direction while slowing down",
+        ],
+        answerIndex: 3,
+        hints: [
+          "The gradient of an s–t graph gives instantaneous velocity v.",
+          "A positive gradient that becomes less steep means v > 0 while |v| is decreasing.",
+        ],
+        explanation:
+          "Because the gradient of an {{s}}–{{t}} graph equals instantaneous velocity, a positive gradient means motion in the positive direction, and a decreasing gradient toward zero means the object is slowing down (negative acceleration). Confusing gradient with displacement itself wrongly suggests speeding up or moving backwards.",
+      },
+      {
+        id: "a1-mechanics-m4-q03",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Predict",
+        guideRef: "kinematics-projectiles",
+        strategy: "Horizontal inertia of a released projectile",
+        question:
+          "A rescue drone flies horizontally at a constant velocity of {{18.0}} m s⁻¹ at an altitude of {{44.1}} m and releases a medical parcel (neglect air resistance). If the drone maintains its exact velocity, where is the drone at the instant the parcel strikes the flat ground below?",
+        options: [
+          "Directly vertically above the parcel",
+          "54.0 m horizontally ahead of the parcel",
+          "54.0 m horizontally behind the parcel",
+          "18.0 m horizontally ahead of the parcel",
+        ],
+        answerIndex: 0,
+        hints: [
+          "What is the parcel's horizontal velocity at the instant of release?",
+          "With no air resistance, compare the horizontal acceleration of the parcel and the drone.",
+        ],
+        explanation:
+          "At release, the parcel shares the drone's horizontal velocity ({{18.0}} m s⁻¹). With zero air resistance, no horizontal force acts on the parcel ({{a_x = 0}}), so it covers the exact same horizontal distance ({{54.0}} m in {{3.00}} s) as the drone and lands directly beneath it. Claiming the drone pulls ahead assumes the parcel immediately loses its horizontal velocity upon release.",
+      },
+      {
+        id: "a1-mechanics-m4-q04",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "kinematics-projectiles",
+        strategy: "Distance fallen during a specific 1-second interval",
+        question:
+          "A metal bolt is dropped from rest off a tall tower (take {{g = 9.81}} m s⁻² and neglect air resistance). What vertical distance does the bolt fall during the **third second** of its motion (between {{t = 2.00}} s and {{t = 3.00}} s)?",
+        options: ["19.6 m", "44.1 m", "24.5 m", "4.91 m"],
+        answerIndex: 2,
+        hints: [
+          "Calculate total displacement at t = 3.00 s and subtract total displacement at t = 2.00 s.",
+          "Alternatively, find the velocities at 2.00 s and 3.00 s and multiply their average by 1.00 s.",
+        ],
+        explanation:
+          "Total drop after {{3.00}} s is {{(1/2)(9.81)(3.00)^2 = 44.15}} m, and after {{2.00}} s is {{(1/2)(9.81)(2.00)^2 = 19.62}} m. The distance fallen during the third second is {{44.15 - 19.62 = 24.5}} m. Selecting {{44.1}} m gives the cumulative drop over all 3 s, while {{4.91}} m is only the first second's fall.",
+      },
+      {
+        id: "a1-mechanics-m4-q05",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        commandTerm: "Deduce",
+        guideRef: "kinematics-projectiles",
+        strategy: "Projectile range scaling with gravitational field strength",
+        question:
+          "An astronaut launches a golf ball from level ground on Earth with speed {{u}} at angle {{θ}} above horizontal, achieving horizontal range {{R}} (neglect drag). If the ball is launched identically on the Moon, where free-fall acceleration is {{g/6}}, what is its new horizontal range?",
+        options: ["R / 6", "6R", "36R", "2.45R"],
+        answerIndex: 1,
+        hints: [
+          "Find how total flight time T = 2u sin θ / g changes when g is divided by 6.",
+          "Horizontal speed u cos θ is unchanged, so R = (u cos θ) T scales directly with T.",
+        ],
+        explanation:
+          "Total flight time {{T = (2 u sin θ)/g}} is inversely proportional to {{g}}, so reducing {{g}} by a factor of 6 makes the ball stay airborne {{6}} times longer. Because horizontal speed {{u cos θ}} is unchanged, the range becomes {{6R}}. Guessing {{36R}} wrongly squares the factor of 6, while {{R/6}} inverts the proportionality.",
+      },
+      {
+        id: "a1-mechanics-m4-q06",
+        kind: "mcq",
+        difficulty: "warmup",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "forces-newton-friction",
+        strategy: "Apparent weight during upward deceleration",
+        question:
+          "A {{60.0}} kg student stands on weighing scales inside a lift that is **moving upwards** while **decelerating** uniformly at {{2.00}} m s⁻² ({{g = 9.81}} m s⁻²). What normal reaction force does the scale read?",
+        options: ["469 N", "709 N", "589 N", "120 N"],
+        answerIndex: 0,
+        hints: [
+          "An object moving upwards while slowing down has a DOWNWARD acceleration vector.",
+          "With downward acceleration, weight exceeds normal force: mg − F_N = ma.",
+        ],
+        explanation:
+          "Decelerating while moving upwards means the acceleration points **downwards**, so net force points downwards: {{mg - F_N = ma}} ⇒ {{F_N = 60.0(9.81 - 2.00) = 468.6}} N ≈ 469 N. Adding {{ma}} to obtain {{709}} N is a classic trap caused by confusing upward velocity with upward acceleration.",
+      },
+      {
+        id: "a1-mechanics-m4-q07",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "forces-newton-friction",
+        strategy: "Internal contact force between pushed blocks",
+        question:
+          "Block P ({{3.0}} kg) and Block Q ({{2.0}} kg) rest in contact side-by-side on a frictionless horizontal bench. A horizontal force of {{20.0}} N pushes Block P toward Block Q. What is the magnitude of the contact force exerted by Block P on Block Q?",
+        options: ["20.0 N", "12.0 N", "4.00 N", "8.00 N"],
+        answerIndex: 3,
+        hints: [
+          "Find the common acceleration of both blocks together: a = F / (m_P + m_Q).",
+          "Isolate Block Q on its own FBD: the contact force from P is the ONLY horizontal force acting on Q.",
+        ],
+        explanation:
+          "Whole-system acceleration is {{a = 20.0 / (3.0 + 2.0) = 4.00}} m s⁻². Isolating the {{2.0}} kg Block Q gives {{F_PQ = m_Q a = 2.0 * 4.00 = 8.00}} N. Answering {{20.0}} N wrongly assumes the full pushing force transmits unreduced through Block P, while {{12.0}} N is the net force on Block P itself.",
+      },
+      {
+        id: "a1-mechanics-m4-q08",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Deduce",
+        guideRef: "forces-newton-friction",
+        strategy: "Hooke's law for springs in series",
+        question:
+          "Two identical light Hookean springs, each of spring constant {{k}}, are joined end-to-end in **series** and hung vertically from a ceiling to support a mass {{m}}. What is the total equilibrium extension of the series pair?",
+        options: ["{{mg / (2k)}}", "{{mg / k}}", "{{2mg / k}}", "{{4mg / k}}"],
+        answerIndex: 2,
+        hints: [
+          "In a light series chain, what tension force acts through EACH individual spring?",
+          "Find the extension of one spring under full weight mg, then add both extensions.",
+        ],
+        explanation:
+          "Because the springs are light, the full weight {{mg}} acts as tension in BOTH springs. Each extends by {{mg/k}}, so total extension is {{mg/k + mg/k = 2mg/k}} (effective spring constant halves to {{k/2}}). Selecting {{mg/(2k)}} confuses series with parallel springs.",
+      },
+      {
+        id: "a1-mechanics-m4-q09",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "forces-newton-friction",
+        strategy: "Buoyancy-driven upward acceleration",
+        question:
+          "A solid cork sphere of density {{250}} kg m⁻³ is held completely submerged at the bottom of a swimming pool of water (density {{1000}} kg m⁻³, {{g = 9.81}} m s⁻²). Neglecting initial viscous drag, what is the sphere's initial upward acceleration immediately upon release?",
+        options: ["29.4 m s⁻²", "39.2 m s⁻²", "9.81 m s⁻²", "7.36 m s⁻²"],
+        answerIndex: 0,
+        hints: [
+          "Write both upward buoyancy F_b = ρ_water V g and downward weight mg = ρ_cork V g.",
+          "Apply Newton's second law a = (F_b − mg) / m and cancel volume V.",
+        ],
+        explanation:
+          "Using {{m = ρ_cork V}}, net upward force is {{(ρ_water - ρ_cork) V g}}, so {{a = ((1000 - 250) / 250) * 9.81 = 3.00 * 9.81 = 29.4}} m s⁻². Dividing by {{ρ_water}} instead of {{ρ_cork}} wrongly gives {{7.36}} m s⁻², while forgetting to subtract weight yields {{39.2}} m s⁻².",
+      },
+      {
+        id: "a1-mechanics-m4-q10",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "forces-newton-friction",
+        strategy: "Downward-angled push increases normal force and friction",
+        question:
+          "A {{10.0}} kg crate slides across a rough horizontal floor ({{μ_d = 0.30}}, {{g = 9.81}} m s⁻²) while pushed by a rigid pole angled at {{30°}} **below** the horizontal with a force of {{80.0}} N. What is the magnitude of the dynamic friction force acting on the crate?",
+        options: ["29.4 N", "41.4 N", "17.4 N", "50.2 N"],
+        answerIndex: 1,
+        hints: [
+          "Because the pole pushes DOWNWARDS as well as forwards, normal reaction F_N is LARGER than mg.",
+          "Find F_N = mg + F sin 30°, then multiply by μ_d = 0.30.",
+        ],
+        explanation:
+          "Vertical equilibrium gives {{F_N = m g + F sin 30° = 98.1 + 80.0(0.50) = 138.1}} N, so dynamic friction is {{F_f = 0.30 * 138.1 = 41.4}} N. Assuming {{F_N = mg}} gives the trap value {{29.4}} N, while subtracting {{F sin 30°}} (as for an upward pull) yields {{17.4}} N.",
+      },
+      {
+        id: "a1-mechanics-m4-q11",
+        kind: "mcq",
+        difficulty: "warmup",
+        level: "SL",
+        commandTerm: "Compare",
+        guideRef: "momentum-circular",
+        strategy: "Rigid rotation at different radii",
+        question:
+          "Two paint spots P and Q lie on a vinyl record spinning at a constant rate, with Q positioned at twice the distance from the centre as P ({{r_Q = 2 r_P}}). How do the angular speed {{ω}} and centripetal acceleration {{a_c}} of Q compare with those of P?",
+        options: [
+          "Q has twice the angular speed and twice the centripetal acceleration",
+          "Q has the same angular speed and four times the centripetal acceleration",
+          "Q has half the angular speed and the same centripetal acceleration",
+          "Q has the same angular speed and twice the centripetal acceleration",
+        ],
+        answerIndex: 3,
+        hints: [
+          "All points on a rigid rotating disc complete one revolution in the same period T.",
+          "Use a_c = ω² r to compare centripetal acceleration when ω is identical and r doubles.",
+        ],
+        explanation:
+          "Every point on the rigid record shares the exact same period {{T}} and angular speed {{ω = 2pi/T}}. Since {{a_c = ω^2 r}}, doubling the radius at fixed {{ω}} doubles centripetal acceleration. Using {{v^2/r}} without noting that {{v = ω r}} also doubles leads to the trap of halving or quadrupling {{a_c}}.",
+      },
+      {
+        id: "a1-mechanics-m4-q12",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "momentum-circular",
+        strategy: "Same-direction inelastic rear-end collision",
+        question:
+          "A {{1200}} kg saloon car moving due east at {{15.0}} m s⁻¹ overtakes and collides with an {{800}} kg hatchback moving due east at {{5.0}} m s⁻¹ on icy frictionless road, locking bumpers together. What is their common velocity immediately after impact?",
+        options: ["10.0 m s⁻¹ east", "7.0 m s⁻¹ east", "11.0 m s⁻¹ east", "14.0 m s⁻¹ east"],
+        answerIndex: 2,
+        hints: [
+          "Both vehicles travel in the same positive direction, so add their initial momenta.",
+          "Divide total initial momentum by total combined mass (1200 + 800 = 2000 kg).",
+        ],
+        explanation:
+          "Total momentum before impact is {{1200(15.0) + 800(5.0) = 18 000 + 4000 = 22 000}} kg m s⁻¹. Dividing by {{2000}} kg gives {{v = 11.0}} m s⁻¹ east. Simply averaging the speeds ({{(15 + 5)/2 = 10.0}} m s⁻¹) ignores the unequal masses, while subtracting momenta wrongly gives {{7.0}} m s⁻¹.",
+      },
+      {
+        id: "a1-mechanics-m4-q13",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "momentum-circular",
+        strategy: "Centripetal acceleration from orbital period",
+        question:
+          "A blood sample in a laboratory centrifuge moves in a horizontal circle of radius {{0.120}} m with a period of rotation of {{0.0400}} s. What is the magnitude of its centripetal acceleration?",
+        options: ["118 m s⁻²", "474 m s⁻²", "750 m s⁻²", "2960 m s⁻²"],
+        answerIndex: 3,
+        hints: [
+          "Use the IB Data Booklet expression a = (4 π² r) / T².",
+          "Make sure you square BOTH π and the period T = 0.0400 s.",
+        ],
+        explanation:
+          "Substituting into {{a = (4 pi^2 r)/T^2}} gives {{a = (4 * pi^2 * 0.120) / (0.0400)^2 = 4.737 / 0.00160 = 2961}} m s⁻² ≈ 2960 m s⁻². Forgetting to square {{T}} yields {{118}} m s⁻², while dropping the factor of {{4}} gives {{740}} m s⁻².",
+      },
+      {
+        id: "a1-mechanics-m4-q14",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "momentum-circular",
+        strategy: "Oblique elastic reflection impulse",
+        question:
+          "A {{0.20}} kg steel ball travelling at {{10.0}} m s⁻¹ strikes a smooth vertical wall at an angle of {{36.9°}} to the normal ({{cos 36.9° = 0.800}}, {{sin 36.9° = 0.600}}) and reflects elastically at the same speed and angle to the normal. What is the magnitude of the impulse exerted on the ball by the wall?",
+        options: ["3.20 N s", "2.40 N s", "4.00 N s", "1.60 N s"],
+        answerIndex: 0,
+        hints: [
+          "Resolve velocity parallel and perpendicular to the smooth wall.",
+          "The parallel component is unchanged; only the normal component reverses from −v cos θ to +v cos θ.",
+        ],
+        explanation:
+          "The velocity component parallel to the smooth wall does not change, while the normal component reverses from {{-8.00}} m s⁻¹ to {{+8.00}} m s⁻¹. Thus {{J = 2 m v cos 36.9° = 2(0.20)(10.0)(0.800) = 3.20}} N s. Using {{sin 36.9°}} gives {{2.40}} N s, and ignoring the angle altogether gives {{4.00}} N s.",
+      },
+      {
+        id: "a1-mechanics-m4-q15",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "momentum-circular",
+        strategy: "Maximum angular speed before slipping on a turntable",
+        question:
+          "A small coin rests on a flat horizontal turntable at distance {{0.25}} m from the axis of rotation. The coefficient of static friction between the coin and the surface is {{μ_s = 0.40}} ({{g = 9.81}} m s⁻²). What is the maximum angular speed {{ω_max}} of the turntable before the coin starts to slip?",
+        options: ["1.98 rad s⁻¹", "3.96 rad s⁻¹", "15.7 rad s⁻¹", "0.99 rad s⁻¹"],
+        answerIndex: 1,
+        hints: [
+          "Static friction supplies the inward centripetal force: F_s,max = μ_s mg = m ω² r.",
+          "Cancel mass m and solve ω_max = √(μ_s g / r).",
+        ],
+        explanation:
+          "At the threshold of slipping, {{μ_s m g = m ω_max^2 r}} ⇒ {{ω_max = sqrt((0.40 * 9.81)/0.25) = sqrt(15.70) = 3.96}} rad s⁻¹. Leaving out the square root gives the trap {{15.7}}, while computing linear speed {{v = ω r}} gives {{0.99}} m s⁻¹.",
+      },
+      {
+        id: "a1-mechanics-m4-q16",
+        kind: "mcq",
+        difficulty: "warmup",
+        level: "SL",
+        commandTerm: "Compare",
+        guideRef: "work-energy-power",
+        strategy: "Path independence of gravitational energy conservation",
+        question:
+          "Three identical ice cubes are released from rest from the top of three frictionless slides of identical vertical height {{5.0}} m: Slide 1 is a steep straight slope, Slide 2 is a gentle straight slope, and Slide 3 is a curved chute. How do their speeds at the bottom compare?",
+        options: [
+          "Slide 1 produces the greatest speed because it is steepest",
+          "Slide 2 produces the greatest speed because acceleration lasts longer",
+          "All three ice cubes reach the bottom with identical speeds",
+          "Slide 3 produces the greatest speed because it curves downwards first",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Does the normal reaction force do any work on a frictionless slide of any shape?",
+          "Apply conservation of mechanical energy: mgh = ½mv².",
+        ],
+        explanation:
+          "On any frictionless track, the normal force acts perpendicular to displacement and does zero work, so conservation of mechanical energy gives {{v = sqrt(2 g h)}} depending solely on vertical drop {{h}}. While travel *times* differ across the three slides, the final speeds are identical.",
+      },
+      {
+        id: "a1-mechanics-m4-q17",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Determine",
+        guideRef: "work-energy-power",
+        strategy: "Elastic potential energy at equal stretching force",
+        question:
+          "Spring X (spring constant {{k}}) and Spring Y (spring constant {{2k}}) are each stretched within their elastic limits by the **same tensile force** {{F}}. What is the ratio of elastic potential energy stored, {{E_X : E_Y}}?",
+        options: ["2 : 1", "1 : 2", "1 : 4", "4 : 1"],
+        answerIndex: 0,
+        hints: [
+          "Express extension x = F/k for each spring under the common force F.",
+          "Substitute x = F/k into E_H = ½kx² to write E_H in terms of F and k.",
+        ],
+        explanation:
+          "Substituting {{x = F/k}} into {{E_H = (1/2)k x^2}} gives {{E_H = F^2/(2k)}}, which is **inversely** proportional to {{k}} at fixed force {{F}}. The softer spring X stretches twice as far and therefore stores twice as much energy (ratio {{2 : 1}}). Choosing {{1 : 2}} wrongly assumes equal extension rather than equal force.",
+      },
+      {
+        id: "a1-mechanics-m4-q18",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "work-energy-power",
+        strategy: "Cascaded multi-stage efficiency",
+        question:
+          "A thermal power station operates at {{40%}} efficiency, its high-voltage transmission grid operates at {{90%}} efficiency, and an electric crane motor supplied by the grid operates at {{75%}} efficiency. What is the overall efficiency from fuel energy to mechanical lifting work?",
+        options: ["68%", "36%", "45%", "27%"],
+        answerIndex: 3,
+        hints: [
+          "Express each stage's efficiency as a decimal (0.40, 0.90, 0.75).",
+          "Multiply the efficiencies of consecutive stages in series: η_total = η_1 × η_2 × η_3.",
+        ],
+        explanation:
+          "For consecutive energy transfers in series, overall efficiency is the product: {{η_total = 0.40 * 0.90 * 0.75 = 0.27 = 27%}}. Taking the arithmetic mean ({{(40 + 90 + 75)/3 = 68%}}) is a classic mistake that vastly overestimates real multi-stage efficiency.",
+      },
+      {
+        id: "a1-mechanics-m4-q19",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "work-energy-power",
+        strategy: "Fluid kinetic power and turbine efficiency",
+        question:
+          "Air flows steadily through the swept area of a wind turbine at a mass flow rate of {{400}} kg s⁻¹ and a speed of {{10.0}} m s⁻¹. If the turbine converts {{35%}} of the wind's incident kinetic power into electrical output, what is its electrical power output?",
+        options: ["20.0 kW", "7.00 kW", "14.0 kW", "0.70 kW"],
+        answerIndex: 1,
+        hints: [
+          "Calculate the incident kinetic power of the air stream using P_wind = ½ (Δm/Δt) v².",
+          "Multiply P_wind by the efficiency η = 0.35.",
+        ],
+        explanation:
+          "Incident wind kinetic power is {{P_wind = (1/2)(400)(10.0)^2 = 20 000}} W = 20.0 kW. Multiplying by {{0.35}} gives electrical output {{P_out = 7.00}} kW. Omitting the {{1/2}} gives {{14.0}} kW, forgetting efficiency gives {{20.0}} kW, and forgetting to square {{v}} gives {{0.70}} kW.",
+      },
+      {
+        id: "a1-mechanics-m4-q20",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "work-energy-power",
+        strategy: "Elastic-to-gravitational energy transfer",
+        question:
+          "A vertical spring launcher of spring constant {{500}} N m⁻¹ is compressed by {{0.12}} m and fires a {{0.060}} kg foam dart straight upwards ({{g = 9.81}} m s⁻², negligible air resistance). What maximum height above the release point does the dart reach?",
+        options: ["3.06 m", "12.2 m", "6.12 m", "51.0 m"],
+        answerIndex: 2,
+        hints: [
+          "Equate initial stored elastic PE (½kx²) to gravitational PE gained at the peak (mgh).",
+          "Solve h = k x² / (2 m g), making sure you square x = 0.12 m.",
+        ],
+        explanation:
+          "Stored elastic energy is {{E_H = (1/2)(500)(0.12)^2 = 3.60}} J. Setting {{m g h = 3.60}} J yields {{h = 3.60 / (0.060 * 9.81) = 6.12}} m. Forgetting the {{1/2}} in {{E_H}} doubles the height to {{12.2}} m, while forgetting to square {{0.12}} yields {{51.0}} m.",
+      },
+    ],
+  },
+
+  // ===========================================================================
+  // PAPER 5: MCQ PAPER 5 (answerIndex spread: 5, 5, 5, 5)
+  // ===========================================================================
+  {
+    id: "a1-mechanics-m5",
+    title: "MCQ Paper 5",
+    level: "SL",
+    questions: [
+      {
+        id: "a1-mechanics-m5-q01",
+        kind: "mcq",
+        difficulty: "warmup",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "kinematics-projectiles",
+        strategy: "2D perpendicular vector displacement",
+        question:
+          "A delivery van drives due north at {{20.0}} m s⁻¹ for {{30.0}} s, then turns and drives due east at {{20.0}} m s⁻¹ for {{40.0}} s. What is the magnitude of the van's resultant displacement from its starting point?",
+        options: ["1400 m", "200 m", "1000 m", "700 m"],
+        answerIndex: 2,
+        hints: [
+          "Calculate the northward leg and eastward leg separately using distance = speed × time.",
+          "Because north and east are perpendicular, combine them with Pythagoras' theorem.",
+        ],
+        explanation:
+          "The van travels {{600}} m north and {{800}} m east. Combining perpendicular vectors via Pythagoras gives {{s = sqrt(600^2 + 800^2) = 1000}} m. Simply adding {{600 + 800 = 1400}} m gives total scalar distance rather than displacement.",
+      },
+      {
+        id: "a1-mechanics-m5-q02",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "kinematics-projectiles",
+        strategy: "Two-body overtaking kinematics",
+        question:
+          "Car A passes a green traffic light at a constant speed of {{15.0}} m s⁻¹. At that exact instant ({{t = 0}}), Car B starts from rest at the light and accelerates uniformly at {{3.00}} m s⁻² along the same straight lane. After how much time does Car B overtake Car A?",
+        options: ["10.0 s", "5.00 s", "7.50 s", "15.0 s"],
+        answerIndex: 0,
+        hints: [
+          "Write expressions for both displacements from the light: s_A = 15.0 t and s_B = ½(3.00) t².",
+          "Set s_A = s_B and solve for t > 0.",
+        ],
+        explanation:
+          "Equating displacements {{15.0 t = (1/2)(3.00) t^2 = 1.50 t^2}} gives {{t = 15.0 / 1.50 = 10.0}} s. A very common mistake is finding when Car B matches Car A's *speed* ({{15.0 / 3.00 = 5.00}} s), at which instant Car B is still far behind!",
+      },
+      {
+        id: "a1-mechanics-m5-q03",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "kinematics-projectiles",
+        strategy: "Instantaneous projectile velocity vector",
+        question:
+          "A cannonball is launched from level ground at {{20.0}} m s⁻¹ at {{53.1°}} above the horizontal ({{sin 53.1° = 0.800}}, {{cos 53.1° = 0.600}}, {{g = 9.81}} m s⁻², negligible air drag). What is the ball's speed {{1.00}} s after launch?",
+        options: ["6.19 m s⁻¹", "10.2 m s⁻¹", "18.2 m s⁻¹", "13.5 m s⁻¹"],
+        answerIndex: 3,
+        hints: [
+          "Find v_x (constant at u cos 53.1°) and v_y = u sin 53.1° − g t at t = 1.00 s.",
+          "Combine the perpendicular components using v = √(v_x² + v_y²).",
+        ],
+        explanation:
+          "At {{t = 1.00}} s, {{v_x = 20.0(0.600) = 12.0}} m s⁻¹ and {{v_y = 20.0(0.800) - 9.81(1.00) = 6.19}} m s⁻¹. Resultant speed is {{v = sqrt(12.0^2 + 6.19^2) = sqrt(182.3) = 13.5}} m s⁻¹. Simply subtracting {{9.81}} from {{20.0}} gives the trap {{10.2}} m s⁻¹, ignoring vector directions.",
+      },
+      {
+        id: "a1-mechanics-m5-q04",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "kinematics-projectiles",
+        strategy: "Signed vertical displacement in free fall",
+        question:
+          "A stone is thrown vertically upwards from a high bridge at {{12.0}} m s⁻¹ ({{g = 9.81}} m s⁻², negligible air resistance). Taking upwards as positive, what is the stone's vertical displacement relative to the release point {{3.00}} s later?",
+        options: ["+8.15 m", "−8.15 m", "−44.1 m", "+80.1 m"],
+        answerIndex: 1,
+        hints: [
+          "Keep strict signs with upwards positive: u = +12.0 m s⁻¹, a = −9.81 m s⁻², t = 3.00 s.",
+          "Substitute directly into s = u t + ½ a t².",
+        ],
+        explanation:
+          "{{s = (12.0)(3.00) + (1/2)(-9.81)(3.00)^2 = 36.0 - 44.15 = -8.15}} m (meaning {{8.15}} m below the release point). Using {{a = +9.81}} m s⁻² yields the sign trap {{+80.1}} m, while forgetting {{u t}} yields {{-44.1}} m.",
+      },
+      {
+        id: "a1-mechanics-m5-q05",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "kinematics-projectiles",
+        strategy: "Oblique downward launch velocity component",
+        question:
+          "A pebble is thrown from a tall cliff at {{16.0}} m s⁻¹ at an angle of {{30°}} **below** the horizontal ({{g = 9.81}} m s⁻², negligible air resistance). What is the magnitude of its vertical velocity component {{2.00}} s after release?",
+        options: ["11.6 m s⁻¹", "19.6 m s⁻¹", "27.6 m s⁻¹", "33.5 m s⁻¹"],
+        answerIndex: 2,
+        hints: [
+          "Since launch is 30° BELOW horizontal, initial vertical velocity points downwards: u_y = 16.0 sin 30° downwards.",
+          "With downwards positive, both u_y and g are positive: v_y = u_y + g t.",
+        ],
+        explanation:
+          "Taking downwards as positive, {{u_y = 16.0 sin 30° = +8.00}} m s⁻¹ and {{a_y = +9.81}} m s⁻², so {{v_y = 8.00 + 9.81(2.00) = 27.6}} m s⁻¹. Treating {{u_y}} as upwards wrongly gives {{11.6}} m s⁻¹, forgetting {{u_y}} gives {{19.6}} m s⁻¹, and using {{cos 30°}} gives {{33.5}} m s⁻¹.",
+      },
+      {
+        id: "a1-mechanics-m5-q06",
+        kind: "mcq",
+        difficulty: "warmup",
+        level: "SL",
+        commandTerm: "Identify",
+        guideRef: "forces-newton-friction",
+        strategy: "Free-body diagram after release",
+        question:
+          "A cricketer tosses a heavy ball straight upwards into the air (neglect air resistance). After the ball leaves the hand and while it is still rising toward its peak, which forces should appear on its free-body diagram?",
+        options: [
+          "An upward throwing force greater than the downward weight",
+          "An upward throwing force balanced by the downward weight",
+          "Downward weight and an upward velocity arrow",
+          "Only the downward gravitational weight of the ball",
+        ],
+        answerIndex: 3,
+        hints: [
+          "A free-body diagram shows only external forces currently acting ON the object.",
+          "Once the ball loses contact with the hand, can the hand still push it? Should velocity ever be drawn as a force?",
+        ],
+        explanation:
+          "Once the ball leaves the hand, contact ceases so there is NO upward throwing force; with negligible air drag, downward weight {{mg}} is the sole external force acting. Drawing an upward 'force of motion' or a velocity arrow on an FBD is a classic Aristotelian misconception.",
+      },
+      {
+        id: "a1-mechanics-m5-q07",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "forces-newton-friction",
+        strategy: "Coupling tension in a multi-carriage train",
+        question:
+          "A locomotive pulls two coupled carriages along a level frictionless track with a uniform acceleration of {{0.80}} m s⁻². The front carriage has mass {{20 000}} kg and the rear carriage has mass {{15 000}} kg. What is the tension in the coupling between the front and rear carriages?",
+        options: ["28.0 kN", "12.0 kN", "16.0 kN", "4.00 kN"],
+        answerIndex: 1,
+        hints: [
+          "Isolate ONLY the rear 15 000 kg carriage on a free-body diagram.",
+          "The coupling tension is the only horizontal force accelerating the rear carriage.",
+        ],
+        explanation:
+          "Isolating the rear carriage gives {{T = m_rear a = 15 000 * 0.80 = 12 000}} N = 12.0 kN. Multiplying by the combined mass ({{35 000}} kg) gives {{28.0}} kN, which is the tension between the locomotive and the *front* carriage instead.",
+      },
+      {
+        id: "a1-mechanics-m5-q08",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "forces-newton-friction",
+        strategy: "Accelerometer pendulum in an accelerating frame",
+        question:
+          "A small pendulum bob hangs from the ceiling inside a train accelerating horizontally along a straight track at {{2.45}} m s⁻² ({{g = 9.81}} m s⁻²). The string hangs steadily at a constant angle {{θ}} to the vertical. What is the value of {{tan θ}}?",
+        options: ["0.250", "4.00", "0.243", "0.970"],
+        answerIndex: 0,
+        hints: [
+          "Resolve string tension vertically (T cos θ = mg) and horizontally (T sin θ = ma).",
+          "Divide the horizontal equation by the vertical equation to eliminate T and m.",
+        ],
+        explanation:
+          "Dividing {{T sin θ = ma}} by {{T cos θ = mg}} gives {{tan θ = a / g = 2.45 / 9.81 = 0.250}} (corresponding to {{θ = 14.0°}}). Inverting the ratio gives {{g / a = 4.00}}, a common trigonometry reversal.",
+      },
+      {
+        id: "a1-mechanics-m5-q09",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Determine",
+        guideRef: "forces-newton-friction",
+        strategy: "Three-force equilibrium at terminal velocity in fluid",
+        question:
+          "A tiny glass bead of weight {{1.20}} mN falls at constant terminal velocity through a column of viscous oil. If the upward buoyancy force exerted by the oil on the bead is {{0.15}} mN, what is the magnitude of the Stokes viscous drag force acting on the bead?",
+        options: ["1.35 mN", "1.20 mN", "1.05 mN", "0.15 mN"],
+        answerIndex: 2,
+        hints: [
+          "At constant terminal velocity, net vertical force is zero.",
+          "Both buoyancy F_b and viscous drag F_d point upwards, balancing downward weight mg.",
+        ],
+        explanation:
+          "Vertical equilibrium in a fluid gives {{F_b + F_d = mg}}, so {{F_d = 1.20 - 0.15 = 1.05}} mN. Setting {{F_d = 1.20}} mN forgets buoyancy, while adding {{1.20 + 0.15 = 1.35}} mN reverses the direction of upthrust.",
+      },
+      {
+        id: "a1-mechanics-m5-q10",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "forces-newton-friction",
+        strategy: "Constant-speed uphill pulling tension with friction",
+        question:
+          "A rope parallel to a rough ramp inclined at {{30°}} to the horizontal pulls a {{12.0}} kg crate **up** the ramp at a **constant speed** ({{μ_d = 0.25}}, {{g = 9.81}} m s⁻²). What is the tension in the rope?",
+        options: ["84.3 N", "58.9 N", "33.4 N", "118 N"],
+        answerIndex: 0,
+        hints: [
+          "Because the crate moves UP the ramp, BOTH mg sin 30° and dynamic friction μ_d mg cos 30° point DOWN the ramp.",
+          "At constant speed, net force along the slope is zero: T = mg sin 30° + μ_d mg cos 30°.",
+        ],
+        explanation:
+          "Downhill weight component is {{12.0(9.81) sin 30° = 58.86}} N and downhill friction is {{0.25(12.0)(9.81) cos 30° = 25.49}} N. At steady speed, {{T = 58.86 + 25.49 = 84.3}} N. Subtracting friction wrongly gives {{33.4}} N (which applies to sliding *down*), while ignoring friction gives {{58.9}} N.",
+      },
+      {
+        id: "a1-mechanics-m5-q11",
+        kind: "mcq",
+        difficulty: "warmup",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "momentum-circular",
+        strategy: "Rocket propulsion in vacuum via momentum conservation",
+        question:
+          "A spacecraft fires its main rocket thruster while coasting in the vacuum of deep space far from any planets. Why does the spacecraft accelerate forward?",
+        options: [
+          "The hot exhaust gas pushes backward against residual space dust",
+          "The spacecraft pushes exhaust gas back and gas pushes it forward",
+          "Burning fuel reduces spacecraft mass so inertia pushes it forward",
+          "The thruster generates an external gravitational pull ahead of it",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Does a rocket need surrounding air to push against?",
+          "Apply Newton's third law (and linear momentum conservation) to the spacecraft–exhaust system.",
+        ],
+        explanation:
+          "By Newton's third law and momentum conservation, the rocket exerts a backward force to accelerate exhaust gas rearward, and the exhaust simultaneously exerts an equal forward thrust on the rocket — requiring no external medium to push against. Thinking rockets push against surrounding air is a widespread misconception.",
+      },
+      {
+        id: "a1-mechanics-m5-q12",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Deduce",
+        guideRef: "momentum-circular",
+        strategy: "Proportional scaling on flat circular curves",
+        question:
+          "On a dry flat circular bend of radius {{r}} with static friction coefficient {{μ_s}}, a car's maximum non-skidding speed is {{v}}. What is the car's maximum non-skidding speed on a wet flat bend of radius {{2r}} where the static friction coefficient is halved to {{μ_s / 2}}?",
+        options: ["2v", "0.5v", "1.41v", "v"],
+        answerIndex: 3,
+        hints: [
+          "Write the maximum flat-curve speed formula v_max = √(μ_s g r).",
+          "Replace r with 2r and μ_s with μ_s / 2 inside the square root.",
+        ],
+        explanation:
+          "From {{μ_s m g = (m v^2)/r}}, {{v_max = sqrt(μ_s g r)}}. Substituting {{(μ_s / 2)(2r) = μ_s r}} leaves the product inside the square root completely unchanged, so the maximum speed remains exactly {{v}}. Focusing only on the doubled radius or only on the halved friction gives the distractor factors.",
+      },
+      {
+        id: "a1-mechanics-m5-q13",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "momentum-circular",
+        strategy: "Normal reaction at the bottom of a circular valley",
+        question:
+          "A {{600}} kg roller-coaster car passes through the lowest point of a vertical circular dip of radius {{25.0}} m at a speed of {{15.0}} m s⁻¹ ({{g = 9.81}} m s⁻²). What upward normal reaction force does the track exert on the car?",
+        options: ["11.3 kN", "5.40 kN", "5.89 kN", "0.49 kN"],
+        answerIndex: 0,
+        hints: [
+          "At the bottom of a dip, the centre of curvature lies ABOVE the car, so net force points upwards.",
+          "Write F_N − mg = mv²/r and solve for F_N = mg + mv²/r.",
+        ],
+        explanation:
+          "Weight is {{mg = 600 * 9.81 = 5886}} N and required centripetal force is {{(600 * 15.0^2)/25.0 = 5400}} N. At the bottom, {{F_N = mg + mv^2/r = 5886 + 5400 = 11 286}} N ≈ 11.3 kN. Writing {{5.40}} kN forgets weight, and subtracting gives the top-of-crest trap {{0.49}} kN.",
+      },
+      {
+        id: "a1-mechanics-m5-q14",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "momentum-circular",
+        strategy: "1D momentum conservation with opposite velocities",
+        question:
+          "A {{60.0}} kg ice skater gliding due east at {{2.00}} m s⁻¹ on frictionless ice catches a {{4.00}} kg medicine ball thrown due west at {{10.0}} m s⁻¹. What is the skater's velocity immediately after catching the ball?",
+        options: ["2.50 m s⁻¹ east", "1.33 m s⁻¹ east", "1.25 m s⁻¹ east", "0.63 m s⁻¹ east"],
+        answerIndex: 2,
+        hints: [
+          "Assign signs carefully: east is positive (+2.00 m s⁻¹) and west is negative (−10.0 m s⁻¹).",
+          "Divide net initial momentum by the combined mass (60.0 + 4.00 = 64.0 kg).",
+        ],
+        explanation:
+          "Total initial momentum is {{(60.0)(+2.00) + (4.00)(-10.0) = 120 - 40 = +80.0}} kg m s⁻¹. Dividing by combined mass {{64.0}} kg gives {{v = 80.0 / 64.0 = +1.25}} m s⁻¹ east. Adding instead of subtracting the ball's opposite momentum gives {{2.50}} m s⁻¹, and dividing by {{60.0}} kg alone gives {{1.33}} m s⁻¹.",
+      },
+      {
+        id: "a1-mechanics-m5-q15",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "momentum-circular",
+        strategy: "2D three-fragment explosion momentum balance",
+        question:
+          "A stationary {{6.0}} kg firework shell explodes in mid-air into three identical {{2.0}} kg fragments. Fragment 1 shoots due east at {{6.0}} m s⁻¹ and Fragment 2 shoots due north at {{8.0}} m s⁻¹. What is the speed of Fragment 3 immediately after the explosion?",
+        options: ["14.0 m s⁻¹", "7.0 m s⁻¹", "20.0 m s⁻¹", "10.0 m s⁻¹"],
+        answerIndex: 3,
+        hints: [
+          "Initial total momentum is zero, so the momentum of Fragment 3 must cancel the vector sum of Fragments 1 and 2.",
+          "Find p_3x = −p_1x and p_3y = −p_2y, then use Pythagoras and divide by m_3 = 2.0 kg.",
+        ],
+        explanation:
+          "Momenta of Fragments 1 and 2 are {{12.0}} kg m s⁻¹ east and {{16.0}} kg m s⁻¹ north. To keep total momentum zero, Fragment 3 must have momentum magnitude {{sqrt(12.0^2 + 16.0^2) = 20.0}} kg m s⁻¹ (south-west), giving speed {{v_3 = 20.0 / 2.0 = 10.0}} m s⁻¹. Adding scalar speeds gives {{14.0}} m s⁻¹, and forgetting to divide momentum by mass gives {{20.0}}.",
+      },
+      {
+        id: "a1-mechanics-m5-q16",
+        kind: "mcq",
+        difficulty: "warmup",
+        level: "SL",
+        commandTerm: "Identify",
+        guideRef: "work-energy-power",
+        strategy: "Energy–height graphs in free fall",
+        question:
+          "A stone is thrown vertically upwards from ground level (neglect air resistance). Which description correctly matches graphs of gravitational potential energy {{E_p}}, kinetic energy {{E_k}}, and total mechanical energy {{E_tot}} plotted against height {{h}} above the ground?",
+        options: [
+          "E_p is a curved parabola, E_k is a curved parabola, E_tot rises",
+          "E_p rises linearly, E_k falls linearly, E_tot is horizontal",
+          "E_p rises linearly, E_k falls quadratically, E_tot is horizontal",
+          "E_p falls linearly, E_k rises linearly, E_tot falls linearly",
+        ],
+        answerIndex: 1,
+        hints: [
+          "How does E_p = mgh depend on height h — linearly or quadratically?",
+          "Because E_k + E_p = E_tot = constant, write E_k = E_tot − mgh as a function of h.",
+        ],
+        explanation:
+          "Plotted against height {{h}} (not time!), {{E_p = mgh}} is a straight line rising from zero with gradient {{mg}}, {{E_tot}} is a constant horizontal line, and {{E_k = E_tot - mgh}} is a straight line falling with gradient {{-mg}}. Confusing energy-versus-height with energy-versus-time leads to the parabola distractor.",
+      },
+      {
+        id: "a1-mechanics-m5-q17",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "work-energy-power",
+        strategy: "Fractional mechanical energy lost on bounce",
+        question:
+          "A rubber ball is dropped from rest from a height of {{2.00}} m onto a concrete floor and rebounds to a maximum vertical height of {{1.28}} m (neglect air resistance). What percentage of the ball's mechanical energy is dissipated during the bounce?",
+        options: ["64%", "20%", "56%", "36%"],
+        answerIndex: 3,
+        hints: [
+          "At both the initial drop height and maximum rebound height, kinetic energy is zero, so E_mech = mgh.",
+          "Compute ((h_initial − h_rebound) / h_initial) × 100%.",
+        ],
+        explanation:
+          "Since {{E_p = mgh}} is directly proportional to height, the fractional energy lost equals {{(2.00 - 1.28) / 2.00 = 0.72 / 2.00 = 0.36 = 36%}}. Reporting {{64%}} gives the percentage of mechanical energy *retained*, while {{20%}} is the fractional drop in speed ({{1 - sqrt(0.64)}}).",
+      },
+      {
+        id: "a1-mechanics-m5-q18",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "work-energy-power",
+        strategy: "Hydroelectric gravitational power and efficiency",
+        question:
+          "Water flows into a hydroelectric turbine at {{250}} kg s⁻¹ after dropping through a vertical height of {{40.0}} m ({{g = 9.81}} m s⁻²). If the generator produces {{78.5}} kW of useful electrical power, what is the overall efficiency of the plant?",
+        options: ["64.0%", "80.0%", "98.1%", "20.0%"],
+        answerIndex: 1,
+        hints: [
+          "First find the gravitational input power P_in = (Δm/Δt) g h in kilowatts.",
+          "Divide useful electrical power output (78.5 kW) by P_in.",
+        ],
+        explanation:
+          "Gravitational input power is {{P_in = 250 * 9.81 * 40.0 = 98 100}} W = 98.1 kW. Efficiency is {{(78.5 / 98.1) * 100% = 80.0%}}. Selecting {{20.0%}} gives the percentage wasted, while {{98.1%}} mistakes input power in kW for efficiency.",
+      },
+      {
+        id: "a1-mechanics-m5-q19",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Deduce",
+        guideRef: "work-energy-power",
+        strategy: "Testing collision classification via p and E_k",
+        question:
+          "On a frictionless track, a {{2.0}} kg trolley moving right at {{6.0}} m s⁻¹ collides head-on with a stationary {{2.0}} kg trolley. Immediately afterwards, both trolleys move right at {{2.0}} m s⁻¹ and {{4.0}} m s⁻¹ respectively. Which classification accurately describes this collision?",
+        options: [
+          "Inelastic: momentum is conserved, but 16 J of kinetic energy is lost",
+          "Elastic: both momentum and kinetic energy are strictly conserved",
+          "Completely inelastic: the maximum possible kinetic energy is lost",
+          "Impossible: total linear momentum increases during the interaction",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Check total momentum before vs after, and total kinetic energy ½mv² before vs after.",
+          "Remember that completely inelastic means the two bodies stick together at identical velocity.",
+        ],
+        explanation:
+          "Momentum is conserved ({{2.0 * 6.0 = 12.0}} kg m s⁻¹ before; {{2.0 * 2.0 + 2.0 * 4.0 = 12.0}} kg m s⁻¹ after). Initial {{E_k = (1/2)(2.0)(6.0)^2 = 36.0}} J, while final {{E_k = (1/2)(2.0)(2.0)^2 + (1/2)(2.0)(4.0)^2 = 4.0 + 16.0 = 20.0}} J, so {{16.0}} J is lost — an inelastic (but not completely inelastic, since they do not stick) collision.",
+      },
+      {
+        id: "a1-mechanics-m5-q20",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "work-energy-power",
+        strategy: "Signed work from F–x graph with non-zero initial speed",
+        diagram: `<svg viewBox="0 0 360 185" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Force-displacement graph showing +15 N from x=0 to x=4.0 m and -10 N from x=4.0 m to x=7.0 m">
+  <rect x="0" y="0" width="360" height="185" fill="#ffffff"/>
+  <line x1="52" y1="110" x2="335" y2="110" stroke="#334155" stroke-width="1.8"/>
+  <line x1="52" y1="18" x2="52" y2="170" stroke="#334155" stroke-width="1.8"/>
+  <rect x="52" y="38" width="144" height="72" fill="#dcfce7" fill-opacity="0.85"/>
+  <rect x="196" y="110" width="108" height="48" fill="#fee2e2" fill-opacity="0.85"/>
+  <polyline points="52,38 196,38 196,158 304,158" fill="none" stroke="#15803d" stroke-width="2.6"/>
+  <text x="44" y="42" font-size="11" font-weight="700" text-anchor="end" fill="#1e293b">+15</text>
+  <text x="44" y="114" font-size="11" font-weight="700" text-anchor="end" fill="#1e293b">0</text>
+  <text x="44" y="162" font-size="11" font-weight="700" text-anchor="end" fill="#1e293b">−10</text>
+  <text x="196" y="102" font-size="11" font-weight="700" text-anchor="middle" fill="#1e293b">4.0</text>
+  <text x="304" y="102" font-size="11" font-weight="700" text-anchor="middle" fill="#1e293b">7.0</text>
+  <text x="336" y="126" font-size="11" font-weight="700" text-anchor="end" fill="#334155">x / m</text>
+  <text x="60" y="22" font-size="11" font-weight="700" fill="#334155">F / N</text>
+</svg>`,
+        question:
+          "A {{2.0}} kg block moving at {{4.0}} m s⁻¹ on a frictionless surface experiences the net horizontal force shown: {{+15}} N from {{x = 0}} to {{4.0}} m, then {{-10}} N from {{x = 4.0}} m to {{7.0}} m. What is the block's speed at {{x = 7.0}} m?",
+        options: ["5.48 m s⁻¹", "8.72 m s⁻¹", "6.78 m s⁻¹", "10.3 m s⁻¹"],
+        answerIndex: 2,
+        hints: [
+          "Find net work done using SIGNED area under the F–x graph: W_net = (+15)(4.0) + (−10)(3.0).",
+          "Add W_net to the initial kinetic energy ½mu² = 16.0 J, then solve ½mv² = E_k,final.",
+        ],
+        explanation:
+          "Net work is {{W_net = (15)(4.0) - (10)(3.0) = 60 - 30 = +30.0}} J. Initial kinetic energy is {{(1/2)(2.0)(4.0)^2 = 16.0}} J, so final kinetic energy is {{16.0 + 30.0 = 46.0}} J, giving {{v = sqrt(2 * 46.0 / 2.0) = sqrt(46.0) = 6.78}} m s⁻¹. Omitting initial KE gives {{5.48}} m s⁻¹, and adding unsigned areas gives {{10.3}} m s⁻¹.",
+      },
+    ],
+  },
+
+  // ===========================================================================
+  // PAPER 6: MCQ PAPER 6 (answerIndex spread: 5, 5, 5, 5)
+  // ===========================================================================
+  {
+    id: "a1-mechanics-m6",
+    title: "MCQ Paper 6",
+    level: "SL",
+    questions: [
+      {
+        id: "a1-mechanics-m6-q01",
+        kind: "mcq",
+        difficulty: "warmup",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "kinematics-projectiles",
+        strategy: "Average speed vs average velocity over a round trip",
+        question:
+          "An athlete sprints {{100}} m due north in {{12.5}} s and immediately jogs {{100}} m due south back to the exact starting line in {{27.5}} s. Over the entire {{40.0}} s round trip, what are the athlete's average speed and magnitude of average velocity?",
+        options: [
+          "Average speed 5.0 m s⁻¹ and average velocity 5.0 m s⁻¹",
+          "Average speed 5.8 m s⁻¹ and average velocity 0 m s⁻¹",
+          "Average speed 0 m s⁻¹ and average velocity 5.0 m s⁻¹",
+          "Average speed 5.0 m s⁻¹ and average velocity 0 m s⁻¹",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Average speed = total distance / total time; average velocity = net displacement / total time.",
+          "What is the net displacement when an athlete returns to the exact starting line?",
+        ],
+        explanation:
+          "Total distance is {{200}} m in {{40.0}} s, giving average speed {{200 / 40.0 = 5.0}} m s⁻¹. Because the athlete returns to the starting line, net displacement is {{0}} m, so average velocity is {{0}} m s⁻¹. Averaging the two leg speeds ({{(8.0 + 3.64)/2 = 5.8}} m s⁻¹) wrongly ignores the unequal time intervals.",
+      },
+      {
+        id: "a1-mechanics-m6-q02",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Describe",
+        guideRef: "kinematics-projectiles",
+        strategy: "Velocity–time graph of an elastic bounce",
+        question:
+          "A rubber ball is dropped from rest onto a hard horizontal floor and bounces elastically back up to its release height (neglect air resistance, taking upwards as positive). Which feature correctly describes its velocity–time ({{v}}–{{t}}) graph across the bounce?",
+        options: [
+          "Two lines with opposite slopes meeting smoothly at a v = 0 point",
+          "Two parallel lines of slope −g separated by a jump from −v to +v",
+          "Two curved parabolas touching the time axis at the impact instant",
+          "A horizontal line during fall followed by a positive straight slope",
+        ],
+        answerIndex: 1,
+        hints: [
+          "What is the ball's acceleration both while falling AND while rising after leaving the floor?",
+          "With upwards positive, how does velocity change during the brief contact with the floor?",
+        ],
+        explanation:
+          "Both before and after floor contact, free-fall acceleration is constantly {{-g}}, so both airborne segments are parallel straight lines of negative slope {{-g}}. At impact, velocity reverses rapidly from {{-v}} to {{+v}}. Drawing a V-shaped graph with opposite slopes mistakes speed–time for velocity–time.",
+      },
+      {
+        id: "a1-mechanics-m6-q03",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "kinematics-projectiles",
+        strategy: "Head-on relative closing speed",
+        question:
+          "Two express trains on parallel straight tracks are initially {{600}} m apart and travel steadily toward one another: Train A moves east at {{25.0}} m s⁻¹ and Train B moves west at {{15.0}} m s⁻¹. How far from Train A's initial position do the fronts of the two trains meet?",
+        options: ["300 m", "225 m", "375 m", "450 m"],
+        answerIndex: 2,
+        hints: [
+          "The gap closes at the sum of their speeds: v_rel = 25.0 + 15.0 = 40.0 m s⁻¹.",
+          "Find meeting time t = 600 / v_rel, then compute Train A's distance x_A = 25.0 t.",
+        ],
+        explanation:
+          "Relative closing speed is {{25.0 + 15.0 = 40.0}} m s⁻¹, so the trains meet after {{t = 600 / 40.0 = 15.0}} s. In that time, Train A travels {{25.0 * 15.0 = 375}} m. Selecting {{225}} m gives Train B's distance instead, and {{300}} m assumes equal speeds.",
+      },
+      {
+        id: "a1-mechanics-m6-q04",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Compare",
+        guideRef: "kinematics-projectiles",
+        strategy: "Air resistance effects on landing speed and angle",
+        question:
+          "A football is kicked from level ground at speed {{u}} and angle {{θ}} above the horizontal in real air (where air resistance is significant). Compared with its launch values, how do its landing speed and landing angle to the horizontal compare when it strikes the ground?",
+        options: [
+          "Smaller landing speed and steeper landing angle than at launch",
+          "Smaller landing speed and shallower landing angle than at launch",
+          "Equal landing speed and steeper landing angle than at launch",
+          "Equal landing speed and identical landing angle to launch",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Does air drag do negative work throughout the flight, reducing total mechanical energy?",
+          "Recall how decaying horizontal speed makes the downward branch steeper than the rising branch.",
+        ],
+        explanation:
+          "Air resistance continuously does negative work, dissipating mechanical energy so landing speed is strictly less than launch speed {{u}}. Because horizontal speed decays throughout flight, the descending trajectory bends downwards more steeply than the launch angle {{θ}}. Equal speed and symmetric angle occur only in a vacuum.",
+      },
+      {
+        id: "a1-mechanics-m6-q05",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        commandTerm: "Deduce",
+        guideRef: "kinematics-projectiles",
+        strategy: "Linking maximum height and horizontal range",
+        question:
+          "A projectile fired from level ground (negligible air resistance) reaches a maximum vertical height of {{20.0}} m and lands at a horizontal range of {{80.0}} m. What was its launch angle {{θ}} above the horizontal?",
+        options: ["14.0°", "26.6°", "63.4°", "45.0°"],
+        answerIndex: 3,
+        hints: [
+          "Write H = u_y²/(2g) and R = u_x (2u_y / g), then divide H by R to cancel g and u.",
+          "Simplify H / R in terms of tan θ = u_y / u_x.",
+        ],
+        explanation:
+          "Dividing {{H = u_y^2 / (2g)}} by {{R = (2 u_x u_y) / g}} gives {{H / R = u_y / (4 u_x) = (tan θ)/4}}, so {{tan θ = 4H / R = (4 * 20.0)/80.0 = 1.00}} and {{θ = 45.0°}}. Taking {{arctan(H/R) = arctan(0.25)}} wrongly ignores the factor of 4 and yields {{14.0°}}.",
+      },
+      {
+        id: "a1-mechanics-m6-q06",
+        kind: "mcq",
+        difficulty: "warmup",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "forces-newton-friction",
+        strategy: "Maximum non-skid braking deceleration",
+        question:
+          "A passenger car brakes hard along a flat horizontal road using anti-lock brakes (ABS) so its tyres remain just at the threshold of static grip without skidding ({{μ_s = 0.80}}, {{μ_d = 0.60}}, {{g = 9.81}} m s⁻²). What is the magnitude of the car's maximum possible deceleration?",
+        options: ["5.89 m s⁻²", "9.81 m s⁻²", "7.85 m s⁻²", "12.3 m s⁻²"],
+        answerIndex: 2,
+        hints: [
+          "On a flat road, F_N = mg, so maximum static braking friction is F_s,max = μ_s mg.",
+          "Apply Newton's second law a = F_s,max / m (notice mass cancels!).",
+        ],
+        explanation:
+          "Maximum static braking force is {{μ_s m g}}, giving deceleration {{a = μ_s g = 0.80 * 9.81 = 7.85}} m s⁻² (independent of car mass). Using {{μ_d = 0.60}} gives {{5.89}} m s⁻², which is the smaller deceleration if the wheels lock up and skid.",
+      },
+      {
+        id: "a1-mechanics-m6-q07",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "forces-newton-friction",
+        strategy: "Apparent weight during upward acceleration",
+        question:
+          "A {{50.0}} kg parcel rests on a digital force sensor inside a cargo lift that accelerates vertically **upwards** at {{2.19}} m s⁻² ({{g = 9.81}} m s⁻²). What normal force does the sensor display?",
+        options: ["600 N", "491 N", "381 N", "110 N"],
+        answerIndex: 0,
+        hints: [
+          "For upward acceleration, upward normal reaction F_N must exceed downward weight mg.",
+          "Write F_N − mg = ma and solve for F_N = m(g + a).",
+        ],
+        explanation:
+          "Newton's second law upwards gives {{F_N - mg = ma}} ⇒ {{F_N = 50.0(9.81 + 2.19) = 50.0 * 12.0 = 600}} N. Subtracting {{ma}} gives {{381}} N (downward acceleration), while {{110}} N is only the net force {{ma}}.",
+      },
+      {
+        id: "a1-mechanics-m6-q08",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "forces-newton-friction",
+        strategy: "Hooke's law using total length vs extension",
+        question:
+          "A helical steel spring has an unstretched natural length of {{0.20}} m. When a tensile force of {{18.0}} N is applied within its elastic limit, its **total length** increases to {{0.32}} m. What is the spring constant {{k}}?",
+        options: ["56.3 N m⁻¹", "150 N m⁻¹", "90.0 N m⁻¹", "34.6 N m⁻¹"],
+        answerIndex: 1,
+        hints: [
+          "Hooke's law F = kx uses EXTENSION x = L − L_0, NOT total length L!",
+          "Calculate extension x = 0.32 − 0.20 = 0.12 m, then compute k = F / x.",
+        ],
+        explanation:
+          "The spring extension is {{x = 0.32 - 0.20 = 0.12}} m, so {{k = F / x = 18.0 / 0.12 = 150}} N m⁻¹. Dividing {{18.0}} N by the total length {{0.32}} m gives the classic lab trap {{56.3}} N m⁻¹, and dividing by {{0.20}} m gives {{90.0}} N m⁻¹.",
+      },
+      {
+        id: "a1-mechanics-m6-q09",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "forces-newton-friction",
+        strategy: "Asymmetric three-force static equilibrium",
+        question:
+          "A {{4.0}} kg stage spotlight hangs motionless from two light cables attached to a knot: Cable 1 runs strictly horizontally to a side wall, while Cable 2 runs upwards at {{53.1°}} above the horizontal to a ceiling beam ({{sin 53.1° = 0.800}}, {{cos 53.1° = 0.600}}, {{g = 9.81}} m s⁻²). What is the tension in Cable 2?",
+        options: ["39.2 N", "31.4 N", "65.4 N", "49.1 N"],
+        answerIndex: 3,
+        hints: [
+          "Does the horizontal Cable 1 provide ANY vertical force component?",
+          "Balance vertical forces on the knot: T_2 sin 53.1° = mg.",
+        ],
+        explanation:
+          "Because Cable 1 is purely horizontal, Cable 2 alone supports the full weight vertically: {{T_2 sin 53.1° = m g}} ⇒ {{T_2 = (4.0 * 9.81) / 0.800 = 49.05}} N ≈ 49.1 N. Multiplying by {{0.800}} instead of dividing gives {{31.4}} N, while dividing by {{cos 53.1°}} gives {{65.4}} N.",
+      },
+      {
+        id: "a1-mechanics-m6-q10",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        commandTerm: "Deduce",
+        guideRef: "forces-newton-friction",
+        strategy: "Stokes' law terminal speed including fluid buoyancy",
+        question:
+          "Two solid spheres X and Y of **identical radius** fall at terminal speed in laminar flow through a liquid of density {{1000}} kg m⁻³. Sphere X (density {{3000}} kg m⁻³) has terminal speed {{v_T}}. What is the terminal speed of Sphere Y (density {{5000}} kg m⁻³) in the same liquid?",
+        options: ["2.00 v_T", "1.67 v_T", "4.00 v_T", "1.33 v_T"],
+        answerIndex: 0,
+        hints: [
+          "Include buoyancy in vertical equilibrium: 6 π η r v_T = mg − F_b = (ρ_sphere − ρ_fluid) V g.",
+          "With identical radius r and fluid, v_T is proportional to the density DIFFERENCE (ρ_sphere − ρ_fluid).",
+        ],
+        explanation:
+          "At terminal velocity, {{6 pi η r v_T = (ρ_sphere - ρ_fluid) V g}}, so {{v_T}} scales with {{(ρ_sphere - ρ_fluid)}}. Thus {{v_Y / v_X = (5000 - 1000) / (3000 - 1000) = 4000 / 2000 = 2.00}}, giving {{2.00 v_T}}. Ignoring buoyancy yields the trap ratio {{5000 / 3000 = 1.67 v_T}}.",
+      },
+      {
+        id: "a1-mechanics-m6-q11",
+        kind: "mcq",
+        difficulty: "warmup",
+        level: "SL",
+        commandTerm: "Identify",
+        guideRef: "momentum-circular",
+        strategy: "Maximum tension position in a vertical circle",
+        question:
+          "A heavy bob attached to a light string is swung in a vertical circle at constant speed. At which position around the circle is the string most likely to snap, and why?",
+        options: [
+          "At the top, because gravity adds to tension to pull the string",
+          "At the horizontal sides, because gravity acts perpendicular to tension",
+          "At the bottom, because tension must balance weight plus centripetal force",
+          "Equally likely everywhere, because speed and centripetal force are constant",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Write the radial Newton's second law equation at the top (T + mg = mv²/r) and at the bottom (T − mg = mv²/r).",
+          "Solve for tension T at both positions and compare them.",
+        ],
+        explanation:
+          "At the bottom of the circle, weight acts outwards (downwards) away from the centre, so tension must BOTH support weight AND provide centripetal force: {{T_bottom = mg + (m v^2)/r}}. At the top, gravity assists inward motion ({{T_top = (m v^2)/r - mg}}), making tension smallest there.",
+      },
+      {
+        id: "a1-mechanics-m6-q12",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "momentum-circular",
+        strategy: "Rocket thrust from exhaust momentum flux",
+        question:
+          "A rocket engine burns propellant at a steady rate of {{15.0}} kg s⁻¹ and ejects exhaust gases backwards at {{2400}} m s⁻¹ relative to the rocket. What magnitude of thrust force does the engine produce?",
+        options: ["160 N", "36.0 kN", "18.0 kN", "72.0 kN"],
+        answerIndex: 1,
+        hints: [
+          "Apply Newton's second law in momentum-rate form: F = Δp/Δt = v_exhaust (Δm/Δt).",
+          "Convert the result from newtons to kilonewtons.",
+        ],
+        explanation:
+          "Each second, {{15.0}} kg of exhaust gains {{2400}} m s⁻¹ of velocity relative to the rocket, so thrust is {{F = (Δm/Δt) v = 15.0 * 2400 = 36 000}} N = 36.0 kN. Inserting an extra factor of {{1/2}} gives {{18.0}} kN, while dividing instead of multiplying yields {{160}} N.",
+      },
+      {
+        id: "a1-mechanics-m6-q13",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "momentum-circular",
+        strategy: "Banked aircraft turning radius",
+        question:
+          "An aircraft flying horizontally at a constant speed of {{90.0}} m s⁻¹ banks its wings at {{36.9°}} to the horizontal ({{tan 36.9° = 0.750}}, {{g = 9.81}} m s⁻²) so that the horizontal component of aerodynamic lift turns it in a level circle. What is the radius of its circular turn?",
+        options: ["619 m", "826 m", "1100 m", "1470 m"],
+        answerIndex: 2,
+        hints: [
+          "Resolve lift L vertically (L cos θ = mg) and horizontally toward the turn centre (L sin θ = mv²/r).",
+          "Divide the two equations to obtain tan θ = v²/(g r) and solve for r.",
+        ],
+        explanation:
+          "Dividing {{L sin θ = (m v^2)/r}} by {{L cos θ = mg}} gives {{tan θ = v^2 / (g r)}}, hence {{r = v^2 / (g tan 36.9°) = 90.0^2 / (9.81 * 0.750) = 8100 / 7.358 = 1101}} m ≈ 1100 m. Multiplying by {{tan 36.9°}} instead of dividing gives the trap value {{619}} m.",
+      },
+      {
+        id: "a1-mechanics-m6-q14",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "momentum-circular",
+        strategy: "Peak impact force from triangular F–t pulse",
+        question:
+          "A {{0.15}} kg baseball travelling horizontally at {{30.0}} m s⁻¹ is hit straight back along its original line at {{50.0}} m s⁻¹. The force–time graph during the {{4.00}} ms impact is modelled as a symmetric triangle rising from {{0}} to {{F_max}} and returning to {{0}}. What is {{F_max}}?",
+        options: ["1.50 kN", "3.00 kN", "0.75 kN", "6.00 kN"],
+        answerIndex: 3,
+        hints: [
+          "Remember the direction reversal: Δv = 50.0 − (−30.0) = 80.0 m s⁻¹.",
+          "Set triangular F–t area (½ F_max Δt) equal to impulse m Δv, with Δt = 4.00 × 10⁻³ s.",
+        ],
+        explanation:
+          "Impulse magnitude is {{J = 0.15 * (50.0 + 30.0) = 12.0}} N s. For a triangle of base {{0.00400}} s, {{(1/2) F_max (0.00400) = 12.0}} ⇒ {{F_max = 6000}} N = 6.00 kN. Choosing {{3.00}} kN gives the *average* force rather than peak force, while forgetting the sign flip gives {{1.50}} kN.",
+      },
+      {
+        id: "a1-mechanics-m6-q15",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "momentum-circular",
+        strategy: "Vertical-wall rotor ride minimum angular speed",
+        question:
+          "In a cylindrical amusement-park rotor ride of radius {{4.00}} m, riders stand against the rough vertical inner wall ({{μ_s = 0.50}}, {{g = 9.81}} m s⁻²) and the floor drops away once spinning fast enough. What is the minimum angular speed {{ω_min}} so a rider does not slide down the wall?",
+        options: ["2.21 rad s⁻¹", "1.11 rad s⁻¹", "4.91 rad s⁻¹", "8.86 rad s⁻¹"],
+        answerIndex: 0,
+        hints: [
+          "The horizontal normal force from the wall provides the centripetal force: F_N = m ω² r.",
+          "Upward static friction μ_s F_N must balance downward weight mg: μ_s m ω² r = mg.",
+        ],
+        explanation:
+          "Horizontal centripetal force is supplied by wall normal force {{F_N = m ω^2 r}}. Setting maximum upward static friction equal to weight gives {{μ_s (m ω_min^2 r) = mg}} ⇒ {{ω_min = sqrt(g / (μ_s r)) = sqrt(9.81 / (0.50 * 4.00)) = sqrt(4.905) = 2.21}} rad s⁻¹. Omitting the square root yields {{4.91}}, while computing linear speed {{ω r}} yields {{8.86}} m s⁻¹.",
+      },
+      {
+        id: "a1-mechanics-m6-q16",
+        kind: "mcq",
+        difficulty: "warmup",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "work-energy-power",
+        strategy: "Negative work done by opposing friction",
+        question:
+          "A wooden crate slides {{6.0}} m in a straight line across a rough warehouse floor while a steady dynamic friction force of {{15.0}} N opposes its motion. What is the mechanical work done **by the friction force** on the crate?",
+        options: ["+90.0 J", "−90.0 J", "0 J", "−2.50 J"],
+        answerIndex: 1,
+        hints: [
+          "What is the angle θ between the friction force vector and the displacement vector?",
+          "Evaluate W = F s cos 180°.",
+        ],
+        explanation:
+          "Dynamic friction acts directly opposite to displacement ({{θ = 180°}}, {{cos 180° = -1}}), so {{W = 15.0 * 6.0 * (-1) = -90.0}} J. The negative sign signifies that friction removes {{90.0}} J of mechanical energy from the crate, transferring it to thermal energy.",
+      },
+      {
+        id: "a1-mechanics-m6-q17",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "work-energy-power",
+        strategy: "Escalator useful output vs electrical input power",
+        question:
+          "A shopping-centre escalator carries {{20}} passengers (average mass {{65.0}} kg each) per minute up a vertical rise of {{8.00}} m at constant speed ({{g = 9.81}} m s⁻²). If the drive motor operates at {{70%}} efficiency, what is the required electrical input power?",
+        options: ["2.43 kW", "1.70 kW", "1.19 kW", "146 kW"],
+        answerIndex: 0,
+        hints: [
+          "Calculate useful mechanical output power P_out = (N m g h) / 60 s first.",
+          "Divide P_out by 0.70 (do not multiply!) to find electrical input power P_in.",
+        ],
+        explanation:
+          "Useful mechanical output power is {{P_out = (20 * 65.0 * 9.81 * 8.00) / 60 = 1700}} W = 1.70 kW. Electrical input power must be larger: {{P_in = 1.70 / 0.70 = 2.43}} kW. Multiplying by {{0.70}} gives the trap {{1.19}} kW, while forgetting to divide by {{60}} s gives {{146}} kW.",
+      },
+      {
+        id: "a1-mechanics-m6-q18",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "work-energy-power",
+        strategy: "Kinetic energy dissipated in head-on coalescence",
+        question:
+          "On a frictionless horizontal track, a {{4.0}} kg trolley moving right at {{5.0}} m s⁻¹ collides head-on with a {{1.0}} kg trolley moving left at {{5.0}} m s⁻¹, and the two trolleys stick together. How much total kinetic energy is dissipated during the collision?",
+        options: ["22.5 J", "62.5 J", "40.0 J", "15.0 J"],
+        answerIndex: 2,
+        hints: [
+          "Use signed momentum conservation to find the common velocity after coalescence.",
+          "Subtract final total kinetic energy from the sum of BOTH initial kinetic energies (KE is a positive scalar!).",
+        ],
+        explanation:
+          "Initial momentum is {{4.0(5.0) + 1.0(-5.0) = +15.0}} kg m s⁻¹, so combined velocity is {{15.0 / 5.0 = +3.0}} m s⁻¹. Initial KE is {{(1/2)(4.0)(25) + (1/2)(1.0)(25) = 50.0 + 12.5 = 62.5}} J and final KE is {{(1/2)(5.0)(9.0) = 22.5}} J, so {{62.5 - 22.5 = 40.0}} J is dissipated. Selecting {{22.5}} J reports the remaining KE instead of the loss.",
+      },
+      {
+        id: "a1-mechanics-m6-q19",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Deduce",
+        guideRef: "work-energy-power",
+        strategy: "Acceleration under constant mechanical power",
+        question:
+          "An electric racing car moves along a straight frictionless test track while its motor delivers a **constant** useful mechanical power {{P}}. As the car's speed {{v}} increases, how does its forward acceleration {{a}} behave?",
+        options: [
+          "Acceleration remains constant because power output is constant",
+          "Acceleration increases linearly in direct proportion to speed v",
+          "Acceleration decreases inversely with the square of speed v",
+          "Acceleration decreases inversely with speed v as speed rises",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Combine P = F v with Newton's second law F = m a.",
+          "Solve for acceleration a in terms of constant P, constant m, and changing speed v.",
+        ],
+        explanation:
+          "With zero drag, {{P = F v = m a v}}, so {{a = P / (m v)}}. Because {{P}} and {{m}} are constant, acceleration is inversely proportional to speed {{v}} and steadily decreases as the car accelerates. Assuming constant power implies constant force and constant acceleration is a classic misconception.",
+      },
+      {
+        id: "a1-mechanics-m6-q20",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        commandTerm: "Deduce",
+        guideRef: "work-energy-power",
+        strategy: "Energy conservation combined with vertical circle tension",
+        question:
+          "A stone of mass {{m}} tied to a light string of length {{r}} swings freely in a vertical circle (negligible air drag), passing through the highest point at the exact minimum speed {{v_top = sqrt(g r)}} so tension there is zero. What is the tension in the string as the stone passes through the lowest point?",
+        options: ["5 mg", "6 mg", "4 mg", "2 mg"],
+        answerIndex: 1,
+        hints: [
+          "Use conservation of energy across vertical drop Δh = 2r to find v_bottom²: ½mv_bottom² = ½m(gr) + mg(2r).",
+          "Substitute v_bottom² into the bottom-of-circle tension equation T_bottom = mg + mv_bottom²/r.",
+        ],
+        explanation:
+          "Dropping through diameter {{2r}} increases speed squared by {{4gr}}, giving {{v_bottom^2 = g r + 4 g r = 5 g r}}. At the lowest point, {{T_bottom = m g + (m v_bottom^2)/r = m g + 5 m g = 6 m g}}. Forgetting to add weight {{mg}} gives the common trap {{5 mg}}, while using drop {{r}} instead of {{2r}} gives {{4 mg}}.",
       },
     ],
   },

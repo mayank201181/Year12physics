@@ -313,6 +313,116 @@ export const mcqPapers: Paper[] = [
         explanation:
           "Rotational mechanical power is {{P = ΔW / Δt = τ(Δθ/Δt) = τω = 20 * 15 = 300 W}}. Multiplying by {{2π}} (mistakenly treating rad s⁻¹ as rev s⁻¹) gives {{1885 W}}, while inserting a factor of {{1/2}} gives {{150 W}}.",
       },
+      {
+        id: "a2-rotational-relativity-m1-q16",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "core",
+        commandTerm: "Calculate",
+        guideRef: "torque-rotational-kinematics",
+        strategy: "Arc length s = rθ and conversion to revolutions",
+        question:
+          "A bicycle wheel of diameter {{0.70 m}} rolls without slipping along a straight road for {{22.0 m}}. To 2 significant figures, how many revolutions does the wheel complete?",
+        options: ["5.0", "31", "63", "10"],
+        answerIndex: 3,
+        hints: [
+          "Find the wheel's radius {{r = d / 2}} and use {{Δθ = s / r}} in radians.",
+          "Divide the angular displacement in radians by {{2π}} (or divide {{22.0 m}} by circumference {{πd}}).",
+        ],
+        explanation:
+          "The circumference is {{πd = π * 0.70 ≈ 2.20 m}}, so the wheel completes {{N = 22.0 / 2.20 = 10}} revolutions (equivalently {{Δθ = 22.0 / 0.35 = 62.9 rad}}, divided by {{2π}} gives {{10}}). Stopping at {{63}} leaves the answer in radians rather than revolutions, while using {{2πd}} halves the result to {{5.0}}.",
+      },
+      {
+        id: "a2-rotational-relativity-m1-q17",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "core",
+        commandTerm: "Compare",
+        guideRef: "moment-inertia-angular-momentum",
+        strategy: "Axis dependence of moment of inertia and τ = Iα",
+        question:
+          "A uniform thin rod of mass {{M}} and length {{L}} has moment of inertia {{(1/12)ML^2}} about a perpendicular axis through its centre and {{(1/3)ML^2}} about a perpendicular axis through one end. If the same net torque {{τ}} is applied about each axis from rest, how does the angular acceleration about the centre compare with that about the end?",
+        options: [
+          "Four times larger about the centre than about the end",
+          "Four times smaller about the centre than about the end",
+          "Two times larger about the centre than about the end",
+          "Identical about both axes because mass and length are unchanged",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Use Newton's second law for rotation {{α = τ / I}} at constant torque {{τ}}.",
+          "Compare the ratio {{I_(end) / I_(centre) = (1/3) / (1/12)}}.",
+        ],
+        explanation:
+          "Since {{α = τ / I}}, angular acceleration is inversely proportional to moment of inertia. Because {{I_(end) / I_(centre) = (1/3) / (1/12) = 4}}, the angular acceleration about the centre is **four times larger** than about the end. Assuming {{I}} depends only on total mass and length ignores how distance from the chosen axis enters {{I = Σ m_i r_i^2}}.",
+      },
+      {
+        id: "a2-rotational-relativity-m1-q18",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "warmup",
+        commandTerm: "Distinguish",
+        guideRef: "torque-rotational-kinematics",
+        strategy: "Torque vs mechanical work and SI units",
+        question:
+          "Although torque and mechanical work share the same SI base units (kg m² s⁻²), which statement correctly distinguishes them?",
+        options: [
+          "Torque is a scalar measured in joules, whereas work is a vector turning effect measured in N m.",
+          "Torque and work represent the exact same physical quantity whenever rotation occurs.",
+          "Torque is a turning effect given by {{F r sin θ}} (unit N m), whereas work is energy transfer given by {{τ Δθ}} (unit J).",
+          "Torque depends on the angle turned through, whereas work depends only on the perpendicular lever arm.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Recall whether work requires an angular displacement {{Δθ}}, whereas torque acts even on a stationary object.",
+          "Check which unit (N m vs J) is strictly reserved for energy transfer.",
+        ],
+        explanation:
+          "Torque is a directional turning effect {{τ = F r sin θ}} expressed in **N m**, whereas rotational work {{W = τ Δθ}} is a scalar transfer of energy expressed in **J**. Treating {{10 N m}} of torque as {{10 J}} of energy confuses a cross-product moment with a dot-product energy transfer.",
+      },
+      {
+        id: "a2-rotational-relativity-m1-q19",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "challenge",
+        commandTerm: "Calculate",
+        guideRef: "moment-inertia-angular-momentum",
+        strategy: "Ratio of translational to rotational kinetic energy",
+        question:
+          "A thin hollow spherical shell ({{I = (2/3)mR^2}}) rolls without slipping across a horizontal floor. What is the ratio of its **translational** kinetic energy to its **rotational** kinetic energy?",
+        options: ["{{2/5}}", "{{3/5}}", "{{2/3}}", "{{3/2}}"],
+        answerIndex: 3,
+        hints: [
+          "Write {{E_(k,trans) = (1/2)mv^2}} and substitute {{I = (2/3)mR^2}} and {{ω = v/R}} into {{E_(k,rot) = (1/2)Iω^2}}.",
+          "Form the ratio {{E_(k,trans) / E_(k,rot)}}—not the fraction of total kinetic energy.",
+        ],
+        explanation:
+          "{{E_(k,trans) = (1/2)mv^2}} and {{E_(k,rot) = (1/2)((2/3)mR^2)(v/R)^2 = (1/3)mv^2}}, so {{E_(k,trans) / E_(k,rot) = (1/2) / (1/3) = 3/2}}. Inverting the ratio gives {{2/3}}, while {{3/5}} and {{2/5}} are the translational and rotational fractions of the **total** kinetic energy.",
+      },
+      {
+        id: "a2-rotational-relativity-m1-q20",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "challenge",
+        commandTerm: "Calculate",
+        guideRef: "moment-inertia-angular-momentum",
+        strategy: "Signed conservation of angular momentum",
+        question:
+          "Two coaxial discs on a frictionless vertical spindle rotate in **opposite** directions. Disc X has moment of inertia {{3.0 kg m^2}} spinning anticlockwise at {{8.0 rad s^(-1)}}, while Disc Y has moment of inertia {{2.0 kg m^2}} spinning clockwise at {{7.0 rad s^(-1)}}. When they lock together into a single unit, what is their final angular velocity?",
+        options: [
+          "{{7.6 rad s^(-1)}} anticlockwise",
+          "{{2.0 rad s^(-1)}} anticlockwise",
+          "{{2.0 rad s^(-1)}} clockwise",
+          "{{0.50 rad s^(-1)}} anticlockwise",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Assign opposite signs to anticlockwise (+) and clockwise (−) angular momenta before summing.",
+          "Divide the net signed angular momentum {{L_(net)}} by the combined moment of inertia {{I_X + I_Y}}.",
+        ],
+        explanation:
+          "Taking anticlockwise as positive: {{L_(net) = (3.0)(+8.0) + (2.0)(-7.0) = 24 - 14 = +10 kg m^2 s^(-1)}}. With {{I_(total) = 3.0 + 2.0 = 5.0 kg m^2}}, {{ω_f = +10 / 5.0 = +2.0 rad s^(-1)}} (anticlockwise). Adding the two angular momenta with the same sign wrongly gives {{7.6 rad s^(-1)}}.",
+      },
     ],
   },
 
@@ -639,6 +749,116 @@ export const mcqPapers: Paper[] = [
         explanation:
           "Substituting {{u' = c}} and {{v = 0.80c}} gives {{u = (c + 0.80c) / (1 + (c)(0.80c)/c^2) = 1.80c / 1.80 = 1.00c}}, confirming that relativistic velocity addition preserves the invariant speed of light {{c}}.",
       },
+      {
+        id: "a2-rotational-relativity-m2-q16",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "warmup",
+        commandTerm: "Identify",
+        guideRef: "galilean-special-relativity",
+        strategy: "Galilean velocity addition vs Maxwell's equations",
+        question:
+          "Frame {{S'}} moves at {{+0.40c}} along the {{+x}}-axis relative to frame {{S}}. A light pulse travels at {{+c}} along {{+x}} in frame {{S}}. What speed does classical Galilean velocity addition predict in frame {{S'}}, and why does this cause a crisis?",
+        options: [
+          "{{1.40c}}, which exceeds the maximum speed allowed by Newton's second law",
+          "{{1.00c}}, which contradicts the null result of the Michelson–Morley experiment",
+          "{{0.60c}}, which contradicts the invariant speed of light from Maxwell's equations",
+          "{{0.40c}}, which violates the Galilean invariance of linear acceleration",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Apply the classical Galilean formula {{u' = u - v}} with {{u = c}} and {{v = 0.40c}}.",
+          "Compare that classical prediction with what Maxwell's equations predict for light in vacuum.",
+        ],
+        explanation:
+          "Galilean velocity addition gives {{u' = c - 0.40c = 0.60c ≠ c}}, clashing directly with Maxwell's equations and the Michelson–Morley null result, which show light travels at {{c}} in every inertial frame. Adding instead of subtracting wrongly produces {{1.40c}}.",
+      },
+      {
+        id: "a2-rotational-relativity-m2-q17",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "core",
+        commandTerm: "Determine",
+        guideRef: "galilean-special-relativity",
+        strategy: "Directional length contraction on a circular hoop",
+        question:
+          "A flat circular metal hoop of proper diameter {{2.00 m}} travels past a laboratory at {{0.60c}} ({{γ = 1.25}}) with its velocity lying in the plane of the hoop. What shape and dimensions do laboratory observers measure for the hoop?",
+        options: [
+          "An ellipse measuring {{1.60 m}} parallel to motion and {{2.00 m}} perpendicular to motion",
+          "A smaller circle of uniform diameter {{1.60 m}} in every direction",
+          "An ellipse measuring {{2.00 m}} parallel to motion and {{1.60 m}} perpendicular to motion",
+          "An ellipse measuring {{2.50 m}} parallel to motion and {{2.00 m}} perpendicular to motion",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Length contraction {{L = L_0 / γ}} acts ONLY along the direction of relative velocity.",
+          "Keep the diameter perpendicular to the velocity unchanged at {{2.00 m}}.",
+        ],
+        explanation:
+          "Only the diameter parallel to the velocity contracts: {{L = 2.00 / 1.25 = 1.60 m}}, while the perpendicular diameter remains {{2.00 m}}, making the hoop appear as an ellipse. Contracting all directions uniformly into a {{1.60 m}} circle ignores that transverse dimensions are unaffected.",
+      },
+      {
+        id: "a2-rotational-relativity-m2-q18",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "core",
+        commandTerm: "Identify",
+        guideRef: "lorentz-spacetime-diagrams",
+        strategy: "Reading tilted coordinates on a Minkowski diagram",
+        question:
+          "On a Minkowski spacetime diagram displaying the orthogonal axes {{(x, ct)}} of frame {{S}} and the tilted axes {{(x', ct')}} of frame {{S'}}, how do you correctly read the coordinates {{x'}} and {{ct'}} of an event E?",
+        options: [
+          "Drop a vertical line to the {{x'}}-axis to read {{x'}}, and a horizontal line to the {{ct'}}-axis to read {{ct'}}.",
+          "Drop a line perpendicular to the {{x'}}-axis to read {{x'}}, and perpendicular to the {{ct'}}-axis to read {{ct'}}.",
+          "Draw a line parallel to the {{x'}}-axis to read {{x'}}, and parallel to the {{ct'}}-axis to read {{ct'}}.",
+          "Draw a line parallel to the {{ct'}}-axis to read {{x'}}, and parallel to the {{x'}}-axis to read {{ct'}}.",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Lines of constant {{x'}} run parallel to the {{x' = 0}} line, which is the {{ct'}}-axis.",
+          "Lines of constant {{ct'}} (simultaneity in {{S'}}) run parallel to the {{t' = 0}} line, which is the {{x'}}-axis.",
+        ],
+        explanation:
+          "Because lines of constant {{x'}} are parallel to the {{ct'}}-axis and lines of constant {{ct'}} are parallel to the {{x'}}-axis, you read {{x'}} by tracing parallel to {{ct'}} onto the {{x'}}-axis and read {{ct'}} by tracing parallel to {{x'}} onto the {{ct'}}-axis. Dropping vertical or horizontal lines erroneously mixes frame {{S}} coordinates into {{S'}}.",
+      },
+      {
+        id: "a2-rotational-relativity-m2-q19",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "core",
+        commandTerm: "Calculate",
+        guideRef: "lorentz-spacetime-diagrams",
+        strategy: "Lorentz time transformation ct' = γ(ct − (v/c)x)",
+        question:
+          "Frame {{S'}} moves at {{v = 0.80c}} ({{γ = 5/3}}) along the {{+x}}-axis relative to frame {{S}}, with origins coinciding at {{t = t' = 0}}. An event occurs at {{x = 300 m}} and {{ct = 420 m}} in frame {{S}}. What is its time coordinate {{ct'}} in frame {{S'}}?",
+        options: ["180 m", "300 m", "700 m", "1100 m"],
+        answerIndex: 1,
+        hints: [
+          "Use the symmetric form of the Lorentz time transformation: {{ct' = γ(ct - (v/c)x)}}.",
+          "Substitute {{γ = 5/3}}, {{v/c = 0.80}}, {{ct = 420 m}}, and {{x = 300 m}}.",
+        ],
+        explanation:
+          "{{ct' = γ(ct - (v/c)x) = (5/3)(420 - 0.80 * 300) = (5/3)(420 - 240) = (5/3)(180) = 300 m}}. Omitting {{γ}} gives {{180 m}}, ignoring the {{-(v/c)x}} term gives {{700 m}}, and reversing the sign to plus gives {{1100 m}}.",
+      },
+      {
+        id: "a2-rotational-relativity-m2-q20",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "challenge",
+        commandTerm: "Calculate",
+        guideRef: "lorentz-spacetime-diagrams",
+        strategy: "Inverse relativistic velocity addition with opposing signs",
+        question:
+          "A spacecraft travels away from a space station along {{+x}} at {{0.80c}} and launches a supply pod **backward** (toward the station) at {{0.50c}} relative to the spacecraft. What is the velocity of the pod measured by the space station?",
+        options: ["+0.30c", "+0.21c", "+0.50c", "−0.50c"],
+        answerIndex: 2,
+        hints: [
+          "Assign signs carefully: spacecraft velocity {{v = +0.80c}} and pod velocity in ship frame {{u' = -0.50c}}.",
+          "Apply the inverse transformation {{u = (u' + v) / (1 + u'v/c^2)}}.",
+        ],
+        explanation:
+          "With {{v = +0.80c}} and {{u' = -0.50c}}, {{u = (-0.50c + 0.80c) / (1 + (-0.50)(0.80)) = +0.30c / 0.60 = +0.50c}} (still moving away from the station). Classical subtraction wrongly gives {{+0.30c}}, while omitting the minus sign in the denominator yields {{+0.21c}}.",
+      },
     ],
   },
 
@@ -954,6 +1174,1368 @@ export const mcqPapers: Paper[] = [
         ],
         explanation:
           "Total initial kinetic energy is {{(1/2)mv^2 (1 + 2/5) = (7/10)mv^2}}. Equating to {{mgh}} gives {{h = 0.7 v^2 / g = 0.7 * 25 / 10 = 1.75 m}}. Omitting rotational kinetic energy underestimates the height at {{1.25 m}}, while using a hoop ({{c = 1}}) overestimates it at {{2.50 m}}.",
+      },
+      {
+        id: "a2-rotational-relativity-m3-q16",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "core",
+        commandTerm: "Calculate",
+        guideRef: "torque-rotational-kinematics",
+        strategy: "Equal tangential speed v = rω for meshing gears",
+        question:
+          "Two meshing gears of radii {{r_A = 0.060 m}} and {{r_B = 0.180 m}} rotate without slipping at their teeth. If the smaller gear A spins at {{24 rad s^(-1)}}, what is the angular speed of the larger gear B?",
+        options: ["8.0 rad s⁻¹", "72 rad s⁻¹", "24 rad s⁻¹", "2.7 rad s⁻¹"],
+        answerIndex: 0,
+        hints: [
+          "Where the gear teeth mesh without slipping, both rims must share the same **tangential speed** {{v = rω}}.",
+          "Set {{r_A ω_A = r_B ω_B}} and solve for {{ω_B}}.",
+        ],
+        explanation:
+          "Equal tangential speed gives {{r_A ω_A = r_B ω_B}}, so {{ω_B = (0.060 / 0.180) * 24 = 8.0 rad s^(-1)}}. Inverting the radius ratio gives {{72 rad s^(-1)}}, while assuming meshing gears share the same angular velocity wrongly gives {{24 rad s^(-1)}}.",
+      },
+      {
+        id: "a2-rotational-relativity-m3-q17",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "core",
+        commandTerm: "Calculate",
+        guideRef: "galilean-special-relativity",
+        strategy: "Inverting length contraction L = L₀ / γ",
+        question:
+          "A high-speed train of proper length {{250 m}} passes a station platform of proper length {{200 m}}. At what speed {{v}} must the train travel so that station observers measure the train to have the exact same length as the platform?",
+        options: ["0.20c", "0.36c", "0.60c", "0.80c"],
+        answerIndex: 2,
+        hints: [
+          "Find the required Lorentz factor from {{L = L_0 / γ}}: {{γ = 250 / 200}}.",
+          "Solve {{1 / sqrt(1 - v^2/c^2) = 1.25}} for {{v/c}}.",
+        ],
+        explanation:
+          "Setting {{200 = 250 / γ}} gives {{γ = 1.25 = 5/4}}, so {{1 - v^2/c^2 = 16/25}} ⇒ {{v^2/c^2 = 9/25}} ⇒ {{v = 0.60c}}. Forgetting the final square root gives {{0.36c}}, while assuming the length ratio {{200/250}} directly equals {{v/c}} yields {{0.80c}}.",
+      },
+      {
+        id: "a2-rotational-relativity-m3-q18",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "core",
+        commandTerm: "Compare",
+        guideRef: "moment-inertia-angular-momentum",
+        strategy: "Rolling cylinder vs frictionless sliding block",
+        question:
+          "A uniform solid cylinder ({{I = (1/2)mR^2}}) and an identical-mass smooth ice block are released from rest at the top of two ramps of equal vertical height {{h}}. The cylinder rolls without slipping while the ice block slides without friction. How does the cylinder's bottom speed {{v_(cyl)}} compare with the ice block's bottom speed {{v_(ice)}}?",
+        options: [
+          "{{v_(cyl) = (2/3) v_(ice)}}",
+          "{{v_(cyl) = sqrt(2/3) v_(ice)}}",
+          "{{v_(cyl) = sqrt(1/2) v_(ice)}}",
+          "{{v_(cyl) = v_(ice)}}",
+        ],
+        answerIndex: 1,
+        hints: [
+          "For the sliding block, {{mgh = (1/2)mv_(ice)^2}}; for the rolling cylinder, {{mgh = (1/2)mv_(cyl)^2 (1 + 1/2)}}.",
+          "Take the ratio {{v_(cyl) / v_(ice)}} carefully—remember {{v}} is squared in kinetic energy!",
+        ],
+        explanation:
+          "Equating total kinetic energy to {{mgh}} gives {{v_(ice) = sqrt(2gh)}} and {{v_(cyl) = sqrt(2gh / (3/2)) = sqrt(2/3) v_(ice)}}. Forgetting the square root yields {{(2/3) v_(ice)}}, while using a thin hoop's moment of inertia ({{c = 1}}) yields {{sqrt(1/2) v_(ice)}}.",
+      },
+      {
+        id: "a2-rotational-relativity-m3-q19",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "challenge",
+        commandTerm: "Deduce",
+        guideRef: "lorentz-spacetime-diagrams",
+        strategy: "Invariance of a lightlike spacetime interval",
+        question:
+          "Two events A and B are connected by a laser pulse in vacuum, occurring at {{(x_A = 100 m, ct_A = 200 m)}} and {{(x_B = 700 m, ct_B = 800 m)}} in inertial frame {{S}}. In another inertial frame {{S'}} moving at {{0.80c}} along {{+x}}, what is the value of {{(cΔt')^2 - (Δx')^2}}?",
+        options: [
+          "{{0 m^2}}",
+          "{{3.60 * 10^5 m^2}}",
+          "{{7.20 * 10^5 m^2}}",
+          "{{-3.60 * 10^5 m^2}}",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Compute {{Δx = x_B - x_A}} and {{cΔt = ct_B - ct_A}} in frame {{S}}.",
+          "Remember that {{(Δs)^2 = (cΔt)^2 - (Δx)^2}} is strictly invariant across all inertial frames.",
+        ],
+        explanation:
+          "In frame {{S}}, {{Δx = 600 m}} and {{cΔt = 600 m}}, giving a lightlike interval {{(Δs)^2 = 600^2 - 600^2 = 0 m^2}}. Because {{(Δs)^2}} is identical in every inertial frame, {{(cΔt')^2 - (Δx')^2 = 0 m^2}} in {{S'}} too. Adding the squares erroneously yields {{7.20 * 10^5 m^2}}.",
+      },
+      {
+        id: "a2-rotational-relativity-m3-q20",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "challenge",
+        commandTerm: "Calculate",
+        guideRef: "moment-inertia-angular-momentum",
+        strategy: "Rotational work-energy theorem ΔE_k = ½I(ω_f² − ω_i²)",
+        question:
+          "A solid flywheel of moment of inertia {{6.0 kg m^2}} spins at {{10 rad s^(-1)}}. How much net rotational work must a motor do on the flywheel to double its angular speed to {{20 rad s^(-1)}}?",
+        options: ["300 J", "600 J", "1200 J", "900 J"],
+        answerIndex: 3,
+        hints: [
+          "By the work–energy theorem, net work equals the **change** in rotational kinetic energy: {{W = E_(kf) - E_(ki)}}.",
+          "Evaluate {{(1/2)I(ω_f^2 - ω_i^2)}}—do NOT square the difference {{(ω_f - ω_i)^2}}!",
+        ],
+        explanation:
+          "{{W = (1/2)I(ω_f^2 - ω_i^2) = 0.5 * 6.0 * (20^2 - 10^2) = 3.0 * (400 - 100) = 900 J}}. Computing {{(1/2)I(Δω)^2}} traps students into {{300 J}}, while stopping at the final kinetic energy {{(1/2)Iω_f^2}} gives {{1200 J}}.",
+      },
+    ],
+  },
+
+  // =========================================================================
+  // PAPER M4: MCQ Paper 4 — Rigid Body Mechanics (A.4)
+  // =========================================================================
+  {
+    id: "a2-rotational-relativity-m4",
+    title: "MCQ Paper 4",
+    level: "HL",
+    questions: [
+      {
+        id: "a2-rotational-relativity-m4-q01",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "warmup",
+        commandTerm: "Calculate",
+        guideRef: "torque-rotational-kinematics",
+        strategy: "Convert degrees to radians in s = rθ",
+        question:
+          "A wind turbine blade of length {{40 m}} rotates steadily through an angle of {{90°}}. What arc distance does the outer tip of the blade travel?",
+        options: ["{{10π m}}", "{{40π m}}", "{{20π m}}", "{{80π m}}"],
+        answerIndex: 2,
+        hints: [
+          "Convert {{90°}} into radians using {{360° = 2π rad}}.",
+          "Substitute into {{s = rθ}} with {{r = 40 m}}.",
+        ],
+        explanation:
+          "Since {{90° = π/2 rad}}, the tip travels {{s = rθ = 40 * (π/2) = 20π m}}. Using {{π}} (a half-turn) gives {{40π m}}, while using {{2π}} (a full revolution) gives {{80π m}}.",
+      },
+      {
+        id: "a2-rotational-relativity-m4-q02",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "warmup",
+        commandTerm: "Calculate",
+        guideRef: "torque-rotational-kinematics",
+        strategy: "Torque with obtuse angle τ = Fr sin θ",
+        question:
+          "A door of width {{0.80 m}} is pushed at its outer edge with a force of {{30 N}} at an angle of {{150°}} to the position vector directed from the hinges to the handle. What is the magnitude of the torque about the hinges?",
+        options: ["12 N m", "21 N m", "24 N m", "6.0 N m"],
+        answerIndex: 0,
+        hints: [
+          "Evaluate {{sin(150°)}}—note that {{sin(180° - α) = sin α}}.",
+          "Substitute into {{τ = F r sin θ}}.",
+        ],
+        explanation:
+          "Because {{sin(150°) = sin(30°) = 0.50}}, the torque magnitude is {{τ = 30 * 0.80 * 0.50 = 12 N m}}. Using {{|cos(150°)| = 0.866}} computes the non-turning radial component ({{21 N m}}), while omitting the angle factor gives {{24 N m}}.",
+      },
+      {
+        id: "a2-rotational-relativity-m4-q03",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "warmup",
+        commandTerm: "Predict",
+        guideRef: "moment-inertia-angular-momentum",
+        strategy: "Quadratic scaling of I = mr²",
+        question:
+          "A small clay ball of mass {{m}} is fixed to a light rod at distance {{r}} from a perpendicular rotation axis. If the ball is moved to distance {{2r}} from the same axis with mass unchanged, how does its moment of inertia change?",
+        options: [
+          "It stays unchanged because the mass {{m}} is unaltered",
+          "It increases by a factor of 2",
+          "It decreases by a factor of 4",
+          "It increases by a factor of 4",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Look at the exponent on {{r}} in {{I = m r^2}}.",
+          "Replace {{r}} by {{2r}} and square the factor of {{2}}.",
+        ],
+        explanation:
+          "For a point mass, {{I = m r^2}}, so replacing {{r}} with {{2r}} yields {{m(2r)^2 = 4mr^2}}, increasing moment of inertia by a factor of **4**. Assuming {{I}} scales linearly with distance gives the common distractor of a factor of 2.",
+      },
+      {
+        id: "a2-rotational-relativity-m4-q04",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "core",
+        commandTerm: "Calculate",
+        guideRef: "torque-rotational-kinematics",
+        strategy: "Angular speed ω = 2πf from revolution count",
+        question:
+          "A laboratory centrifuge completes {{15}} full revolutions in {{0.50 s}}. What is its steady angular speed {{ω}}?",
+        options: [
+          "{{30π rad s^(-1)}}",
+          "{{60π rad s^(-1)}}",
+          "{{15π rad s^(-1)}}",
+          "{{7.5π rad s^(-1)}}",
+        ],
+        answerIndex: 1,
+        hints: [
+          "First compute frequency in revolutions per second: {{f = N / t}}.",
+          "Multiply {{f}} by {{2π}} to get {{ω}} in rad s⁻¹.",
+        ],
+        explanation:
+          "The frequency is {{f = 15 / 0.50 = 30 Hz}}, so {{ω = 2πf = 60π rad s^(-1)}}. Forgetting the factor of {{2}} in {{2π}} gives {{30π rad s^(-1)}}, while multiplying {{15}} by {{0.50}} instead of dividing gives {{15π rad s^(-1)}}.",
+      },
+      {
+        id: "a2-rotational-relativity-m4-q05",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "core",
+        commandTerm: "Calculate",
+        guideRef: "torque-rotational-kinematics",
+        strategy: "Rotational SUVAT Δθ = ½(ω_i + ω_f)t",
+        question:
+          "A grinding wheel decelerates uniformly from {{24 rad s^(-1)}} to {{6.0 rad s^(-1)}} while turning through {{75 rad}}. How long does this deceleration take?",
+        options: ["5.0 s", "2.5 s", "8.3 s", "12.5 s"],
+        answerIndex: 0,
+        hints: [
+          "Use {{Δθ = (1/2)(ω_i + ω_f)t}} since {{α}} is not given.",
+          "Compute the average angular velocity {{(24 + 6.0)/2 = 15 rad s^(-1)}} first.",
+        ],
+        explanation:
+          "From {{Δθ = (1/2)(ω_i + ω_f)t}}, {{75 = 15 t}} ⇒ {{t = 5.0 s}}. Forgetting the factor of {{1/2}} gives {{2.5 s}}, while subtracting instead of adding the two speeds gives {{75 / 9 = 8.3 s}}.",
+      },
+      {
+        id: "a2-rotational-relativity-m4-q06",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "core",
+        commandTerm: "Calculate",
+        guideRef: "torque-rotational-kinematics",
+        strategy: "Complete static equilibrium Στ = 0 and ΣF_x = 0",
+        question:
+          "A uniform horizontal sign beam of weight {{100 N}} and length {{2.0 m}} is hinged to a vertical wall at its left end. A light cable attached to its right end pulls upward at {{30°}} above the beam to hold it level. What is the **horizontal** component of the reaction force exerted by the hinge on the beam?",
+        options: ["0 N", "50 N", "87 N", "100 N"],
+        answerIndex: 2,
+        hints: [
+          "First take moments about the wall hinge to find the cable tension {{T}}.",
+          "Apply horizontal equilibrium {{ΣF_x = 0}}: the hinge horizontal reaction balances {{T cos(30°)}}.",
+        ],
+        explanation:
+          "Moments about the hinge give {{T * 2.0 * sin(30°) = 100 * 1.0}}, so {{T = 100 N}}. By horizontal equilibrium, {{H = T cos(30°) = 100 * 0.866 ≈ 87 N}}. Selecting {{50 N}} gives the vertical component {{T sin(30°)}}, while {{0 N}} wrongly assumes a hinge supplies no horizontal force.",
+      },
+      {
+        id: "a2-rotational-relativity-m4-q07",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "core",
+        commandTerm: "Identify",
+        guideRef: "torque-rotational-kinematics",
+        strategy: "Translational vs rotational equilibrium",
+        question:
+          "Which situation describes a rigid body that is in **translational** equilibrium but **not** in rotational equilibrium?",
+        options: [
+          "A uniform wooden crate resting motionless on a flat floor",
+          "A steering wheel acted on by a pure couple of two equal, opposite tangential forces",
+          "A bicycle wheel spinning at constant angular velocity on a stationary stand",
+          "An apple falling vertically under gravity alone without spinning",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Translational equilibrium requires {{ΣF = 0}}, while failure of rotational equilibrium requires {{Στ != 0}}.",
+          "Which arrangement produces zero net force yet accelerates rotationally?",
+        ],
+        explanation:
+          "A pure couple exerts two equal, opposite forces ({{ΣF = 0}}, translational equilibrium) along separated parallel lines, producing a non-zero net torque {{τ = Fd}} (not in rotational equilibrium). A wheel spinning at **constant** angular velocity has both {{ΣF = 0}} and {{Στ = 0}}.",
+      },
+      {
+        id: "a2-rotational-relativity-m4-q08",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "core",
+        commandTerm: "Calculate",
+        guideRef: "moment-inertia-angular-momentum",
+        strategy: "Superposition of moments of inertia",
+        question:
+          "A uniform thin rod of mass {{3.0 kg}} and length {{2.0 m}} ({{I_(rod) = (1/12)ML^2}} about its centre) has a {{1.0 kg}} point mass fixed at each end. What is the total moment of inertia about a perpendicular axis through the centre of the rod?",
+        options: ["1.0 kg m²", "2.0 kg m²", "9.0 kg m²", "3.0 kg m²"],
+        answerIndex: 3,
+        hints: [
+          "Moments of inertia about the **same** axis add directly: {{I_(total) = I_(rod) + I_1 + I_2}}.",
+          "Each end mass sits at distance {{r = L/2 = 1.0 m}} from the centre, not {{2.0 m}}.",
+        ],
+        explanation:
+          "{{I_(rod) = (1/12)(3.0)(2.0^2) = 1.0 kg m^2}}, and each end mass contributes {{1.0 * 1.0^2 = 1.0 kg m^2}}, giving {{I_(total) = 1.0 + 1.0 + 1.0 = 3.0 kg m^2}}. Using the full length {{2.0 m}} instead of {{1.0 m}} for each end mass produces the distractor {{9.0 kg m^2}}.",
+      },
+      {
+        id: "a2-rotational-relativity-m4-q09",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "core",
+        commandTerm: "Calculate",
+        guideRef: "moment-inertia-angular-momentum",
+        strategy: "Stopping time via angular impulse ΔL = τΔt",
+        question:
+          "A potter's wheel of moment of inertia {{0.60 kg m^2}} rotates at {{10 rad s^(-1)}}. A steady tangential friction force of {{1.5 N}} is applied at its rim of radius {{0.40 m}} to bring it to rest. How long does the wheel take to stop?",
+        options: ["4.0 s", "6.0 s", "10 s", "25 s"],
+        answerIndex: 2,
+        hints: [
+          "First find the braking torque {{τ = F r}} and initial angular momentum {{L = Iω}}.",
+          "Use {{Δt = L / τ}} (or find {{α = -τ/I}} then {{t = ω_i / |α|}}).",
+        ],
+        explanation:
+          "Initial angular momentum is {{L = 0.60 * 10 = 6.0 N m s}} and braking torque is {{τ = 1.5 * 0.40 = 0.60 N m}}, so {{t = L / τ = 6.0 / 0.60 = 10 s}}. Dividing {{L}} directly by {{F = 1.5 N}} without multiplying by radius {{r}} yields the trap {{4.0 s}}.",
+      },
+      {
+        id: "a2-rotational-relativity-m4-q10",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "core",
+        commandTerm: "Calculate",
+        guideRef: "moment-inertia-angular-momentum",
+        strategy: "Conservation of angular momentum as mass moves inward",
+        question:
+          "A turntable of moment of inertia {{180 kg m^2}} and radius {{2.0 m}} spins freely at {{1.2 rad s^(-1)}} with a {{45 kg}} student standing on its outer rim. The student walks straight to the exact centre ({{r = 0}}). Neglecting axle friction, what is the new angular speed of the turntable?",
+        options: ["2.4 rad s⁻¹", "0.60 rad s⁻¹", "1.8 rad s⁻¹", "1.2 rad s⁻¹"],
+        answerIndex: 0,
+        hints: [
+          "Include the student's initial point-mass inertia {{m r^2}} in {{I_1}}, whereas at the centre their inertia drops to zero.",
+          "Apply {{I_1 ω_1 = I_2 ω_2}}.",
+        ],
+        explanation:
+          "Initially {{I_1 = 180 + 45 * 2.0^2 = 360 kg m^2}}, and finally {{I_2 = 180 kg m^2}}. Conservation of angular momentum gives {{ω_2 = (360 / 180) * 1.2 = 2.4 rad s^(-1)}}. Forgetting to square the radius gives {{I_1 = 270 kg m^2}} and {{1.8 rad s^(-1)}}, while inverting the ratio gives {{0.60 rad s^(-1)}}.",
+      },
+      {
+        id: "a2-rotational-relativity-m4-q11",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "core",
+        commandTerm: "Predict",
+        guideRef: "moment-inertia-angular-momentum",
+        strategy: "Mass and radius cancellation in rolling without slipping",
+        question:
+          "Cylinder A is a uniform solid steel cylinder of mass {{8.0 kg}} and radius {{0.20 m}}. Cylinder B is a uniform solid wooden cylinder of mass {{1.0 kg}} and radius {{0.05 m}}. Both are released from rest together at the top of the same incline and roll without slipping. Ignoring air resistance, which reaches the bottom first?",
+        options: [
+          "Cylinder A, because its larger mass provides a greater downhill gravitational force",
+          "Both arrive together, because downhill acceleration depends only on the shape factor {{I/(mR^2)}}",
+          "Cylinder B, because its smaller mass and radius produce a much smaller moment of inertia",
+          "Cylinder A, because its larger radius provides a greater lever arm for static friction",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Inspect the rolling speed formula {{v = sqrt(2gh / (1 + c))}} where {{c = I/(mR^2)}}.",
+          "Do {{m}} or {{R}} survive once you substitute {{I = (1/2)mR^2}}?",
+        ],
+        explanation:
+          "For every uniform solid cylinder, {{c = I/(mR^2) = 1/2}}, so both {{m}} and {{R}} cancel completely in {{v = sqrt(2gh / (1 + c))}} and {{a = (2/3)g sin θ}}: both cylinders tie identically. Thinking heavier or wider cylinders roll faster ignores that rotational inertia scales with {{mR^2}}.",
+      },
+      {
+        id: "a2-rotational-relativity-m4-q12",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "core",
+        commandTerm: "Calculate",
+        guideRef: "moment-inertia-angular-momentum",
+        strategy: "Linking rotational KE and angular momentum E_k = L²/(2I)",
+        question:
+          "A spinning flywheel with moment of inertia {{4.0 kg m^2}} stores {{18 J}} of rotational kinetic energy. What is the magnitude of its angular momentum {{L}}?",
+        options: ["4.5 kg m² s⁻¹", "6.0 kg m² s⁻¹", "36 kg m² s⁻¹", "12 kg m² s⁻¹"],
+        answerIndex: 3,
+        hints: [
+          "Rearrange {{E_k = L^2 / (2I)}} for {{L}} (or find {{ω}} from {{E_k = (1/2)Iω^2}} first, then {{L = Iω}}).",
+          "Evaluate {{L = sqrt(2 I E_k)}}.",
+        ],
+        explanation:
+          "From {{E_k = L^2 / (2I)}}, {{L = sqrt(2 * 4.0 * 18) = sqrt(144) = 12 kg m^2 s^(-1)}} (equivalently {{ω = 3.0 rad s^(-1)}}, so {{L = 4.0 * 3.0 = 12}}). Computing {{E_k / I}} gives {{4.5}}, while omitting {{I}} under the square root gives {{6.0}}.",
+      },
+      {
+        id: "a2-rotational-relativity-m4-q13",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "core",
+        commandTerm: "Calculate",
+        guideRef: "torque-rotational-kinematics",
+        strategy: "Multi-stage signed angular impulse",
+        question:
+          "A flywheel initially spinning at {{4.0 rad s^(-1)}} with moment of inertia {{5.0 kg m^2}} experiences a constant forward torque of {{+10 N m}} for {{3.0 s}}, followed immediately by a constant braking torque of {{-5.0 N m}} for {{2.0 s}}. What is its angular speed at {{t = 5.0 s}}?",
+        options: ["4.0 rad s⁻¹", "12 rad s⁻¹", "10 rad s⁻¹", "8.0 rad s⁻¹"],
+        answerIndex: 3,
+        hints: [
+          "Calculate the net signed angular impulse {{ΔL = τ_1 Δt_1 + τ_2 Δt_2}}.",
+          "Add {{Δω = ΔL / I}} to the initial angular speed {{4.0 rad s^(-1)}}.",
+        ],
+        explanation:
+          "Net angular impulse is {{ΔL = (10)(3.0) + (-5.0)(2.0) = 30 - 10 = +20 N m s}}, giving {{Δω = 20 / 5.0 = +4.0 rad s^(-1)}} and {{ω_f = 4.0 + 4.0 = 8.0 rad s^(-1)}}. Forgetting the initial angular velocity gives {{4.0 rad s^(-1)}}, while adding both torques without the minus sign yields {{12 rad s^(-1)}}.",
+      },
+      {
+        id: "a2-rotational-relativity-m4-q14",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "core",
+        commandTerm: "Explain",
+        guideRef: "moment-inertia-angular-momentum",
+        strategy: "Direction of static friction during uphill rolling",
+        question:
+          "A uniform solid ball rolls **up** a rough inclined plane without slipping, slowing down as it rises. In which direction does the static friction force from the incline act on the ball?",
+        options: [
+          "Down the incline, opposing the upward motion of the centre of mass",
+          "Up the incline, supplying the torque needed to decrease the ball's angular speed",
+          "Zero, because rolling without slipping needs no friction once moving",
+          "Perpendicular to the incline, balancing the normal contact force",
+        ],
+        answerIndex: 1,
+        hints: [
+          "As the ball slows down moving uphill, its angular speed {{ω}} must also decrease to maintain {{v = Rω}}.",
+          "About the centre of mass, only static friction exerts a torque—which direction at the bottom contact point slows the rolling spin?",
+        ],
+        explanation:
+          "To slow the ball's uphill rotation in step with its linear deceleration, the net torque about the centre of mass must oppose the rolling spin, requiring static friction at the bottom contact point to point **up the incline**. Assuming friction always opposes centre-of-mass velocity wrongly predicts down the incline.",
+      },
+      {
+        id: "a2-rotational-relativity-m4-q15",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "challenge",
+        commandTerm: "Calculate",
+        guideRef: "torque-rotational-kinematics",
+        strategy: "Tipping threshold about an overhanging support",
+        question:
+          "A uniform plank of mass {{15 kg}} and length {{5.0 m}} rests on two trestles: trestle A at the left end ({{x = 0}}) and trestle B at {{x = 3.5 m}}, leaving a {{1.5 m}} overhang. What is the maximum mass {{m}} that can be placed on the extreme right tip ({{x = 5.0 m}}) before the plank begins to tip?",
+        options: ["10 kg", "15 kg", "22.5 kg", "35 kg"],
+        answerIndex: 0,
+        hints: [
+          "At the verge of tipping about trestle B, the upward reaction force at trestle A drops to **zero**.",
+          "Take moments about trestle B ({{x = 3.5 m}}): the uniform plank's centre of mass sits at {{x = 2.5 m}}, i.e. {{1.0 m}} left of B.",
+        ],
+        explanation:
+          "Balancing torques about trestle B ({{x = 3.5 m}}) with {{N_A = 0}}: {{m g (1.5 m) = (15 kg) g (3.5 - 2.5 m)}} ⇒ {{1.5 m = 15}} ⇒ {{m = 10 kg}}. Swapping the two lever arms gives {{22.5 kg}}, while taking the plank's lever arm as {{3.5 m}} instead of {{1.0 m}} gives {{35 kg}}.",
+      },
+      {
+        id: "a2-rotational-relativity-m4-q16",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "challenge",
+        commandTerm: "Calculate",
+        guideRef: "moment-inertia-angular-momentum",
+        strategy: "Rolling energy conservation for a hollow spherical shell",
+        question:
+          "A hollow spherical shell ({{I = (2/3)mR^2}}) starts from rest at the top of a curved rough track and rolls without slipping to the base, where its centre-of-mass speed is measured as {{6.0 m s^(-1)}}. Taking {{g = 10 m s^(-2)}}, from what vertical height {{h}} above the base was it released?",
+        options: ["1.8 m", "2.7 m", "3.0 m", "3.6 m"],
+        answerIndex: 2,
+        hints: [
+          "Equate {{mgh}} to total rolling kinetic energy {{(1/2)mv^2 (1 + c)}} with {{c = 2/3}}.",
+          "Solve {{h = (5/6) v^2 / g}}.",
+        ],
+        explanation:
+          "Total kinetic energy is {{(1/2)mv^2 (1 + 2/3) = (5/6)mv^2}}. Setting {{mgh = (5/6)mv^2}} gives {{h = (5/6)(36) / 10 = 3.0 m}}. Omitting rotational energy gives {{1.8 m}}, using a solid cylinder ({{c = 1/2}}) gives {{2.7 m}}, and using a hoop ({{c = 1}}) gives {{3.6 m}}.",
+      },
+      {
+        id: "a2-rotational-relativity-m4-q17",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "challenge",
+        commandTerm: "Calculate",
+        guideRef: "moment-inertia-angular-momentum",
+        strategy: "Coupled Atwood machine with a massive pulley",
+        question:
+          "A uniform solid cylindrical pulley ({{I = (1/2)MR^2}}) of mass {{4.0 kg}} turns on a fixed frictionless horizontal axle. A light cord passing over it without slipping connects a {{5.0 kg}} block on one side and a {{3.0 kg}} block on the other. Taking {{g = 10 m s^(-2)}}, what is the linear acceleration magnitude of the blocks?",
+        options: ["2.5 m s⁻²", "2.0 m s⁻²", "1.7 m s⁻²", "4.0 m s⁻²"],
+        answerIndex: 1,
+        hints: [
+          "The two tensions differ because net torque {{(T_1 - T_2)R = Iα = (1/2)MR^2 (a/R)}} accelerates the pulley.",
+          "Combine {{m_1 g - T_1 = m_1 a}}, {{T_2 - m_2 g = m_2 a}}, and {{T_1 - T_2 = (1/2)Ma}}.",
+        ],
+        explanation:
+          "Adding the three equations eliminates tensions: {{(m_1 - m_2)g = (m_1 + m_2 + M/2)a}}, giving {{a = (5.0 - 3.0)(10) / (5.0 + 3.0 + 2.0) = 20 / 10 = 2.0 m s^(-2)}}. Ignoring the pulley's rotational inertia gives {{2.5 m s^(-2)}}, while adding full mass {{M}} instead of {{M/2}} gives {{1.7 m s^(-2)}}.",
+      },
+      {
+        id: "a2-rotational-relativity-m4-q18",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "challenge",
+        commandTerm: "Calculate",
+        guideRef: "torque-rotational-kinematics",
+        strategy: "Equating tangential and centripetal acceleration",
+        question:
+          "A disc starts from rest at {{t = 0}} and rotates with constant angular acceleration {{α = 0.25 rad s^(-2)}}. At what time {{t}} does the centripetal acceleration of a point on the rim equal the magnitude of its tangential acceleration?",
+        options: ["0.50 s", "1.0 s", "4.0 s", "2.0 s"],
+        answerIndex: 3,
+        hints: [
+          "Write {{a_t = rα}} and {{a_c = rω^2}}, where {{ω = αt}} from rest.",
+          "Set {{r(αt)^2 = rα}} and solve for {{t}}—notice radius {{r}} cancels!",
+        ],
+        explanation:
+          "Setting {{a_c = a_t}} gives {{r α^2 t^2 = r α}} ⇒ {{t^2 = 1 / α = 1 / 0.25 = 4.0 s^2}} ⇒ {{t = 2.0 s}}. Forgetting the square root gives {{4.0 s}}, while mistakenly setting {{ω = α}} instead of {{ω^2 = α}} gives {{1.0 s}}.",
+      },
+      {
+        id: "a2-rotational-relativity-m4-q19",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "challenge",
+        commandTerm: "Deduce",
+        guideRef: "moment-inertia-angular-momentum",
+        strategy: "Scaling of E_k = L²/(2I) when I increases",
+        question:
+          "A spinning satellite with angular momentum {{L}} and moment of inertia {{I_0}} deploys two solar panels symmetrically with zero external torque, tripling its moment of inertia to {{3I_0}}. How does its rotational kinetic energy change?",
+        options: [
+          "It decreases to one-ninth of its initial value",
+          "It stays unchanged because angular momentum is conserved",
+          "It decreases to one-third of its initial value",
+          "It increases to three times its initial value",
+        ],
+        answerIndex: 2,
+        hints: [
+          "With zero external torque, angular momentum {{L}} stays constant.",
+          "Express kinetic energy as {{E_k = L^2 / (2I)}} and substitute {{I = 3I_0}}.",
+        ],
+        explanation:
+          "Since {{L}} is conserved, {{E_k = L^2 / (2I)}} is inversely proportional to {{I}}. Tripling {{I}} reduces rotational kinetic energy to **one-third** of its initial value. Seeing {{ω}} drop by a factor of {{3}} and squaring that factor without noticing {{I}} tripled wrongly predicts one-ninth.",
+      },
+      {
+        id: "a2-rotational-relativity-m4-q20",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "challenge",
+        commandTerm: "Calculate",
+        guideRef: "moment-inertia-angular-momentum",
+        strategy: "Static friction force on a rolling hoop",
+        question:
+          "A thin hollow hoop ({{I = mR^2}}) of mass {{4.0 kg}} rolls without slipping down a rough plane inclined at {{30°}} to the horizontal. Taking {{g = 10 m s^(-2)}}, what is the magnitude of the static friction force acting on the hoop?",
+        options: ["10 N", "20 N", "17 N", "5.0 N"],
+        answerIndex: 0,
+        hints: [
+          "Write {{mg sin(30°) - f_s = ma}} and {{f_s R = mR^2 (a/R)}}.",
+          "Eliminate {{a}} to express {{f_s}} directly as a fraction of {{mg sin(30°)}}.",
+        ],
+        explanation:
+          "For a hoop, {{f_s R = mR^2 (a/R)}} gives {{f_s = ma}}. Substituting into {{mg sin(30°) - f_s = ma}} yields {{2 f_s = mg sin(30°)}}, so {{f_s = 0.5 * 4.0 * 10 * 0.50 = 10 N}}. Computing the full downhill weight component gives {{20 N}}, while using {{cos(30°)}} gives {{17 N}}.",
+      },
+    ],
+  },
+
+  // =========================================================================
+  // PAPER M5: MCQ Paper 5 — Special Relativity & Spacetime (A.5)
+  // =========================================================================
+  {
+    id: "a2-rotational-relativity-m5",
+    title: "MCQ Paper 5",
+    level: "HL",
+    questions: [
+      {
+        id: "a2-rotational-relativity-m5-q01",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "warmup",
+        commandTerm: "Identify",
+        guideRef: "galilean-special-relativity",
+        strategy: "Definition of an inertial reference frame",
+        question: "Which observer is located in an **inertial reference frame**?",
+        options: [
+          "A passenger sitting in a car rounding a flat circular bend at constant speed",
+          "An astronaut drifting inside an unpowered spacecraft far from any gravitational body",
+          "A child riding a playground roundabout spinning at constant angular velocity",
+          "A pilot strapped inside a rocket accelerating vertically upward at constant {{2g}}",
+        ],
+        answerIndex: 1,
+        hints: [
+          "An inertial reference frame is strictly non-accelerating so Newton's first law holds.",
+          "Remember that circular motion at constant speed still involves centripetal acceleration!",
+        ],
+        explanation:
+          "An inertial frame has zero acceleration so free objects move at constant velocity—fulfilled by the drifting unpowered spacecraft in deep space. Uniform circular motion (car on a bend, roundabout) has non-zero centripetal acceleration and is therefore non-inertial.",
+      },
+      {
+        id: "a2-rotational-relativity-m5-q02",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "warmup",
+        commandTerm: "Calculate",
+        guideRef: "galilean-special-relativity",
+        strategy: "Classical Galilean coordinate transformation",
+        question:
+          "Frame {{S'}} moves at constant velocity {{+15 m s^(-1)}} along the {{+x}}-axis relative to frame {{S}}, with origins coinciding at {{t = t' = 0}}. At {{t = 4.0 s}}, a flash occurs at {{x = 100 m}} in frame {{S}}. Using the Galilean transformation, what are its coordinates {{(x', t')}} in frame {{S'}}?",
+        options: [
+          "{{x' = 160 m, t' = 4.0 s}}",
+          "{{x' = 40 m, t' = 2.7 s}}",
+          "{{x' = 85 m, t' = 4.0 s}}",
+          "{{x' = 40 m, t' = 4.0 s}}",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Classical Galilean transformations assume universal absolute time ({{t' = t}}).",
+          "Compute {{x' = x - vt}} with {{x = 100 m}}, {{v = 15 m s^(-1)}}, and {{t = 4.0 s}}.",
+        ],
+        explanation:
+          "Galilean transformations give {{x' = x - vt = 100 - 15 * 4.0 = 40 m}} and {{t' = t = 4.0 s}}. Adding {{vt}} instead of subtracting gives {{160 m}}, while forgetting to multiply {{v}} by {{t}} gives {{85 m}}.",
+      },
+      {
+        id: "a2-rotational-relativity-m5-q03",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "warmup",
+        commandTerm: "Identify",
+        guideRef: "galilean-special-relativity",
+        strategy: "Proper time requires one single clock at both events",
+        question:
+          "An unstable pion is created at detector P in a laboratory and travels at {{0.90c}} to detector Q {{15 m}} away, where it decays. Which clock measures the **proper time** between creation and decay?",
+        options: [
+          "A single clock travelling alongside the pion from detector P to detector Q",
+          "The stationary laboratory clock mounted permanently at detector P",
+          "The pair of synchronised laboratory clocks placed at detectors P and Q",
+          "A single clock moving past the laboratory in the opposite direction at {{0.90c}}",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Proper time is measured in the inertial frame where both events happen at the **same spatial position**.",
+          "Does the stationary lab see creation and decay happen at the same place?",
+        ],
+        explanation:
+          "Creation at P and decay at Q occur at the exact same spatial position only in the pion's own rest frame, so a single clock moving with the pion measures proper time {{Δt_0}}. Assuming the stationary laboratory always measures proper time is a classic misconception.",
+      },
+      {
+        id: "a2-rotational-relativity-m5-q04",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "core",
+        commandTerm: "Calculate",
+        guideRef: "galilean-special-relativity",
+        strategy: "Finding proper length from contracted length",
+        question:
+          "A high-speed rail car travels past a trackside observer at a speed where {{γ = 2.50}}. The trackside observer measures the moving car to be {{16.0 m}} long. What is the proper length {{L_0}} of the rail car?",
+        options: ["6.40 m", "16.0 m", "40.0 m", "100 m"],
+        answerIndex: 2,
+        hints: [
+          "Proper length {{L_0}} is always the **longest** measured length (measured in the car's rest frame).",
+          "Rearrange {{L = L_0 / γ}} for {{L_0}}.",
+        ],
+        explanation:
+          "Since the trackside observer measures the contracted length {{L = 16.0 m}}, the proper length is {{L_0 = γ L = 2.50 * 16.0 = 40.0 m}}. Dividing by {{γ}} instead of multiplying wrongly yields {{6.40 m}}, treating the moving measurement as the rest length.",
+      },
+      {
+        id: "a2-rotational-relativity-m5-q05",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "core",
+        commandTerm: "Calculate",
+        guideRef: "galilean-special-relativity",
+        strategy: "Relativistic mean decay distance in lab frame",
+        question:
+          "An unstable subatomic particle with proper mean lifetime {{4.0 * 10^(-8) s}} travels through a detector at {{v = 0.80c}} ({{γ = 5/3}}). Taking {{c = 3.00 * 10^8 m s^(-1)}}, what mean distance does it travel in the laboratory frame before decaying?",
+        options: ["5.76 m", "9.60 m", "20.0 m", "16.0 m"],
+        answerIndex: 3,
+        hints: [
+          "First find the dilated mean lifetime in the lab frame: {{τ = γ τ_0}}.",
+          "Multiply the dilated lifetime by the particle's actual speed {{v = 0.80c}}, not {{c}}.",
+        ],
+        explanation:
+          "In the lab frame, the dilated lifetime is {{τ = (5/3)(4.0 * 10^(-8)) = 6.67 * 10^(-8) s}}, giving mean distance {{d = v τ = (0.80 * 3.00 * 10^8)(6.67 * 10^(-8)) = 16.0 m}}. Omitting time dilation gives {{9.60 m}}, while multiplying by {{c}} instead of {{0.80c}} gives {{20.0 m}}.",
+      },
+      {
+        id: "a2-rotational-relativity-m5-q06",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "core",
+        commandTerm: "Calculate",
+        guideRef: "galilean-special-relativity",
+        strategy: "Pass-by duration measured in the ship's rest frame",
+        question:
+          "A beacon fixed on a space station flashes once when the nose of a passing spacecraft ({{L_0 = 180 m}}, {{v = 0.60c}}, {{γ = 1.25}}) reaches it, and again when the tail passes it. Taking {{c = 3.00 * 10^8 m s^(-1)}}, what time interval between the two flashes is recorded by synchronised clocks aboard the **spacecraft**?",
+        options: ["0.80 μs", "1.00 μs", "1.25 μs", "0.64 μs"],
+        answerIndex: 1,
+        hints: [
+          "Work in the spacecraft's own rest frame: what is the spacecraft's length in its own rest frame?",
+          "The beacon sweeps from nose to tail across proper length {{L_0 = 180 m}} at speed {{v = 0.60c}}.",
+        ],
+        explanation:
+          "In the spacecraft's rest frame, the ship has its uncontracted proper length {{180 m}} while the beacon travels past at {{0.60c = 1.80 * 10^8 m s^(-1)}}, giving {{Δt_(ship) = 180 / (1.80 * 10^8) = 1.00 μs}} (confirming {{Δt_(ship) = γ Δt_(station) = 1.25 * 0.80 μs}}). Selecting {{0.80 μs}} gives the station's proper time instead, while {{1.25 μs}} double-counts {{γ}}.",
+      },
+      {
+        id: "a2-rotational-relativity-m5-q07",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "core",
+        commandTerm: "Calculate",
+        guideRef: "lorentz-spacetime-diagrams",
+        strategy: "Inverse Lorentz coordinate transformation for x",
+        question:
+          "Frame {{S'}} moves at {{v = 0.60c}} ({{γ = 1.25}}) along {{+x}} relative to frame {{S}}, with origins coinciding at {{t = t' = 0}}. An event occurs at {{x' = 200 m}} and {{ct' = 400 m}} in frame {{S'}}. What is its spatial coordinate {{x}} in frame {{S}}?",
+        options: ["−50 m", "440 m", "550 m", "352 m"],
+        answerIndex: 2,
+        hints: [
+          "Transforming **back** from {{S'}} to {{S}} flips the sign of {{v}}: {{x = γ(x' + (v/c)ct')}}.",
+          "Substitute {{γ = 1.25}}, {{x' = 200 m}}, {{v/c = 0.60}}, and {{ct' = 400 m}}.",
+        ],
+        explanation:
+          "Using the inverse Lorentz transformation {{x = γ(x' + (v/c)ct') = 1.25(200 + 0.60 * 400) = 1.25 * 440 = 550 m}}. Using a minus sign instead of plus wrongly yields {{-50 m}}, while omitting {{γ}} gives the Galilean value {{440 m}}.",
+      },
+      {
+        id: "a2-rotational-relativity-m5-q08",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "core",
+        commandTerm: "Calculate",
+        guideRef: "lorentz-spacetime-diagrams",
+        strategy: "Inverse Lorentz time transformation for ct",
+        question:
+          "A research vessel (frame {{S'}}) cruises past an orbital relay (frame {{S}}) at {{v = 0.80c}} ({{γ = 5/3}}) in the {{+x}} direction, with both origins coinciding at {{t = t' = 0}}. A micrometeorite strikes a hull sensor {{150 m}} behind the ship's origin ({{x' = -150 m}}) when ship clocks read {{ct' = 300 m}}. What time coordinate {{ct}} does the orbital relay assign to this impact?",
+        options: ["300 m", "180 m", "500 m", "700 m"],
+        answerIndex: 0,
+        hints: [
+          "Use the inverse Lorentz time transformation: {{ct = γ(ct' + (v/c)x')}}.",
+          "Watch the negative sign on {{x' = -150 m}} carefully!",
+        ],
+        explanation:
+          "{{ct = γ(ct' + (v/c)x') = (5/3)(300 + 0.80 * (-150)) = (5/3)(300 - 120) = (5/3)(180) = 300 m}}. Omitting {{γ}} gives {{180 m}}, dropping the {{x'}} term gives {{500 m}}, and flipping the sign on {{v}} yields {{700 m}}.",
+      },
+      {
+        id: "a2-rotational-relativity-m5-q09",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "core",
+        commandTerm: "Calculate",
+        guideRef: "lorentz-spacetime-diagrams",
+        strategy: "Relativistic velocity transformation for same-direction overtaking",
+        question:
+          "In a laboratory frame {{S}}, proton A moves along {{+x}} at {{+0.50c}} and proton B moves along {{+x}} at {{+0.90c}}. What is the velocity of proton B as measured in the rest frame of proton A?",
+        options: ["+0.73c", "+0.40c", "+0.28c", "+0.97c"],
+        answerIndex: 0,
+        hints: [
+          "Let frame {{S'}} be proton A's rest frame ({{v = +0.50c}}) and set {{u = +0.90c}}.",
+          "Evaluate {{u' = (u - v) / (1 - uv/c^2)}}.",
+        ],
+        explanation:
+          "{{u' = (0.90c - 0.50c) / (1 - 0.90 * 0.50) = 0.40c / 0.55 = +0.727c ≈ +0.73c}}. Classical Galilean subtraction gives {{+0.40c}}, while using a plus sign in the denominator gives {{+0.28c}}.",
+      },
+      {
+        id: "a2-rotational-relativity-m5-q10",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "core",
+        commandTerm: "Calculate",
+        guideRef: "lorentz-spacetime-diagrams",
+        strategy: "Finding spatial separation from simultaneity time delay",
+        question:
+          "Two beacons along the {{x}}-axis flash simultaneously in Earth's frame {{S}} ({{Δt = 0}}). Observers on a spacecraft moving along {{+x}} at {{v = 0.80c}} ({{γ = 5/3}}) measure a time delay of magnitude {{|Δt'| = 2.0 μs}} between the flashes. Taking {{c = 3.00 * 10^8 m s^(-1)}}, what is the proper distance {{Δx}} between the beacons in Earth's frame?",
+        options: ["750 m", "800 m", "360 m", "450 m"],
+        answerIndex: 3,
+        hints: [
+          "With {{Δt = 0}}, the Lorentz time transformation reduces to {{c|Δt'| = γ v Δx / c}}.",
+          "First convert {{c|Δt'| = 3.00 * 10^8 * 2.0 * 10^(-6) = 600 m}}, then solve for {{Δx}}.",
+        ],
+        explanation:
+          "Since {{c|Δt'| = 600 m}} and {{γ v / c = (5/3)(0.80) = 4/3}}, we obtain {{Δx = 600 / (4/3) = 450 m}}. Omitting {{γ}} gives {{750 m}}, while multiplying by {{4/3}} instead of dividing gives {{800 m}}.",
+      },
+      {
+        id: "a2-rotational-relativity-m5-q11",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "core",
+        commandTerm: "Identify",
+        guideRef: "lorentz-spacetime-diagrams",
+        strategy: "Light-cone constraint on massive particle worldlines",
+        question:
+          "On a Minkowski spacetime diagram with horizontal axis {{x}} and vertical axis {{ct}}, four straight worldlines pass through the origin at angles measured clockwise from the vertical {{ct}}-axis: {{15°}}, {{38°}}, {{45°}}, and {{60°}}. Which worldlines can represent a **massive particle**?",
+        options: [
+          "Only the {{45°}} worldline",
+          "Only the {{60°}} worldline",
+          "Both the {{15°}} and {{38°}} worldlines",
+          "The {{15°}}, {{38°}}, and {{45°}} worldlines",
+        ],
+        answerIndex: 2,
+        hints: [
+          "The angle {{θ}} from the vertical {{ct}}-axis satisfies {{tan θ = v / c}}.",
+          "For any massive particle, {{v}} must be strictly less than {{c}} (strictly inside the 45° light cone).",
+        ],
+        explanation:
+          "A massive particle must obey {{v < c}}, so {{tan θ = v/c < 1}} ⇒ {{θ < 45°}}; only the {{15°}} and {{38°}} worldlines lie inside the light cone. Including the {{45°}} line wrongly assigns mass to a light ray ({{v = c}}), while {{60°}} corresponds to superluminal speed {{1.73c}}.",
+      },
+      {
+        id: "a2-rotational-relativity-m5-q12",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "core",
+        commandTerm: "Calculate",
+        guideRef: "lorentz-spacetime-diagrams",
+        strategy: "Enclosed angle between scissoring ct' and x' axes",
+        question:
+          "On a Minkowski spacetime diagram for frame {{S}}, the {{ct'}}-axis and {{x'}}-axis of frame {{S'}} enclose an acute angle of {{30.0°}} between them. What is the speed {{v}} of frame {{S'}} relative to frame {{S}}?",
+        options: ["0.500c", "0.577c", "0.268c", "0.866c"],
+        answerIndex: 1,
+        hints: [
+          "Both {{ct'}} and {{x'}} tilt symmetrically inward by the same angle {{θ}} from {{90°}}, so the enclosed angle is {{90° - 2θ}}.",
+          "Solve {{90° - 2θ = 30.0°}} for {{θ}}, then evaluate {{v / c = tan θ}}.",
+        ],
+        explanation:
+          "Since {{90° - 2θ = 30.0°}}, each axis tilts inward by {{θ = 30.0°}}, giving {{v/c = tan(30.0°) = 1/sqrt(3) ≈ 0.577}}. Using {{sin(30°)}} yields {{0.500c}}, while mistakenly setting {{2θ = 30°}} gives {{tan(15°) = 0.268c}}.",
+      },
+      {
+        id: "a2-rotational-relativity-m5-q13",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "core",
+        commandTerm: "Calculate",
+        guideRef: "lorentz-spacetime-diagrams",
+        strategy: "Finding Δx' using invariance of the spacetime interval",
+        question:
+          "In inertial frame {{S}}, two events have separations {{Δx = 900 m}} and {{cΔt = 1500 m}}. In another inertial frame {{S'}}, the time separation between the same two events is measured as {{cΔt' = 1300 m}}. What is the magnitude of their spatial separation {{|Δx'|}} in frame {{S'}}?",
+        options: ["500 m", "700 m", "1000 m", "1770 m"],
+        answerIndex: 0,
+        hints: [
+          "Compute the invariant interval {{(Δs)^2 = (cΔt)^2 - (Δx)^2}} in frame {{S}}.",
+          "Set {{(cΔt')^2 - (Δx')^2 = (Δs)^2}} and solve for {{|Δx'|}}.",
+        ],
+        explanation:
+          "In frame {{S}}, {{(Δs)^2 = 1500^2 - 900^2 = 1.44 * 10^6 m^2 = (1200 m)^2}}. In frame {{S'}}, {{1300^2 - (Δx')^2 = 1200^2}} ⇒ {{(Δx')^2 = 2.50 * 10^5 m^2}} ⇒ {{|Δx'| = 500 m}}. Subtracting linearly without squaring traps students into {{700 m}}, while using a plus sign yields {{1770 m}}.",
+      },
+      {
+        id: "a2-rotational-relativity-m5-q14",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "core",
+        commandTerm: "Explain",
+        guideRef: "galilean-special-relativity",
+        strategy: "Resolving mutual time dilation via clock synchronisation",
+        question:
+          "Observers A and B move past each other at constant velocity {{0.80c}}. Observer A measures B's clock running slowly, while Observer B measures A's clock running slowly. Why does this mutual symmetry NOT create a logical contradiction?",
+        options: [
+          "Because only one of the two observers is truly moving relative to absolute rest",
+          "Because finite light travel time creates a purely visual optical illusion",
+          "Because timing a moving clock requires comparing it against two separated clocks whose synchronisation is frame-dependent",
+          "Because time dilation does not physically occur until one observer accelerates and reverses direction",
+        ],
+        answerIndex: 2,
+        hints: [
+          "How many clocks does Observer A need in order to time Observer B's single moving clock at two separate locations?",
+          "Do observers in relative motion agree on whether two spatially separated clocks are synchronised?",
+        ],
+        explanation:
+          "Timing a single moving clock requires comparing it against two spatially separated clocks in the other frame. Because observers in relative motion disagree on **simultaneity** (clock synchronisation), each genuinely measures the other's single clock ticking slower with complete consistency. Claiming light-delay illusions ignores that relativistic time dilation remains after light travel time is subtracted.",
+      },
+      {
+        id: "a2-rotational-relativity-m5-q15",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "core",
+        commandTerm: "Deduce",
+        guideRef: "lorentz-spacetime-diagrams",
+        strategy: "Minkowski axes for negative velocity v < 0",
+        question:
+          "On a Minkowski spacetime diagram for frame {{S}} ({{x}} horizontal, {{ct}} vertical), inertial frame {{S'}} moves in the **{{-x}}** direction at speed {{0.60c}} (so {{v = -0.60c}}). How are the positive {{ct'}}-axis and positive {{x'}}-axis oriented?",
+        options: [
+          "Positive {{ct'}} tilts clockwise from {{+ct}}, and positive {{x'}} tilts anticlockwise above {{+x}}.",
+          "Positive {{ct'}} tilts anticlockwise from {{+ct}}, and positive {{x'}} tilts anticlockwise above {{+x}}.",
+          "Positive {{ct'}} tilts clockwise from {{+ct}}, and positive {{x'}} tilts clockwise below {{+x}}.",
+          "Positive {{ct'}} tilts anticlockwise from {{+ct}}, and positive {{x'}} tilts clockwise below {{+x}}.",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Write the equations of both axes with {{v = -0.60c}}: {{ct'}}-axis is {{x = -0.60(ct)}} and {{x'}}-axis is {{ct = -0.60x}}.",
+          "Check where {{ct > 0}} puts {{x}} on the {{ct'}}-axis, and where {{x > 0}} puts {{ct}} on the {{x'}}-axis.",
+        ],
+        explanation:
+          "With {{v = -0.60c}}, the positive {{ct'}}-axis obeys {{x = -0.60(ct) < 0}} (tilting anticlockwise left of {{+ct}}), and the positive {{x'}}-axis obeys {{ct = -0.60x < 0}} (tilting clockwise below {{+x}}), scissoring symmetrically around the {{x = -ct}} light ray. Tilting clockwise and above {{+x}} corresponds to {{v = +0.60c}}.",
+      },
+      {
+        id: "a2-rotational-relativity-m5-q16",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "challenge",
+        commandTerm: "Calculate",
+        guideRef: "galilean-special-relativity",
+        strategy: "Extracting proper half-life from laboratory decay distance",
+        question:
+          "A beam of unstable particles travels through a straight vacuum tube of proper length {{120 m}} at {{v = 0.80c}} ({{γ = 5/3}}). Exactly half of the particles decay while traversing the tube. Taking {{c = 3.00 * 10^8 m s^(-1)}}, what is the **proper half-life** of these particles?",
+        options: ["0.50 μs", "0.30 μs", "0.83 μs", "0.24 μs"],
+        answerIndex: 1,
+        hints: [
+          "In the laboratory frame, the transit time {{t = L_0 / v}} equals one **dilated** half-life.",
+          "Divide the dilated laboratory half-life by {{γ = 5/3}} (or contract the tube to {{72 m}} in the particle frame).",
+        ],
+        explanation:
+          "Lab transit time is {{Δt = 120 / (0.80 * 3.00 * 10^8) = 0.50 μs}}, which equals one dilated half-life. Dividing by {{γ = 5/3}} gives proper half-life {{T_(1/2,0) = 0.50 / (5/3) = 0.30 μs}}. Stopping at {{0.50 μs}} omits time dilation, while multiplying by {{γ}} wrongly yields {{0.83 μs}}.",
+      },
+      {
+        id: "a2-rotational-relativity-m5-q17",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "challenge",
+        commandTerm: "Calculate",
+        guideRef: "lorentz-spacetime-diagrams",
+        strategy: "Finding the rest frame connecting two timelike events (Δx' = 0)",
+        question:
+          "Two events occur in inertial frame {{S}} at {{(x_1 = 200 m, ct_1 = 100 m)}} and {{(x_2 = 650 m, ct_2 = 850 m)}}. What velocity {{v}} must an inertial frame {{S'}} have relative to {{S}} so that both events occur at the **exact same spatial position** in {{S'}}?",
+        options: ["−0.60c", "+0.76c", "+0.60c", "+0.80c"],
+        answerIndex: 2,
+        hints: [
+          "First find the coordinate **differences** {{Δx = x_2 - x_1}} and {{cΔt = ct_2 - ct_1}}.",
+          "Set {{Δx' = γ(Δx - (v/c)(cΔt)) = 0}} and solve for {{v/c}}.",
+        ],
+        explanation:
+          "{{Δx = 650 - 200 = 450 m}} and {{cΔt = 850 - 100 = 750 m}}. Setting {{Δx' = 0}} gives {{v/c = Δx / (cΔt) = 450 / 750 = +0.60}}, so {{v = +0.60c}}. Dividing {{x_2 / ct_2 = 650 / 850}} without subtracting event 1's coordinates traps students into {{+0.76c}}.",
+      },
+      {
+        id: "a2-rotational-relativity-m5-q18",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "challenge",
+        commandTerm: "Calculate",
+        guideRef: "lorentz-spacetime-diagrams",
+        strategy: "Finding launch speed u' from observed lab speed u",
+        question:
+          "A spacecraft moves away from Earth along {{+x}} at {{0.40c}}. Its crew launches a probe forward so that Earth observers measure the probe moving away at {{0.80c}}. What speed {{u'}} does the probe have relative to the spacecraft?",
+        options: ["0.59c", "0.40c", "0.30c", "0.91c"],
+        answerIndex: 0,
+        hints: [
+          "Transform from Earth's frame {{S}} ({{u = +0.80c}}) into the spacecraft's frame {{S'}} ({{v = +0.40c}}).",
+          "Use {{u' = (u - v) / (1 - uv/c^2)}}.",
+        ],
+        explanation:
+          "{{u' = (0.80c - 0.40c) / (1 - 0.80 * 0.40) = 0.40c / 0.68 = 10/17 c ≈ 0.59c}}. Galilean subtraction underestimates the launch speed at {{0.40c}}, while using a plus sign in the denominator gives {{0.30c}}.",
+      },
+      {
+        id: "a2-rotational-relativity-m5-q19",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "challenge",
+        commandTerm: "Calculate",
+        guideRef: "galilean-special-relativity",
+        strategy: "Inverting the Lorentz factor for clock rate",
+        question:
+          "At what speed {{v}} relative to a laboratory does a moving atomic clock tick at exactly one-third the rate of an identical stationary laboratory clock?",
+        options: ["0.333c", "0.667c", "0.889c", "0.943c"],
+        answerIndex: 3,
+        hints: [
+          "One-third the tick rate means {{Δt = 3 Δt_0}}, so {{γ = 3}}.",
+          "Solve {{1 / sqrt(1 - v^2/c^2) = 3}} for {{v/c}}—remember to take the square root at the end!",
+        ],
+        explanation:
+          "Setting {{γ = 3}} gives {{1 - v^2/c^2 = 1/9}} ⇒ {{v^2/c^2 = 8/9}} ⇒ {{v = (sqrt(8)/3)c ≈ 0.943c}}. Stopping at {{8/9}} without taking the square root produces the classic distractor {{0.889c}}.",
+      },
+      {
+        id: "a2-rotational-relativity-m5-q20",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "challenge",
+        commandTerm: "Calculate",
+        guideRef: "lorentz-spacetime-diagrams",
+        strategy: "Mapping a clock tick along the ct'-axis back into frame S",
+        question:
+          "On a Minkowski spacetime diagram for frame {{S}}, a clock fixed at the origin of frame {{S'}} ({{x' = 0}}) travels at {{v = +0.60c}} ({{γ = 1.25}}). When this moving clock reads {{ct' = 4.0 m}}, what are the coordinates {{(x, ct)}} of that event in frame {{S}}?",
+        options: [
+          "{{(x = 2.4 m, ct = 4.0 m)}}",
+          "{{(x = 3.0 m, ct = 5.0 m)}}",
+          "{{(x = 3.2 m, ct = 3.2 m)}}",
+          "{{(x = 5.0 m, ct = 3.0 m)}}",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Substitute {{x' = 0}} and {{ct' = 4.0 m}} into the inverse Lorentz transformations {{ct = γ(ct' + (v/c)x')}} and {{x = γ(x' + (v/c)ct')}}.",
+          "Check your answer using the invariant interval {{(ct)^2 - x^2 = (ct')^2 = 16 m^2}}.",
+        ],
+        explanation:
+          "With {{x' = 0}}, {{ct = γ ct' = 1.25 * 4.0 = 5.0 m}} and {{x = γ(v/c)ct' = 1.25 * 0.60 * 4.0 = 3.0 m}} (checking {{5.0^2 - 3.0^2 = 4.0^2}}). Omitting {{γ}} yields {{(2.4 m, 4.0 m)}}, while swapping {{x}} and {{ct}} places the event outside the light cone.",
+      },
+    ],
+  },
+
+  // =========================================================================
+  // PAPER M6: MCQ Paper 6 — Mixed HL Synthesis (A.4 & A.5)
+  // =========================================================================
+  {
+    id: "a2-rotational-relativity-m6",
+    title: "MCQ Paper 6",
+    level: "HL",
+    questions: [
+      {
+        id: "a2-rotational-relativity-m6-q01",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "warmup",
+        commandTerm: "Calculate",
+        guideRef: "torque-rotational-kinematics",
+        strategy: "Convert rpm to rad s⁻¹ and apply v = rω",
+        question:
+          "A turntable rotates steadily at {{60 rev min^(-1)}}. What is the linear speed of a mark on the disc located {{0.15 m}} from the centre?",
+        options: ["9.0 m s⁻¹", "0.15 m s⁻¹", "0.47 m s⁻¹", "0.94 m s⁻¹"],
+        answerIndex: 3,
+        hints: [
+          "Convert {{60 rev min^(-1)}} into rad s⁻¹ using {{ω = 2πf}}.",
+          "Multiply {{ω}} by the radius {{r = 0.15 m}}.",
+        ],
+        explanation:
+          "{{f = 60 / 60 = 1.0 rev s^(-1)}}, so {{ω = 2π rad s^(-1)}} and {{v = rω = 0.15 * 2π ≈ 0.94 m s^(-1)}}. Multiplying {{60 * 0.15}} without converting from rpm gives {{9.0 m s^(-1)}}, while omitting the {{2}} in {{2π}} gives {{0.47 m s^(-1)}}.",
+      },
+      {
+        id: "a2-rotational-relativity-m6-q02",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "warmup",
+        commandTerm: "Identify",
+        guideRef: "galilean-special-relativity",
+        strategy: "Range and asymptotic behaviour of the Lorentz factor",
+        question:
+          "Which statement accurately describes the Lorentz factor {{γ = 1 / sqrt(1 - v^2/c^2)}} for any massive object moving at speed {{0 <= v < c}}?",
+        options: [
+          "{{γ}} lies strictly between {{0}} and {{1}}, approaching {{0}} as {{v → c}}.",
+          "{{γ}} is always greater than or equal to {{1}}, approaching {{∞}} as {{v → c}}.",
+          "{{γ}} equals {{1}} for all speeds below {{0.5c}} and rises linearly above {{0.5c}}.",
+          "{{γ}} switches sign from positive to negative when the object reverses direction.",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Check {{γ}} at {{v = 0}} and as {{v^2/c^2}} gets closer to {{1}}.",
+          "Does the sign of {{v}} affect {{v^2}}?",
+        ],
+        explanation:
+          "At {{v = 0}}, {{γ = 1}}; as {{v → c}}, {{sqrt(1 - v^2/c^2) → 0^+}}, so {{γ → ∞}}. Because {{v}} is squared, {{γ}} is always positive and {{>= 1}}. Thinking {{γ < 1}} confuses {{γ}} with its reciprocal {{1/γ = sqrt(1 - v^2/c^2)}}.",
+      },
+      {
+        id: "a2-rotational-relativity-m6-q03",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "core",
+        commandTerm: "Calculate",
+        guideRef: "moment-inertia-angular-momentum",
+        strategy: "Comparing required torques via τ = Iα",
+        question:
+          "A thin hoop ({{I = mR^2}}) and a solid uniform disc ({{I = (1/2)mR^2}}) have identical mass {{m}} and radius {{R}} and are each mounted on a frictionless central axle. To give both bodies the **same** angular acceleration {{α}}, what must the ratio {{τ_(hoop) / τ_(disc)}} of their applied net torques be?",
+        options: ["{{1/4}}", "{{1/2}}", "{{2}}", "{{4}}"],
+        answerIndex: 2,
+        hints: [
+          "Apply Newton's second law for rotation {{τ = Iα}} to both bodies.",
+          "With {{α}} identical, {{τ_(hoop) / τ_(disc) = I_(hoop) / I_(disc)}}.",
+        ],
+        explanation:
+          "At equal angular acceleration {{α}}, {{τ_(hoop) / τ_(disc) = I_(hoop) / I_(disc) = mR^2 / ((1/2)mR^2) = 2}}. Inverting the ratio gives {{1/2}}, which is instead the angular acceleration ratio under equal torques.",
+      },
+      {
+        id: "a2-rotational-relativity-m6-q04",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "core",
+        commandTerm: "Identify",
+        guideRef: "lorentz-spacetime-diagrams",
+        strategy: "Timelike condition for causal connection by a massive body",
+        question:
+          "Four pairs of events have the following spacetime separations {{(Δx, cΔt)}} in inertial frame {{S}}. Which pair can be visited sequentially by a massive spacecraft travelling at speed {{v < c}}?",
+        options: [
+          "{{Δx = 400 m, cΔt = 500 m}}",
+          "{{Δx = 500 m, cΔt = 500 m}}",
+          "{{Δx = 600 m, cΔt = 500 m}}",
+          "{{Δx = 500 m, cΔt = 0 m}}",
+        ],
+        answerIndex: 0,
+        hints: [
+          "A massive spacecraft must travel slower than light, requiring {{|Δx| < c|Δt|}} (timelike separation).",
+          "Check the sign of {{(Δs)^2 = (cΔt)^2 - (Δx)^2}} for each option.",
+        ],
+        explanation:
+          "A massive object requires a **timelike** interval {{(Δs)^2 > 0}} ({{|Δx| < c|Δt|}}), satisfied only by {{Δx = 400 m, cΔt = 500 m}} (speed {{0.80c}}). Having {{Δx = cΔt = 500 m}} is lightlike (possible only for a photon), while {{Δx > cΔt}} is spacelike and causally unreachable.",
+      },
+      {
+        id: "a2-rotational-relativity-m6-q05",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "core",
+        commandTerm: "Calculate",
+        guideRef: "torque-rotational-kinematics",
+        strategy: "Perpendicular separation of an angled couple",
+        question:
+          "Two equal and opposite vertical forces of magnitude {{40 N}} (one upward, one downward) act at opposite ends of a rigid {{1.0 m}} bar tilted at {{30°}} above the horizontal. What is the magnitude of the torque produced by this couple?",
+        options: ["20 N m", "35 N m", "40 N m", "69 N m"],
+        answerIndex: 1,
+        hints: [
+          "For a couple of vertical forces, the perpendicular distance {{d_⊥}} between their lines of action is the **horizontal** projection of the bar.",
+          "Compute {{d_⊥ = L cos(30°)}} and multiply by {{F = 40 N}}.",
+        ],
+        explanation:
+          "The horizontal perpendicular separation between the two vertical force lines is {{d_⊥ = 1.0 * cos(30°) = 0.866 m}}, giving {{τ = F d_⊥ = 40 * 0.866 = 34.6 ≈ 35 N m}}. Mechanically plugging {{sin(30°)}} without checking geometry yields {{20 N m}}, while omitting the tilt gives {{40 N m}}.",
+      },
+      {
+        id: "a2-rotational-relativity-m6-q06",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "core",
+        commandTerm: "Calculate",
+        guideRef: "galilean-special-relativity",
+        strategy: "Earth travel time to contracted distance in probe frame",
+        question:
+          "A probe travels from Earth to a nearby exoplanet at constant speed {{0.60c}} ({{γ = 1.25}}). According to clocks on Earth, the journey lasts {{10.0 years}}. What distance between Earth and the exoplanet is measured in the **probe's rest frame**?",
+        options: ["6.00 ly", "7.50 ly", "8.00 ly", "4.80 ly"],
+        answerIndex: 3,
+        hints: [
+          "First find the Earth-frame proper distance {{L_0 = v Δt = 0.60c * 10.0 yr}}.",
+          "Apply length contraction {{L = L_0 / γ}} for the probe's rest frame.",
+        ],
+        explanation:
+          "Earth's proper distance to the exoplanet is {{L_0 = 0.60 * 10.0 = 6.00 ly}}. In the probe's rest frame, this distance contracts to {{L = L_0 / γ = 6.00 / 1.25 = 4.80 ly}} (matching {{0.60c * 8.00 yr}}). Stopping at {{6.00 ly}} forgets length contraction, while multiplying by {{γ}} gives {{7.50 ly}}.",
+      },
+      {
+        id: "a2-rotational-relativity-m6-q07",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "core",
+        commandTerm: "Calculate",
+        guideRef: "moment-inertia-angular-momentum",
+        strategy: "Vector sign change in angular impulse ΔL = I(ω_f − ω_i)",
+        question:
+          "A uniform flywheel of moment of inertia {{2.5 kg m^2}} initially rotates clockwise at {{6.0 rad s^(-1)}}. A brief torque reverses its spin so that it rotates anticlockwise at {{4.0 rad s^(-1)}}. What is the magnitude of the angular impulse delivered to the flywheel?",
+        options: ["25 N m s", "5.0 N m s", "10 N m s", "15 N m s"],
+        answerIndex: 0,
+        hints: [
+          "Assign opposite signs to clockwise and anticlockwise angular velocities!",
+          "Compute {{ΔL = I(ω_f - ω_i) = 2.5 * (4.0 - (-6.0))}}.",
+        ],
+        explanation:
+          "Taking anticlockwise as positive: {{ΔL = 2.5 * (4.0 - (-6.0)) = 2.5 * 10 = 25 N m s}}. Subtracting magnitudes without reversing the sign yields the classic vector trap {{2.5 * (6.0 - 4.0) = 5.0 N m s}}.",
+      },
+      {
+        id: "a2-rotational-relativity-m6-q08",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "core",
+        commandTerm: "Calculate",
+        guideRef: "lorentz-spacetime-diagrams",
+        strategy: "Asymmetric head-on relativistic velocity addition",
+        question:
+          "In Earth's frame {{S}}, spacecraft P moves along {{+x}} at {{+0.50c}} and spacecraft Q moves along {{-x}} at {{-0.80c}}. What is the speed of spacecraft Q as measured by observers aboard spacecraft P?",
+        options: ["0.30c", "0.50c", "0.93c", "1.30c"],
+        answerIndex: 2,
+        hints: [
+          "Set frame {{S'}} as spacecraft P's rest frame ({{v = +0.50c}}) and {{u = -0.80c}} for Q.",
+          "Substitute carefully with signs into {{u' = (u - v) / (1 - uv/c^2)}}.",
+        ],
+        explanation:
+          "{{u' = (-0.80c - 0.50c) / (1 - (-0.80)(0.50)) = -1.30c / 1.40 = -0.929c}}, giving a relative speed of {{0.93c}}. Selecting {{1.30c}} confuses Earth's closing rate with the relative speed measured aboard P, while subtracting magnitudes gives {{0.50c}}.",
+      },
+      {
+        id: "a2-rotational-relativity-m6-q09",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "core",
+        commandTerm: "Calculate",
+        guideRef: "torque-rotational-kinematics",
+        strategy: "Time-independent rotational SUVAT ω_f² = ω_i² + 2αΔθ",
+        question:
+          "A turbine wheel accelerates uniformly from {{2.0 rad s^(-1)}} to {{10.0 rad s^(-1)}} at a constant angular acceleration of {{4.0 rad s^(-2)}}. What angular displacement does it sweep through during this acceleration?",
+        options: ["8.0 rad", "12 rad", "16 rad", "24 rad"],
+        answerIndex: 1,
+        hints: [
+          "Use {{ω_f^2 = ω_i^2 + 2αΔθ}} so you do not need time {{t}}.",
+          "Rearrange to {{Δθ = (ω_f^2 - ω_i^2) / (2α)}}.",
+        ],
+        explanation:
+          "{{Δθ = (10.0^2 - 2.0^2) / (2 * 4.0) = (100 - 4) / 8.0 = 12 rad}}. Squaring the difference {{(10.0 - 2.0)^2 / 8.0}} wrongly gives {{8.0 rad}}, while omitting the factor of {{2}} gives {{24 rad}}.",
+      },
+      {
+        id: "a2-rotational-relativity-m6-q10",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "core",
+        commandTerm: "Deduce",
+        guideRef: "lorentz-spacetime-diagrams",
+        strategy: "Transforming two co-located events from S to S'",
+        question:
+          "On a Minkowski diagram for frame {{S}}, frame {{S'}} moves at {{+v}} along {{+x}}. Event A occurs at {{(x = 0, ct = 2)}} and Event B occurs at {{(x = 0, ct = 6)}} in frame {{S}}. How do the coordinates {{(x', ct')}} of A and B compare in frame {{S'}}?",
+        options: [
+          "A and B occur at the same position {{x'}} in {{S'}}, with a shorter time separation {{Δt' < Δt}}.",
+          "A and B occur at the same position {{x'}} in {{S'}}, with a longer time separation {{Δt' > Δt}}.",
+          "A and B occur at different positions {{x'_B < x'_A}} in {{S'}}, with a longer time separation {{Δt' > Δt}}.",
+          "A and B occur at different positions {{x'_B > x'_A}} in {{S'}}, and B can occur earlier than A.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Apply {{Δx' = γ(Δx - vΔt)}} and {{Δt' = γ(Δt - vΔx/c^2)}} with {{Δx = 0}} and {{Δt > 0}}.",
+          "Check both the sign of {{Δx'}} and whether {{Δt'}} is larger or smaller than {{Δt}}.",
+        ],
+        explanation:
+          "Because {{Δx = 0}} and {{cΔt = +4 > 0}}, Lorentz transformations give {{Δx' = -γ(v/c)(4) < 0}} (so {{x'_B < x'_A}}) and {{cΔt' = +4γ > 4}} (time dilation). Assuming events at the same {{x}} also share the same {{x'}} forgets that the origin of {{S}} moves in the {{-x'}} direction relative to {{S'}}.",
+      },
+      {
+        id: "a2-rotational-relativity-m6-q11",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "core",
+        commandTerm: "Calculate",
+        guideRef: "moment-inertia-angular-momentum",
+        strategy: "Spin angular momentum L = Iω of a rolling cylinder",
+        question:
+          "A uniform solid cylinder ({{I = (1/2)mR^2}}) of mass {{6.0 kg}} and radius {{0.20 m}} rolls without slipping along a level floor at a centre-of-mass speed of {{5.0 m s^(-1)}}. What is the magnitude of its spin angular momentum {{L = Iω}} about its central axis?",
+        options: ["3.0 kg m² s⁻¹", "6.0 kg m² s⁻¹", "0.60 kg m² s⁻¹", "37.5 kg m² s⁻¹"],
+        answerIndex: 0,
+        hints: [
+          "Compute {{I = (1/2)mR^2}} and convert linear speed to angular speed using {{ω = v / R}}.",
+          "Multiply {{L = I ω}}.",
+        ],
+        explanation:
+          "{{I = 0.5 * 6.0 * 0.20^2 = 0.12 kg m^2}} and {{ω = 5.0 / 0.20 = 25 rad s^(-1)}}, so {{L = 0.12 * 25 = 3.0 kg m^2 s^(-1)}}. Multiplying {{I * v}} without dividing by {{R}} yields {{0.60}}, while evaluating {{(1/2)Iω^2}} gives rotational kinetic energy ({{37.5 J}}) instead of angular momentum.",
+      },
+      {
+        id: "a2-rotational-relativity-m6-q12",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "challenge",
+        commandTerm: "Calculate",
+        guideRef: "galilean-special-relativity",
+        strategy: "Exact Lorentz factor from lab decay range using γ(v/c) = √(γ² − 1)",
+        question:
+          "An unstable particle with proper mean lifetime {{2.5 * 10^(-8) s}} travels a mean distance of {{18.0 m}} in a laboratory before decaying. Taking {{c = 3.00 * 10^8 m s^(-1)}}, what is the exact Lorentz factor {{γ}} of the particle?",
+        options: ["1.40", "2.40", "3.40", "2.60"],
+        answerIndex: 3,
+        hints: [
+          "Write the lab range as {{d = v γ τ_0}} so that {{γ v / c = d / (c τ_0)}}.",
+          "Use the exact identity {{(γ v / c)^2 = γ^2 - 1}} to solve for {{γ}} rather than approximating {{v ≈ c}}.",
+        ],
+        explanation:
+          "Since {{c τ_0 = 3.00 * 10^8 * 2.5 * 10^(-8) = 7.5 m}}, we have {{γ v / c = 18.0 / 7.5 = 2.4 = 12/5}}. Using {{γ^2 - 1 = (12/5)^2 = 144/25}} gives {{γ^2 = 169/25}} ⇒ {{γ = 13/5 = 2.60}}. Assuming {{v = c}} directly traps students into the approximate value {{2.40}}.",
+      },
+      {
+        id: "a2-rotational-relativity-m6-q13",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "challenge",
+        commandTerm: "Calculate",
+        guideRef: "torque-rotational-kinematics",
+        strategy: "Static equilibrium with wire attached inboard of the tip",
+        question:
+          "A light rigid pole of length {{3.0 m}} is hinged to a vertical wall and sticks out horizontally. A {{60 N}} lamp hangs from its outer tip, and a light guy wire attached {{2.0 m}} from the wall runs upward to the wall at {{30°}} above the pole. What is the tension in the guy wire?",
+        options: ["90 N", "104 N", "180 N", "120 N"],
+        answerIndex: 2,
+        hints: [
+          "Take moments about the wall hinge to eliminate unknown hinge reactions.",
+          "Notice the lamp's lever arm is {{3.0 m}} while the guy wire's attachment point is only {{2.0 m}} from the hinge!",
+        ],
+        explanation:
+          "Balancing torques about the hinge: {{T * 2.0 * sin(30°) = 60 * 3.0 = 180 N m}}, so {{T * 1.0 = 180 N}} ⇒ {{T = 180 N}}. Omitting {{sin(30°)}} gives {{90 N}}, using {{cos(30°)}} gives {{104 N}}, and placing the wire at {{3.0 m}} wrongly gives {{120 N}}.",
+      },
+      {
+        id: "a2-rotational-relativity-m6-q14",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "challenge",
+        commandTerm: "Calculate",
+        guideRef: "lorentz-spacetime-diagrams",
+        strategy: "Negative transformed time for a spacelike event",
+        question:
+          "An observatory (frame {{S}}) records a radio burst from a distant buoy at {{x = 600 m}} and {{ct = 300 m}} after a probe (frame {{S'}}) flies past the observatory toward the buoy at {{v = 0.80c}} ({{γ = 5/3}}), with {{t = t' = 0}} at the flyby. What time coordinate {{ct'}} does the probe's frame assign to the radio burst?",
+        options: ["−300 m", "−180 m", "+300 m", "+1300 m"],
+        answerIndex: 0,
+        hints: [
+          "Apply {{ct' = γ(ct - (v/c)x)}} carefully keeping track of the sign.",
+          "Since {{x > ct}}, the radio burst is spacelike separated from the flyby event, so {{ct'}} can genuinely be negative!",
+        ],
+        explanation:
+          "{{ct' = (5/3)(300 - 0.80 * 600) = (5/3)(300 - 480) = (5/3)(-180) = -300 m}}, meaning the radio burst occurred **before** the flyby ({{t' = 0}}) in the probe's frame {{S'}}. Omitting {{γ}} gives {{-180 m}}, dropping the negative sign yields {{+300 m}}, and using a plus sign yields {{+1300 m}}.",
+      },
+      {
+        id: "a2-rotational-relativity-m6-q15",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "challenge",
+        commandTerm: "Calculate",
+        guideRef: "moment-inertia-angular-momentum",
+        strategy: "Total rolling kinetic energy converted to elastic potential energy",
+        question:
+          "A uniform solid cylinder ({{I = (1/2)mR^2}}) of mass {{4.0 kg}} rolls without slipping on a level floor at {{3.0 m s^(-1)}} and compresses a horizontal ideal spring of constant {{600 N m^(-1)}} until it momentarily stops without slipping. What is the maximum compression of the spring?",
+        options: ["0.24 m", "0.30 m", "0.35 m", "0.21 m"],
+        answerIndex: 1,
+        hints: [
+          "Both translational and rotational kinetic energy convert into elastic potential energy {{(1/2)kx^2}}.",
+          "Evaluate {{E_(k,total) = (1/2)mv^2 (1 + 1/2) = (3/4)mv^2}} first, then solve {{(1/2)kx^2 = E_(k,total)}}.",
+        ],
+        explanation:
+          "Total rolling kinetic energy is {{(3/4)(4.0)(3.0^2) = 27 J}}. Equating to {{(1/2)(600)x^2 = 300 x^2}} gives {{x^2 = 0.09 m^2}} ⇒ {{x = 0.30 m}}. Omitting rotational kinetic energy gives {{0.24 m}}, while using a thin hoop ({{c = 1}}) overestimates compression at {{0.35 m}}.",
+      },
+      {
+        id: "a2-rotational-relativity-m6-q16",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "challenge",
+        commandTerm: "Calculate",
+        guideRef: "lorentz-spacetime-diagrams",
+        strategy: "Chaining two successive relativistic velocity boosts",
+        question:
+          "Spaceship A leaves Earth along {{+x}} at {{0.50c}}. Spaceship B leaves Spaceship A along {{+x}} at {{0.50c}} relative to A. Finally, B fires a probe forward along {{+x}} at {{0.50c}} relative to B. What is the speed of the probe relative to Earth (to 3 significant figures)?",
+        options: ["0.800c", "1.50c", "0.857c", "0.929c"],
+        answerIndex: 3,
+        hints: [
+          "Apply inverse velocity addition {{u = (u' + v)/(1 + u'v/c^2)}} twice in sequence.",
+          "First find B's speed relative to Earth ({{0.800c}}), then combine {{0.800c}} with the probe's {{0.50c}}.",
+        ],
+        explanation:
+          "Step 1 gives B's speed relative to Earth: {{(0.50 + 0.50)/(1 + 0.25) = 0.800c}}. Step 2 gives the probe's speed relative to Earth: {{(0.800 + 0.50)/(1 + 0.800 * 0.50) = 1.30 / 1.40 = 0.929c}}. Stopping after one boost gives {{0.800c}}, while Galilean addition gives the impossible {{1.50c}}.",
+      },
+      {
+        id: "a2-rotational-relativity-m6-q17",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "challenge",
+        commandTerm: "Calculate",
+        guideRef: "moment-inertia-angular-momentum",
+        strategy: "Angular momentum conservation for clay striking a pivoted rod",
+        question:
+          "A uniform thin rod of mass {{3.0 kg}} and length {{2.0 m}} ({{I_(end) = (1/3)ML^2}}) hangs vertically at rest from a frictionless horizontal pivot at its upper end. A {{0.50 kg}} lump of clay moving horizontally at {{12 m s^(-1)}} strikes and sticks to the bottom tip of the rod. What is the angular speed of the rod-and-clay system immediately after impact?",
+        options: ["2.0 rad s⁻¹", "3.0 rad s⁻¹", "4.0 rad s⁻¹", "0.86 rad s⁻¹"],
+        answerIndex: 0,
+        hints: [
+          "Conserve angular momentum about the upper pivot: {{L_i = m v L}}.",
+          "Include BOTH the rod ({{(1/3)ML^2}}) and the stuck clay ({{mL^2}}) in the total final moment of inertia.",
+        ],
+        explanation:
+          "Initial angular momentum about the pivot is {{L_i = 0.50 * 12 * 2.0 = 12 kg m^2 s^(-1)}}. Final inertia is {{I = (1/3)(3.0)(2.0^2) + 0.50(2.0^2) = 4.0 + 2.0 = 6.0 kg m^2}}, so {{ω = 12 / 6.0 = 2.0 rad s^(-1)}}. Omitting the clay's inertia gives {{3.0 rad s^(-1)}}, while using {{I_(centre) = (1/12)ML^2}} gives {{4.0 rad s^(-1)}}.",
+      },
+      {
+        id: "a2-rotational-relativity-m6-q18",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "challenge",
+        commandTerm: "Calculate",
+        guideRef: "galilean-special-relativity",
+        strategy: "Maximum reachable proper distance within fixed proper travel time",
+        question:
+          "A spacecraft flies straight from Earth to a distant nebula at a constant speed where {{γ = 10.0}} ({{v ≈ 0.995c}}). If the one-way journey takes {{5.0 years}} on the astronauts' onboard clocks, approximately what is the **proper distance** to the nebula measured in Earth's frame?",
+        options: ["0.50 ly", "5.0 ly", "50 ly", "500 ly"],
+        answerIndex: 2,
+        hints: [
+          "The astronauts' {{5.0 years}} is the **proper time** {{Δt_0}}; find Earth's dilated travel time {{Δt = γ Δt_0}}.",
+          "Multiply Earth's travel time by {{v ≈ c}} (or multiply the ship's contracted distance {{≈ 5.0 ly}} by {{γ}}).",
+        ],
+        explanation:
+          "In Earth's frame, the trip lasts {{Δt = γ Δt_0 = 10.0 * 5.0 = 50 years}}, covering a proper distance {{L_0 = v Δt ≈ 0.995c * 50 yr ≈ 50 ly}}. Claiming nothing beyond {{5.0 ly}} is reachable in {{5.0}} ship-years ignores time dilation and length contraction.",
+      },
+      {
+        id: "a2-rotational-relativity-m6-q19",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "challenge",
+        commandTerm: "Calculate",
+        guideRef: "torque-rotational-kinematics",
+        strategy: "Instantaneous rotational power P = τω during uniform acceleration",
+        question:
+          "A flywheel of moment of inertia {{4.0 kg m^2}} starts from rest and accelerates uniformly under a constant net torque of {{12 N m}}. What is the **instantaneous** mechanical power delivered to the flywheel at {{t = 5.0 s}}?",
+        options: ["90 W", "180 W", "36 W", "450 W"],
+        answerIndex: 1,
+        hints: [
+          "Find {{α = τ / I}}, then compute the angular velocity {{ω = α t}} at {{t = 5.0 s}}.",
+          "Use instantaneous rotational power {{P = τ ω}} (distinct from average power {{E_k / t}}).",
+        ],
+        explanation:
+          "{{α = 12 / 4.0 = 3.0 rad s^(-2)}}, so at {{t = 5.0 s}}, {{ω = 15 rad s^(-1)}} and instantaneous power is {{P = τ ω = 12 * 15 = 180 W}}. Computing average power {{ΔE_k / t = 450 / 5.0}} traps students into {{90 W}}, while {{450 W}} confuses total energy (in J) with power.",
+      },
+      {
+        id: "a2-rotational-relativity-m6-q20",
+        kind: "mcq",
+        level: "HL",
+        difficulty: "challenge",
+        commandTerm: "Deduce",
+        guideRef: "lorentz-spacetime-diagrams",
+        strategy: "Symmetric scissoring of ct' and x' preserves light cone",
+        question:
+          "On a Minkowski spacetime diagram ({{x}} horizontal, {{ct}} vertical), why must the {{ct'}}-axis and the {{x'}}-axis of a moving inertial frame {{S'}} scissor symmetrically inward toward the 45° line by the exact same angle {{θ = tan^(-1)(v/c)}}?",
+        options: [
+          "So that the Euclidean area of every spacetime rectangle stays constant at {{γ^2}}.",
+          "So that events simultaneous in frame {{S}} remain strictly simultaneous in frame {{S'}}.",
+          "So that the {{ct'}}-axis and {{x'}}-axis remain perpendicular at {{90°}} on paper.",
+          "So that the 45° worldline of a light pulse bisects both axes and satisfies {{x' = ct'}} in {{S'}}.",
+        ],
+        answerIndex: 3,
+        hints: [
+          "What must the equation of a light ray from the origin be in BOTH frame {{S}} and frame {{S'}}?",
+          "Which geometric symmetry keeps the 45° line midway between the space and time axes?",
+        ],
+        explanation:
+          "Because Einstein's second postulate requires the speed of light to be {{c}} in {{S'}} as well as {{S}}, the 45° worldline {{x = ct}} must also satisfy {{x' = ct'}}—which holds only when {{ct'}} and {{x'}} close symmetrically around 45° by the same angle {{θ}}. Keeping axes at 90° would rotate the light cone or break invariance of {{c}}.",
       },
     ],
   },
