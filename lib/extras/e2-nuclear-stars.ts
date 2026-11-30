@@ -6,7 +6,7 @@ export const extras: TopicExtras = {
     "Every second, roughly **65 billion solar neutrinos** produced by proton–proton fusion in the Sun's core pass straight through every square centimetre of your body — day and night, even straight through the solid Earth beneath Singapore!",
     "Bananas are naturally (and harmlessly!) radioactive: each banana contains trace potassium-40 ({{T_½ = 1.25 * 10^9}} yr), emitting roughly 15 β⁻ or γ decays every second — physicists jokingly measure tiny radiation doses in 'Banana Equivalent Doses'.",
     "Almost 2 billion years ago in Oklo, Gabon, a rich natural uranium deposit had ~3% ²³⁵U (today's enrichment level!) and groundwater acting as a natural moderator — creating **Earth's only known natural nuclear fission reactors**, which pulsed gently on and off for hundreds of thousands of years!",
-    "A single teaspoon of **neutron star** material (collapsed beyond the Chandrasekhar limit) would weigh roughly **100 million tonnes** on Earth — about the mass of Mount Everest compressed into a sugar cube.",
+    "A single teaspoon of **neutron star** material (collapsed beyond the Chandrasekhar limit) would weigh roughly **1 billion tonnes** on Earth — about the mass of Mount Everest compressed into a sugar cube.",
     "Although Betelgeuse is ~600 light-years away, it is so colossal (~900 {{R_☉}}) that if it replaced our Sun, its glowing red photosphere would swallow Mercury, Venus, Earth, Mars, and reach out toward Jupiter's orbit!",
   ],
   activities: [

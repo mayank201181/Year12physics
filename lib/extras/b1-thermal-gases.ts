@@ -10,7 +10,7 @@ export const extras: TopicExtras = {
     "Without Earth's natural greenhouse effect (+33 K warming), Earth's mean surface temperature would sit near −18 °C (255 K) — colder than a domestic freezer — and the oceans would freeze over, triggering a runaway ice-albedo snowball Earth.",
     "Ludwig Boltzmann's tomb in Vienna's Zentralfriedhof has his immortal statistical entropy formula {{S = k log W}} (written {{S = k_B ln Ω}} in IB notation) carved straight into the marble above his bust.",
     "Even the cleanest nuclear or natural-gas power plant must dump roughly 40%–65% of its thermal energy as waste heat — not because of poor engineering, but because the Second Law of Thermodynamics forbids converting heat 100% into cyclic work.",
-    "A single gram of steam condensing at 100 °C releases 2260 J of latent heat — nearly seven times more energy than cooling that same gram of boiling water all the way down to body temperature — which is why steam burns are far worse than boiling-water scalds.",
+    "A single gram of steam condensing at 100 °C releases 2260 J of latent heat — more than eight times as much energy as cooling that same gram of boiling water all the way down to body temperature — which is why steam burns are far worse than boiling-water scalds.",
   ],
 
   activities: [

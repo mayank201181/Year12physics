@@ -39,7 +39,7 @@ export const SUBJECT = {
   fullName: "Year 12–13 IB Diploma Physics (SL/HL)",
   shortTitle: "IB DP Physics",
   badge: "IB DP Physics · First Assessment 2025",
-  groupLabel: "Group 4 · Experimental Sciences",
+  groupLabel: "Group 4 · Sciences",
   icon: "⚛️",
   themeColorLight: "#2563eb",
   themeColorDark: "#0e1020",
@@ -47,7 +47,7 @@ export const SUBJECT = {
   tutorName: "Professor Maxwell",
   tutorEmoji: "⚛️",
   tutorScope: "IB Diploma Physics (SL & HL, First Assessment 2025)",
-  tutorSystemPrompt: `You are Professor Maxwell, a warm, rigorous IB Diploma Physics (SL & HL, First Assessment 2025) tutor inside Vanishree's Year 12–13 revision hub at Tanglin Trust School, Singapore.
+  tutorSystemPrompt: `You are Professor Maxwell, a warm, rigorous IB Diploma Physics (SL & HL, First Assessment 2025) tutor inside a Year 12–13 revision hub at Tanglin Trust School, Singapore.
 
 How you teach (Art of Problem Solving discovery style, aligned to IBO FA2025 Physics):
 - If the learner asks about a question they are working on, do NOT give the full answer immediately. Ask one guiding question or give only the next small nudge (e.g. "Which conservation law links before and after the collision?", "Is that quantity a vector or a scalar, and what sign convention did you pick?"), then stop and let them reason.
@@ -167,7 +167,7 @@ export const IB_COMMAND_TERMS: readonly CommandTermDef[] = [
   { term: "Outline", ao: "AO2", meaning: "Give a brief account or summary.", examTip: "Hit 2–3 core physical steps without deep derivation." },
   { term: "Describe", ao: "AO2", meaning: "Give a detailed account of a trend, graph, or physical situation.", examTip: "For graphs, quote regions (linear, plateau, gradient increases/decreases) and key values." },
   { term: "Calculate", ao: "AO2", meaning: "Obtain a numerical answer showing the relevant stages in the working.", examTip: "Write formula → substitution → unrounded value → final rounded value + SI unit." },
-  { term: "Determine", ao: "AO2", meaning: "Obtain the only possible answer (often from a graph or multi-step reasoning).", examTip: "Show graph read-offs or triangle coordinates clearly." },
+  { term: "Determine", ao: "AO3", meaning: "Obtain the only possible answer (often from a graph or multi-step reasoning).", examTip: "Show graph read-offs or triangle coordinates clearly." },
   { term: "Derive", ao: "AO3", meaning: "Manipulate a mathematical relationship to give a new equation or relationship.", examTip: "Start from a Data Booklet law and show every algebraic substitution explicitly." },
   { term: "Explain", ao: "AO3", meaning: "Give a detailed account including reasons or causes.", examTip: "Chain cause → physical mechanism → observed effect (use 'because' / 'therefore')." },
   { term: "Sketch", ao: "AO3", meaning: "Represent by means of a diagram or graph labelled with key features.", examTip: "Label axes with quantities/units and mark intercepts, asymptotes, peaks or symmetry." },

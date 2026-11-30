@@ -30,7 +30,7 @@ export const extras: TopicExtras = {
         "Now point the slit at a fluorescent tube lamp or yellow street light: instead of a smooth rainbow, spot the razor-sharp mercury (green 546 nm, violet 436 nm) or sodium (yellow 589 nm) atomic emission lines!",
       ],
       maths:
-        "Each bright line corresponds to a discrete atomic jump {{ΔE = hc/λ}}. For mercury's vivid green line at 546 nm, {{ΔE = (6.63 * 10^(-34) * 3.00 * 10^8) / (546 * 10^(-9) * 1.60 * 10^(-19)) ≈ 2.27}} eV.",
+        "Each bright line corresponds to a discrete atomic jump {{ΔE = hc/λ}}. For mercury's vivid green line at 546 nm, {{ΔE = (6.63 * 10^(-34) * 3.00 * 10^8) / (546 * 10^(-9) * 1.60 * 10^(-19)) ≈ 2.28}} eV.",
     },
     {
       title: "Measure Planck's Constant h with Coloured LEDs (Reverse Photoelectric Lab)",

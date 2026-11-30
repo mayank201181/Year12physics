@@ -211,7 +211,7 @@ export const drills: Drill[] = [
           const vs = roundTo(HC_EV_NM / lamNm - metal.phi, 2);
           const tol = Math.max(0.04, roundTo(vs * 0.02, 3));
           return {
-            prompt: `Ultraviolet light of wavelength ${lamNm} nm shines on clean ${metal.name} (Φ = ${metal.phi.toFixed(2)} eV). Calculate the stopping potential {{V_s}} in volts to 2 decimal places. (Use {{h = 6.63 * 10^(-34)}} J s, {{c = 3.00 * 10^8}} m s⁻¹, {{e = 1.60 * 10^(-19)}} C.)`,
+            prompt: `Monochromatic light of wavelength ${lamNm} nm shines on clean ${metal.name} (Φ = ${metal.phi.toFixed(2)} eV). Calculate the stopping potential {{V_s}} in volts to 2 decimal places. (Use {{h = 6.63 * 10^(-34)}} J s, {{c = 3.00 * 10^8}} m s⁻¹, {{e = 1.60 * 10^(-19)}} C.)`,
             answer: { type: "number", value: vs, tolerance: tol, display: `${vs.toFixed(2)} V` },
             hint: "Calculate photon energy E = hc/λ in eV, then subtract Φ to obtain V_s.",
             solution: [

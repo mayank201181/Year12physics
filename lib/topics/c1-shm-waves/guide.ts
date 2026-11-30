@@ -236,7 +236,7 @@ Substituting {{v^2 = ω^2(x_0^2 - x^2)}} into {{E_k = 1/2 m v^2}} gives all thre
 - **Potential energy at displacement {{x}}:** {{E_p = 1/2 m ω^2 x^2}}
 - **Kinetic energy at displacement {{x}}:** {{E_k = 1/2 m ω^2 (x_0^2 - x^2)}}
 
-Notice two classic IB exam favourites:
+Notice three classic IB exam favourites:
 1. {{E_T ∝ x_0^2}} and {{E_T ∝ f^2}}: doubling the amplitude **quadruples** the total energy!
 2. {{E_k = E_p = 1/2 E_T}} occurs when {{x^2 = x_0^2 / 2}}, i.e. at {{x = ±x_0 / sqrt(2) ≈ ±0.707 x_0}} — **not** at half amplitude!
 3. As functions of **time**, {{E_p ∝ sin^2(ωt)}} and {{E_k ∝ cos^2(ωt)}} reach their maxima **twice per period**, so energy oscillates at frequency {{2f}} (period {{T/2}}).`,
@@ -937,7 +937,7 @@ Combining {{I ∝ 1/r^2}} with {{I ∝ A^2}} for an unabsorbed spherical wave yi
         title: "Deep-Space Telemetry & The Inverse-Square Law",
         emoji: "🛰️",
         detail:
-          "Voyager 1 transmits at just {{23}} W from over 24 billion km away. Spreading over {{4πr^2}} reduces the received intensity on Earth to roughly {{10^(-21)}} W m⁻², requiring 70-metre Deep Space Network dish antennas to capture it.",
+          "Voyager 1 transmits at just {{23}} W from over 24 billion km away. Inverse-square spreading of its focused beam reduces the received intensity on Earth to roughly {{10^(-22)}} W m⁻², requiring 70-metre Deep Space Network dish antennas to capture it.",
       },
     ],
     videos: [

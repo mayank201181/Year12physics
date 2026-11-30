@@ -612,8 +612,8 @@ Four main regions appear:
   <g font-family="system-ui, sans-serif" font-size="11" font-weight="800" text-anchor="middle">
     <text x="112" y="34" fill="var(--brand)">O</text>
     <text x="184" y="34" fill="var(--info)">B</text>
-    <text x="268" y="34" fill="var(--ink)">A</text>
-    <text x="348" y="34" fill="var(--ink-2)">F</text>
+    <text x="352" y="34" fill="var(--ink)">A</text>
+    <text x="400" y="34" fill="var(--ink-2)">F</text>
     <text x="428" y="34" fill="var(--warn)">G</text>
     <text x="500" y="34" fill="var(--accent)">K</text>
     <text x="566" y="34" fill="var(--bad)">M</text>

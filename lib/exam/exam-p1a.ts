@@ -32,7 +32,7 @@ export const paper: ExamPaper = {
         "Since launch is horizontal, initial vertical velocity is `u_y = 0`, so `h = {{1/2}} g t²`.",
       ],
       explanation:
-        "From vertical free fall with `u_y = 0`, `t = {{sqrt(2h/g)}} = {{sqrt(2 * 19.6 / 9.81)}} = 2.00 s`. With constant horizontal velocity, the range is `x = v_x t = 12.0 × 2.00 = 24.0 m`. Omitting the factor of 2 inside the square root gives `17.0 m`, while dropping the `{{1/2}}` altogether doubles the time to `4.00 s` and yields `48.0 m`.",
+        "From vertical free fall with `u_y = 0`, `t = {{sqrt(2h/g)}} = {{sqrt(2 * 19.6 / 9.81)}} = 2.00 s`. With constant horizontal velocity, the range is `x = v_x t = 12.0 × 2.00 = 24.0 m`. Omitting the factor of 2 inside the square root gives `17.0 m`, while forgetting the square root altogether (taking `2h/g = 4.00` as the time in seconds) yields `48.0 m`.",
     },
 
     // ===================== Q02: A.2 Static vs Dynamic Friction (SL) =========

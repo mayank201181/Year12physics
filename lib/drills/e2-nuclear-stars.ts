@@ -7,12 +7,12 @@ function roundSig(n: number, sig = 3): number {
 }
 
 const ISOTOPES = [
-  { name: "technetium-99m", unit: "hours" },
-  { name: "sodium-24", unit: "hours" },
-  { name: "iodine-131", unit: "days" },
-  { name: "phosphorus-32", unit: "days" },
-  { name: "radon-222", unit: "days" },
-  { name: "barium-137m", unit: "minutes" },
+  { name: "radioisotope P", unit: "hours" },
+  { name: "radioisotope Q", unit: "hours" },
+  { name: "radioisotope R", unit: "days" },
+  { name: "radioisotope S", unit: "days" },
+  { name: "radioisotope T", unit: "days" },
+  { name: "radioisotope U", unit: "minutes" },
 ] as const;
 
 export const drills: Drill[] = [

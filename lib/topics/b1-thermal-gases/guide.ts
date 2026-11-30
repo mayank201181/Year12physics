@@ -23,7 +23,7 @@ export const guide: TopicGuide = {
         problem:
           "You place a 1 kg block of ice at −10 °C in a perfectly insulated saucepan on a constant-power hob until it becomes steam at 110 °C. During two stretches of time, the thermometer stops rising completely even though the hob keeps pumping energy in. Meanwhile, the metal heating element glows dull red at 1000 K, whereas a halogen bulb filament at 3000 K shines blazing white. **Before reading on:** (1) Where does the energy go when the thermometer stays flat? (2) By what factor does a blackbody's radiated power increase when its Kelvin temperature triples?",
         idea:
-          "During a phase change, supplied thermal energy breaks intermolecular bonds (increasing molecular **potential energy**) rather than speeding up molecules, so average kinetic energy — and therefore temperature — stays constant. For thermal radiation, the Stefan–Boltzmann law gives {{L = σ A T^4}}, so tripling Kelvin temperature multiplies radiated power by {{3^4 = 81}}, while Wien's law ({{λ_max T = 2.90 * 10^(-3)}}) shifts the peak wavelength three times shorter from infrared into visible light.",
+          "During a phase change, supplied thermal energy breaks intermolecular bonds (increasing molecular **potential energy**) rather than speeding up molecules, so average kinetic energy — and therefore temperature — stays constant. For thermal radiation, the Stefan–Boltzmann law gives {{L = σ A T^4}}, so tripling Kelvin temperature multiplies radiated power by {{3^4 = 81}}, while Wien's law ({{λ_max T = 2.90 * 10^(-3)}}) shifts the peak wavelength three times shorter (from about 2.9 μm to about 0.97 μm, still in the near infrared), so far more of the emission falls in the visible range.",
       },
       body:
         "### Internal Energy & The Kelvin Scale\n" +
@@ -380,10 +380,10 @@ export const guide: TopicGuide = {
             "A sealed flask contains {{2.0}} mol of monatomic neon gas at {{400}} K. Calculate (a) the average translational kinetic energy of one neon atom, and (b) the total internal energy {{U}} of the gas.",
           steps: [
             "(a) Use {{E_k = (3/2) k_B T = 1.5 * (1.38 * 10^(-23)) * 400 = 8.28 * 10^(-21)}} J.",
-            "(b) For a monatomic ideal gas, intermolecular potential energy is zero, so {{U = (3/2) n R T = 1.5 * 2.0 * 8.31 * 400 = 9972}} J ≈ **10.0 kJ**.",
+            "(b) For a monatomic ideal gas, intermolecular potential energy is zero, so {{U = (3/2) n R T = 1.5 * 2.0 * 8.31 * 400 = 9972}} J ≈ **9.97 kJ**.",
             "Cross-check via {{N E_k}}: {{N = 2.0 * 6.02 * 10^23 = 1.204 * 10^24}} atoms; {{1.204 * 10^24 * 8.28 * 10^(-21) = 9969}} J (agrees to 3 s.f.!).",
           ],
-          answer: "(a) 8.28 × 10⁻²¹ J; (b) 10.0 kJ",
+          answer: "(a) 8.28 × 10⁻²¹ J; (b) 9.97 kJ",
           yourTurn: {
             question:
               "Calculate the total internal energy (in joules, exact to the nearest joule using {{R = 8.31}} J K⁻¹ mol⁻¹) of {{10.0}} mol of an ideal monatomic gas at {{200}} K.",
@@ -768,7 +768,7 @@ export const guide: TopicGuide = {
         title: "Diesel Engines & Adiabatic Ignition (HL)",
         emoji: "⚙️",
         detail:
-          "Diesel engines need no spark plugs: rapid adiabatic compression shrinks air volume by ~18:1, raising temperature above 800 K via {{T V^(2/3) = \"const\"}} so injected fuel self-ignites immediately.",
+          "Diesel engines need no spark plugs: rapid adiabatic compression shrinks air volume by ~18:1, raising temperature above 800 K (air is diatomic, so its exponent is 0.4 rather than the monatomic 2/3 in {{T V^(2/3) = \"const\"}}) so injected fuel self-ignites immediately.",
       },
       {
         title: "Combined-Cycle Gas Power Plants (HL)",

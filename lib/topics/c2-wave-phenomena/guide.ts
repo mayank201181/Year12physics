@@ -583,7 +583,7 @@ In IB Data Booklet shorthand, these are compactly written as {{f' = f (v / (v �
   <rect x="296" y="10" width="214" height="235" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" />
   <text x="403" y="30" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">EM Redshift (Δλ / λ ≈ v / c)</text>
   <!-- Wavelength direction label -->
-  <text x="312" y="54" font-size="9.5" font-weight="700" fill="#7c3aed">Blue (400 nm)</text>
+  <text x="312" y="54" font-size="9.5" font-weight="700" fill="#7c3aed">Violet (400 nm)</text>
   <text x="494" y="54" text-anchor="end" font-size="9.5" font-weight="700" fill="#dc2626">Red (700 nm)</text>
   <!-- Lab Spectrum -->
   <text x="312" y="76" font-size="10" font-weight="700" fill="#1e293b">Lab (at rest)</text>

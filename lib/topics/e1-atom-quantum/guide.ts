@@ -235,7 +235,7 @@ Measurements across the periodic table follow the empirical nuclear radius relat
 
 {{R = R_0 A^(1/3)}}
 
-where {{R_0 = 1.20 * 10^(-15)}} m (1.20 fm) is the Fermi constant and *A* is the nucleon (mass) number.
+where {{R_0 = 1.20 * 10^(-15)}} m (1.20 fm) is the Fermi radius and *A* is the nucleon (mass) number.
 
 **Proving nuclear density is constant:** Modeling the nucleus as a sphere of volume {{V = (4/3)π R^3 = (4/3)π R_0^3 A}} and mass {{M ≈ A u}} (where {{u = 1.661 * 10^(-27)}} kg):
 
@@ -372,14 +372,14 @@ Combining this quantization rule with Coulomb centripetal force {{m v^2/r = k e^
         "Bohr quantized orbital angular momentum as {{mvr = nh/(2π)}}, deriving hydrogen's energy levels {{E_n = -13.6/n^2}} eV.",
       ],
       whyItWorks:
-        "Why does electron diffraction outperform α-scattering for measuring nuclear radius? First, electrons are leptons so they interact only electromagnetically (no messy strong-force distortion). Second, their tiny rest mass means relativistic energies of a few hundred MeV give de Broglie wavelengths λ ≈ 1 fm — matching nuclear diameters so crisp diffraction minima appear.",
+        "Why does electron diffraction outperform α-scattering for measuring nuclear radius? First, electrons are leptons so they interact only electromagnetically (no messy strong-force distortion). Second, their tiny rest mass means relativistic energies of a few hundred MeV give de Broglie wavelengths of a few fm — comparable to nuclear diameters so crisp diffraction minima appear.",
       strategies: [
         "For ratio problems with {{R = R_0 A^(1/3)}}, never plug in {{R_0}} unnecessarily — just take {{R_2/R_1 = (A_2/A_1)^(1/3)}} directly!",
         "When computing closest approach, remember the α-particle charge is **+2e** (not +e) and convert MeV to joules by multiplying by {{1.60 * 10^(-13)}}.",
         "Always check whether a Bohr question asks for the energy *of* level *n* (negative, e.g. −3.40 eV) or the *ionization/transition energy* (positive magnitude, e.g. +3.40 eV).",
       ],
       thinkDeeper:
-        "If nuclear volume scales strictly with *A*, why can't nuclei grow arbitrarily large forever? Because the attractive strong nuclear force saturates over ~2–3 fm (acting only on nearest neighbours), whereas electrostatic proton–proton repulsion is long-range and acts across the *entire* nucleus — eventually winning out for heavy elements beyond bismuth (*Z* > 83).",
+        "If nuclear volume scales strictly with *A*, why can't nuclei grow arbitrarily large forever? Because the attractive strong nuclear force saturates over ~2–3 fm (acting only on nearest neighbours), whereas electrostatic proton–proton repulsion is long-range and acts across the *entire* nucleus — eventually winning out for heavy elements beyond lead (*Z* > 82).",
     },
 
     // =========================================================================
@@ -587,7 +587,7 @@ where the **Compton wavelength** of the electron is {{h/(m_e c) ≈ 2.43 * 10^(-
         problem:
           "If light — which we always thought was a wave — can act like a particle carrying momentum {{p = h/λ}}, Louis de Broglie asked a breathtaking symmetry question in his 1924 PhD thesis: could an electron — which we always thought was a particle — act like a wave? And if so, why don't you diffract when walking through a doorway?",
         idea:
-          "Flipping the photon momentum relation gives the **de Broglie wavelength** {{λ = h/p = h/(mv)}}. A 60 kg student walking at 1 m s⁻¹ has {{λ ≈ 10^(-35)}} m — twenty-five orders of magnitude smaller than an atom, so doorway diffraction is utterly invisible. An electron, however, is {{10^31}} times lighter, giving λ ~ 0.1 nm at modest voltages — an exact match for atomic crystal spacings!",
+          "Flipping the photon momentum relation gives the **de Broglie wavelength** {{λ = h/p = h/(mv)}}. A 60 kg student walking at 1 m s⁻¹ has {{λ ≈ 10^(-35)}} m — twenty-five orders of magnitude smaller than an atom, so doorway diffraction is utterly invisible. An electron, however, is nearly {{10^32}} times lighter, giving λ ~ 0.1 nm at modest voltages — an exact match for atomic crystal spacings!",
       },
       body: `### The de Broglie Wavelength [HL]
 
@@ -606,7 +606,7 @@ Notice the key scaling laws:
 
 ### Experimental Evidence: Electron Diffraction [HL]
 
-In 1927, Clinton Davisson and Lester Germer (scattering electrons off a nickel crystal) and George Paget Thomson (passing fast electrons through thin polycrystalline gold/graphite film) independently observed **concentric circular diffraction rings** on a fluorescent screen — a hallmark exclusively of wave interference!
+In 1927, Clinton Davisson and Lester Germer (scattering electrons off a nickel crystal) and George Paget Thomson (passing fast electrons through thin polycrystalline gold/graphite film) independently observed electron diffraction — sharp intensity peaks at particular angles for Davisson and Germer, **concentric circular diffraction rings** on a screen for Thomson — a hallmark exclusively of wave interference!
 
 - Each tiny crystal grain acts like a miniature diffraction grating with interatomic spacing *d* (~0.2 nm). Because the grains are randomly oriented around the beam axis, constructive interference spots smear into concentric bright rings at angles satisfying {{sin θ ∝ λ/d}}.
 - **Crucial diagnostic test**: Increasing the accelerating voltage *V* increases electron momentum *p*, which **decreases** de Broglie wavelength λ — causing the **diffraction rings to contract (shrink in diameter)**!
@@ -740,7 +740,7 @@ Only those discrete standing-wave orbits survive — explaining why atomic energ
         "Why do electron microscopes resolve features a thousand times smaller than optical microscopes? Resolution is limited by diffraction to roughly one wavelength λ. Visible light has λ ~ 500 nm, whereas electrons accelerated through 50 kV have λ ~ 0.005 nm — enabling scientists to image individual virus capsids and atomic lattices!",
       strategies: [
         "Never use {{E = hc/λ}} for electrons or protons! Electrons have rest mass and travel below *c*, so use {{λ = h/p = h/sqrt(2mE_k)}} (whereas {{E = hc/λ}} applies strictly to massless photons).",
-        "Memorize the two proportionalities for quick Paper 1 MCQs: at fixed *V* (same charge), {{λ ∝ 1/sqrt(m V)}}; at fixed speed *v*, {{λ ∝ 1/m}}.",
+        "Memorize the two proportionalities for quick Paper 1 MCQs: for the same charge accelerated through *V*, {{λ ∝ 1/sqrt(m V)}}; at fixed speed *v*, {{λ ∝ 1/m}}.",
         "When describing single-electron double-slit experiments, mention BOTH aspects: localized single dots on the detector (particle) AND interference maxima/minima building up over many detections (wave probability).",
       ],
       thinkDeeper:
@@ -912,7 +912,7 @@ Only those discrete standing-wave orbits survive — explaining why atomic energ
       },
       {
         title: "Transmission Electron Microscopes (TEM)",
-        detail: "By accelerating electrons through 100–300 kV to achieve sub-picometre de Broglie wavelengths, electron microscopes resolve individual virus structures, nanomaterials, and atomic crystal planes.",
+        detail: "By accelerating electrons through 100–300 kV to achieve de Broglie wavelengths of only a few picometres (about 2–4 pm), electron microscopes resolve individual virus structures, nanomaterials, and atomic crystal planes.",
         emoji: "🔬",
       },
       {

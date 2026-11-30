@@ -7,7 +7,7 @@ export const extras: TopicExtras = {
     "In 1672, French astronomer Jean Richer took a precision pendulum clock calibrated in Paris down to Cayenne near the Equator (close to Singapore's latitude!) and discovered it lost **2.5 minutes every single day**—providing the first experimental proof that Earth bulges at the Equator so equatorial {{g}} is slightly weaker!",
     "Because a mass–spring oscillator's period {{T = 2π sqrt(m/k)}} does **not** depend on gravity, astronauts aboard the International Space Station 'weigh' themselves in microgravity by strapping into a spring-loaded sled called the Space Linear Acceleration Mass Measurement Device (SLAMMD) and measuring their oscillation period!",
     "The human eye detects less than **one-trillionth** of the electromagnetic spectrum (just 400–700 nm), yet the exact same wave equation {{c = fλ}} governs both kilometre-long submarine radio waves and sub-nuclear gamma rays.",
-    "During the 2004 Indian Ocean earthquake, seismic waves made the entire planet ring like a giant struck bell—with a fundamental 'breathing' oscillation period of **54 minutes** that seismometers tracked for weeks.",
+    "During the 2004 Indian Ocean earthquake, seismic waves made the entire planet ring like a giant struck bell—with its slowest ('football-shaped') mode of oscillation taking **54 minutes** per cycle, a ringing that seismometers tracked for weeks.",
     "At a rock concert, standing {{10}} m instead of {{2}} m from a point loudspeaker cuts sound intensity by {{5^2 = 25}} times (14 decibels quieter), even though the air-pressure wave amplitude only drops by a factor of {{5}}.",
   ],
   activities: [

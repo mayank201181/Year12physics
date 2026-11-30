@@ -43,7 +43,7 @@ export const extras: TopicExtras = {
         "Now sketch solid field lines crossing every equipotential at {{90°}} from higher to lower voltage, and measure {{E = |ΔV / Δr|}} where the contours crowd closest together.",
       ],
       maths:
-        "You directly verify {{E = -ΔV_e / Δr}} (HL): between parallel electrodes the equipotentials are equally spaced (uniform {{E = V / d}}), whereas around point electrodes they spread wider with distance as {{E ∝ 1 / r^2}}.",
+        "You directly verify {{E = -ΔV_e / Δr}} (HL): between parallel electrodes the equipotentials are equally spaced (uniform {{E = V / d}}), whereas around point electrodes they spread wider with distance because the field weakens away from the electrode (on a flat conducting sheet it falls as {{E ∝ 1 / r}}, not the {{1 / r^2}} of a point charge in three dimensions).",
     },
     {
       title: "Visualise Fleming's Left-Hand Rule with a Foil Swing",

@@ -117,8 +117,8 @@ const SVG_INVERSE_SQUARE_GRAPH =
   '<text x="62" y="139">15</text><text x="62" y="94">20</text><text x="62" y="49">25</text>' +
   "</g>" +
   '<text x="22" y="158" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#0f172a" text-anchor="middle" transform="rotate(-90 22 158)">Light intensity I / W m⁻²</text>' +
-  '<line x1="78" y1="270" x2="470" y2="49.5" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="6,4"/>' +
-  '<line x1="70" y1="247.5" x2="470" y2="67.5" stroke="#059669" stroke-width="1.5" stroke-dasharray="6,4"/>' +
+  '<line x1="70" y1="264.6" x2="470" y2="49.5" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="6,4"/>' +
+  '<line x1="70" y1="257.4" x2="470" y2="67.5" stroke="#059669" stroke-width="1.5" stroke-dasharray="6,4"/>' +
   '<line x1="70" y1="261.0" x2="470" y2="58.5" stroke="#2563eb" stroke-width="2.4"/>' +
   '<g stroke="#0f172a" stroke-width="1.5">' +
   '<line x1="150" y1="211.5" x2="150" y2="229.5"/><line x1="145" y1="211.5" x2="155" y2="211.5"/><line x1="145" y1="229.5" x2="155" y2="229.5"/>' +
@@ -134,8 +134,8 @@ const SVG_INVERSE_SQUARE_GRAPH =
   '<g font-family="system-ui, sans-serif" font-size="11">' +
   '<rect x="82" y="52" width="198" height="64" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>' +
   '<line x1="92" y1="68" x2="118" y2="68" stroke="#2563eb" stroke-width="2.4"/><text x="125" y="72" fill="#0f172a">Best fit: (0.0, 1.0) to (4.0, 19.0)</text>' +
-  '<line x1="92" y1="86" x2="118" y2="86" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="5,3"/><text x="125" y="90" fill="#0f172a">Max grad (5.00 W)</text>' +
-  '<line x1="92" y1="104" x2="118" y2="104" stroke="#059669" stroke-width="1.5" stroke-dasharray="5,3"/><text x="125" y="108" fill="#0f172a">Min grad (4.00 W)</text>' +
+  '<line x1="92" y1="86" x2="118" y2="86" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="5,3"/><text x="125" y="90" fill="#0f172a">Max grad (4.78 W)</text>' +
+  '<line x1="92" y1="104" x2="118" y2="104" stroke="#059669" stroke-width="1.5" stroke-dasharray="5,3"/><text x="125" y="108" fill="#0f172a">Min grad (4.22 W)</text>' +
   "</g>" +
   "</svg>";
 

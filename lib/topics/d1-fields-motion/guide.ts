@@ -529,7 +529,7 @@ Key magnetic field patterns to recognise and sketch:
         "**Distinguish E-fields from B-fields:** Stationary charges feel electric forces ({{F = qE}}), never magnetic forces; magnetic fields act only on **moving** charges or currents.",
       ],
       thinkDeeper:
-        "Why does a neutral balloon stick to a wall after being rubbed on your jumper? The charged balloon creates a non-uniform electric field that **polarises** the wall's surface atoms: opposite bound charges sit microscopically closer to the balloon than like bound charges. Because Coulomb's law decays as {{1/r^2}}, the slightly closer attraction beats the slightly farther repulsion!",
+        "Why does a balloon stick to a neutral wall after being rubbed on your jumper? The charged balloon creates a non-uniform electric field that **polarises** the wall's surface atoms: opposite bound charges sit microscopically closer to the balloon than like bound charges. Because Coulomb's law decays as {{1/r^2}}, the slightly closer attraction beats the slightly farther repulsion!",
     },
 
     // =========================================================================
@@ -567,7 +567,7 @@ Suppose a beam of ions with many speeds enters a region of **crossed** (perpendi
 
 {{q E = q v B}}  ⇒  {{v = E / B}}
 
-Notice that both {{q}} and {{m}} cancel — the selector filters purely by speed! Next, the mono-energetic ions enter a uniform deflection field {{B'}} where they travel in semicircles of radius:
+Notice that both {{q}} and {{m}} cancel — the selector filters purely by speed! Next, the single-speed ions enter a uniform deflection field {{B'}} where they travel in semicircles of radius:
 
 {{r = (m v) / (q B')}}  ⇒  {{r ∝ m / q}}
 
