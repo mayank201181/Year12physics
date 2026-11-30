@@ -254,9 +254,9 @@ The minus sign means field lines always point in the direction of **decreasing p
   <line x1="130" y1="159" x2="170" y2="159" stroke="#facc15" stroke-width="1.5"/>
   <line x1="170" y1="159" x2="170" y2="113" stroke="#facc15" stroke-width="1.5"/>
   <text x="150" y="173" fill="#facc15" font-size="10.5" text-anchor="middle" font-family="system-ui, sans-serif">Δr</text>
-  <text x="186" y="140" fill="#facc15" font-size="10.5" font-family="system-ui, sans-serif">ΔV_g</text>
-  <text x="234" y="122" fill="#fca5a5" font-size="11" font-weight="700" text-anchor="middle" font-family="system-ui, sans-serif">gradient = ΔV_g/Δr</text>
-  <text x="234" y="137" fill="#fca5a5" font-size="11" font-weight="700" text-anchor="middle" font-family="system-ui, sans-serif">g = −ΔV_g/Δr</text>
+  <text x="175" y="152" fill="#facc15" font-size="10.5" font-family="system-ui, sans-serif">ΔV_g</text>
+  <text x="246" y="122" fill="#fca5a5" font-size="11" font-weight="700" text-anchor="middle" font-family="system-ui, sans-serif">gradient = ΔV_g/Δr</text>
+  <text x="246" y="137" fill="#fca5a5" font-size="11" font-weight="700" text-anchor="middle" font-family="system-ui, sans-serif">g = −ΔV_g/Δr</text>
   <!-- Orbital energy note -->
   <rect x="108" y="202" width="206" height="48" rx="8" fill="#1e293b" stroke="#334155"/>
   <text x="211" y="220" fill="#86efac" font-size="11" font-weight="700" text-anchor="middle" font-family="system-ui, sans-serif">Bound orbit: E_T = −GMm/(2r) &lt; 0</text>
