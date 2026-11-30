@@ -2316,7 +2316,7 @@ export const mcqPapers: Paper[] = [
         options: ["150 W m⁻²", "300 W m⁻²", "450 W m⁻²", "600 W m⁻²"],
         answerIndex: 3,
         explanation:
-          "Top-of-atmosphere equilibrium requires outgoing IR to space to match absorbed solar intensity: {{σ T_a^4 = I_abs = 300}} W m⁻². Because the atmosphere radiates equally downward, Earth's surface receives {{I_abs + σ T_a^4 = 300 + 300 = 600}} W m⁻², so surface equilibrium gives {{σ T_s^4 = 600}} W m⁻². Picking 300 W m⁻² omits the downward atmospheric back-radiation term.",
+          "Top-of-atmosphere equilibrium requires outgoing IR to space to match absorbed solar intensity: {{σ T_a^4 = I_abs = 300}} W m⁻². Because the atmosphere radiates equally downward, the planet's surface receives {{I_abs + σ T_a^4 = 300 + 300 = 600}} W m⁻², so surface equilibrium gives {{σ T_s^4 = 600}} W m⁻². Picking 300 W m⁻² omits the downward atmospheric back-radiation term.",
         hints: [
           "First balance the top of the atmosphere: outgoing {{σ T_a^4}} must equal {{I_abs = 300}} W m⁻².",
           "Now balance the surface: emitted {{σ T_s^4}} equals absorbed solar {{I_abs}} PLUS downward atmospheric IR {{σ T_a^4}}.",
