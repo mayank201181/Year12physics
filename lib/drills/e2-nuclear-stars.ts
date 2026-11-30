@@ -223,7 +223,7 @@ export const drills: Drill[] = [
         return {
           prompt: `A star's blackbody spectrum peaks at **{{λ_max = ${lamNm}}} nm**. Using Wien's displacement law ({{λ_max T = 2.90 * 10^(-3)}} m K), calculate its surface temperature in **kelvin** to 3 significant figures.`,
           answer: { type: "number", value: temp, tolerance: tol, display: `${num(temp)} K` },
-          hint: `Convert ${lamNm} nm to metres ({{${num(roundTo(lamNm * 1e-9, 10))}}} m) and divide {{2.90 * 10^(-3)}} by {{λ_max}}.`,
+          hint: `Convert ${lamNm} nm to metres ({{${lamNm} * 10^(-9)}} m) and divide {{2.90 * 10^(-3)}} by {{λ_max}}.`,
           solution: [
             `Convert wavelength: {{λ_max = ${lamNm} * 10^(-9)}} m.`,
             `{{T = (2.90 * 10^(-3)) / (${lamNm} * 10^(-9)) = ${num(temp)}}} K (to 3 s.f.).`,

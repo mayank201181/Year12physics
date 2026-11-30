@@ -28,7 +28,7 @@ export const extras: TopicExtras = {
         "Now spray a short 3-second burst from an aerosol can and feel the metal canister cool rapidly in your hand.",
       ],
       maths:
-        "Fast compression happens too quickly for heat to escape ({{Q ≈ 0}}), so external work done ON the air ({{W < 0}}) raises its internal energy ({{ΔU = -W > 0}}) via {{T V^(2/3) = \"const\"}}. Conversely, rapid expansion of propellant does positive work pushing against air ({{W > 0}}), draining internal energy ({{ΔU < 0}}) and chilling the canister!",
+        "Fast compression happens too quickly for heat to escape ({{Q ≈ 0}}), so external work done ON the air ({{W < 0}}) raises its internal energy ({{ΔU = -W > 0}}) via {{T V^(2/3) = \"const\"}} (the monatomic ideal-gas relation used in IB; for air, which is diatomic, the exponent is about 0.4). Conversely, rapid expansion of propellant does positive work pushing against air ({{W > 0}}), draining internal energy ({{ΔU < 0}}) and chilling the canister!",
     },
     {
       title: "Foam-Cup Ice Calorimetry (Measure L_f at Home)",

@@ -218,14 +218,14 @@ export const morePapers: Paper[] = [
         strategy: "Extracting nuclear radius and R₀ from electron diffraction data",
         marks: 4,
         question:
-          "High-energy electrons of de Broglie wavelength 1.80 fm diffract off a thin silicon-28 target (*A* = 28), producing a first diffraction minimum at θ = 14.3°. (a) Use {{sin θ ≈ λ/D}} to calculate the experimental nuclear radius *R* of silicon-28. (b) Deduce the empirical Fermi constant {{R_0}} from your result. (c) Predict and explain how the first diffraction minimum angle θ changes if the silicon-28 foil is replaced with a lead-208 target (*A* = 208) at the exact same electron beam energy.",
+          "High-energy electrons of de Broglie wavelength 1.80 fm diffract off a thin silicon-28 target (*A* = 28), producing a first diffraction minimum at θ = 14.3°. (a) Use {{sin θ ≈ λ/D}} to calculate the experimental nuclear radius *R* of silicon-28. (b) Deduce the empirical Fermi radius {{R_0}} from your result. (c) Predict and explain how the first diffraction minimum angle θ changes if the silicon-28 foil is replaced with a lead-208 target (*A* = 208) at the exact same electron beam energy.",
         hints: [
           "Solve {{sin 14.3° ≈ 1.80 / D}} for nuclear DIAMETER D first, then halve D to obtain radius R.",
           "Divide R by {{28^(1/3)}} to recover {{R_0}}.",
           "Check how increasing A from 28 to 208 changes nuclear diameter D and therefore {{sin θ ≈ λ/D}}.",
         ],
         modelAnswer:
-          "(a) Rearranging sin θ ≈ λ / D gives nuclear diameter D = 1.80 / sin 14.3° = 1.80 / 0.2470 = 7.29 fm. Halving the diameter yields nuclear radius R = D / 2 = 3.64 fm. (b) From R = R₀ A^(1/3) with 28^(1/3) = 3.037, the Fermi constant is R₀ = 3.644 / 3.037 = 1.20 fm (1.20 × 10⁻¹⁵ m). (c) Replacing silicon-28 with lead-208 increases A by a factor of 208/28 ≈ 7.43, which enlarges nuclear diameter D by (208/28)^(1/3) ≈ 1.95 (nearly doubling D). At fixed electron energy, λ remains constant, so sin θ ≈ λ / D shrinks by roughly half and the first minimum shifts inward to a smaller angle (θ ≈ 7.3°).",
+          "(a) Rearranging sin θ ≈ λ / D gives nuclear diameter D = 1.80 / sin 14.3° = 1.80 / 0.2470 = 7.29 fm. Halving the diameter yields nuclear radius R = D / 2 = 3.64 fm. (b) From R = R₀ A^(1/3) with 28^(1/3) = 3.037, the Fermi radius is R₀ = 3.644 / 3.037 = 1.20 fm (1.20 × 10⁻¹⁵ m). (c) Replacing silicon-28 with lead-208 increases A by a factor of 208/28 ≈ 7.43, which enlarges nuclear diameter D by (208/28)^(1/3) ≈ 1.95 (nearly doubling D). At fixed electron energy, λ remains constant, so sin θ ≈ λ / D shrinks by roughly half and the first minimum shifts inward to a smaller angle (θ ≈ 7.3°).",
         markScheme: [
           {
             point: "Finds nuclear diameter D = 1.80 / sin 14.3° = 7.29 fm and halves it to obtain R = 3.64 fm.",

@@ -123,7 +123,7 @@ export const drills: Drill[] = [
           const fExact = (K_E * q1 * 1e-6 * q2 * 1e-6) / (r * r);
           const ans = sig3(fExact);
           const trapNoSq = sig3(fExact * r);
-          const tol = Math.max(0.02, clean(ans * 0.015, 3));
+          const tol = Math.max(0.002, clean(ans * 0.015, 3));
           return {
             prompt: `Two point charges {{+${q1}.0}} μC and {{+${q2}.0}} μC are separated by {{${num(r)}}} m in vacuum ({{k = 8.99 * 10^9}} N m² C⁻²). Calculate the magnitude of the electrostatic force between them in N (to 3 s.f.).`,
             answer: { type: "number", value: ans, tolerance: tol, display: `${num(ans)} N` },
@@ -131,7 +131,7 @@ export const drills: Drill[] = [
               Math.abs(trapNoSq - ans) > tol * 2
                 ? [
                     {
-                      spec: { type: "number", value: trapNoSq, tolerance: Math.max(0.02, clean(trapNoSq * 0.02, 3)) },
+                      spec: { type: "number", value: trapNoSq, tolerance: Math.max(0.002, clean(trapNoSq * 0.02, 3)) },
                       feedback: `You forgot to square {{r = ${num(r)}}} m in {{F = k q_1 q_2 / r^2}}.`,
                     },
                   ]
@@ -153,7 +153,7 @@ export const drills: Drill[] = [
           const rad = rMant * Math.pow(10, rExp);
           const gExact = (G * mass) / (rad * rad);
           const ans = sig3(gExact);
-          const tol = Math.max(0.02, clean(ans * 0.015, 3));
+          const tol = Math.max(0.002, clean(ans * 0.015, 3));
           return {
             prompt: `A spherical planet has mass {{${num(mMant)} * 10^(${mExp})}} kg and radius {{${num(rMant)} * 10^(${rExp})}} m. Using {{G = 6.67 * 10^(-11)}} N m² kg⁻², calculate its surface gravitational field strength in N kg⁻¹ (to 3 s.f.).`,
             answer: { type: "number", value: ans, tolerance: tol, display: `${num(ans)} N kg⁻¹` },
@@ -438,7 +438,7 @@ export const drills: Drill[] = [
         const b = roundTo(rng.int(2, 10) / 10, 1); // T
         const iExact = ((massG / 1000) * 9.81) / (b * len);
         const ans = sig3(iExact);
-        const tol = Math.max(0.02, clean(ans * 0.015, 3));
+        const tol = Math.max(0.002, clean(ans * 0.015, 3));
         return {
           prompt: `A straight horizontal wire of mass {{${massG}}} g and length {{${num(len)}}} m rests perpendicular to a horizontal uniform magnetic field of {{${num(b)}}} T. Using {{g = 9.81}} m s⁻², calculate the minimum current (in A, to 3 s.f.) needed to levitate the wire.`,
           answer: { type: "number", value: ans, tolerance: tol, display: `${num(ans)} A` },

@@ -262,9 +262,9 @@ The minus sign means field lines always point in the direction of **decreasing p
   <text x="211" y="220" fill="#86efac" font-size="11" font-weight="700" text-anchor="middle" font-family="system-ui, sans-serif">Bound orbit: E_T = −GMm/(2r) &lt; 0</text>
   <text x="211" y="238" fill="#fde047" font-size="11" font-weight="700" text-anchor="middle" font-family="system-ui, sans-serif">Escape: E_T = 0 ⇒ v_esc = √(2GM/r)</text>
   <!-- Right panel: Concentric equipotentials (spacing increases outward!) -->
-  <circle cx="485" cy="146" r="42" fill="none" stroke="#facc15" stroke-width="1.8" stroke-dasharray="5 4"/>
-  <circle cx="485" cy="146" r="64" fill="none" stroke="#facc15" stroke-width="1.8" stroke-dasharray="5 4"/>
-  <circle cx="485" cy="146" r="98" fill="none" stroke="#facc15" stroke-width="1.8" stroke-dasharray="5 4"/>
+  <circle cx="485" cy="146" r="36" fill="none" stroke="#facc15" stroke-width="1.8" stroke-dasharray="5 4"/>
+  <circle cx="485" cy="146" r="54" fill="none" stroke="#facc15" stroke-width="1.8" stroke-dasharray="5 4"/>
+  <circle cx="485" cy="146" r="108" fill="none" stroke="#facc15" stroke-width="1.8" stroke-dasharray="5 4"/>
   <!-- Radial field lines -->
   <g stroke="#60a5fa" stroke-width="1.8">
     <line x1="485" y1="36" x2="485" y2="124"/>
@@ -285,9 +285,10 @@ The minus sign means field lines always point in the direction of **decreasing p
   <circle cx="485" cy="146" r="22" fill="#1d4ed8" stroke="#93c5fd" stroke-width="2"/>
   <text x="485" y="151" fill="#ffffff" font-size="13" font-weight="700" text-anchor="middle" font-family="system-ui, sans-serif">M</text>
   <!-- Potential labels -->
-  <text x="530" y="134" fill="#fde047" font-size="10" font-weight="700" font-family="system-ui, sans-serif">−30</text>
-  <text x="553" y="134" fill="#fde047" font-size="10" font-weight="700" font-family="system-ui, sans-serif">−20</text>
-  <text x="586" y="134" fill="#fde047" font-size="10" font-weight="700" font-family="system-ui, sans-serif">−10 MJ/kg</text>
+  <text x="520" y="165" fill="#fde047" font-size="10" font-weight="700" font-family="system-ui, sans-serif">−30</text>
+  <text x="541" y="134" fill="#fde047" font-size="10" font-weight="700" font-family="system-ui, sans-serif">−20</text>
+  <text x="596" y="134" fill="#fde047" font-size="10" font-weight="700" font-family="system-ui, sans-serif">−10</text>
+  <text x="598" y="160" fill="#fde047" font-size="10" font-weight="700" font-family="system-ui, sans-serif">MJ/kg</text>
   <text x="485" y="268" fill="#cbd5e1" font-size="11" text-anchor="middle" font-family="system-ui, sans-serif">Equal ΔV steps space farther apart as g weakens</text>
 </svg>`,
       diagramCaption:

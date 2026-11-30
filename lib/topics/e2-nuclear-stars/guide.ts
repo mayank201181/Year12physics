@@ -557,16 +557,16 @@ Four main regions appear:
   <!-- Constant radius diagonal dashed lines -->
   <g stroke="var(--line)" stroke-width="1.2" stroke-dasharray="5 4">
     <!-- 100 R_sun -->
-    <line x1="250" y1="44" x2="596" y2="178"/>
+    <line x1="182" y1="44" x2="596" y2="142"/>
     <!-- 1 R_sun (passes near Sun: T=5800K -> x=428, L=1 -> y=198) -->
-    <line x1="150" y1="90" x2="596" y2="262"/>
+    <line x1="150" y1="132" x2="596" y2="238"/>
     <!-- 0.01 R_sun -->
-    <line x1="84" y1="160" x2="462" y2="306"/>
+    <line x1="84" y1="212" x2="478" y2="306"/>
   </g>
   <g font-family="system-ui, sans-serif" font-size="9.5" fill="var(--ink-2)">
-    <text x="546" y="150" transform="rotate(21 546 150)">100 R☉</text>
-    <text x="554" y="239" transform="rotate(21 554 239)">1 R☉</text>
-    <text x="385" y="295" transform="rotate(21 385 295)">0.01 R☉</text>
+    <text x="560" y="126" transform="rotate(13 560 126)">100 R☉</text>
+    <text x="554" y="221" transform="rotate(13 554 221)">1 R☉</text>
+    <text x="385" y="277" transform="rotate(13 385 277)">0.01 R☉</text>
   </g>
   <!-- Supergiants region -->
   <ellipse cx="430" cy="76" rx="135" ry="22" fill="var(--bad-soft)" stroke="var(--bad)" stroke-width="1.5" opacity="0.88"/>
