@@ -802,7 +802,7 @@ export function GuideView({ topic, extras, onPractise }: { topic: Topic; extras:
                     ) : null}
                     {a.maths ? (
                       <div className="mt-4 rounded-xl bg-brand-soft p-3 text-sm">
-                        <div className="font-extrabold text-brand">The computer science</div>
+                        <div className="font-extrabold text-brand">The physics</div>
                         <Rich text={a.maths} className="mt-1" />
                       </div>
                     ) : null}
@@ -832,7 +832,7 @@ export function GuideView({ topic, extras, onPractise }: { topic: Topic; extras:
 
           {extras.history ? (
             <section aria-labelledby="gv-history" className="card p-4 sm:p-6">
-              <div className="text-xs font-black uppercase tracking-wider text-ink-2">📜 From the history of computing</div>
+              <div className="text-xs font-black uppercase tracking-wider text-ink-2">📜 From the history of physics</div>
               <h2 id="gv-history" className="mt-1 text-lg font-extrabold">
                 <RichInline text={extras.history.title} />
               </h2>
