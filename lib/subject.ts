@@ -74,8 +74,8 @@ Safety and scope:
   iaTitle: "IB Physics Scientific Investigation (IA)",
   cramBanner: "Stop losing easy IB marks: check SI base units & 2–3 s.f., propagate fractional vs absolute uncertainties cleanly, match every IB command term (State vs Explain vs Derive), and toggle SL/HL anytime.",
   searchPlaceholder: "Search, e.g. “SUVAT”, “Carnot”, “SHM”, “Faraday” or “photoelectric”",
-  sitcomSeriesName: "IB Physics Studio (Phase C)",
-  sitcomBlurb: "Narrated IB Physics episodes and vertical Concept Shorts will arrive in Phase C once the Year 9 video batch finishes rendering.",
+  sitcomSeriesName: "IB Physics Studio",
+  sitcomBlurb: "Animated IB Physics episodes and vertical Concept Shorts covering Themes A–E — with examiner mark-scheme traps and pause challenges.",
 } as const;
 
 export const EXAM_PAPERS_META: readonly ExamPaperMeta[] = [
