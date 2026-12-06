@@ -12,7 +12,7 @@ const KEYS_BY_TYPE: Record<AnswerSpec["type"], string[]> = {
   list: [",", "−", "/", "(", ")"],
   ratio: [":", "/", "."],
   expression: ["x", "y", "n", "^", "(", ")", "−", "/", "√", "π"],
-  text: ["<", ">", "≤", "≥", "−", "x"],
+  text: [],
 };
 
 const PLACEHOLDER: Record<AnswerSpec["type"], string> = {
