@@ -1,0 +1,542 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Mind the Minus, Read the Axis!",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 80.527,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 8.792,
+     "cap": "IB Physics Lab P1, Singapore. Today on **Theme C.1–C.2**: **SHM & The Wave Model**.",
+     "who": "narr"
+    },
+    {
+     "id": "ethan1",
+     "start": 9.072,
+     "end": 21.467,
+     "cap": "**Ethan:** Grade this, Dr Lin! A bouncing ball is SHM, twice the stretch doubles T, HL E_k = E_p at x₀/2, y–x peaks give T, and double distance halves intensity!",
+     "who": "ethan"
+    },
+    {
+     "id": "lin1",
+     "start": 21.747,
+     "end": 28.211,
+     "cap": "**Dr Lin:** Five classic C.1–C.2 traps in one breath, Ethan. Zero out of four before we release a pendulum.",
+     "who": "prof_lin"
+    },
+    {
+     "id": "vec1",
+     "start": 28.491,
+     "end": 43.339,
+     "cap": "**Vector:** SHM demands **a = −ω²x**: proportional to displacement AND directed towards equilibrium! Bouncing balls have constant **−g**, and SHM period is **isochronous**!",
+     "who": "vector"
+    },
+    {
+     "id": "flux1",
+     "start": 43.619,
+     "end": 55.267,
+     "cap": "**Flux:** At **HL**, **E_k = E_p** sits at **±x₀/√2**, never **x₀/2**! And check the axis first: **distance** gives **λ**, **time** gives **T**!",
+     "who": "flux"
+    },
+    {
+     "id": "quanta1",
+     "start": 55.547,
+     "end": 68.688,
+     "cap": "**Quanta:** All EM waves travel at **c = 3.00 × 10⁸ m s⁻¹** in vacuum, while point sources obey **I ∝ 1/r²** and **I ∝ A²** — double **r** quarters **I** and halves **A**!",
+     "who": "quanta"
+    },
+    {
+     "id": "ethan2",
+     "start": 68.968,
+     "end": 73.597,
+     "cap": "**Ethan:** Stop my stopwatch and rebuild Theme C.1–C.2 before Paper 2!",
+     "who": "ethan"
+    },
+    {
+     "id": "title",
+     "start": 73.877,
+     "end": 78.827,
+     "cap": "**FRAME OF REFERENCE** — Episode 5: Mind the Minus, Read the Axis!",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "shm",
+   "title": "C.1 SHM, pendulums & springs",
+   "short": "C.1 SHM Basics",
+   "card": true,
+   "start": 80.527,
+   "end": 208.216,
+   "lines": [
+    {
+     "id": "shm1",
+     "start": 82.327,
+     "end": 98.305,
+     "cap": "**Dr Lin:** An **oscillation** repeats about **equilibrium (x = 0)** with amplitude **x₀**, period **T**, **f = 1/T**, and **ω = 2πf = 2π/T**. A bouncing ball is periodic, NOT SHM: mid-air acceleration is constant **−g**.",
+     "who": "prof_lin"
+    },
+    {
+     "id": "ax1",
+     "start": 98.585,
+     "end": 113.327,
+     "cap": "**Vector:** SHM satisfies **a = −ω²x**: (1) acceleration is **directly proportional** to **x**, and (2) **directed towards equilibrium**. Its **a–x** graph is a straight line through **(0, 0)** with slope **−ω²**!",
+     "who": "vector"
+    },
+    {
+     "id": "axEx",
+     "start": 113.607,
+     "end": 131.889,
+     "cap": "**Ethan:** Worked example! A **0.25 kg** block has **a–x** endpoints **(+0.040 m, −16.0 m s⁻²)** and **(−0.040 m, +16.0 m s⁻²)**. Slope **= −400 s⁻² = −ω²** → **ω = 20 rad s⁻¹**, **T = 0.314 s**, **k = mω² = 100 N m⁻¹**!",
+     "who": "ethan"
+    },
+    {
+     "id": "spring1",
+     "start": 132.169,
+     "end": 146.121,
+     "cap": "**Flux:** Hooke's law **F = −kx** gives **T = 2π√(m/k)**. Pull twice as far and force doubles everywhere, so **T** stays **isochronous** — independent of **x₀** and **g**, even on the Moon!",
+     "who": "flux"
+    },
+    {
+     "id": "pend1",
+     "start": 146.401,
+     "end": 163.639,
+     "cap": "**Vector:** A **simple pendulum** (**θ ≤ 10°**) has **F = −mg sin θ ≈ −(mg/l)x**, giving **T = 2π√(l/g)** — independent of mass **m**! Taipei 101's 660-tonne damper cuts sway 40%; quartz clocks tick at **32,768 Hz**!",
+     "who": "vector"
+    },
+    {
+     "id": "mars1",
+     "start": 163.919,
+     "end": 178.361,
+     "cap": "**Ethan:** Earth vs Mars! **l = 1.20 m**: on Earth (**g = 9.8 m s⁻²**), **T = 2π√(1.20/9.8) = 2.20 s**; on Mars (**g = 3.7 m s⁻²**), weaker **g** stretches **T** to **3.58 s**!",
+     "who": "ethan"
+    },
+    {
+     "id": "enerSL",
+     "start": 178.641,
+     "end": 192.785,
+     "cap": "**Dr Lin:** In undamped **SL** SHM, **E_T = E_k + E_p** stays constant. At **x = 0**: **a = 0**, **v** and **E_k** peak, **E_p = 0**. At **±x₀**: **v = 0**, **|a|** and **E_p** peak.",
+     "who": "prof_lin"
+    },
+    {
+     "id": "springNote",
+     "start": 193.065,
+     "end": 207.316,
+     "cap": "**Flux:** Vertical springs only shift equilibrium by **mg/k** — same **T**! Identical springs in **parallel** give **k_eff = 2k** (**T/√2**); in **series**, **k_eff = k/2** (**T√2**)!",
+     "who": "flux"
+    }
+   ]
+  },
+  {
+   "id": "shmhl",
+   "title": "C.1 [HL] Phase, speed & energy",
+   "short": "C.1 [HL] SHM",
+   "card": true,
+   "start": 208.216,
+   "end": 321.076,
+   "lines": [
+    {
+     "id": "circle1",
+     "start": 210.016,
+     "end": 226.229,
+     "cap": "**Dr Lin:** **[HL]** Project an orbiting peg (radius **x₀**): **x = x₀ sin(ωt + φ)**, **v = ωx₀ cos(ωt + φ)**, **a = −ω²x₀ sin(ωt + φ)**. Use **RADIANS**! Start at **x = 0, v > 0** → **φ = 0**; from **+x₀** → **φ = π/2** (**cos**).",
+     "who": "prof_lin"
+    },
+    {
+     "id": "phase1",
+     "start": 226.509,
+     "end": 241.891,
+     "cap": "**Flux:** **[HL]** Stack **x**, **v**, and **a** vs time! **Velocity leads x by π/2 rad (T/4)**; **a is in antiphase with x (π rad, T/2)**. For lag **Δt**, **Δφ = 2π(Δt/T)**!",
+     "who": "flux"
+    },
+    {
+     "id": "vel1",
+     "start": 242.171,
+     "end": 254.864,
+     "cap": "**Vector:** **[HL]** Eliminate time via Pythagoras on the circle: **v = ±ω√(x₀² − x²)**! The **±** means right or left passage, with **v_max = ωx₀** at **x = 0**.",
+     "who": "vector"
+    },
+    {
+     "id": "velEx",
+     "start": 255.144,
+     "end": 273.256,
+     "cap": "**Ethan:** **[HL]** Example! **x₀ = 0.050 m**, **f = 2.0 Hz**, **φ = 0**. **ω = 4π ≈ 12.6 rad s⁻¹**; **v_max = 0.628 m s⁻¹**; at **x = 0.030 m**, **|v| = 4π√(0.050² − 0.030²) = 0.503 m s⁻¹**!",
+     "who": "ethan"
+    },
+    {
+     "id": "enEq",
+     "start": 273.536,
+     "end": 292.203,
+     "cap": "**Quanta:** **[HL]** Exact SHM energies: **E_T = ½mω²x₀²** (**∝ x₀², f²**!), **E_p = ½mω²x²**, **E_k = ½mω²(x₀² − x²)**. Equal sharing **E_k = E_p = ½E_T** happens at **x = ±x₀/√2 ≈ ±0.707x₀** — NEVER **x₀/2**!",
+     "who": "quanta"
+    },
+    {
+     "id": "enEx",
+     "start": 292.483,
+     "end": 309.336,
+     "cap": "**Ethan:** **[HL]** Partition! **m = 0.40 kg**, **ω = 5.0 rad s⁻¹**, **x₀ = 0.20 m** → **E_T = 0.20 J**. Where **E_k = 3E_p**, **E_p/E_T = ¼ = (x/x₀)²**, giving **|x| = x₀/2 = 0.10 m**!",
+     "who": "ethan"
+    },
+    {
+     "id": "hlAvg",
+     "start": 309.616,
+     "end": 320.176,
+     "cap": "**Dr Lin:** **[HL]** Conservation follows from **cos² + sin² = 1**. Since **sin²** and **cos²** peak twice per cycle, **E_k** and **E_p** oscillate at **2f** (period **T/2**), averaging **½E_T** each.",
+     "who": "prof_lin"
+    }
+   ]
+  },
+  {
+   "id": "waves",
+   "title": "C.2 Waves, speed & strings",
+   "short": "C.2 Wave Basics",
+   "card": true,
+   "start": 321.076,
+   "end": 419.152,
+   "lines": [
+    {
+     "id": "mex1",
+     "start": 322.876,
+     "end": 336.7,
+     "cap": "**Dr Lin:** On to **C.2 The Wave Model**! A **travelling wave** transfers **energy without net transfer of matter**. In a **15 m s⁻¹** Mexican wave, fans only move up and down! **Mechanical waves** need a medium; **EM waves** cross vacuum.",
+     "who": "prof_lin"
+    },
+    {
+     "id": "types1",
+     "start": 336.98,
+     "end": 352.617,
+     "cap": "**Flux:** **Transverse** waves oscillate **perpendicular (90°)** — **crests**, **troughs**, **polarisable** (EM, strings, S-waves). **Longitudinal** waves oscillate **parallel** — **compressions** and **rarefactions**, **NOT polarisable** (sound, P-waves)!",
+     "who": "flux"
+    },
+    {
+     "id": "seismic1",
+     "start": 352.897,
+     "end": 363.159,
+     "cap": "**Quanta:** Earthquakes launch longitudinal **P-waves** (solids and liquids) and transverse **S-waves** (solids only — liquids lack shear restoring forces). The **S-wave shadow zone** proved Earth's **liquid outer core**!",
+     "who": "quanta"
+    },
+    {
+     "id": "weq1",
+     "start": 363.439,
+     "end": 376.431,
+     "cap": "**Vector:** In one period **T**, a wave advances **λ**: **v = λ/T = fλ**. Boundary rule: **frequency f** is set by the **source** (constant across media!), **speed v** by the **medium**, and **λ = v/f** adjusts!",
+     "who": "vector"
+    },
+    {
+     "id": "medEx",
+     "start": 376.711,
+     "end": 389.852,
+     "cap": "**Ethan:** Medium change! **440 Hz** sound in air (**330 m s⁻¹**) has **λ_air = 0.75 m**. Entering water (**1485 m s⁻¹**), **f** stays **440 Hz**, stretching **λ_water = 1485/440 = 3.38 m**!",
+     "who": "ethan"
+    },
+    {
+     "id": "str1",
+     "start": 390.132,
+     "end": 403.401,
+     "cap": "**Vector:** On a stretched string with tension **F_T** and linear density **μ = m/L** (**kg m⁻¹**), **v = √(F_T / μ)**. Higher tension pulls faster; greater inertia **μ** slows waves down!",
+     "who": "vector"
+    },
+    {
+     "id": "strEx",
+     "start": 403.681,
+     "end": 418.252,
+     "cap": "**Ethan:** Guitar string! **L = 0.80 m**, **m = 3.2 g = 3.2 × 10⁻³ kg**, **F_T = 160 N**. Convert grams first: **μ = 4.0 × 10⁻³ kg m⁻¹**, so **v = √(160 / 4.0 × 10⁻³) = √40,000 = 200 m s⁻¹**!",
+     "who": "ethan"
+    }
+   ]
+  },
+  {
+   "id": "graphs",
+   "title": "C.2 Reading wave graphs",
+   "short": "C.2 Wave Graphs",
+   "card": true,
+   "start": 419.152,
+   "end": 501.695,
+   "lines": [
+    {
+     "id": "axis1",
+     "start": 420.952,
+     "end": 435.011,
+     "cap": "**Dr Lin:** Check the **horizontal axis FIRST**! **y–x** is a frozen **snapshot** giving **λ**; **y–t** films **one particle**, giving **T** and **f = 1/T**. Amplitude **A** is midline-to-crest, NOT **2A**!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "nudge1",
+     "start": 435.291,
+     "end": 446.405,
+     "cap": "**Flux:** Particle direction on **y–x**? Sketch a dotted wave **nudged slightly forward** along wave travel! Shifted wave **above** particle **P** → **P** moves **up**; **below** → **down**!",
+     "who": "flux"
+    },
+    {
+     "id": "vpv1",
+     "start": 446.685,
+     "end": 460.04,
+     "cap": "**Vector:** Never mix up **wave speed v = fλ** with **particle speed v_y**! The wave profile glides at **v**, while each particle executes SHM with **y–t** gradient **v_y** (**v_max = 2πfA**)!",
+     "who": "vector"
+    },
+    {
+     "id": "comp1",
+     "start": 460.32,
+     "end": 473.781,
+     "cap": "**Quanta:** Longitudinal **y–x** trap! With positive **y** right, a **compression** sits at **y = 0** with **NEGATIVE gradient** (particles crowd inward!). A **rarefaction** sits at **y = 0** with **positive gradient** — NEVER a peak!",
+     "who": "quanta"
+    },
+    {
+     "id": "grEx1",
+     "start": 474.061,
+     "end": 491.981,
+     "cap": "**Ethan:** Combine both graphs! Snapshot **y–x** spans **2.5** wavelengths in **1.50 m** → **λ = 0.60 m**. Video **y–t** logs **4** cycles in **0.080 s** → **T = 0.020 s**, **f = 50 Hz**!",
+     "who": "ethan"
+    },
+    {
+     "id": "grEx2",
+     "start": 492.261,
+     "end": 500.795,
+     "cap": "**Dr Lin:** Multiply them: **v = fλ = 50 × 0.60 = 30 m s⁻¹**! Count cycles carefully: crest-to-crest is **1λ**; crest-to-adjacent-trough is **0.5λ**.",
+     "who": "prof_lin"
+    }
+   ]
+  },
+  {
+   "id": "emint",
+   "title": "C.2 EM spectrum & intensity",
+   "short": "C.2 EM & Intensity",
+   "card": true,
+   "start": 501.695,
+   "end": 600.709,
+   "lines": [
+    {
+     "id": "em1",
+     "start": 503.495,
+     "end": 513.756,
+     "cap": "**Dr Lin:** All **EM waves** are **transverse** (perpendicular **E** and **B** fields) travelling in vacuum at **c = 3.00 × 10⁸ m s⁻¹** (**c = fλ**). Gamma rays NEVER outrun radio waves in vacuum!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "spec1",
+     "start": 514.036,
+     "end": 528.777,
+     "cap": "**Quanta:** Seven EM bands (long **λ** → short **λ**): **Radio (>10⁻¹ m)**, **Microwave**, **IR** (JWST sees **0.6–28 μm**!), **Visible (700 nm red – 400 nm violet)**, **UV**, **X-rays** (electrons), **Gamma (<10⁻¹¹ m, nuclei)**!",
+     "who": "quanta"
+    },
+    {
+     "id": "wifi1",
+     "start": 529.057,
+     "end": 540.257,
+     "cap": "**Ethan:** Wi-Fi check! **f = 5.00 GHz = 5.00 × 10⁹ Hz** gives **λ = (3.00 × 10⁸)/(5.00 × 10⁹) = 0.0600 m** (**6.00 cm**) — between **10⁻³ m** and **10⁻¹ m**, squarely **microwave**!",
+     "who": "ethan"
+    },
+    {
+     "id": "inv1",
+     "start": 540.537,
+     "end": 558.5,
+     "cap": "**Flux:** **Intensity** is power per area: **I = P/A** (**W m⁻²**). For an **isotropic point source** over **4πr²**, **I = P/(4πr²)** (**I ∝ 1/r²**). Solar panels making **900 W** at **1 AU** drop **25×** to **36 W** at **5 AU**!",
+     "who": "flux"
+    },
+    {
+     "id": "invLimit",
+     "start": 558.78,
+     "end": 571.409,
+     "cap": "**Quanta:** **I ∝ 1/r²** needs a **point source** in a **non-absorbing medium** — collimated **lasers** barely diverge and **fog** absorbs power. Voyager 1's **23 W** signal over 24 billion km drops to **~10⁻²² W m⁻²**!",
+     "who": "quanta"
+    },
+    {
+     "id": "amp1",
+     "start": 571.689,
+     "end": 585.94,
+     "cap": "**Vector:** Since each oscillating particle has SHM energy **E ∝ A²**, intensity obeys **I ∝ A²**! Combine **I ∝ 1/r²** and **I ∝ A²** for spherical waves: **A ∝ 1/r** — double **r** quarters **I** and **halves A**!",
+     "who": "vector"
+    },
+    {
+     "id": "spkEx",
+     "start": 586.22,
+     "end": 599.809,
+     "cap": "**Ethan:** Loudspeaker! **P = 12.0 W** at **r₁ = 2.0 m** gives **I₁ = 12.0/(16π) ≈ 0.239 W m⁻²**. At **r₂ = 6.0 m** (**3×**), intensity drops **3² = 9×** (**I₂/I₁ = 1/9**), so amplitude becomes **√(1/9) = 1/3**!",
+     "who": "ethan"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 600.709,
+   "end": 690.916,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 602.509,
+     "end": 609.528,
+     "cap": "**Dr Lin:** Three Theme C.1–C.2 memory hooks and six IB examiner traps — protect every oscillation and wave mark.",
+     "who": "prof_lin"
+    },
+    {
+     "id": "hooks",
+     "start": 609.808,
+     "end": 622.608,
+     "cap": "**Ethan:** **More Mass / Longer Length = Lazier (Longer T)**! **[HL] X–V–A: Sin → Cos → Minus Sin**! **Real Men In Violet Underwear X-ray Ghosts** (Red 700 nm → Violet 400 nm)!",
+     "who": "ethan"
+    },
+    {
+     "id": "t1",
+     "start": 622.888,
+     "end": 635.069,
+     "cap": "**Vector:** Trap 1: dropping the **minus sign** or 'directed towards equilibrium' in SHM (loses 1 of 2 marks!), OR reading **a–x** slope as **ω** instead of **ω²** — ALWAYS take the square root!",
+     "who": "vector"
+    },
+    {
+     "id": "t2",
+     "start": 635.349,
+     "end": 647.232,
+     "cap": "**Flux:** Trap 2: thinking bigger amplitude lengthens **T**, or Moon gravity slows a vertical spring (**T = 2π√(m/k)** ignores **x₀** and **g**; pendulum **T = 2π√(l/g)** ignores **m** for **θ ≤ 10°**)!",
+     "who": "flux"
+    },
+    {
+     "id": "t3",
+     "start": 647.512,
+     "end": 658.84,
+     "cap": "**Ethan:** Trap 3 **[HL]**: calculator left in **DEGREES** instead of **RADIANS** for **x₀ sin(ωt + φ)**, OR putting **E_k = E_p** at **x₀/2** instead of **±x₀/√2**!",
+     "who": "ethan"
+    },
+    {
+     "id": "t4",
+     "start": 659.12,
+     "end": 668.997,
+     "cap": "**Dr Lin:** Trap 4: reading **T** off a **distance** graph (or **λ** off **time**), confusing **2A** with **A**, or placing longitudinal compressions at peaks instead of **y = 0** with **negative gradient**!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "t5",
+     "start": 669.277,
+     "end": 679.283,
+     "cap": "**Vector:** Trap 5: changing **frequency f** across a boundary (**f** NEVER changes — only **v** and **λ**!), OR forgetting **grams → kg** in **μ = m/L** for **v = √(F_T / μ)**!",
+     "who": "vector"
+    },
+    {
+     "id": "t6",
+     "start": 679.563,
+     "end": 690.016,
+     "cap": "**Quanta:** Trap 6: claiming gamma rays outrun radio waves in vacuum (ALL travel at **c**!), OR forgetting to **square** ratios in **I ∝ 1/r²** and **I ∝ A²**, or **nm = 10⁻⁹ m**!",
+     "who": "quanta"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 690.916,
+   "end": 837.3,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 692.716,
+     "end": 698.86,
+     "cap": "**Ethan:** Five rapid C.1–C.2 questions! Say each answer out loud before the timer closes.",
+     "who": "ethan"
+    },
+    {
+     "id": "q1",
+     "start": 699.14,
+     "end": 714.244,
+     "cap": "**Vector:** Question 1: A **0.50 kg** mass executes SHM on a spring. At **x = +0.050 m**, **a = −18.0 m s⁻²**. Find **ω²** and spring constant **k**!",
+     "who": "vector"
+    },
+    {
+     "id": "a1",
+     "start": 718.524,
+     "end": 725.244,
+     "cap": "**Vector:** **ω² = 360 s⁻²** and **k = 180 N m⁻¹**! From **a = −ω²x**, **ω² = 18.0/0.050 = 360**, so **k = 0.50 × 360 = 180 N m⁻¹**!",
+     "who": "vector"
+    },
+    {
+     "id": "q2",
+     "start": 725.524,
+     "end": 733.78,
+     "cap": "**Flux:** Question 2: Double the amplitude of a vertical mass–spring AND move it to the Moon (weaker **g**). How does period **T** change?",
+     "who": "flux"
+    },
+    {
+     "id": "a2",
+     "start": 738.06,
+     "end": 744.801,
+     "cap": "**Flux:** **Unchanged!** **T = 2π√(m/k)** is completely independent of both amplitude **x₀** and gravity **g**!",
+     "who": "flux"
+    },
+    {
+     "id": "q3",
+     "start": 745.081,
+     "end": 758.479,
+     "cap": "**Ethan:** Question 3 **[HL]**: An SHM oscillator has **ω = 10 rad s⁻¹** and **x₀ = 0.13 m**. Find its speed at **x = 0.050 m**, and where **E_k = E_p**!",
+     "who": "ethan"
+    },
+    {
+     "id": "a3",
+     "start": 762.759,
+     "end": 767.217,
+     "cap": "**Dr Lin:** **1.2 m s⁻¹** and **x = ±x₀/√2 ≈ ±0.707x₀**! **|v| = 10√(0.13² − 0.050²) = 10 × 0.12 = 1.2 m s⁻¹**!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "q4",
+     "start": 767.497,
+     "end": 775.817,
+     "cap": "**Quanta:** Question 4: On a longitudinal **y–x** graph (positive right), where is a **compression**, and what stays constant when a wave enters a faster medium?",
+     "who": "quanta"
+    },
+    {
+     "id": "a4",
+     "start": 780.097,
+     "end": 786.881,
+     "cap": "**Quanta:** Compression at **y = 0** with a **negative gradient** (NOT a peak!), and **frequency f** stays strictly constant!",
+     "who": "quanta"
+    },
+    {
+     "id": "q5",
+     "start": 787.161,
+     "end": 797.295,
+     "cap": "**Dr Lin:** Question 5: At **4.0 m** from an isotropic point source, intensity is **36 W m⁻²**. Find intensity at **12.0 m**, and the amplitude factor!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "a5",
+     "start": 801.575,
+     "end": 811.964,
+     "cap": "**Ethan:** **4.0 W m⁻²** and **1/3** amplitude! Distance triples (**3×**), so **I** drops **3² = 9×** (**36/9 = 4.0**), and **A ∝ 1/r** becomes **1/3**!",
+     "who": "ethan"
+    },
+    {
+     "id": "outro",
+     "start": 812.244,
+     "end": 819.391,
+     "cap": "**Dr Lin:** Isochronous precision. Now open **Practise** for the Quick check, flashcards, drills, and AI-marked IB exam questions!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "sting1",
+     "start": 819.671,
+     "end": 827.82,
+     "cap": "**Flux:** Five out of five, Ethan! Welcome to the **Mind the Minus, Read the Axis Club** — radians locked, compressions at zero-crossings!",
+     "who": "flux"
+    },
+    {
+     "id": "sting2",
+     "start": 828.1,
+     "end": 836.1,
+     "cap": "**Ethan:** YES! Equal energies at half amplitude — WAIT, **±x₀/√2**! Mind the minus, read the axis!",
+     "who": "ethan"
+    }
+   ]
+  }
+ ],
+ "total": 837.3
+}

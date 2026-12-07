@@ -1,0 +1,615 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Spin Faster, Tick Slower",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 62.073,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 10.179,
+     "cap": "IB Physics Lab P1, Singapore. Today is pure **Higher Level**: **A.4 Rigid Body Mechanics** and **A.5 Special Relativity**.",
+     "who": "narr"
+    },
+    {
+     "id": "ethan1",
+     "start": 10.459,
+     "end": 20.464,
+     "cap": "**Ethan:** Mark this, Dr Lin! Torque is 10 J, my heavy hoop beats that cylinder, moving clocks give Δt = Δt₀ / γ, and S′ simultaneity stays flat!",
+     "who": "ethan"
+    },
+    {
+     "id": "lin1",
+     "start": 20.744,
+     "end": 26.973,
+     "cap": "**Dr Lin:** Four classic IB Higher Level traps in one breath, Ethan. Zero out of four before Paper 1 starts.",
+     "who": "prof_lin"
+    },
+    {
+     "id": "vector1",
+     "start": 27.253,
+     "end": 35.168,
+     "cap": "**Vector:** Torque is **N m**, NEVER joules — and a **solid cylinder** ALWAYS beats a **thin hoop** down a ramp, no matter the mass!",
+     "who": "vector"
+    },
+    {
+     "id": "flux1",
+     "start": 35.448,
+     "end": 43.661,
+     "cap": "**Flux:** Light moves at **c** in every inertial frame! **Proper time is TINY** (**Δt = γΔt₀**) and **proper length is LONG** (**L = L₀ / γ**)!",
+     "who": "flux"
+    },
+    {
+     "id": "quanta1",
+     "start": 43.941,
+     "end": 52.624,
+     "cap": "**Quanta:** On a **Minkowski diagram**, **ct′** and **x′** scissor toward **45°** — simultaneous lines run **parallel to x′**!",
+     "who": "quanta"
+    },
+    {
+     "id": "ethan2",
+     "start": 52.904,
+     "end": 55.421,
+     "cap": "**Ethan:** Can we wipe the board before my HL mock?",
+     "who": "ethan"
+    },
+    {
+     "id": "title",
+     "start": 55.701,
+     "end": 60.373,
+     "cap": "**FRAME OF REFERENCE** — Episode 2: Spin Faster, Tick Slower.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "torque",
+   "title": "A.4 Torque, equilibrium & SUVAT",
+   "short": "A.4 Torque [HL]",
+   "card": true,
+   "start": 62.073,
+   "end": 150.36,
+   "lines": [
+    {
+     "id": "door1",
+     "start": 63.873,
+     "end": 71.575,
+     "cap": "**Dr Lin:** **[HL]** Push a heavy door near the hinges, at the handle, then parallel to the door. Only perpendicular force times lever distance turns it — that is **torque**!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "dict1",
+     "start": 71.855,
+     "end": 84.271,
+     "cap": "**Vector:** **[HL]** Always use **radians** (**2π rad = 360°**): **s = rθ**, **v = rω**, **a = rα**, **ω = 2πf**. Spinning particles have both tangential **a_t = rα** and centripetal **a_c = ω²r**!",
+     "who": "vector"
+    },
+    {
+     "id": "suvat1",
+     "start": 84.551,
+     "end": 95.879,
+     "cap": "**Vector:** **[HL]** For constant **α**, rotational **SUVAT** mirrors linear SUVAT: **ω_f = ω_i + αt**, **Δθ = ω_i t + ½αt²**, **Δθ = ½(ω_i + ω_f)t**, and **ω_f² = ω_i² + 2αΔθ**.",
+     "who": "vector"
+    },
+    {
+     "id": "fly1",
+     "start": 96.159,
+     "end": 107.103,
+     "cap": "**Ethan:** **[HL]** Flywheel: rest to **600 rev min⁻¹** in **8.0 s**. Convert first! **ω_f = 20π ≈ 62.83 rad s⁻¹**, so **α = 2.5π ≈ 7.85 rad s⁻²** and **Δθ = 80π rad = 40 revolutions**!",
+     "who": "ethan"
+    },
+    {
+     "id": "tau1",
+     "start": 107.383,
+     "end": 118.412,
+     "cap": "**Vector:** **[HL]** **Torque** is **τ = F r sin θ = F d_⊥** (**θ** between **r** and **F**). SI unit: **N m** — NEVER joules! Work is scalar energy; torque is a turning effect!",
+     "who": "vector"
+    },
+    {
+     "id": "couple1",
+     "start": 118.692,
+     "end": 128.335,
+     "cap": "**Dr Lin:** **[HL]** A **couple** is two **equal, opposite, parallel** forces separated by **d**. Net force **ΣF = 0** (pure rotation), and **τ_couple = F d** is **pivot-independent** (**F(x + d) − Fx = Fd**)!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "eq1",
+     "start": 128.615,
+     "end": 137.553,
+     "cap": "**Dr Lin:** **[HL]** Complete **static equilibrium** needs BOTH **ΣF_x = 0, ΣF_y = 0** AND **Στ = 0** about any axis. Pick the pivot at the hinge so unknown hinge forces exert zero torque!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "beam1",
+     "start": 137.833,
+     "end": 149.46,
+     "cap": "**Ethan:** **[HL]** Hinged **12.0 kg**, **4.00 m** beam with a **30.0°** cable at its right end: weight **117.72 N** at **2.00 m** gives **235.44 N m** clockwise. Balancing **2.00 T** gives **T = 118 N**!",
+     "who": "ethan"
+    }
+   ]
+  },
+  {
+   "id": "inertia",
+   "title": "A.4 Inertia, angular momentum & energy",
+   "short": "A.4 Inertia & L [HL]",
+   "card": true,
+   "start": 150.36,
+   "end": 230.879,
+   "lines": [
+    {
+     "id": "moi1",
+     "start": 152.16,
+     "end": 161.632,
+     "cap": "**Dr Lin:** **[HL]** **Moment of inertia** **I = Σ m_i r_i²** (**kg m²**) measures resistance to angular acceleration about an axis. Doubling distance **r** **quadruples** its contribution to **I**!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "shapes1",
+     "start": 161.912,
+     "end": 172.408,
+     "cap": "**Vector:** **[HL]** Shape factors **c = I / (mR²)**: **solid sphere 2/5**, **solid cylinder 1/2**, **hollow sphere 2/3**, **thin hoop 1** — plus thin rod **(1/12)mL²** (centre) vs **(1/3)mL²** (end)!",
+     "who": "vector"
+    },
+    {
+     "id": "dyn1",
+     "start": 172.688,
+     "end": 185.829,
+     "cap": "**Vector:** **[HL]** Six-symbol key: **m→I, F→τ, p→L, x→θ, v→ω, a→α**. So **τ_net = Iα**, **angular momentum L = Iω**, and **angular impulse ΔL = τΔt** (area under a torque–time graph)!",
+     "who": "vector"
+    },
+    {
+     "id": "cons1",
+     "start": 186.109,
+     "end": 198.397,
+     "cap": "**Dr Lin:** **[HL]** With zero external torque (**Στ_ext = 0**), **angular momentum is conserved**: **I₁ω₁ = I₂ω₂**. And **rotational kinetic energy** is **E_(k,rot) = ½Iω² = L² / (2I)**!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "skate1",
+     "start": 198.677,
+     "end": 209.963,
+     "cap": "**Ethan:** **[HL]** A skater spins at **2.5 rad s⁻¹** (**I₁ = 4.2 kg m²**) and tucks to **I₂ = 1.5 kg m²**. Constant **L = 10.5 kg m² s⁻¹** speeds her up to **ω₂ = 10.5 / 1.5 = 7.0 rad s⁻¹**!",
+     "who": "ethan"
+    },
+    {
+     "id": "skate2",
+     "start": 210.243,
+     "end": 220.397,
+     "cap": "**Vector:** **[HL]** Check energy: **E_k1 = 13.125 J** rises to **E_k2 = 36.75 J** — **ΔE_k = +23.6 J**! Kinetic energy is **NOT** conserved; her muscles did internal work pulling mass inward!",
+     "who": "vector"
+    },
+    {
+     "id": "real1",
+     "start": 220.677,
+     "end": 229.979,
+     "cap": "**Quanta:** **[HL]** Same law everywhere: Olympic divers triple **ω** mid-air, collapsing stars spin up into **millisecond pulsars**, and **F1 KERS** flywheels pack mass at the rim to maximise **I**!",
+     "who": "quanta"
+    }
+   ]
+  },
+  {
+   "id": "rolling",
+   "title": "A.4 Rolling without slipping",
+   "short": "A.4 Rolling [HL]",
+   "card": true,
+   "start": 230.879,
+   "end": 297.827,
+   "lines": [
+    {
+     "id": "race1",
+     "start": 232.679,
+     "end": 240.529,
+     "cap": "**Ethan:** **[HL]** Same mass, same radius — solid brass cylinder versus thin hollow pipe down a ramp without slipping. Why did my hollow hoop lose so badly?",
+     "who": "ethan"
+    },
+    {
+     "id": "noslip1",
+     "start": 240.809,
+     "end": 251.433,
+     "cap": "**Dr Lin:** **[HL]** In **rolling without slipping**, the bottom point has **+v − Rω = 0** (**v = Rω**, **a = Rα**). Because contact velocity is **zero**, **static friction** gives torque yet does **ZERO work**!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "energy1",
+     "start": 251.713,
+     "end": 264.065,
+     "cap": "**Vector:** **[HL]** Total kinetic energy is **½mv² + ½Iω² = ½mv²(1 + c)** where **c = I/(mR²)**. Equating to **mgh** gives **v = √(2gh / (1 + c))** — **mass m and radius R cancel completely**!",
+     "who": "vector"
+    },
+    {
+     "id": "order1",
+     "start": 264.345,
+     "end": 274.948,
+     "cap": "**Vector:** **[HL]** Mass close to the heart wins the start! **Solid Sphere (2/5)** beats **Solid Cylinder (1/2)** beats **Hollow Sphere (2/3)** beats **Thin Hoop (1)**. A hoop locks **50%** into spin vs **33.3%** for a cylinder!",
+     "who": "vector"
+    },
+    {
+     "id": "cyl1",
+     "start": 275.228,
+     "end": 285.895,
+     "cap": "**Ethan:** **[HL]** Worked example: a **3.0 kg**, **0.15 m** solid cylinder (**I = ½mR²**) rolls down **h = 1.80 m**. **mgh = ¾mv²** → **v = √(4 × 9.81 × 1.80 / 3) = √23.544 = 4.85 m s⁻¹**!",
+     "who": "ethan"
+    },
+    {
+     "id": "fric1",
+     "start": 286.175,
+     "end": 296.927,
+     "cap": "**Dr Lin:** **[HL]** Exam tactic: use **energy conservation** first for speed **v**. If asked for **static friction f_s** or acceleration **a**, pair **mg sin θ − f_s = ma** with **f_s R = I(a/R)**!",
+     "who": "prof_lin"
+    }
+   ]
+  },
+  {
+   "id": "postulates",
+   "title": "A.5 Galilean crisis & postulates",
+   "short": "A.5 Postulates [HL]",
+   "card": true,
+   "start": 297.827,
+   "end": 372.519,
+   "lines": [
+    {
+     "id": "gal1",
+     "start": 299.627,
+     "end": 315.093,
+     "cap": "**Flux:** **[HL]** Enter **A.5 Special Relativity**! An **inertial frame** is non-accelerating (Newton's 1st law holds). **Galilean transformations** assume absolute time: **x′ = x − vt**, **t′ = t**, **u′ = u − v**.",
+     "who": "flux"
+    },
+    {
+     "id": "crisis1",
+     "start": 315.373,
+     "end": 326.893,
+     "cap": "**Flux:** **[HL]** Shine a torch forward on a **0.5c** train: Galilean intuition predicts **1.5c**, clashing head-on with **Maxwell's** vacuum speed **c = 1/√(μ₀ε₀)** and the **Michelson–Morley** null result!",
+     "who": "flux"
+    },
+    {
+     "id": "post1",
+     "start": 327.173,
+     "end": 336.411,
+     "cap": "**Dr Lin:** **[HL]** Einstein's **1905 postulates**: **1.** Laws of physics have the same form in all inertial frames. **2.** Vacuum light speed **c** is identical for all inertial observers, regardless of source or observer motion!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "gamma1",
+     "start": 336.691,
+     "end": 350.131,
+     "cap": "**Quanta:** **[HL]** Meet the dimensionless **Lorentz factor** **γ = 1 / √(1 − v²/c²) ≥ 1**. Exact IB shortcuts: **0.60c → 1.25 (5/4)**, **0.80c → 1.67 (5/3)**, and **0.995c → 10.0** — cancel **c** immediately!",
+     "who": "quanta"
+    },
+    {
+     "id": "clock1",
+     "start": 350.411,
+     "end": 360.843,
+     "cap": "**Flux:** **[HL]** Watch a **light clock** in its rest frame **S′**: light bounces straight vertically at the **same x′ location**, measuring **proper time Δt₀** over height **d = c(Δt₀ / 2)**.",
+     "who": "flux"
+    },
+    {
+     "id": "clock2",
+     "start": 361.123,
+     "end": 371.619,
+     "cap": "**Dr Lin:** **[HL]** In frame **S**, the clock moves right at **v**, forcing light along the longer diagonal **c(Δt / 2)** at the SAME speed **c**! Pythagoras **(cΔt)² = (cΔt₀)² + (vΔt)²** yields **Δt = γΔt₀**!",
+     "who": "prof_lin"
+    }
+   ]
+  },
+  {
+   "id": "dilation",
+   "title": "A.5 Time dilation, length & muons",
+   "short": "A.5 Dilation [HL]",
+   "card": true,
+   "start": 372.519,
+   "end": 463.877,
+   "lines": [
+    {
+     "id": "prop1",
+     "start": 374.319,
+     "end": 383.151,
+     "cap": "**Dr Lin:** **[HL]** **Proper time Δt₀** is measured by **ONE clock present at BOTH events** (not automatically Earth!). **Proper length L₀** is measured in the frame where the object or gap is **at rest**.",
+     "who": "prof_lin"
+    },
+    {
+     "id": "mnem1",
+     "start": 383.431,
+     "end": 393.649,
+     "cap": "**Quanta:** **[HL]** Golden rule: **Proper Time is TINY (Δt₀ = min)** so **Δt = γΔt₀** ('moving clocks run slow'), and **Proper Length is LONG (L₀ = max)** so **L = L₀ / γ** — **parallel to v ONLY**!",
+     "who": "quanta"
+    },
+    {
+     "id": "star1",
+     "start": 393.929,
+     "end": 402.719,
+     "cap": "**Ethan:** **[HL]** Starship to a star at proper distance **L₀ = 4.80 ly** flying at **0.800c** (**γ = 5/3**). Earth measures **Δt = 4.80 / 0.800 = 6.00 years**.",
+     "who": "ethan"
+    },
+    {
+     "id": "star2",
+     "start": 402.999,
+     "end": 414.177,
+     "cap": "**Flux:** **[HL]** Departure and arrival both happen **at the ship**, so ship time is **proper time**: **Δt₀ = 6.00 / (5/3) = 3.60 years**! And distance contracts to **L = 4.80 / (5/3) = 2.88 ly** (**2.88 / 0.800 = 3.60 yr**)!",
+     "who": "flux"
+    },
+    {
+     "id": "muon1",
+     "start": 414.457,
+     "end": 427.577,
+     "cap": "**Quanta:** **[HL]** Experimental proof: **muons** form **10.0 km** up at **0.995c** (**γ ≈ 10.01**) with proper lifetime **τ₀ = 2.20 μs**. Classically they travel only **~660 m**, yet abundant muons hit sea level!",
+     "who": "quanta"
+    },
+    {
+     "id": "muon2",
+     "start": 427.857,
+     "end": 435.751,
+     "cap": "**Dr Lin:** **[HL]** **Earth frame:** the muon clock dilates to **τ = γτ₀ ≈ 22.0 μs**, stretching its mean range to **≈ 6.58 km** so many survive to sea level!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "muon3",
+     "start": 436.031,
+     "end": 447.977,
+     "cap": "**Flux:** **[HL]** **Muon frame:** it lives only **2.20 μs**, but the **10.0 km** sky contracts to **L = L₀/γ ≈ 1.00 km**, rushing past in **3.35 μs**! Identical survival fraction!",
+     "who": "flux"
+    },
+    {
+     "id": "gps1",
+     "start": 448.257,
+     "end": 462.977,
+     "cap": "**Quanta:** **[HL]** Real world: **GPS satellites** lose **7 μs/day** via special relativity (and gain **45 μs/day** via general relativity) — over **11 km/day** drift if ignored! At CERN's LHC, **γ ≈ 7460**!",
+     "who": "quanta"
+    }
+   ]
+  },
+  {
+   "id": "minkowski",
+   "title": "A.5 Lorentz, velocities & Minkowski",
+   "short": "A.5 Spacetime [HL]",
+   "card": true,
+   "start": 463.877,
+   "end": 577.767,
+   "lines": [
+    {
+     "id": "train1",
+     "start": 465.677,
+     "end": 477.773,
+     "cap": "**Flux:** **[HL]** Two lightning bolts hit a fast train simultaneously on the platform. Moving **toward** the front flash and **away** from the rear, the midpoint passenger sees the front bolt earlier — **simultaneity is relative**!",
+     "who": "flux"
+    },
+    {
+     "id": "lor1",
+     "start": 478.053,
+     "end": 488.72,
+     "cap": "**Dr Lin:** **[HL]** **Lorentz transformations** (**S′** at **+v**): **x′ = γ(x − vt)** and **t′ = γ(t − vx / c²)** (or **ct′ = γ(ct − βx)**). The **−vx/c²** term splits simultaneity; flip **v → −v** for the inverse!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "vel1",
+     "start": 489.0,
+     "end": 500.093,
+     "cap": "**Vector:** **[HL]** **Relativistic velocity addition**: **u′ = (u − v) / (1 − uv / c²)** (**S → S′**; flip **v → −v** for **S′ → S**). Plug in light (**u = c**) and **u′ = c** — nothing exceeds **c**!",
+     "who": "vector"
+    },
+    {
+     "id": "ships1",
+     "start": 500.373,
+     "end": 516.011,
+     "cap": "**Ethan:** **[HL]** Head-on ships! Ship A at **+0.80c**, ship B at **−0.60c** relative to Earth. In A's frame (**v = +0.80c**): **u′ = (−0.60c − 0.80c) / (1 + 0.48) = −1.40c / 1.48 ≈ −0.946c** — never **1.40c**!",
+     "who": "ethan"
+    },
+    {
+     "id": "inv1",
+     "start": 516.291,
+     "end": 528.877,
+     "cap": "**Quanta:** **[HL]** All inertial frames share the **invariant spacetime interval**: **(Δs)² = (cΔt)² − (Δx)²**. **> 0** is **timelike** (causal, **Δt₀ = Δs/c**), **= 0** is **lightlike**, **< 0** is **spacelike** (no causal link; order can flip!).",
+     "who": "quanta"
+    },
+    {
+     "id": "inv2",
+     "start": 529.157,
+     "end": 541.573,
+     "cap": "**Ethan:** **[HL]** Verify **v = 0.60c** (**γ = 1.25**) for Event B **(500 m, ct = 1000 m)**: **x′ = −125 m**, **ct′ = 875 m**. Both frames give **(Δs)² = 1000² − 500² = 875² − (−125)² = 750 000 m²**!",
+     "who": "ethan"
+    },
+    {
+     "id": "mink1",
+     "start": 541.853,
+     "end": 552.093,
+     "cap": "**Dr Lin:** **[HL]** On a **Minkowski diagram**, plot **x** horizontally and **ct** vertically. Light rays form the **45° light cone** (**x = ±ct**); massive particle **worldlines** stay steeper than **45°**!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "mink2",
+     "start": 552.373,
+     "end": 564.811,
+     "cap": "**Quanta:** **[HL]** **Positive +v Scissors Shut toward 45°**! Both **ct′** and **x′** tilt inward by the **same angle θ = tan⁻¹(v/c)** (at **0.80c**, **θ = 38.7°**) so 45° light bisects both frames!",
+     "who": "quanta"
+    },
+    {
+     "id": "mink3",
+     "start": 565.091,
+     "end": 576.867,
+     "cap": "**Dr Lin:** **[HL]** Read **S′** coordinates **parallel to x′** (constant **t′** = simultaneity!) and **parallel to ct′** (constant **x′**) — NEVER flat or vertical! Events A and B tie in **S**, yet **B hits ct′ lower: B occurs BEFORE A in S′**!",
+     "who": "prof_lin"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 577.767,
+   "end": 655.835,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 579.567,
+     "end": 586.415,
+     "cap": "**Dr Lin:** Four Higher Level memory hooks and six IB examiner traps — protect every A.4 and A.5 mark.",
+     "who": "prof_lin"
+    },
+    {
+     "id": "hooks",
+     "start": 586.695,
+     "end": 599.943,
+     "cap": "**Ethan:** **m→I, F→τ, p→L, x→θ, v→ω, a→α**! **Sphere > Cylinder > Hollow > Hoop**! **Proper Time is TINY, Proper Length is LONG**! **Positive +v Scissors Shut toward 45°**!",
+     "who": "ethan"
+    },
+    {
+     "id": "t1",
+     "start": 600.223,
+     "end": 609.055,
+     "cap": "**Vector:** Trap 1 [HL]: plugging **rpm** straight into SUVAT or writing **joules** for torque! Convert to **rad s⁻¹** first and always write **N m**!",
+     "who": "vector"
+    },
+    {
+     "id": "t2",
+     "start": 609.335,
+     "end": 617.953,
+     "cap": "**Vector:** Trap 2 [HL]: dropping **½Iω²** on a ramp (**mgh = ½mv²**), or claiming static friction wastes heat! No-slip static friction does **zero work**!",
+     "who": "vector"
+    },
+    {
+     "id": "t3",
+     "start": 618.233,
+     "end": 628.089,
+     "cap": "**Dr Lin:** Trap 3 [HL]: thinking a tucking skater conserves KE, or using the wrong angle in **τ = Fr sin θ**! **L** stays constant, **E_k = L²/(2I)** rises, and **θ** lies between **r** and **F**!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "t4",
+     "start": 628.369,
+     "end": 638.588,
+     "cap": "**Flux:** Trap 4 [HL]: swapping **Δt** with **Δt₀** or **L** with **L₀**, or shrinking perpendicular widths! Proper time = ONE clock at both events; length contracts **parallel to v ONLY**!",
+     "who": "flux"
+    },
+    {
+     "id": "t5",
+     "start": 638.868,
+     "end": 646.975,
+     "cap": "**Quanta:** Trap 5 [HL]: dropping the square or square root in **γ = 1/√(1 − v²/c²)**, or confusing lab **closing speed (1.6c)** with **relative velocity (u′ < c)**!",
+     "who": "quanta"
+    },
+    {
+     "id": "t6",
+     "start": 647.255,
+     "end": 654.935,
+     "cap": "**Dr Lin:** Trap 6 [HL]: flipping the sign of **v** in Lorentz or velocity addition, or drawing **S′** simultaneity flat instead of **parallel to x′**!",
+     "who": "prof_lin"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 655.835,
+   "end": 782.144,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 657.635,
+     "end": 663.437,
+     "cap": "**Ethan:** Five rapid Higher Level questions! Say each answer out loud before the timer ring closes.",
+     "who": "ethan"
+    },
+    {
+     "id": "q1",
+     "start": 663.717,
+     "end": 671.845,
+     "cap": "**Vector:** Question 1 [HL]: A **0.35 m** spanner is pulled with **40 N** at **30°** to the handle. What is the torque, and what SI unit MUST you write?",
+     "who": "vector"
+    },
+    {
+     "id": "a1",
+     "start": 676.125,
+     "end": 682.12,
+     "cap": "**Vector:** **τ = 40 × 0.35 × sin 30° = 7 N m** — always **newton metres**, NEVER joules!",
+     "who": "vector"
+    },
+    {
+     "id": "q2",
+     "start": 682.4,
+     "end": 688.245,
+     "cap": "**Dr Lin:** Question 2 [HL]: A solid sphere (**2/5**), solid cylinder (**1/2**), and thin hoop (**1**) roll down a ramp. Who wins, and does mass or radius matter?",
+     "who": "prof_lin"
+    },
+    {
+     "id": "a2",
+     "start": 692.525,
+     "end": 698.477,
+     "cap": "**Ethan:** The **solid sphere** wins (**c = 2/5** is smallest)! Mass **m** and radius **R** cancel completely in **v = √(2gh / (1 + c))**!",
+     "who": "ethan"
+    },
+    {
+     "id": "q3",
+     "start": 698.757,
+     "end": 709.829,
+     "cap": "**Vector:** Question 3 [HL]: A spinning turntable (**I₁ = 0.40 kg m²**, **ω₁ = 6.0 rad s⁻¹**) catches clay, raising **I₂** to **0.60 kg m²**. Find **ω₂** — does **E_k** rise or fall?",
+     "who": "vector"
+    },
+    {
+     "id": "a3",
+     "start": 714.109,
+     "end": 719.805,
+     "cap": "**Ethan:** **I₁ω₁ = I₂ω₂** → **ω₂ = 4.0 rad s⁻¹**! Since **E_k = L² / (2I)** and **I** increased, kinetic energy **decreases**!",
+     "who": "ethan"
+    },
+    {
+     "id": "q4",
+     "start": 720.085,
+     "end": 728.853,
+     "cap": "**Flux:** Question 4 [HL]: A rocket of proper length **150 m** flies past a station at **0.60c** (**γ = 1.25**). What length does the station measure?",
+     "who": "flux"
+    },
+    {
+     "id": "a4",
+     "start": 733.133,
+     "end": 740.067,
+     "cap": "**Flux:** **L = L₀ / γ = 150 / 1.25 = 120 m** — proper length is LONG, contracted length is shorter!",
+     "who": "flux"
+    },
+    {
+     "id": "q5",
+     "start": 740.347,
+     "end": 749.371,
+     "cap": "**Quanta:** Question 5 [HL]: Two events have **Δx = 300 m** and **cΔt = 500 m**. Find **Δs** — and how are **S′** simultaneity lines drawn on a Minkowski diagram?",
+     "who": "quanta"
+    },
+    {
+     "id": "a5",
+     "start": 753.651,
+     "end": 760.861,
+     "cap": "**Quanta:** **Δs = √(500² − 300²) = 400 m** (timelike!), and **S′** simultaneity lines run **parallel to the tilted x′-axis**!",
+     "who": "quanta"
+    },
+    {
+     "id": "outro",
+     "start": 761.141,
+     "end": 767.435,
+     "cap": "**Dr Lin:** Sharp work. Now open **Practise** for the Quick check, flashcards, drills, and AI-marked IB exam questions!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "sting1",
+     "start": 767.715,
+     "end": 774.072,
+     "cap": "**Vector:** Five out of five, Ethan! Welcome to the **Solid Sphere Society** — zero hollow hoops promoted!",
+     "who": "vector"
+    },
+    {
+     "id": "sting2",
+     "start": 774.352,
+     "end": 780.944,
+     "cap": "**Ethan:** YES! And it only took **3.60 years** of proper time — wait, **6.00 years** on Dr Lin's lab clock!",
+     "who": "ethan"
+    }
+   ]
+  }
+ ],
+ "total": 782.144
+}

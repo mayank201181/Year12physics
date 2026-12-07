@@ -1,0 +1,594 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Always Use Kelvin!",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 74.212,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 9.027,
+     "cap": "IB Physics Lab P1, Singapore. Today on **Theme B**: **Thermal**, **Greenhouse**, **Gases**, and **HL Thermodynamics**.",
+     "who": "narr"
+    },
+    {
+     "id": "ethan1",
+     "start": 9.307,
+     "end": 21.381,
+     "cap": "**Ethan:** Mark this, Dr Lin! 40 °C doubles 20 °C so radiation jumps 16×, melting makes heat vanish, greenhouse gases act like a glass roof, and Q = 0 compression keeps T fixed with +W!",
+     "who": "ethan"
+    },
+    {
+     "id": "lin1",
+     "start": 21.661,
+     "end": 27.592,
+     "cap": "**Dr Lin:** Four classic Theme B disasters in one breath, Ethan. Zero out of four before Paper 1 starts.",
+     "who": "prof_lin"
+    },
+    {
+     "id": "vec1",
+     "start": 27.872,
+     "end": 42.144,
+     "cap": "**Vector:** **Always use Kelvin!** **20 °C (293 K)** to **40 °C (313 K)** lifts **T** by **6.8%** and **T⁴** by **30%**, NOT 16× — and in **Q = ΔU + W**, work **BY** the gas is positive!",
+     "who": "vector"
+    },
+    {
+     "id": "flux1",
+     "start": 42.424,
+     "end": 54.477,
+     "cap": "**Flux:** Melting builds **intermolecular potential energy** at constant KE; albedo **α** is the **reflected** fraction; greenhouse gases **absorb and re-emit IR** in all directions!",
+     "who": "flux"
+    },
+    {
+     "id": "quanta1",
+     "start": 54.757,
+     "end": 65.403,
+     "cap": "**Quanta:** Compressing a gas with **Q = 0** sets **W < 0**, so **ΔU = −W > 0** heats it — and **Carnot efficiency 1 − T_C/T_H** demands **Kelvin**!",
+     "who": "quanta"
+    },
+    {
+     "id": "ethan2",
+     "start": 65.683,
+     "end": 68.008,
+     "cap": "**Ethan:** Wipe the board before my Paper 2 mock!",
+     "who": "ethan"
+    },
+    {
+     "id": "title",
+     "start": 68.288,
+     "end": 72.512,
+     "cap": "**FRAME OF REFERENCE** — Episode 3: Always Use Kelvin!",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "thermal",
+   "title": "B.1 Internal energy & latent heat",
+   "short": "B.1 Heat & Phase",
+   "card": true,
+   "start": 74.212,
+   "end": 162.539,
+   "lines": [
+    {
+     "id": "int1",
+     "start": 76.012,
+     "end": 90.199,
+     "cap": "**Dr Lin:** **Internal energy U** sums ALL molecular **KE + PE**. **Kelvin T** (**t/°C + 273.15**, 0 K = −273.15 °C) tracks ONLY **average translational KE** (**3/2 k_B T**) — a pool holds far more **U** than a red-hot nail!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "heat1",
+     "start": 90.479,
+     "end": 100.676,
+     "cap": "**Flux:** Heating curve (**−10 °C → 110 °C**): **slopes** (**Q = mcΔT**) raise **average KE** and **T**; **flat plateaus** (**Q = mL**) break bonds, raising **PE** at constant **T**!",
+     "who": "flux"
+    },
+    {
+     "id": "lat1",
+     "start": 100.956,
+     "end": 114.225,
+     "cap": "**Vector:** Notice **ΔT(K) = Δt(°C)** for differences, and **L_v > L_f** always: melting loosens lattice bonds, while vaporisation completely separates molecules **and** pushes back the atmosphere!",
+     "who": "vector"
+    },
+    {
+     "id": "cal1",
+     "start": 114.505,
+     "end": 127.263,
+     "cap": "**Ethan:** Mix **0.20 kg** ice (**0.0 °C**) into **1.00 kg** water (**40.0 °C**; **c = 4200**, **L_f = 3.34 × 10⁵**). Melting needs **66 800 J** < **168 000 J** available — all ice melts!",
+     "who": "ethan"
+    },
+    {
+     "id": "cal2",
+     "start": 127.543,
+     "end": 138.508,
+     "cap": "**Dr Lin:** Equate heat gained to lost — **never drop melted-ice warming!** **66 800 + 840 T_f = 168 000 − 4200 T_f** → **5040 T_f = 101 200** → **T_f = 20.1 °C**!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "cond1",
+     "start": 138.788,
+     "end": 152.676,
+     "cap": "**Quanta:** **Conduction** (**ΔQ/Δt = kA ΔT/Δx**) uses **phonons** plus metal free electrons — why a **22 °C** tile feels colder than a **22 °C** rug! **Convection** lifts warm low-density fluid; **radiation** sends EM waves across vacuum!",
+     "who": "quanta"
+    },
+    {
+     "id": "real1",
+     "start": 152.956,
+     "end": 161.639,
+     "cap": "**Ethan:** Water's huge specific heat (**4200 J kg⁻¹ K⁻¹**) buffers Singapore's coastal weather, while high humidity slows sweat's **L_v** cooling!",
+     "who": "ethan"
+    }
+   ]
+  },
+  {
+   "id": "radiation",
+   "title": "B.1 Blackbodies, Wien & luminosity",
+   "short": "B.1 Blackbodies",
+   "card": true,
+   "start": 162.539,
+   "end": 242.607,
+   "lines": [
+    {
+     "id": "bb1",
+     "start": 164.339,
+     "end": 177.757,
+     "cap": "**Dr Lin:** An **ideal black body** absorbs **100%** and emits maximally: **L = σ A T⁴** (**σ = 5.67 × 10⁻⁸**, or **e σ A T⁴**). Triple **T** (**1000 → 3000 K**) → power jumps **3⁴ = 81×**!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "cels1",
+     "start": 178.037,
+     "end": 190.027,
+     "cap": "**Flux:** Celsius mirage! **20 °C → 40 °C** is only **293 K → 313 K**: a **6.8%** Kelvin rise, lifting **T⁴** by **30%**, NOT 16×!",
+     "who": "flux"
+    },
+    {
+     "id": "wien1",
+     "start": 190.307,
+     "end": 203.555,
+     "cap": "**Quanta:** **Wien's law**: **λ_max T = 2.90 × 10⁻³ m K**! Higher **T** explodes spectral area (**T⁴**) while shifting peak **λ_max** shorter — red at 1000 K (2.9 μm), white at 6000 K!",
+     "who": "quanta"
+    },
+    {
+     "id": "bright1",
+     "start": 203.835,
+     "end": 213.136,
+     "cap": "**Vector:** Distinguish **luminosity L** (total power, **W**) from **apparent brightness b = L / (4π d²)** (**W m⁻²**)! Double **d** → **4×** sphere area → brightness **quarters**!",
+     "who": "vector"
+    },
+    {
+     "id": "star1",
+     "start": 213.416,
+     "end": 229.139,
+     "cap": "**Ethan:** Star example: **λ_max = 500 nm** (**5.00 × 10⁻⁷ m**), **R = 7.0 × 10⁸ m**. Wien gives **T = 5800 K**; **A = 4π R² = 6.16 × 10¹⁸ m²**; **L = σ A T⁴ = 3.95 × 10²⁶ W**!",
+     "who": "ethan"
+    },
+    {
+     "id": "jwst1",
+     "start": 229.419,
+     "end": 241.707,
+     "cap": "**Quanta:** The **James Webb Telescope** cools its mirrors to **~40 K** behind a five-layer sunshield so its **T⁴** glow won't blind IR sensors — while thermal cameras read **310 K** skin at **9.4 μm**!",
+     "who": "quanta"
+    }
+   ]
+  },
+  {
+   "id": "greenhouse",
+   "title": "B.2 Albedo & the greenhouse effect",
+   "short": "B.2 Greenhouse",
+   "card": true,
+   "start": 242.607,
+   "end": 342.389,
+   "lines": [
+    {
+     "id": "geom1",
+     "start": 244.407,
+     "end": 260.407,
+     "cap": "**Vector:** Solar constant **S = 1360 W m⁻²**. Disc **πR²** over sphere **4πR²** gives **S/4 = 340 W m⁻²**! **Albedo α = P_scat / P_in** averages **0.30**, so absorbed intensity is **(1 − α)S/4 = 238 W m⁻²**!",
+     "who": "vector"
+    },
+    {
+     "id": "eq1",
+     "start": 260.687,
+     "end": 275.044,
+     "cap": "**Dr Lin:** **Emissivity e = I / (σ T⁴)** (**321/401 = 0.80** at 290 K, **λ_max = 10 μm**). Equilibrium **e σ T⁴ = (1 − α)S/4** for airless Earth (**e = 1**) gives **255 K (−18 °C)** — **33 K colder** than actual **288 K (+15 °C)**!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "sankey1",
+     "start": 275.324,
+     "end": 289.105,
+     "cap": "**Flux:** Earth's **340 W m⁻²** budget: **102** reflects; **238** warms Earth. Surface emits **390** IR: **40** escapes, **350** heats air, which sends **198** up and **152** back down! **102+198+40 = 340**; **238+152 = 390**!",
+     "who": "flux"
+    },
+    {
+     "id": "mol1",
+     "start": 289.385,
+     "end": 304.745,
+     "cap": "**Quanta:** **Water Makes Carbon Nice**: **H₂O, CH₄, CO₂, N₂O**! Dipole-changing vibrations resonantly absorb ~**10 μm** IR and re-emit **isotropically**. Symmetric **N₂/O₂** have zero dipole change!",
+     "who": "quanta"
+    },
+    {
+     "id": "paper2",
+     "start": 305.025,
+     "end": 317.079,
+     "cap": "**Dr Lin:** **4-mark Paper 2**: (1) **short-wave visible** warms Earth; (2) Earth emits **long-wave IR**; (3) GHGs absorb IR via **vibrational resonance**; (4) re-emit **in all directions**, warming Earth!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "myth1",
+     "start": 317.359,
+     "end": 327.364,
+     "cap": "**Flux:** Bust two myths! Greenhouse gases are **NOT** a physical glass roof stopping convection, and they are **NOT** the stratospheric **ozone hole** (which affects UV, not terrestrial IR)!",
+     "who": "flux"
+    },
+    {
+     "id": "fb1",
+     "start": 327.644,
+     "end": 341.489,
+     "cap": "**Ethan:** Fossil fuels drive **enhanced greenhouse** & **ice-albedo feedback**: melting ice (**α ≈ 0.85**) exposes ocean (**α ≈ 0.06**), boosting **(1 − α)S/4**! On **Venus**, 96% CO₂ bakes it to **735 K**!",
+     "who": "ethan"
+    }
+   ]
+  },
+  {
+   "id": "gases",
+   "title": "B.3 Ideal gases & kinetic theory",
+   "short": "B.3 Gas Laws",
+   "card": true,
+   "start": 342.389,
+   "end": 446.332,
+   "lines": [
+    {
+     "id": "law1",
+     "start": 344.189,
+     "end": 359.336,
+     "cap": "**Dr Lin:** **P = F/A**, **V**, **T** (K), **n = N/N_A** (**6.02 × 10²³**). **PV = nRT = N k_B T** (**R = 8.31**) unifies **Boyle** (**P ∝ 1/V**), **Charles** (**V ∝ T**), and **Pressure law** (**P ∝ T**) into **P₁V₁/T₁ = P₂V₂/T₂**!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "cyl1",
+     "start": 359.616,
+     "end": 375.253,
+     "cap": "**Ethan:** **4.0 mol** He in **0.020 m³** at **27 °C (300 K)** gives **P₁ = 5.0 × 10⁵ Pa**. Compress to **0.012 m³** and heat to **87 °C (360 K)**: **P₂ = 1.0 × 10⁶ Pa** — exact double!",
+     "who": "ethan"
+    },
+    {
+     "id": "assump1",
+     "start": 375.533,
+     "end": 388.376,
+     "cap": "**Quanta:** Five **kinetic assumptions**: random point particles, **negligible volume**, **no forces** except **elastic** collisions, negligible duration. Real gases act ideal at **low P, high T**!",
+     "who": "quanta"
+    },
+    {
+     "id": "kmt1",
+     "start": 388.656,
+     "end": 399.493,
+     "cap": "**Flux:** On a **Maxwell–Boltzmann** speed plot, raising **T** shifts **v_rms** right, broadening and flattening the curve while keeping **total area (molecules N)** identical!",
+     "who": "flux"
+    },
+    {
+     "id": "micro1",
+     "start": 399.773,
+     "end": 411.933,
+     "cap": "**Dr Lin:** Microscopic rule! Higher **T** (fixed **V**) raises **P** for **TWO** reasons: higher **frequency** AND larger **Δp** per hit. Smaller **V** (fixed **T**, Boyle) has **ONE** reason: higher **frequency**, speed unchanged!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "rms1",
+     "start": 412.213,
+     "end": 428.704,
+     "cap": "**Vector:** 3D Newton gives **P = (1/3) ρ v_rms²** (**1/3** from **x, y, z**) and **E_k = ½ m v_rms² = (3/2) k_B T**. Equal **T** gives He and N₂ **identical avg KE**, so lighter He flies faster (**v_rms ∝ 1/√m**)!",
+     "who": "vector"
+    },
+    {
+     "id": "intg1",
+     "start": 428.984,
+     "end": 445.432,
+     "cap": "**Ethan:** Monatomic ideal gas has zero PE, so **U = (3/2) nRT = (3/2) PV**! For **2.0 mol** neon at **400 K**: **E_k = 8.28 × 10⁻²¹ J**, and **U = 9.97 kJ**!",
+     "who": "ethan"
+    }
+   ]
+  },
+  {
+   "id": "firstlaw",
+   "title": "B.4 First law & p–V processes [HL]",
+   "short": "B.4 First Law [HL]",
+   "card": true,
+   "start": 446.332,
+   "end": 546.776,
+   "lines": [
+    {
+     "id": "hl1",
+     "start": 448.132,
+     "end": 460.121,
+     "cap": "**Dr Lin:** **[HL] First Law**: **Q = ΔU + W** — **Heat IN (+Q) = Energy UP (+ΔU) + Push OUT (+W)**. **ΔU = (3/2)nRΔT** is path-independent; **W** is signed **P–V** area (**W > 0** expansion BY gas)!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "proc1",
+     "start": 460.401,
+     "end": 480.796,
+     "cap": "**Flux:** Four **P–V** processes! **Isobaric** (**P** const): **W = PΔV**. **Isovolumetric** (**V** const): **W = 0, Q = ΔU**. **Isothermal** (**PV = const**): **ΔU = 0, Q = W**. **Adiabatic** (**Q = 0, PV^(5/3) = const**): **ΔU = −W**!",
+     "who": "flux"
+    },
+    {
+     "id": "proc2",
+     "start": 481.076,
+     "end": 495.988,
+     "cap": "**Ethan:** Memory key: **Iso-BAR** = Pressure (**Q = 5/2 PΔV**); **Iso-CHOR** = Volume (**Q = 3/2 VΔP**); **Iso-THERM** = Temp; **A-DIA-batic** = 'impassable' — zero heat (**Q = 0**) crosses the wall!",
+     "who": "ethan"
+    },
+    {
+     "id": "adiab1",
+     "start": 496.268,
+     "end": 505.975,
+     "cap": "**Quanta:** An **adiabat** (**P ∝ V^(−5/3)**) is ALWAYS **steeper** than an **isotherm** (**P ∝ V⁻¹**) through the same point, because adiabatic expansion drops **T** while **V** grows (**T V^(2/3) = const**), dropping **P** faster!",
+     "who": "quanta"
+    },
+    {
+     "id": "pump1",
+     "start": 506.255,
+     "end": 519.183,
+     "cap": "**Vector:** Rapid **adiabatic compression** (**Q = 0**) — a bike pump or spark-free **diesel engine** — does work **ON** the gas (**W < 0**), forcing **ΔU = −W > 0** so temperature surges with no flame!",
+     "who": "vector"
+    },
+    {
+     "id": "isob1",
+     "start": 519.463,
+     "end": 533.991,
+     "cap": "**Ethan:** Isobaric expansion: **P = 2.0 × 10⁵ Pa**, **ΔV = +0.020 m³**. **W = +4000 J**, **ΔU = 3/2 PΔV = +6000 J**, **Q = +10 000 J** — 60% warms gas, 40% does work!",
+     "who": "ethan"
+    },
+    {
+     "id": "cyc1",
+     "start": 534.271,
+     "end": 545.876,
+     "cap": "**Dr Lin:** Around any **closed P–V cycle**, **ΔT = 0** so **ΔU_cycle = 0**, and **W_net = Q_H − Q_C** equals the **enclosed area**! **Clockwise** = heat engine (**W_net > 0**); **anticlockwise** = refrigerator (**W_net < 0**)!",
+     "who": "prof_lin"
+    }
+   ]
+  },
+  {
+   "id": "carnot",
+   "title": "B.4 Carnot engines & entropy [HL]",
+   "short": "B.4 Carnot & Entropy",
+   "card": true,
+   "start": 546.776,
+   "end": 636.468,
+   "lines": [
+    {
+     "id": "eng1",
+     "start": 548.576,
+     "end": 561.909,
+     "cap": "**Vector:** **[HL]** Heat engine efficiency **η = W_net / Q_H = 1 − Q_C / Q_H**! Always put ONLY total **heat input Q_H** (legs where **Q > 0**) in the denominator — NEVER **Q_net**!",
+     "who": "vector"
+    },
+    {
+     "id": "carn1",
+     "start": 562.189,
+     "end": 573.987,
+     "cap": "**Flux:** The **Carnot cycle** pairs two reversible **isotherms** (**Q_H** in at **T_H**, **Q_C** out at **T_C**) with two steeper reversible **adiabats** (**Q = 0**), enclosing maximum **W_net = Q_H − Q_C**!",
+     "who": "flux"
+    },
+    {
+     "id": "ceil1",
+     "start": 574.267,
+     "end": 586.875,
+     "cap": "**Dr Lin:** No engine beats **η_Carnot = 1 − T_C / T_H** (Kelvin!). Between **800 K** and **300 K**, **62.5%** is the ceiling — and lowering **T_C** beats raising **T_H** by the same **ΔT**!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "ent1",
+     "start": 587.155,
+     "end": 597.053,
+     "cap": "**Quanta:** **Entropy S** (**J K⁻¹**) tracks energy dispersal! **Clausius** (reversible isothermal): **ΔS = ΔQ / T**. **Boltzmann**: **S = k_B ln Ω**, where **Ω** counts accessible **microstates**!",
+     "who": "quanta"
+    },
+    {
+     "id": "sec1",
+     "start": 597.333,
+     "end": 609.408,
+     "cap": "**Dr Lin:** **Second Law**: (1) **Entropy**: isolated **ΔS_total ≥ 0**. (2) **Kelvin–Planck**: no engine turns single-reservoir heat **100%** into work. (3) **Clausius**: heat never flows spontaneously **cold to hot**!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "ex1",
+     "start": 609.688,
+     "end": 624.152,
+     "cap": "**Ethan:** Carnot **600 K / 300 K**, **Q_H = 1200 J**: **η = 50%**, **W_net = 600 J**, **Q_C = 600 J** → **ΔS_total = −2.0 + 2.0 = 0**! Direct conduction gives **−2.0 + 4.0 = +2.0 J K⁻¹ > 0**!",
+     "who": "ethan"
+    },
+    {
+     "id": "fridge1",
+     "start": 624.432,
+     "end": 635.568,
+     "cap": "**Flux:** A freezing puddle or **4 °C** fridge lowers local entropy, YES — yet heat dumped to the room raises surrounding entropy MORE, so **ΔS_universe > 0** always holds!",
+     "who": "flux"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 636.468,
+   "end": 714.685,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 638.268,
+     "end": 644.497,
+     "cap": "**Dr Lin:** Four Theme B memory hooks and six IB examiner traps — protect every Standard and Higher Level mark!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "hooks",
+     "start": 644.777,
+     "end": 658.239,
+     "cap": "**Ethan:** **K-W-S-C-G** — Kelvin Wins Every Gas & Radiation Formula! **Water Makes Carbon Nice**! **Iso-BAR/CHOR/THERM/A-DIA**! And **[HL]** **Heat IN = Energy UP + Push OUT**!",
+     "who": "ethan"
+    },
+    {
+     "id": "t1",
+     "start": 658.519,
+     "end": 668.716,
+     "cap": "**Ethan:** Trap 1: leaving **°C** in **PV = nRT**, **L = σAT⁴**, **λ_max T**, **η_Carnot**, or **ΔS = ΔQ/T** — ALWAYS convert to **Kelvin (+273.15)**!",
+     "who": "ethan"
+    },
+    {
+     "id": "t2",
+     "start": 668.996,
+     "end": 676.42,
+     "cap": "**Flux:** Trap 2: using albedo **α** instead of **(1 − α)** for absorbed solar radiation, or forgetting the **1/4** factor!",
+     "who": "flux"
+    },
+    {
+     "id": "t3",
+     "start": 676.7,
+     "end": 684.231,
+     "cap": "**Dr Lin:** Trap 3: dropping the melted-ice warming term **m_i c_w (T_f − 0)** in calorimetry, or confusing **luminosity L (W)** with **brightness b (W m⁻²)**!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "t4",
+     "start": 684.511,
+     "end": 694.943,
+     "cap": "**Vector:** Trap 4: saying Boyle's-law molecules move faster at constant **T** (only frequency rises!), or forgetting **cm³ → m³ (10⁻⁶)** and **kPa → Pa (10³)**!",
+     "who": "vector"
+    },
+    {
+     "id": "t5",
+     "start": 695.223,
+     "end": 704.119,
+     "cap": "**Quanta:** Trap 5 **[HL]**: flipping First Law signs (**W > 0** is work BY gas!) or using **ΔU = 3/2 nRΔT** as **Q** when **W ≠ 0**!",
+     "who": "quanta"
+    },
+    {
+     "id": "t6",
+     "start": 704.399,
+     "end": 713.785,
+     "cap": "**Vector:** Trap 6 **[HL]**: dividing by **Q_net** instead of total heat **input Q_H** in **η = W_net / Q_H**, or using **°C** in **η_Carnot**!",
+     "who": "vector"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 714.685,
+   "end": 846.733,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 716.485,
+     "end": 724.101,
+     "cap": "**Ethan:** Five rapid Theme B questions — three SL, two HL! Say each answer out loud before the timer closes.",
+     "who": "ethan"
+    },
+    {
+     "id": "q1",
+     "start": 724.381,
+     "end": 732.253,
+     "cap": "**Quanta:** Question 1: A blackbody star's **Kelvin T** doubles (same radius). Factor change in **L**, and effect on **λ_max**?",
+     "who": "quanta"
+    },
+    {
+     "id": "a1",
+     "start": 736.533,
+     "end": 740.779,
+     "cap": "**Quanta:** **Luminosity jumps 2⁴ = 16×** (**L ∝ T⁴**), and peak wavelength **λ_max halves** (**λ_max ∝ 1/T**)!",
+     "who": "quanta"
+    },
+    {
+     "id": "q2",
+     "start": 741.059,
+     "end": 749.805,
+     "cap": "**Flux:** Question 2: An exoplanet receives **S = 800 W m⁻²** with albedo **α = 0.25**. Average absorbed intensity?",
+     "who": "flux"
+    },
+    {
+     "id": "a2",
+     "start": 754.085,
+     "end": 759.952,
+     "cap": "**Flux:** **150 W m⁻²**! **I_abs = (1 − α)S / 4 = (0.75 × 800) / 4 = 150 W m⁻²**!",
+     "who": "flux"
+    },
+    {
+     "id": "q3",
+     "start": 760.232,
+     "end": 770.557,
+     "cap": "**Ethan:** Question 3: Gas at **120 kPa**, **3.0 m³**, **300 K** heats to **450 K** and compresses to **2.0 m³**. New pressure?",
+     "who": "ethan"
+    },
+    {
+     "id": "a3",
+     "start": 774.837,
+     "end": 780.171,
+     "cap": "**Dr Lin:** **270 kPa**! **P₂ = 120 × (3.0/2.0) × (450/300) = 120 × 1.5 × 1.5 = 270 kPa**!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "q4",
+     "start": 780.451,
+     "end": 790.968,
+     "cap": "**Vector:** Question 4 **[HL]**: An ideal gas undergoes **adiabatic compression** (**Q = 0**). Signs of **W** and **ΔU**, and temperature change?",
+     "who": "vector"
+    },
+    {
+     "id": "a4",
+     "start": 795.248,
+     "end": 802.864,
+     "cap": "**Ethan:** Compression gives **W < 0** (work ON gas), so **ΔU = −W > 0** and **temperature RISES**!",
+     "who": "ethan"
+    },
+    {
+     "id": "q5",
+     "start": 803.144,
+     "end": 810.483,
+     "cap": "**Dr Lin:** Question 5 **[HL]**: A Carnot engine runs between **500 K** and **200 K**. Maximum possible efficiency?",
+     "who": "prof_lin"
+    },
+    {
+     "id": "a5",
+     "start": 814.763,
+     "end": 819.328,
+     "cap": "**Quanta:** **60%**! **η_Carnot = 1 − 200/500 = 1 − 0.40 = 60%**!",
+     "who": "quanta"
+    },
+    {
+     "id": "outro",
+     "start": 819.608,
+     "end": 826.2,
+     "cap": "**Dr Lin:** Rigorous work. Now open **Practise** for the Quick check, flashcards, drills, and AI-marked IB exam questions!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "sting1",
+     "start": 826.48,
+     "end": 835.397,
+     "cap": "**Vector:** Five out of five, Ethan! Official member of the **Always Use Kelvin Club** — zero Celsius crimes and every First-Law sign locked!",
+     "who": "vector"
+    },
+    {
+     "id": "sting2",
+     "start": 835.677,
+     "end": 845.533,
+     "cap": "**Ethan:** YES! Celebrating with iced coffee at twenty degrees — WAIT, **293 Kelvin**, and my ice cube is absorbing **m L_f** at constant KE!",
+     "who": "ethan"
+    }
+   ]
+  }
+ ],
+ "total": 846.733
+}

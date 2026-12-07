@@ -1,0 +1,535 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Climb to Iron-56!",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 64.612,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 12.525,
+     "cap": "IB Physics Lab P1, Singapore. Today: **E.3–E.5 Radioactive Decay (SL & HL)**, **Fission**, **Fusion**, and **Stars**.",
+     "who": "narr"
+    },
+    {
+     "id": "ethan1",
+     "start": 12.805,
+     "end": 23.856,
+     "cap": "**Ethan:** Easy 7, Dr Lin! Fission **decreases** binding energy, heat speeds up **half-life**, **control rods** slow neutrons, hot stars sit **right**, and massive stars live **longest**!",
+     "who": "ethan"
+    },
+    {
+     "id": "lin1",
+     "start": 24.136,
+     "end": 30.451,
+     "cap": "**Dr Lin:** Five E.3–E.5 disasters in one breath, Ethan. Zero out of four before one nucleus decays.",
+     "who": "prof_lin"
+    },
+    {
+     "id": "quanta1",
+     "start": 30.731,
+     "end": 38.581,
+     "cap": "**Quanta:** Exothermic fission and fusion BOTH **increase** binding energy — climbing UP to **⁵⁶Fe / ⁶²Ni** while mass **drops**!",
+     "who": "quanta"
+    },
+    {
+     "id": "vector1",
+     "start": 38.861,
+     "end": 45.539,
+     "cap": "**Vector:** Decay is **spontaneous** — heat does nothing! The **moderator** slows neutrons; **control rods** absorb them!",
+     "who": "vector"
+    },
+    {
+     "id": "flux1",
+     "start": 45.819,
+     "end": 54.032,
+     "cap": "**Flux:** **HR temperature** runs **HOT LEFT to COOL RIGHT** — and massive stars burn as **M³·⁵**, dying **far sooner**!",
+     "who": "flux"
+    },
+    {
+     "id": "ethan2",
+     "start": 54.312,
+     "end": 57.917,
+     "cap": "**Ethan:** Reset the GM tube and telescope before Paper 2!",
+     "who": "ethan"
+    },
+    {
+     "id": "title",
+     "start": 58.197,
+     "end": 62.912,
+     "cap": "**FRAME OF REFERENCE** — Episode 10: Climb to Iron-56!",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "binding",
+   "title": "E.3 [SL] Binding energy & decay",
+   "short": "E.3 [SL] Binding",
+   "card": true,
+   "start": 64.612,
+   "end": 180.032,
+   "lines": [
+    {
+     "id": "nuc1",
+     "start": 66.412,
+     "end": 83.671,
+     "cap": "**Dr Lin:** **E.3 SL**! Nuclide **ᴬ_Z X** has **Z** protons, **A** nucleons, **N = A − Z** neutrons; **isotopes** share **Z** with different **N**. Short-range **strong force** (attractive **1–2 fm**, zero >**3 fm**) fights proton repulsion — heavy nuclei need **N > Z**, none stable past **Z = 82**.",
+     "who": "prof_lin"
+    },
+    {
+     "id": "mass1",
+     "start": 83.951,
+     "end": 98.692,
+     "cap": "**Quanta:** **Mass defect Δm = Z m_p + (A − Z) m_n − m_nucleus** is the mass lost on binding. **Binding energy E_B = Δm c²** is the minimum work separating nucleons to infinity (**1 u = 1.661 × 10⁻²⁷ kg = 931.5 MeV c⁻²**, **1 MeV = 1.60 × 10⁻¹³ J**).",
+     "who": "quanta"
+    },
+    {
+     "id": "he4",
+     "start": 98.972,
+     "end": 116.529,
+     "cap": "**Ethan:** Helium-4 — keep **5 decimal places**! **2(1.00728) + 2(1.00867) = 4.03190 u**, minus **4.00151 u** gives **Δm = 0.03039 u** → **E_B = 28.3 MeV**, or **7.08 MeV nucleon⁻¹**!",
+     "who": "ethan"
+    },
+    {
+     "id": "curve1",
+     "start": 116.809,
+     "end": 134.324,
+     "cap": "**Vector:** Stability follows **E_B/A**: local peak at **⁴He (7.08)**, summit at **⁵⁶Fe (8.79) / ⁶²Ni (8.795 MeV)**. Both **fusion** (steep left) and **fission** (right) climb **UP**! Hook: **MRP** (Mass: Reactants − Products) vs **BPR** (BE: Products − Reactants).",
+     "who": "vector"
+    },
+    {
+     "id": "dec1",
+     "start": 134.604,
+     "end": 151.287,
+     "cap": "**Dr Lin:** Decays conserve **A**, **Z**, energy, momentum, and lepton number: **α** (**⁴₂He**, paper), **β⁻** (**n → p + e⁻ + ν̄_e**, Al), **β⁺** (**p → n + e⁺ + ν_e**, PET scans), and **γ** photons (thick Pb; Tc-99m).",
+     "who": "prof_lin"
+    },
+    {
+     "id": "spon1",
+     "start": 151.567,
+     "end": 162.575,
+     "cap": "**Flux:** Decay is **spontaneous** and **random**: heat or chemistry (~eV) never shifts **half-life T_½** — average time for half the undecayed nuclei (or corrected count rate) to halve, leaving **(1/2)^n**.",
+     "who": "flux"
+    },
+    {
+     "id": "half1",
+     "start": 162.855,
+     "end": 179.132,
+     "cap": "**Ethan:** Background trap! GM reads **340 s⁻¹**, background **20 s⁻¹**, **T_½ = 12 h**. Subtract (**320**), halve **3** times (**36 h** → **40**), add back: **60 counts s⁻¹**! Same clock powers **¹⁴C** (**5730 yr**) and **²³⁸U** (**4.5 × 10⁹ yr**) dating!",
+     "who": "ethan"
+    }
+   ]
+  },
+  {
+   "id": "decayhl",
+   "title": "E.3 [HL] Decay law & neutrinos",
+   "short": "E.3 [HL] Decay",
+   "card": true,
+   "start": 180.032,
+   "end": 292.383,
+   "lines": [
+    {
+     "id": "hltag",
+     "start": 181.832,
+     "end": 187.805,
+     "cap": "Now **Higher Level E.3** — exponential decay calculus and the ghost particle of beta decay.",
+     "who": "narr"
+    },
+    {
+     "id": "law1",
+     "start": 188.085,
+     "end": 203.253,
+     "cap": "**Dr Lin:** **[HL]** **Decay constant λ** (**s⁻¹**) is a nucleus's decay probability per unit time. **Activity A** (**1 Bq = 1 s⁻¹**) obeys **A = −dN/dt = λN**, giving **N = N_0 e^(−λt)**, **A = A_0 e^(−λt)**, and **T_½ = ln(2) / λ**!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "rem1",
+     "start": 203.533,
+     "end": 217.827,
+     "cap": "**Quanta:** **[HL]** Trap! **N = N_0 e^(−λt)** is **UNDECAYED** nuclei; **decayed** nuclei are **N_0(1 − e^(−λt))** — if daughter : parent is **7 : 1**, **1/8** remains (**3** half-lives)!",
+     "who": "quanta"
+    },
+    {
+     "id": "iod1",
+     "start": 218.107,
+     "end": 236.155,
+     "cap": "**Ethan:** **[HL]** Iodine-131 (**T_½ = 8.02 d = 6.929 × 10⁵ s**, **N_0 = 4.00 × 10¹⁵**): convert to **s** for Bq! **λ = 1.00 × 10⁻⁶ s⁻¹**, **A_0 = 4.00 × 10⁹ Bq**. At **20.0 d**, **λt = 1.7285** → **A = 7.10 × 10⁸ Bq**!",
+     "who": "ethan"
+    },
+    {
+     "id": "lin1",
+     "start": 236.435,
+     "end": 255.507,
+     "cap": "**Vector:** **[HL]** Linearize: **ln(A) = ln(A_0) − λt** — y-intercept **ln(A_0)**, **gradient = −λ**! Through **(0, 6.91)** and **(50.0 min, 4.41)**: **m = −0.0500 min⁻¹** → **λ = +0.0500 min⁻¹** → **T_½ = 13.9 min**!",
+     "who": "vector"
+    },
+    {
+     "id": "long1",
+     "start": 255.787,
+     "end": 266.283,
+     "cap": "**Dr Lin:** **[HL]** For billion-year **²³⁸U** (**4.5 × 10⁹ yr**), weigh a sample for **N = (m/M)N_A**, measure activity **A**, then **λ = A / N** and **T_½ = ln(2) / λ**.",
+     "who": "prof_lin"
+    },
+    {
+     "id": "spec1",
+     "start": 266.563,
+     "end": 276.653,
+     "cap": "**Flux:** **[HL]** **α** and **γ** emerge at **discrete** energies — proving **quantized nuclear energy levels** — whereas **β⁻** electrons span a **continuous** spectrum up to **E_max**!",
+     "who": "flux"
+    },
+    {
+     "id": "neut1",
+     "start": 276.933,
+     "end": 291.483,
+     "cap": "**Quanta:** **[HL]** Two-body decay fixes both energies uniquely — so **Wolfgang Pauli (1930)** predicted the neutral **electron antineutrino ν̄_e** (**ν_e** in **β⁺**), sharing **E_β + E_ν ≈ E_max** to conserve energy, momentum, and spin!",
+     "who": "quanta"
+    }
+   ]
+  },
+  {
+   "id": "fission",
+   "title": "E.4 [SL] Nuclear fission & reactors",
+   "short": "E.4 [SL] Fission",
+   "card": true,
+   "start": 292.383,
+   "end": 404.539,
+   "lines": [
+    {
+     "id": "fis1",
+     "start": 294.183,
+     "end": 310.695,
+     "cap": "**Dr Lin:** **E.4 SL**! **Fission** splits **²³⁵₉₂U** via a **slow thermal neutron (~0.025 eV)**: **²³⁵₉₂U + ¹₀n → ¹⁴¹₅₆Ba + ⁹²₃₆Kr + 3 ¹₀n + ~200 MeV**. Roughly **80–85%** becomes **fragment kinetic energy**, heating the fuel!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "qval1",
+     "start": 310.975,
+     "end": 327.017,
+     "cap": "**Ethan:** **BPR** check (free neutrons: **0** BE): reactants **235 × 7.59 = 1783.65 MeV**; products **141 × 8.33 + 92 × 8.51 = 1957.45 MeV** → **Q = 174 MeV (2.78 × 10⁻¹¹ J)**!",
+     "who": "ethan"
+    },
+    {
+     "id": "chain1",
+     "start": 327.297,
+     "end": 340.631,
+     "cap": "**Vector:** Each fission releases **2–3 fast neutrons (~2 MeV)** for a **chain reaction**: below **critical mass**, too many escape; **controlled** reactors keep **1** neutron per fission causing the next; **> 1** triggers a weapon!",
+     "who": "vector"
+    },
+    {
+     "id": "react1",
+     "start": 340.911,
+     "end": 355.801,
+     "cap": "**Dr Lin:** Reactor parts: **fuel rods** (**3–5% ²³⁵U**); **moderator** (water, D₂O, graphite) slows neutrons; **control rods** (B/Cd) absorb them; **heat exchanger** isolates radioactive coolant from the steam turbine behind concrete **shielding**!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "mod1",
+     "start": 356.081,
+     "end": 369.713,
+     "cap": "**Quanta:** Hook: **Moderator Makes neutrons Mellow; Control rods Catch neutrons**! Light nuclei (**¹H, ²H, ¹²C**) maximize elastic KE transfer **4mM/(m+M)²** — heavy lead bounces neutrons back fast!",
+     "who": "quanta"
+    },
+    {
+     "id": "pow1",
+     "start": 369.993,
+     "end": 387.977,
+     "cap": "**Ethan:** Write **P_elec = η P_th** so you **divide** by efficiency! At **Δm = 0.215 u → 200 MeV (3.20 × 10⁻¹¹ J)**, a **1500 MW** thermal reactor runs **4.05 × 10²⁴** fissions/day — burning **1.58 kg** of **²³⁵U** (**~8 × 10¹³ J kg⁻¹** vs coal's **3 × 10⁷**), converting **~1.5 g** to energy!",
+     "who": "ethan"
+    },
+    {
+     "id": "waste1",
+     "start": 388.257,
+     "end": 403.639,
+     "cap": "**Flux:** Trade-offs: huge energy density, baseload power, near-zero operational **CO₂**, vs **β⁻/γ radioactive waste** (**¹³⁷Cs, ⁹⁰Sr, ²³⁹Pu**) needing cooling ponds, **vitrification**, and deep repositories, plus meltdown risk (Chernobyl, Fukushima) and decommissioning.",
+     "who": "flux"
+    }
+   ]
+  },
+  {
+   "id": "fusion",
+   "title": "E.5 [SL] Fusion, parallax & light",
+   "short": "E.5 [SL] Stars I",
+   "card": true,
+   "start": 404.539,
+   "end": 505.684,
+   "lines": [
+    {
+     "id": "pp1",
+     "start": 406.339,
+     "end": 425.453,
+     "cap": "**Quanta:** **E.5 SL**! **Fusion** joins light nuclei: the Sun's **proton–proton chain** runs **4 ¹₁H → ⁴₂He + 2 e⁺ + 2 ν_e + γ** (**~26.7 MeV**). It needs **~10⁷ K** (KE plus tunnelling past **Coulomb repulsion** to ~**10⁻¹⁵ m**) and **high density** — chased at **150 million K** in **ITER**!",
+     "who": "quanta"
+    },
+    {
+     "id": "hydro1",
+     "start": 425.733,
+     "end": 437.531,
+     "cap": "**Vector:** Main-sequence stars stay stable in **hydrostatic equilibrium**: **inward gravitational force** exactly balances **outward radiation pressure** (core fusion photons) and **thermal gas pressure**!",
+     "who": "vector"
+    },
+    {
+     "id": "para1",
+     "start": 437.811,
+     "end": 458.269,
+     "cap": "**Dr Lin:** **Stellar parallax**: Earth shifts **2 AU** in 6 months (baseline **1 AU**); **parallax angle p** is **HALF** that shift! With **p** in **arcseconds**, **d = 1 / p** in **parsecs** (**1 pc = 3.26 ly = 3.09 × 10¹⁶ m**). Ground limit **≲ 100 pc**; **Gaia** maps two billion stars!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "wien1",
+     "start": 458.549,
+     "end": 472.928,
+     "cap": "**Flux:** **Wien's displacement law** treats stars as blackbodies: **λ_max T = 2.90 × 10⁻³ m K**. Hotter stars peak **shorter and bluer**; cooler stars peak **longer and redder**!",
+     "who": "flux"
+    },
+    {
+     "id": "lum1",
+     "start": 473.208,
+     "end": 487.565,
+     "cap": "**Dr Lin:** **Stefan–Boltzmann luminosity** (total emitted power) is **L = 4π R² σ T⁴** (**σ = 5.67 × 10⁻⁸ W m⁻² K⁻⁴**); **apparent brightness** obeys **b = L / (4π d²)** — with **d** in **metres**!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "chain1",
+     "start": 487.845,
+     "end": 504.784,
+     "cap": "**Ethan:** Full chain! **p = 0.050 arcsec**, **b = 3.20 × 10⁻⁹ W m⁻²**, **T = 6000 K** → **d = 20 pc = 6.18 × 10¹⁷ m** → **L = 1.54 × 10²⁸ W (~40 L_☉)** → **R = 4.08 × 10⁹ m (~5.9 R_☉)**!",
+     "who": "ethan"
+    }
+   ]
+  },
+  {
+   "id": "hrstars",
+   "title": "E.5 [SL] HR diagram & star fates",
+   "short": "E.5 [SL] HR & Fates",
+   "card": true,
+   "start": 505.684,
+   "end": 604.803,
+   "lines": [
+    {
+     "id": "hr1",
+     "start": 507.484,
+     "end": 525.148,
+     "cap": "**Flux:** **Hertzsprung–Russell (HR) diagram**: log **L/L_☉** vs **INVERTED** log **T** — **HOT LEFT (~40 000 K) to COOL RIGHT (~3 000 K)**! Classes **O–B–A–F–G–K–M** (**Oh Be A Fine Girl/Guy, Kiss Me**; Sun is **G**, **5800 K**)!",
+     "who": "flux"
+    },
+    {
+     "id": "size1",
+     "start": 525.428,
+     "end": 539.828,
+     "cap": "**Quanta:** Four groups: **Main Sequence**, **Red Giants** (upper-right, **10²–10³ L_☉**), **Supergiants** (top, **10⁴–10⁶ L_☉**), **White Dwarfs** (bottom-left, **10⁻⁴–10⁻² L_☉**). Bigger **R** sits **upper-right**: cool **Betelgeuse** (**3500 K, ~900 R_☉**) shines **100,000 L_☉**, while hot **Sirius B** (**25,000 K, ~0.008 R_☉**) emits **<3% L_☉**!",
+     "who": "quanta"
+    },
+    {
+     "id": "ratio1",
+     "start": 540.108,
+     "end": 552.161,
+     "cap": "**Ethan:** Ratio trick! Red giant X has **T_X = ½ T_☉**, **L_X = 100 L_☉**. Cancel **4πσ**: **L_X/L_☉ = (R_X/R_☉)² (T_X/T_☉)⁴** → **100 = (R_X/R_☉)² / 16** → **R_X = 40 R_☉**!",
+     "who": "ethan"
+    },
+    {
+     "id": "life1",
+     "start": 552.441,
+     "end": 568.889,
+     "cap": "**Vector:** On the Main Sequence, **L ∝ M³·⁵**, while fuel scales as **M**, so lifetime scales as **τ ∝ M / L ∝ M⁻²·⁵**! A **10 M_☉** star burns out **~300× faster** than the Sun; red dwarfs live trillions of years!",
+     "who": "vector"
+    },
+    {
+     "id": "low1",
+     "start": 569.169,
+     "end": 585.233,
+     "cap": "**Dr Lin:** Fate 1 (**M < 8 M_☉**, like the Sun): core H ends → **Red Giant** (He → C/O) → **planetary nebula** → **White Dwarf**, held up by **electron degeneracy pressure** below the **Chandrasekhar limit (~1.4 M_☉)**!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "high1",
+     "start": 585.513,
+     "end": 603.903,
+     "cap": "**Quanta:** Fate 2 (**M > 8 M_☉**): **Red Supergiant** fuses shells to **⁵⁶Fe**! Past **Iron-56**, fusion is **endothermic** — triggering a **Type II Supernova** (forging gold, iodine, uranium!) leaving a **Neutron Star** (up to **Oppenheimer–Volkoff limit ~2–3 M_☉**) or **Black Hole**!",
+     "who": "quanta"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 604.803,
+   "end": 680.204,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 606.603,
+     "end": 612.384,
+     "cap": "**Dr Lin:** Three E.3–E.5 memory hooks and six IB examiner traps — protect every SL and HL mark.",
+     "who": "prof_lin"
+    },
+    {
+     "id": "hooks",
+     "start": 612.664,
+     "end": 626.488,
+     "cap": "**Ethan:** **MRP** (Mass: R − P) vs **BPR** (BE: P − R)! **Moderator Makes neutrons Mellow; Control rods Catch neutrons**! **Oh Be A Fine Girl/Guy, Kiss Me**!",
+     "who": "ethan"
+    },
+    {
+     "id": "t1",
+     "start": 626.768,
+     "end": 635.109,
+     "cap": "**Ethan:** Trap 1 [SL]: forgetting to subtract **background** BEFORE halving (or add it back for GM reading) — and rounding atomic masses before **5 decimal places**!",
+     "who": "ethan"
+    },
+    {
+     "id": "t2",
+     "start": 635.389,
+     "end": 643.027,
+     "cap": "**Quanta:** Trap 2 [SL]: claiming fission or fusion lowers binding energy — total **binding energy INCREASES**, and heat NEVER changes spontaneous half-life!",
+     "who": "quanta"
+    },
+    {
+     "id": "t3",
+     "start": 643.307,
+     "end": 653.141,
+     "cap": "**Dr Lin:** Trap 3 [HL]: plugging **λ** in days⁻¹ into **A = λN** for **Bq** (**s⁻¹** ONLY!), keeping the minus on **λ** from gradient **−λ**, or mixing **N** with decayed **N_0 − N**!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "t4",
+     "start": 653.421,
+     "end": 661.293,
+     "cap": "**Vector:** Trap 4 [SL]: swapping **moderator** (slows) with **control rods** (absorbs), or multiplying electrical power by efficiency instead of dividing (**P_th = P_elec / η**)!",
+     "who": "vector"
+    },
+    {
+     "id": "t5",
+     "start": 661.573,
+     "end": 670.789,
+     "cap": "**Flux:** Trap 5 [SL]: plugging **parsecs** straight into **b = L / (4π d²)** (convert to **metres**!), or using the **full** 6-month shift instead of **half** for **p**!",
+     "who": "flux"
+    },
+    {
+     "id": "t6",
+     "start": 671.069,
+     "end": 679.304,
+     "cap": "**Vector:** Trap 6 [SL]: reading the HR x-axis backwards (**HOT LEFT, COOL RIGHT**!) or thinking massive stars live longer — **τ ∝ M⁻²·⁵**!",
+     "who": "vector"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 680.204,
+   "end": 813.98,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 682.004,
+     "end": 688.191,
+     "cap": "**Ethan:** Five rapid E.3–E.5 questions! Say each answer out loud before the timer closes.",
+     "who": "ethan"
+    },
+    {
+     "id": "q1",
+     "start": 688.471,
+     "end": 698.348,
+     "cap": "**Quanta:** Question 1 [SL]: GM reads **175 min⁻¹** (**T_½ = 6.0 h**), background **15 min⁻¹**. Reading **24 h** later?",
+     "who": "quanta"
+    },
+    {
+     "id": "a1",
+     "start": 702.628,
+     "end": 711.012,
+     "cap": "**Quanta:** **25 counts min⁻¹**! **175 − 15 = 160**, **4** half-lives → **10**, plus **15** background = **25 min⁻¹**!",
+     "who": "quanta"
+    },
+    {
+     "id": "q2",
+     "start": 711.292,
+     "end": 719.889,
+     "cap": "**Dr Lin:** Question 2 [HL]: **ln(A)** vs **t** (days) has gradient **−0.1155 day⁻¹**. Find **λ** and **T_½**!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "a2",
+     "start": 724.169,
+     "end": 729.695,
+     "cap": "**Dr Lin:** **λ = 0.1155 day⁻¹** (positive!) and **T_½ = ln(2) / 0.1155 = 6.0 days**!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "q3",
+     "start": 729.975,
+     "end": 739.425,
+     "cap": "**Vector:** Question 3 [SL]: **900 MW** electrical at **30%** efficiency — find **P_th**, and what absorbs vs slows neutrons?",
+     "who": "vector"
+    },
+    {
+     "id": "a3",
+     "start": 743.705,
+     "end": 749.337,
+     "cap": "**Vector:** **P_th = 900 / 0.30 = 3000 MW**! **Control rods** absorb neutrons; the **moderator** slows them!",
+     "who": "vector"
+    },
+    {
+     "id": "q4",
+     "start": 749.617,
+     "end": 756.572,
+     "cap": "**Flux:** Question 4 [SL]: Parallax **p = 0.250 arcsec**. Distance in **parsecs** and **light-years** (**1 pc = 3.26 ly**)?",
+     "who": "flux"
+    },
+    {
+     "id": "a4",
+     "start": 760.852,
+     "end": 765.247,
+     "cap": "**Flux:** **d = 1 / 0.250 = 4.00 pc**, times **3.26** = **13.0 light-years**!",
+     "who": "flux"
+    },
+    {
+     "id": "q5",
+     "start": 765.527,
+     "end": 775.873,
+     "cap": "**Ethan:** Question 5 [SL]: White dwarf **T = 2 T_☉**, **R = 0.010 R_☉**. Find **L / L_☉** and its mass limit!",
+     "who": "ethan"
+    },
+    {
+     "id": "a5",
+     "start": 780.153,
+     "end": 788.217,
+     "cap": "**Ethan:** **L / L_☉ = (0.010)² × 2⁴ = 0.0016**, below the **Chandrasekhar limit (~1.4 M_☉)**!",
+     "who": "ethan"
+    },
+    {
+     "id": "outro",
+     "start": 788.497,
+     "end": 795.452,
+     "cap": "**Dr Lin:** Stellar nuclear physics. Now open **Practise** for the Quick check, flashcards, drills, and AI-marked IB exam questions!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "sting1",
+     "start": 795.732,
+     "end": 803.156,
+     "cap": "**Quanta:** Five out of five, Ethan! You climbed all the way to the **Iron-56 Peak** — zero nuclear or HR blunders left!",
+     "who": "quanta"
+    },
+    {
+     "id": "sting2",
+     "start": 803.436,
+     "end": 812.78,
+     "cap": "**Ethan:** YES! Let's fuse two iron-56 nuclei for EXTRA power — WAIT, past the peak that's **endothermic**, core collapse! Stopping at **Iron-56**!",
+     "who": "ethan"
+    }
+   ]
+  }
+ ],
+ "total": 813.98
+}

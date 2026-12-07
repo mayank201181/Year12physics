@@ -1,0 +1,594 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Real Forces Only!",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 63.631,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 8.195,
+     "cap": "IB Physics Lab P1, Singapore. IB DP Physics 2025 opens with **A.1–A.3 Mechanics**.",
+     "who": "narr"
+    },
+    {
+     "id": "ethan1",
+     "start": 8.475,
+     "end": 20.933,
+     "cap": "**Ethan:** Grade this, Dr Lin! Peak velocity and acceleration are zero, static friction always equals μ_s F_N, add centrifugal arrows, and a rebound gives Δp = 0. Easy 7?",
+     "who": "ethan"
+    },
+    {
+     "id": "lin1",
+     "start": 21.213,
+     "end": 26.888,
+     "cap": "**Dr Lin:** Four classic IB traps in one breath, Ethan. Zero out of four before Paper 1 starts.",
+     "who": "prof_lin"
+    },
+    {
+     "id": "vec1",
+     "start": 27.168,
+     "end": 36.747,
+     "cap": "**Vector:** **Real forces only** on an FBD — never draw centrifugal force or **ma**! Static friction self-adjusts: **F_f ≤ μ_s F_N**!",
+     "who": "vector"
+    },
+    {
+     "id": "flux1",
+     "start": 37.027,
+     "end": 44.728,
+     "cap": "**Flux:** At a projectile's peak, **u cos θ** and downward **g = 9.81 m s⁻²** keep going — and a rebound **doubles** the impulse!",
+     "who": "flux"
+    },
+    {
+     "id": "quanta1",
+     "start": 45.008,
+     "end": 54.8,
+     "cap": "**Quanta:** Momentum stays conserved in **every** isolated collision, mechanical energy skips curved paths, and IB uses **g = 9.81 m s⁻²**!",
+     "who": "quanta"
+    },
+    {
+     "id": "ethan2",
+     "start": 55.08,
+     "end": 57.405,
+     "cap": "**Ethan:** Wipe the board before my Paper 2 mock!",
+     "who": "ethan"
+    },
+    {
+     "id": "title",
+     "start": 57.685,
+     "end": 61.931,
+     "cap": "**FRAME OF REFERENCE** — Episode 1: Real Forces Only!",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "kinematics",
+   "title": "A.1 Motion graphs & SUVAT",
+   "short": "A.1 Motion & SUVAT",
+   "card": true,
+   "start": 63.631,
+   "end": 142.891,
+   "lines": [
+    {
+     "id": "scal1",
+     "start": 65.431,
+     "end": 73.089,
+     "cap": "**Dr Lin:** **Displacement s**, **velocity v = Δs/Δt**, and **acceleration a = Δv/Δt** are **vectors** with direction; distance and speed are **scalars**. Turning alone still accelerates!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "graph1",
+     "start": 73.369,
+     "end": 85.935,
+     "cap": "**Flux:** Motion graphs: **s–t** gradient gives **v**. **v–t** gradient gives **a**, **signed area** gives displacement **Δs**, unsigned area gives distance. **a–t** area gives **Δv**!",
+     "who": "flux"
+    },
+    {
+     "id": "area1",
+     "start": 86.215,
+     "end": 94.471,
+     "cap": "**Dr Lin:** Why that **½** in **s = ut + ½at²**? Under a constant-acceleration **v–t** line from **u** to **u + at**, the area splits into rectangle **ut** plus triangle **½at²**!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "suvat1",
+     "start": 94.751,
+     "end": 108.66,
+     "cap": "**Vector:** Four **SUVAT** equations — **Spot the Missing Letter**! **v = u + at** (no s), **s = ut + ½at²** (no v), **v² = u² + 2as** (no t), **s = ((u + v)/2)t** (no a).",
+     "who": "vector"
+    },
+    {
+     "id": "const1",
+     "start": 108.94,
+     "end": 120.289,
+     "cap": "**Flux:** SUVAT holds **ONLY for constant acceleration** — never skydivers with drag or springs! Lock a positive direction first: upwards positive sets free fall **a = −9.81 m s⁻²**.",
+     "who": "flux"
+    },
+    {
+     "id": "brake1",
+     "start": 120.569,
+     "end": 133.903,
+     "cap": "**Ethan:** Braking car: **u = 24.0 m s⁻¹**, **v = 0**, **s = 72.0 m**. Missing **t** picks **v² = u² + 2as**: **0 = 576 + 144a** → **a = −4.00 m s⁻²**!",
+     "who": "ethan"
+    },
+    {
+     "id": "brake2",
+     "start": 134.183,
+     "end": 141.991,
+     "cap": "**Ethan:** Then **s = ((u + v)/2)t** gives **72.0 = 12.0t** → **t = 6.00 s** — verified by **v = u + at**!",
+     "who": "ethan"
+    }
+   ]
+  },
+  {
+   "id": "projectiles",
+   "title": "A.1 Projectiles & air resistance",
+   "short": "A.1 Projectiles",
+   "card": true,
+   "start": 142.891,
+   "end": 223.687,
+   "lines": [
+    {
+     "id": "balc1",
+     "start": 144.691,
+     "end": 156.808,
+     "cap": "**Dr Lin:** Drop Sphere A while firing Sphere B horizontally at **18 m s⁻¹** (or **180 m s⁻¹**, no drag). Both hit ground together at **t = √(2h/g)** — horizontal and vertical motions are **independent**!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "decomp1",
+     "start": 157.088,
+     "end": 168.779,
+     "cap": "**Vector:** Split launch **u** at angle **θ** into two 1D tables sharing time **t**: horizontal **a_x = 0**, **v_x = u cos θ**, **x = (u cos θ)t**; vertical **a_y = −g**, **u_y = u sin θ**, **v_y = u sin θ − gt**.",
+     "who": "vector"
+    },
+    {
+     "id": "peak1",
+     "start": 169.059,
+     "end": 179.661,
+     "cap": "**Flux:** At maximum height, ONLY **v_y = 0**! Speed is still **v = u cos θ**, and downward acceleration is STILL **g = 9.81 m s⁻²** — else it would hover!",
+     "who": "flux"
+    },
+    {
+     "id": "golf1",
+     "start": 179.941,
+     "end": 192.464,
+     "cap": "**Ethan:** Golf ball at **25.0 m s⁻¹**, **36.9°** (**cos = 0.800**, **sin = 0.600**): **u_x = 20.0**, **u_y = 15.0 m s⁻¹**. Peak: **0 = 15.0² − 2(9.81)H** → **H = 11.5 m**!",
+     "who": "ethan"
+    },
+    {
+     "id": "golf2",
+     "start": 192.744,
+     "end": 205.565,
+     "cap": "**Dr Lin:** Flight time **T = 2u_y / g = 30.0 / 9.81 = 3.058 s** → range **R = 20.0 × 3.058 = 61.2 m**. From a cliff of height **h**, landing is **y = −h** — and the optimal angle drops below **45°**!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "drag1",
+     "start": 205.845,
+     "end": 213.696,
+     "cap": "**Quanta:** Real **air resistance** opposes velocity: like a badminton shuttlecock, it gives a **lower peak**, **shorter range**, and an **asymmetric path** with a **steeper descent**!",
+     "who": "quanta"
+    },
+    {
+     "id": "term1",
+     "start": 213.976,
+     "end": 222.787,
+     "cap": "**Flux:** For a falling body, upward drag grows with speed until **F_d = mg** — net force and acceleration hit **zero** at constant **terminal velocity**!",
+     "who": "flux"
+    }
+   ]
+  },
+  {
+   "id": "forces",
+   "title": "A.2 Newton's laws, FBDs & friction",
+   "short": "A.2 Forces & FBDs",
+   "card": true,
+   "start": 223.687,
+   "end": 327.376,
+   "lines": [
+    {
+     "id": "fbd1",
+     "start": 225.487,
+     "end": 237.945,
+     "cap": "**Vector:** Draw ONLY **real external forces acting ON** one body — weight, normal, tension, friction, drag, upthrust; never velocity or **ma**. **Equilibrium (ΣF = 0)** means rest OR constant velocity!",
+     "who": "vector"
+    },
+    {
+     "id": "laws1",
+     "start": 238.225,
+     "end": 249.191,
+     "cap": "**Dr Lin:** **1st Law**: steady velocity if **ΣF = 0**. **2nd Law**: **F = Δp/Δt** (**F_net = ma** for constant mass). **3rd Law**: **F_AB = −F_BA** — equal, opposite, **same force type**, on **two different bodies**!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "third1",
+     "start": 249.471,
+     "end": 257.961,
+     "cap": "**Ethan:** A resting book's weight **W** and normal **F_N** are **NOT a 3rd-Law pair** — same book, different types! Weight's true partner is the book's upward gravity pull on **Earth**!",
+     "who": "ethan"
+    },
+    {
+     "id": "fric1",
+     "start": 258.241,
+     "end": 274.988,
+     "cap": "**Vector:** **Static friction** self-adjusts: **F_f ≤ μ_s F_N**. A **10 kg** crate on a **20°** ramp (**μ_s = 0.45**) pulls **33.6 N < 41.5 N** max, so **F_f = 33.6 N**! Sliding uses **F_f = μ_d F_N** (**μ_d < μ_s**).",
+     "who": "vector"
+    },
+    {
+     "id": "ramp1",
+     "start": 275.268,
+     "end": 285.188,
+     "cap": "**Dr Lin:** On a ramp at angle **θ**: **SIN Slides down the Slope** (**mg sin θ**); **COS Clings to the Contact** (**mg cos θ**, giving **F_N = mg cos θ**). Solid real forces, dashed components!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "ramp2",
+     "start": 285.468,
+     "end": 300.657,
+     "cap": "**Ethan:** **5.0 kg** block slides down a **30°** ramp (**μ_d = 0.25**): **mg sin 30° = 24.53 N**, **F_N = 42.48 N**, **F_f = 10.62 N**, **F_net = 13.91 N** → **a = 2.78 m s⁻²** — mass cancels!",
+     "who": "ethan"
+    },
+    {
+     "id": "pulley1",
+     "start": 300.937,
+     "end": 315.209,
+     "cap": "**Vector:** Pulley trick: **3.0 kg** on a smooth table linked to hanging **2.0 kg** (**M = 5.0 kg**). System **a = 19.62 / 5.0 = 3.92 m s⁻²**. Isolate **3.0 kg**: **T = 3.0 × 3.924 = 11.8 N**!",
+     "who": "vector"
+    },
+    {
+     "id": "fluid1",
+     "start": 315.489,
+     "end": 326.476,
+     "cap": "**Quanta:** Extra IB A.2 forces: **Hooke's law** **F_H = −kx**, **buoyancy** **F_b = ρVg** (fluid **ρ**, submerged **V**), and **Stokes' drag** **F_d = 6πηrv** — terminal balance **F_b + F_d = mg**!",
+     "who": "quanta"
+    }
+   ]
+  },
+  {
+   "id": "momentum",
+   "title": "A.2 Momentum, impulse & collisions",
+   "short": "A.2 Momentum",
+   "card": true,
+   "start": 327.376,
+   "end": 420.012,
+   "lines": [
+    {
+     "id": "mom1",
+     "start": 329.176,
+     "end": 338.989,
+     "cap": "**Dr Lin:** **Momentum** is **p = mv** (vector, **kg m s⁻¹ ≡ N s**). General 2nd Law **F = Δp/Δt** handles flowing mass too — rockets, water jets, and falling sand!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "crick1",
+     "start": 339.269,
+     "end": 355.184,
+     "cap": "**Ethan:** **Impulse J = FΔt = Δp** — watch signs! A **0.15 kg** cricket ball flips from **−30** to **+30 m s⁻¹** in **0.010 s**: **Δp = 0.15(30 − (−30)) = +9.0 N s**, so **F = 900 N**!",
+     "who": "ethan"
+    },
+    {
+     "id": "imp1",
+     "start": 355.464,
+     "end": 366.728,
+     "cap": "**Flux:** Impulse equals the **area under an F–t graph**. Airbags do NOT change **Δp** — they stretch **Δt** (15 ms to 100 ms), slashing peak force **F = Δp/Δt** over sixfold!",
+     "who": "flux"
+    },
+    {
+     "id": "cons1",
+     "start": 367.008,
+     "end": 380.171,
+     "cap": "**Vector:** By Newton's 3rd Law (**F_AB Δt = −F_BA Δt**), any **isolated system** (**ΣF_ext = 0**) conserves momentum: **m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂** — in **2D**, conserve **p_x** and **p_y** separately!",
+     "who": "vector"
+    },
+    {
+     "id": "coll1",
+     "start": 380.451,
+     "end": 392.611,
+     "cap": "**Quanta:** Isolated momentum is ALWAYS conserved! **Elastic** conserves **E_k** too; **inelastic** loses **E_k** to heat or sound; **explosions** raise **E_k** from stored energy!",
+     "who": "quanta"
+    },
+    {
+     "id": "trol1",
+     "start": 392.891,
+     "end": 407.589,
+     "cap": "**Ethan:** Sticky trolleys: **2.0 kg** right at **+4.5 m s⁻¹** hits **1.0 kg** left at **−1.5 m s⁻¹**. **p_i = 9.0 − 1.5 = +7.5 kg m s⁻¹** → **3.0 kg** moves at **+2.5 m s⁻¹** right!",
+     "who": "ethan"
+    },
+    {
+     "id": "trol2",
+     "start": 407.869,
+     "end": 419.112,
+     "cap": "**Quanta:** Energy check: **E_ki = 20.25 + 1.125 = 21.375 J**; **E_kf = ½(3.0)(2.5)² = 9.375 J**. **12.0 J** lost to heat and sound — completely inelastic, momentum still conserved!",
+     "who": "quanta"
+    }
+   ]
+  },
+  {
+   "id": "circular",
+   "title": "A.2 Uniform circular motion",
+   "short": "A.2 Circular motion",
+   "card": true,
+   "start": 420.012,
+   "end": 492.76,
+   "lines": [
+    {
+     "id": "ucm1",
+     "start": 421.812,
+     "end": 441.225,
+     "cap": "**Vector:** Constant speed **v** on radius **r** turns velocity direction — always accelerating inwards! **ω = Δθ/Δt = 2π/T = 2πf** (**rad s⁻¹**), **v = ωr**, **a = v²/r = ω²r = 4π²r/T²**, **F_c = mv²/r**.",
+     "who": "vector"
+    },
+    {
+     "id": "snap1",
+     "start": 441.505,
+     "end": 452.343,
+     "cap": "**Dr Lin:** **Centripetal force** is the inward **resultant** of real forces (tension, friction, gravity, normal) — NEVER an extra FBD arrow! Snap the string: it flies along the **tangent**! And **F_c ⊥ v** means **ZERO work**.",
+     "who": "prof_lin"
+    },
+    {
+     "id": "bend1",
+     "start": 452.623,
+     "end": 466.895,
+     "cap": "**Ethan:** Flat bend: **1200 kg** car, **r = 50.0 m**, **μ_s = 0.60**. Static friction gives **mv²/r ≤ μ_s mg** — mass cancels! **v_max = √(0.60 × 9.81 × 50.0) = 17.2 m s⁻¹**!",
+     "who": "ethan"
+    },
+    {
+     "id": "f1",
+     "start": 467.175,
+     "end": 476.86,
+     "cap": "**Flux:** At Singapore's **Marina Bay Formula 1**, aerodynamic downforce boosts **F_N** without adding mass **m**, multiplying tyre friction **μ_s F_N** for **4g+** cornering!",
+     "who": "flux"
+    },
+    {
+     "id": "loop1",
+     "start": 477.14,
+     "end": 491.86,
+     "cap": "**Vector:** Vertical loops! Bottom: **F_N − mg = mv²/r** (max normal). Top: **F_N + mg = mv²/r**. Minimum contact speed (**F_N = 0**) is **v_min = √(gr)** — teardrop loops tighten top **r**!",
+     "who": "vector"
+    }
+   ]
+  },
+  {
+   "id": "energy",
+   "title": "A.3 Work, energy, power & efficiency",
+   "short": "A.3 Work & Energy",
+   "card": true,
+   "start": 492.76,
+   "end": 592.031,
+   "lines": [
+    {
+     "id": "work1",
+     "start": 494.56,
+     "end": 504.48,
+     "cap": "**Dr Lin:** Constant-force **work** is **W = Fs cos θ** (**1 J = 1 N m**): **θ = 90°** does **zero work**; friction does **negative work**. For a varying force, work is **area under F–s**!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "stores1",
+     "start": 504.76,
+     "end": 519.309,
+     "cap": "**Quanta:** Stores: **E_k = ½mv² = p²/(2m)** (**W_net = ΔE_k**), **ΔE_p = mgΔh**, **E_H = ½kΔx²**. Equal recoil momentum means a **500× lighter bullet** takes **500× more E_k**!",
+     "who": "quanta"
+    },
+    {
+     "id": "sleds1",
+     "start": 519.589,
+     "end": 535.611,
+     "cap": "**Flux:** Frictionless **E_k + E_p + E_H = const** is **path-independent**: steep ramp and gentle curve from **h = 20 m** both hit **v = √(2gh) = 19.8 m s⁻¹** (steep arrives first). With friction along slope **d**: **mgh = ½mv² + F_f d**!",
+     "who": "flux"
+    },
+    {
+     "id": "spring1",
+     "start": 535.891,
+     "end": 548.264,
+     "cap": "**Ethan:** Spring (**k = 800 N m⁻¹**, **Δx = 0.25 m**) fires **0.50 kg** up a smooth ramp: **E_H = 25.0 J** → **v = 10.0 m s⁻¹** → **h = 25.0 / (0.50 × 9.81) = 5.10 m**!",
+     "who": "ethan"
+    },
+    {
+     "id": "pow1",
+     "start": 548.544,
+     "end": 562.603,
+     "cap": "**Vector:** **Power P = ΔW/Δt = Fv** (**1 W = 1 J s⁻¹**). Steady climb needs **F_drive = F_drag + mg sin θ**. **Efficiency η = E_useful / E_total = P_useful / P_total ≤ 1**!",
+     "who": "vector"
+    },
+    {
+     "id": "sankey1",
+     "start": 562.883,
+     "end": 576.237,
+     "cap": "**Quanta:** **Sankey** arrow width is proportional to power: **1000 W** in → **750 W** useful straight (**75%**) + **200 W** thermal + **50 W** sound down. Singapore **MRT regenerative braking** recycles **E_k** into electricity!",
+     "who": "quanta"
+    },
+    {
+     "id": "hoist1",
+     "start": 576.517,
+     "end": 591.131,
+     "cap": "**Dr Lin:** **75%** hoist lifts **400 kg** by **12.0 m** in **16.0 s**: **ΔE_p = 47 088 J** → **P_out = 2.94 kW** → **P_in = 2943 / 0.75 = 3.92 kW** — always check **P_in > P_out**!",
+     "who": "prof_lin"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 592.031,
+   "end": 652.371,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 593.831,
+     "end": 599.356,
+     "cap": "**Dr Lin:** Three Mechanics memory hooks and six IB examiner traps — protect every Theme A mark.",
+     "who": "prof_lin"
+    },
+    {
+     "id": "hooks",
+     "start": 599.636,
+     "end": 610.068,
+     "cap": "**Ethan:** **Spot the Missing Letter** for SUVAT! **SIN Slides, COS Clings** on ramps! And **REAL ONLY** on FBDs — no velocity, no ma, no centrifugal arrow!",
+     "who": "ethan"
+    },
+    {
+     "id": "t1",
+     "start": 610.348,
+     "end": 614.337,
+     "cap": "**Ethan:** Trap 1: dropping the **minus sign** on rebounds (**Δp = m(v − u)**) or head-on collisions!",
+     "who": "ethan"
+    },
+    {
+     "id": "t2",
+     "start": 614.617,
+     "end": 622.276,
+     "cap": "**Flux:** Trap 2: using **SUVAT** with changing acceleration (drag, springs), or **g = 10** instead of **9.81 m s⁻²**!",
+     "who": "flux"
+    },
+    {
+     "id": "t3",
+     "start": 622.556,
+     "end": 630.215,
+     "cap": "**Vector:** Trap 3: drawing **centripetal force** or **ma** on an FBD, or assuming **F_N = mg** on slopes and angled pulls!",
+     "who": "vector"
+    },
+    {
+     "id": "t4",
+     "start": 630.495,
+     "end": 636.959,
+     "cap": "**Dr Lin:** Trap 4: setting static friction to **μ_s F_N** automatically (**F_f ≤ μ_s F_N**) or swapping **sin θ** and **cos θ**!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "t5",
+     "start": 637.239,
+     "end": 643.98,
+     "cap": "**Quanta:** Trap 5: swapping vertical **h** in **mgΔh** with slope **d** in **F_f d**, or inverting efficiency so **P_in < P_out**!",
+     "who": "quanta"
+    },
+    {
+     "id": "t6",
+     "start": 644.26,
+     "end": 651.471,
+     "cap": "**Vector:** Trap 6: leaving angles in **degrees** instead of **radians**, or forgetting **rpm ÷ 60** before **ω = 2πf**!",
+     "who": "vector"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 652.371,
+   "end": 784.653,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 654.171,
+     "end": 659.525,
+     "cap": "**Ethan:** Five rapid A.1–A.3 questions! Say each answer out loud before the timer closes.",
+     "who": "ethan"
+    },
+    {
+     "id": "q1",
+     "start": 659.805,
+     "end": 666.056,
+     "cap": "**Flux:** Question 1: At an oblique projectile's peak (no drag), what are its **velocity** and **acceleration**?",
+     "who": "flux"
+    },
+    {
+     "id": "a1",
+     "start": 670.336,
+     "end": 676.48,
+     "cap": "**Flux:** Horizontal velocity **v = u cos θ** (**v_y = 0**), and acceleration STILL **9.81 m s⁻²** downwards!",
+     "who": "flux"
+    },
+    {
+     "id": "q2",
+     "start": 676.76,
+     "end": 687.619,
+     "cap": "**Vector:** Question 2: A **10 kg** crate rests on a **20°** ramp (**mg sin 20° = 33.6 N**, max static **41.5 N**). True friction force?",
+     "who": "vector"
+    },
+    {
+     "id": "a2",
+     "start": 691.899,
+     "end": 698.811,
+     "cap": "**Vector:** **33.6 N** up the ramp! Static friction self-adjusts (**F_f ≤ μ_s F_N**) so **ΣF = 0**!",
+     "who": "vector"
+    },
+    {
+     "id": "q3",
+     "start": 699.091,
+     "end": 710.013,
+     "cap": "**Ethan:** Question 3: A **0.20 kg** ball hits a wall at **15 m s⁻¹** and rebounds at **10 m s⁻¹** in **0.025 s**. Average force?",
+     "who": "ethan"
+    },
+    {
+     "id": "a3",
+     "start": 714.293,
+     "end": 721.781,
+     "cap": "**Dr Lin:** **200 N**! Sign flip gives **Δp = 0.20(10 − (−15)) = 5.0 N s**, divided by **0.025 s = 200 N**!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "q4",
+     "start": 722.061,
+     "end": 729.443,
+     "cap": "**Vector:** Question 4: Minimum speed at the top of a vertical loop of radius **r**, and work done by centripetal force?",
+     "who": "vector"
+    },
+    {
+     "id": "a4",
+     "start": 733.723,
+     "end": 740.549,
+     "cap": "**Ethan:** **v_min = √(gr)** (**F_N = 0**), and centripetal force does **ZERO work** because **F_c ⊥ v**!",
+     "who": "ethan"
+    },
+    {
+     "id": "q5",
+     "start": 740.829,
+     "end": 747.357,
+     "cap": "**Quanta:** Question 5: A rifle and bullet recoil with equal momentum **p**. Which has more **kinetic energy**, and why?",
+     "who": "quanta"
+    },
+    {
+     "id": "a5",
+     "start": 751.637,
+     "end": 758.293,
+     "cap": "**Quanta:** The lighter **bullet**! By **E_k = p²/(2m)**, kinetic energy is **inversely proportional to mass m**!",
+     "who": "quanta"
+    },
+    {
+     "id": "outro",
+     "start": 758.573,
+     "end": 765.187,
+     "cap": "**Dr Lin:** Clean proof work. Now open **Practise** for the Quick check, flashcards, drills, and AI-marked IB exam questions!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "sting1",
+     "start": 765.467,
+     "end": 774.213,
+     "cap": "**Vector:** Five out of five, Ethan! Welcome to the **Real Forces Only Club** — zero centrifugal arrows and every minus sign intact!",
+     "who": "vector"
+    },
+    {
+     "id": "sting2",
+     "start": 774.493,
+     "end": 783.453,
+     "cap": "**Ethan:** YES! Victory toss — at the peak, acceleration is zero — WAIT, **9.81 m s⁻² downwards**, real forces only!",
+     "who": "ethan"
+    }
+   ]
+  }
+ ],
+ "total": 784.653
+}

@@ -1,0 +1,535 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Bend to the Normal, Mind the Shift!",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 79.929,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 8.813,
+     "cap": "IB Physics Lab P1, Singapore. Today on **Theme C.3–C.5**: **Wave Phenomena, Standing Waves & Doppler**.",
+     "who": "narr"
+    },
+    {
+     "id": "ethan1",
+     "start": 9.093,
+     "end": 24.56,
+     "cap": "**Ethan:** Mark this, Dr Lin! Glass lowers frequency, TIR works air-to-glass, **θ = λ/b** is full width in degrees, nodes sit **1λ** apart, open–closed pipes hit **2f₁**, and approaching sirens use **v + u_s**!",
+     "who": "ethan"
+    },
+    {
+     "id": "lin1",
+     "start": 24.84,
+     "end": 31.752,
+     "cap": "**Dr Lin:** Five textbook C.3–C.5 disasters in one breath, Ethan. Zero out of five before we switch on the laser.",
+     "who": "prof_lin"
+    },
+    {
+     "id": "flux1",
+     "start": 32.032,
+     "end": 45.877,
+     "cap": "**Flux:** Frequency **f** NEVER changes in refraction! Angles measure to the **normal**, TIR needs **n₁ > n₂**, and **[HL]** **θ = λ/b** is the **first minimum** in **radians** — half the central peak!",
+     "who": "flux"
+    },
+    {
+     "id": "vec1",
+     "start": 46.157,
+     "end": 58.552,
+     "cap": "**Vector:** Standing waves transfer **ZERO net energy**, adjacent nodes sit **λ/2** apart, and open–closed pipes allow **ODD harmonics ONLY** — **1, 3, 5**, never **2f₁**!",
+     "who": "vector"
+    },
+    {
+     "id": "quanta1",
+     "start": 58.832,
+     "end": 68.432,
+     "cap": "**Quanta:** Receding galaxies **redshift** (**Δλ/λ ≈ v/c**), and **[HL]** approaching sirens put **v − u_s** on the bottom for a **HIGHER** pitch — never **v + u_s**!",
+     "who": "quanta"
+    },
+    {
+     "id": "ethan2",
+     "start": 68.712,
+     "end": 72.979,
+     "cap": "**Ethan:** Kill the laser beam and rebuild Theme C.3–C.5 before Paper 2!",
+     "who": "ethan"
+    },
+    {
+     "id": "title",
+     "start": 73.259,
+     "end": 78.229,
+     "cap": "**FRAME OF REFERENCE** — Episode 6: Bend to the Normal, Mind the Shift!",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "refract",
+   "title": "C.3 Refraction, Snell's law & TIR",
+   "short": "C.3 Snell & TIR",
+   "card": true,
+   "start": 79.929,
+   "end": 159.912,
+   "lines": [
+    {
+     "id": "wave1",
+     "start": 81.729,
+     "end": 91.543,
+     "cap": "**Dr Lin:** A **wavefront** joins neighbouring points oscillating **in phase**; a **ray** shows energy transfer, always **perpendicular** to wavefronts. Measure every angle to the **NORMAL**, never the surface!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "snell1",
+     "start": 91.823,
+     "end": 107.012,
+     "cap": "**Flux:** Entering denser glass (**n = c/v**, **n₂ > n₁**), **f stays constant** while **v** and **λ** shrink like a marching band hitting mud: **n₁ sin θ₁ = n₂ sin θ₂** — **Fast-to-Slow Towards, Slow-to-Fast Away**!",
+     "who": "flux"
+    },
+    {
+     "id": "tir1",
+     "start": 107.292,
+     "end": 120.647,
+     "cap": "**Vector:** **Total Internal Reflection (TIR)** needs **BOTH** conditions: denser to rarer (**n₁ > n₂**) AND **θ₁ > θ_c**, where refracted **θ₂ = 90°** gives **sin θ_c = n₂ / n₁**!",
+     "who": "vector"
+    },
+    {
+     "id": "fibEx",
+     "start": 120.927,
+     "end": 135.092,
+     "cap": "**Ethan:** Fibre cables carry **>95%** of ocean internet! Core **n₁ = 1.52**, cladding **n₂ = 1.44**: **v = c/1.52 = 1.97 × 10⁸ m s⁻¹**, and **sin θ_c = 1.44/1.52 = 0.9474** → **θ_c = 71.3°**!",
+     "who": "ethan"
+    },
+    {
+     "id": "glass1",
+     "start": 135.372,
+     "end": 146.551,
+     "cap": "**Dr Lin:** Crown glass (**1.50**) into air (**1.00**) gives **sin θ_c = 1.00/1.50 = 0.6667** → **41.8°**. From air INTO glass (**n₁ < n₂**), light ALWAYS refracts — TIR is impossible!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "diff1",
+     "start": 146.831,
+     "end": 159.012,
+     "cap": "**Quanta:** **Diffraction** spreads waves into the shadow past an aperture **b** or obstacle — strongest when **b ≈ λ**, barely curving when **b ≫ λ**. Speed, frequency, and wavelength stay **UNCHANGED**!",
+     "who": "quanta"
+    }
+   ]
+  },
+  {
+   "id": "slits",
+   "title": "C.3 Superposition & double-slit",
+   "short": "C.3 Double Slit",
+   "card": true,
+   "start": 159.912,
+   "end": 245.868,
+   "lines": [
+    {
+     "id": "coh1",
+     "start": 161.712,
+     "end": 176.176,
+     "cap": "**Dr Lin:** By **superposition**, displacements add as vectors. Stable fringes need **coherent** sources (**constant phase difference**, same **f**). Bright maxima sit at **Δ = nλ** (**2πn**); dark minima at **(n + ½)λ** (**[2n+1]π**)!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "ydse1",
+     "start": 176.456,
+     "end": 191.453,
+     "cap": "**Flux:** Shine one red laser through two slits (**d**) onto a wall (**D ≫ d**). Adding a SECOND slit creates **DARKNESS** where crest cancels trough! With **Δ = d sin θ**, uniform fringe spacing is **s = λD / d**!",
+     "who": "flux"
+    },
+    {
+     "id": "scale1",
+     "start": 191.733,
+     "end": 206.816,
+     "cap": "**Vector:** Watch **d** in the denominator of **s = λD / d**! Raising **λ** or **D** widens fringes, but widening **d** **SQUEEZES** them closer! And 1st to 6th bright fringe spans **5** spacings (**k − 1**), NOT 6!",
+     "who": "vector"
+    },
+    {
+     "id": "ydseEx",
+     "start": 207.096,
+     "end": 222.669,
+     "cap": "**Ethan:** Worked example! Red laser **λ = 632 nm**, **d = 0.40 mm**, **D = 2.50 m**. Convert to SI metres: **s = (632 × 10⁻⁹ × 2.50)/(0.40 × 10⁻³) = 3.95 mm**. Central (**0th**) to **4th** bright fringe is **4s = 15.8 mm**!",
+     "who": "ethan"
+    },
+    {
+     "id": "white1",
+     "start": 222.949,
+     "end": 233.872,
+     "cap": "**Quanta:** With **white light**, **Δ = 0** gives a **white central maximum**. Outward, shorter **violet** sits closest to centre and **red** furthest out; after a few orders, fringes overlap and wash out into white!",
+     "who": "quanta"
+    },
+    {
+     "id": "water1",
+     "start": 234.152,
+     "end": 244.968,
+     "cap": "**Dr Lin:** Submerge the double-slit rig in water (**n = 1.33**)! Frequency stays fixed, wavelength shrinks to **λ / n**, and fringe spacing **s** shrinks by **1 / n** — **25% tighter**!",
+     "who": "prof_lin"
+    }
+   ]
+  },
+  {
+   "id": "grating",
+   "title": "C.3 [HL] Single-slit & gratings",
+   "short": "C.3 [HL] Gratings",
+   "card": true,
+   "start": 245.868,
+   "end": 353.48,
+   "lines": [
+    {
+     "id": "ss1",
+     "start": 247.668,
+     "end": 261.172,
+     "cap": "**Dr Lin:** **[HL]** Pairing wavelets **b/2** apart in slit **b** gives the **FIRST MINIMUM** at **θ ≈ λ/b** (**RADIANS**)! Central width **2λ/b** is **TWICE** every secondary peak (**4.5%**, **1.6%**); narrower **b** widens it!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "mod1",
+     "start": 261.452,
+     "end": 278.945,
+     "cap": "**Flux:** **[HL]** Double-slit fringes (**λ/d**) are **modulated** by the single-slit envelope (**λ/b**). **Missing orders** vanish at **n/m = d/b**! With **d = 0.24 mm**, **b = 0.08 mm** (**d/b = 3**), orders **±3** vanish, leaving **5** central peaks!",
+     "who": "flux"
+    },
+    {
+     "id": "modEx",
+     "start": 279.225,
+     "end": 296.228,
+     "cap": "**Ethan:** **[HL]** Example! **λ = 600 nm**, **b = 0.080 mm**, **d = 0.32 mm**, **D = 1.60 m**. **θ = λ/b = 7.50 × 10⁻³ rad** → full central width **2Dθ = 24.0 mm**! **d/b = 4** → **n = 4** missing, **2(4) − 1 = 7** bright fringes inside!",
+     "who": "ethan"
+    },
+    {
+     "id": "grat1",
+     "start": 296.508,
+     "end": 312.231,
+     "cap": "**Vector:** **[HL]** A **diffraction grating** has **N** slits spaced **d = 1/(lines m⁻¹)**, giving sharp **MAXIMA** at **nλ = d sin θ**! NEVER use small angles (**y = D tan θ**)! Since **sin θ ≤ 1**, round **d/λ** **DOWN** for **n_max** (**2n_max + 1** spots)!",
+     "who": "vector"
+    },
+    {
+     "id": "slitsN",
+     "start": 312.511,
+     "end": 323.049,
+     "cap": "**Quanta:** **[HL]** Illuminate more slits **N** (fixed **d**): angles **θ** stay **UNCHANGED**, peak intensity scales as **N²**, and width narrows as **1/N** — a tiny shift curls all **N** phasors into a closed zero-sum polygon!",
+     "who": "quanta"
+    },
+    {
+     "id": "gratEx",
+     "start": 323.329,
+     "end": 340.119,
+     "cap": "**Ethan:** **[HL]** Grating example! **600 lines mm⁻¹** → **d = 1.667 × 10⁻⁶ m**, **λ = 500 nm**. For **n = 2**: **sin θ = 0.600** → **θ = 36.9°**! **d/λ = 3.33** → round down to **n_max = 3**, **2(3) + 1 = 7** maxima!",
+     "who": "ethan"
+    },
+    {
+     "id": "gwhite",
+     "start": 340.399,
+     "end": 352.58,
+     "cap": "**Dr Lin:** **[HL]** White light gives white **n = 0**, then bends **RED** more than **violet** (**OPPOSITE** to a prism)! Exoplanet spectrographs use this; from **n = 2** spectra overlap (**3×400 < 2×700**)!",
+     "who": "prof_lin"
+    }
+   ]
+  },
+  {
+   "id": "standing",
+   "title": "C.4 Standing waves & resonance",
+   "short": "C.4 Standing Waves",
+   "card": true,
+   "start": 353.48,
+   "end": 483.196,
+   "lines": [
+    {
+     "id": "form1",
+     "start": 355.28,
+     "end": 369.936,
+     "cap": "**Dr Lin:** **C.4 Standing Waves:** two progressive waves of equal **f**, **λ**, and **A** travel in **opposite directions** and superpose — **ZERO net energy transfer**, **0** at **nodes (N)**, max at **antinodes (A)**!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "space1",
+     "start": 370.216,
+     "end": 388.157,
+     "cap": "**Vector:** Between adjacent nodes: **IN PHASE (0 rad)**; across a node: **antiphase (π)**. **N–N = λ/2** (NEVER **λ**), **N–A = λ/4**! On a string, **v = √(T/μ)** raises every harmonic when tightened!",
+     "who": "vector"
+    },
+    {
+     "id": "pipes1",
+     "start": 388.437,
+     "end": 410.219,
+     "cap": "**Flux:** Closed/fixed ends = **disp. nodes (N)** (**press. antinodes**); open = **antinodes (A)**. Strings & open–open: **λ_n = 2L/n** (**ALL**); open–closed: **ODD ONLY** (**4L/[2k−1]**)! Open bottle → **octave up**!",
+     "who": "flux"
+    },
+    {
+     "id": "pipeEx",
+     "start": 410.499,
+     "end": 425.923,
+     "cap": "**Ethan:** Organ pipe (**L = 0.85 m**, **v = 340 m s⁻¹**)! Open–closed: **λ₁ = 3.40 m** → **f₁ = 100 Hz**, next **3rd = 300 Hz** (NOT 200!). Open–open: **λ₁ = 1.70 m** → **f₁ = 200 Hz**, next **2nd = 400 Hz**!",
+     "who": "ethan"
+    },
+    {
+     "id": "mystEx",
+     "start": 426.203,
+     "end": 443.461,
+     "cap": "**Vector:** Mystery pipe! Consecutive resonances **420 Hz** & **700 Hz** (**v = 340**). Ratio **420/700 = 3/5** (odd integers → **open–closed**)! **Δf = 2f₁ = 280 Hz** → **f₁ = 140 Hz**, so **L = 340/(4 × 140) = 0.607 m**!",
+     "who": "vector"
+    },
+    {
+     "id": "damp1",
+     "start": 443.741,
+     "end": 456.157,
+     "cap": "**Quanta:** Three **damping** regimes: **light** decays exponentially over many swings; **critical** returns to equilibrium in the **shortest time without oscillating** (car shocks & meters); **heavy** creeps back slowly with no swing!",
+     "who": "quanta"
+    },
+    {
+     "id": "res1",
+     "start": 456.437,
+     "end": 469.685,
+     "cap": "**Dr Lin:** Forced **resonance** hits at **f_d = f₀** (natural frequency): max energy transfer and peak amplitude! Adding damping **lowers** the peak, **broadens** the curve, and **shifts** it slightly **below f₀**!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "tmd1",
+     "start": 469.965,
+     "end": 482.296,
+     "cap": "**Ethan:** Taipei 101 tunes a giant damped pendulum to its swaying **f₀** to soak up wind and earthquake energy! And real open pipes add an **end correction e** (**L_eff = L + e**), nudging pitch slightly lower!",
+     "who": "ethan"
+    }
+   ]
+  },
+  {
+   "id": "doppler",
+   "title": "C.5 Doppler effect (SL & HL)",
+   "short": "C.5 Doppler Effect",
+   "card": true,
+   "start": 483.196,
+   "end": 594.243,
+   "lines": [
+    {
+     "id": "wf1",
+     "start": 484.996,
+     "end": 501.572,
+     "cap": "**Flux:** **C.5 Doppler!** A **moving source** compresses **λ'** ahead (**higher f'**) and stretches **λ'** behind (**lower f'**), at fixed air speed **v**. A **moving observer** leaves medium **λ UNCHANGED** (**v ± u_o**)!",
+     "who": "flux"
+    },
+    {
+     "id": "em1",
+     "start": 501.852,
+     "end": 517.404,
+     "cap": "**Quanta:** **SL Core — EM Doppler (v ≪ c):** No medium, always speed **c**, so **Δf/f ≈ Δλ/λ ≈ v/c**! Receding galaxies give longer **λ** (**redshift** — expanding Universe!); approaching stars give shorter **λ** (**blueshift**)!",
+     "who": "quanta"
+    },
+    {
+     "id": "galEx",
+     "start": 517.684,
+     "end": 533.193,
+     "cap": "**Ethan:** **SL** Galaxy! Lab H-α **656.3 nm** shifts to **669.4 nm** (**redshifted**, **receding**). **Δλ = 13.1 nm** → **v = (13.1/656.3) × 3.00 × 10⁸ = 5.99 × 10⁶ m s⁻¹** (~**2% of c**)!",
+     "who": "ethan"
+    },
+    {
+     "id": "hlEq",
+     "start": 533.473,
+     "end": 547.447,
+     "cap": "**Dr Lin:** **[HL]** Source: **f' = f [v/(v ∓ u_s)]** (**λ'** shifts). Observer: **f' = f [(v ± u_o)/v]** (**λ** fixed). **Top = Observer, Bottom = Source; Approach = Bigger f'**!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "asym1",
+     "start": 547.727,
+     "end": 563.407,
+     "cap": "**Vector:** **[HL]** Asymmetry shocker! **600 Hz** siren, **30 m s⁻¹** approach (**v = 340**). Moving **siren**: **600 × 340/310 = 658.1 Hz**; moving **you**: **600 × 370/340 = 652.9 Hz**! Different because sound moves in air!",
+     "who": "vector"
+    },
+    {
+     "id": "ambEx",
+     "start": 563.687,
+     "end": 579.537,
+     "cap": "**Ethan:** **[HL]** Ambulance (**20 m s⁻¹**, **680 Hz**, **v = 340**): approaching **680 × 340/320 = 723 Hz**; receding **680 × 340/360 = 642 Hz**! Speedboat approaching parked **400 Hz** foghorn at **17 m s⁻¹**: **400 × 357/340 = 420 Hz**!",
+     "who": "ethan"
+    },
+    {
+     "id": "dbl1",
+     "start": 579.817,
+     "end": 593.343,
+     "cap": "**Quanta:** **[HL]** Reflected **echoes** (radar & blood-flow ultrasound) shift **TWICE**: target receives as observer, re-emits as source → **f'' = f(v+u)/(v−u)** (**Δf/f ≈ 2u/v** or **2v/c**)! Hit **u_s = v** and **v − u_s = 0** builds a **sonic boom**!",
+     "who": "quanta"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 594.243,
+   "end": 690.615,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 596.043,
+     "end": 602.741,
+     "cap": "**Dr Lin:** Four Theme C.3–C.5 memory hooks and six IB examiner traps — protect every wave and Doppler mark.",
+     "who": "prof_lin"
+    },
+    {
+     "id": "hooks",
+     "start": 603.021,
+     "end": 617.357,
+     "cap": "**Ethan:** **FST – SFA**! **Open–Closed = Odd Only (1, 3, 5)**! **Red = Receding; Blue = Coming closer**! **[HL] Top = Observer, Bottom = Source; Approach = Bigger f'**!",
+     "who": "ethan"
+    },
+    {
+     "id": "t1",
+     "start": 617.637,
+     "end": 628.304,
+     "cap": "**Flux:** Trap 1: measuring Snell angles to the **surface** instead of the **normal** (subtract from **90°**!), changing **f** in glass, or trying TIR without **n₁ > n₂**!",
+     "who": "flux"
+    },
+    {
+     "id": "t2",
+     "start": 628.584,
+     "end": 641.192,
+     "cap": "**Vector:** Trap 2: counting fringes 1 to 6 as 6 spacings instead of **5 (k − 1)**, skipping **mm/nm → m**, or thinking wider **d** widens **s = λD/d** (it **squeezes** them!)!",
+     "who": "vector"
+    },
+    {
+     "id": "t3",
+     "start": 641.472,
+     "end": 654.677,
+     "cap": "**Ethan:** Trap 3 **[HL]**: reading single-slit **θ = λ/b** as full width or degrees — it's the **FIRST MINIMUM** (half-width) in **RADIANS** (full **2λ/b**)! Never mix it up with grating **MAXIMA** **nλ = d sin θ**!",
+     "who": "ethan"
+    },
+    {
+     "id": "t4",
+     "start": 654.957,
+     "end": 664.813,
+     "cap": "**Dr Lin:** Trap 4 **[HL]**: plugging lines/mm as **d** instead of **1/(N × 10³)**, using small-angle **s = λD/d** on a grating, or rounding **d/λ** **UP** instead of **DOWN** for **n_max**!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "t5",
+     "start": 665.093,
+     "end": 678.469,
+     "cap": "**Vector:** Trap 5: putting adjacent nodes **1λ** apart (it's **λ/2**!), inverting closed-pipe sketches (displacement **node** = pressure **antinode**), or giving **2f₁** as an open–closed pipe's next mode (it's **3f₁**!)!",
+     "who": "vector"
+    },
+    {
+     "id": "t6",
+     "start": 678.749,
+     "end": 689.715,
+     "cap": "**Quanta:** Trap 6 **[HL]**: treating moving source and observer shifts as equal (**v/(v−u) > (v+u)/v**), changing **λ** for a moving observer, or forgetting **×2** in reflected radar & ultrasound!",
+     "who": "quanta"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 690.615,
+   "end": 831.068,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 692.415,
+     "end": 698.708,
+     "cap": "**Ethan:** Five rapid C.3–C.5 questions! Say each answer out loud before the timer closes.",
+     "who": "ethan"
+    },
+    {
+     "id": "q1",
+     "start": 698.988,
+     "end": 710.572,
+     "cap": "**Flux:** Question 1: Light enters crown glass (**n = 1.50**) from air (**1.00**). What happens to **f** and **λ**, and what is **θ_c** going back from glass to air?",
+     "who": "flux"
+    },
+    {
+     "id": "a1",
+     "start": 714.852,
+     "end": 721.487,
+     "cap": "**Flux:** **f stays constant**, **λ decreases**, and **θ_c = 41.8°**! From **sin θ_c = 1.00/1.50 = 0.6667** → **41.8°**!",
+     "who": "flux"
+    },
+    {
+     "id": "q2",
+     "start": 721.767,
+     "end": 732.369,
+     "cap": "**Dr Lin:** Question 2 **[HL]**: Red light (**620 nm**) hits a **500 lines mm⁻¹** grating normally. Find the highest order **n_max** and total bright maxima!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "a2",
+     "start": 736.649,
+     "end": 743.583,
+     "cap": "**Dr Lin:** **n_max = 3** and **7 bright maxima**! **d = 2000 nm**, **2000/620 = 3.23** → round **DOWN** to **3**, total **2(3) + 1 = 7**!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "q3",
+     "start": 743.863,
+     "end": 755.98,
+     "cap": "**Vector:** Question 3: An open–closed pipe has fundamental **f₁ = 125 Hz**. Find its next higher resonant frequency, and the phase difference between two points inside one loop!",
+     "who": "vector"
+    },
+    {
+     "id": "a3",
+     "start": 760.26,
+     "end": 766.831,
+     "cap": "**Vector:** **375 Hz** (3rd harmonic — odd only!) and **0 rad (IN PHASE)**! All points between adjacent nodes oscillate in phase!",
+     "who": "vector"
+    },
+    {
+     "id": "q4",
+     "start": 767.111,
+     "end": 777.735,
+     "cap": "**Quanta:** Question 4: A star's **500 nm** line is **blueshifted** by **0.25 nm**. Is it approaching or receding, and what is its speed (**c = 3.00 × 10⁵ km s⁻¹**)?",
+     "who": "quanta"
+    },
+    {
+     "id": "a4",
+     "start": 782.015,
+     "end": 785.023,
+     "cap": "**Quanta:** **Approaching at 150 km s⁻¹**! Blueshift means coming closer, and **v = 3.00 × 10⁵ × (0.25/500) = 150 km s⁻¹**!",
+     "who": "quanta"
+    },
+    {
+     "id": "q5",
+     "start": 785.303,
+     "end": 799.084,
+     "cap": "**Ethan:** Question 5 **[HL]**: A parked **400 Hz** foghorn sounds in **340 m s⁻¹** air while a speedboat drives toward it at **17 m s⁻¹**. Does air **λ** change, and what **f'** is heard?",
+     "who": "ethan"
+    },
+    {
+     "id": "a5",
+     "start": 803.364,
+     "end": 807.503,
+     "cap": "**Dr Lin:** **Air λ is UNCHANGED**, and **f' = 420 Hz**! Moving observer approaching: **400 × (340 + 17)/340 = 400 × 1.05 = 420 Hz**!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "outro",
+     "start": 807.783,
+     "end": 814.78,
+     "cap": "**Dr Lin:** Coherent perfection. Now open **Practise** for the Quick check, flashcards, drills, and AI-marked IB exam questions!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "sting1",
+     "start": 815.06,
+     "end": 822.292,
+     "cap": "**Flux:** Five out of five, Ethan! Welcome to the **Normal First, Odd Pipes Club** — radians locked, orders rounded down!",
+     "who": "flux"
+    },
+    {
+     "id": "sting2",
+     "start": 822.572,
+     "end": 829.868,
+     "cap": "**Ethan:** YES! Approaching sirens use **v + u_s** — WAIT, **v − u_s** on the bottom! Bend to the normal, mind the shift!",
+     "who": "ethan"
+    }
+   ]
+  }
+ ],
+ "total": 831.068
+}

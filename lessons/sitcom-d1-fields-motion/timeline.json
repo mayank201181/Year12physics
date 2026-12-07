@@ -1,0 +1,500 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Negative Wells, Zero Work!",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 75.94,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 9.069,
+     "cap": "IB Physics Lab P1, Singapore. Today on **Theme D.1–D.3**: **Gravitational, Electric & Magnetic Fields**.",
+     "who": "narr"
+    },
+    {
+     "id": "ethan1",
+     "start": 9.349,
+     "end": 21.424,
+     "cap": "**Ethan:** Easy marks, Dr Lin! The ISS floats in **zero gravity**, drag **slows** satellites down, bigger charges pull **harder**, magnetic fields **speed up** protons, and parallel currents **repel**!",
+     "who": "ethan"
+    },
+    {
+     "id": "lin1",
+     "start": 21.704,
+     "end": 27.571,
+     "cap": "**Dr Lin:** Five textbook Theme D disasters in one breath, Ethan. Zero out of five before we switch on the coils.",
+     "who": "prof_lin"
+    },
+    {
+     "id": "flux1",
+     "start": 27.851,
+     "end": 41.739,
+     "cap": "**Flux:** Gravity at the ISS is still **89%** of surface strength — continuous **free fall**! And **[HL]** **V_g = −GM/r** is ALWAYS **negative**, while drag actually **speeds** satellites up!",
+     "who": "flux"
+    },
+    {
+     "id": "vec1",
+     "start": 42.019,
+     "end": 54.947,
+     "cap": "**Vector:** Magnetic force **F = qvB sin θ** stays **⊥ v**, so it does **ZERO work** — direction only, NEVER speed! And for an **electron**, flip your left-hand current finger!",
+     "who": "vector"
+    },
+    {
+     "id": "quanta1",
+     "start": 55.227,
+     "end": 64.229,
+     "cap": "**Quanta:** Unequal charges feel **EQUAL-magnitude** Newton 3rd-law forces! Millikan proved **charge quantization**, and same-direction parallel currents **ATTRACT**!",
+     "who": "quanta"
+    },
+    {
+     "id": "ethan2",
+     "start": 64.509,
+     "end": 69.075,
+     "cap": "**Ethan:** Cut the magnet power and rebuild Theme D.1–D.3 before Paper 2!",
+     "who": "ethan"
+    },
+    {
+     "id": "title",
+     "start": 69.355,
+     "end": 74.24,
+     "cap": "**FRAME OF REFERENCE** — Episode 7: Negative Wells, Zero Work!",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "gravity",
+   "title": "D.1 Gravitation, orbits & Kepler",
+   "short": "D.1 Gravity & Orbits",
+   "card": true,
+   "start": 75.94,
+   "end": 175.037,
+   "lines": [
+    {
+     "id": "iss1",
+     "start": 77.74,
+     "end": 91.287,
+     "cap": "**Dr Lin:** A **field** exerts a non-contact force on mass, charge, or current. At the ISS (**h = 400 km**), **(6370/6770)² ≈ 89%** of surface gravity still pulls — continuous **free fall** at **7.67 km s⁻¹**, NOT zero gravity!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "newt1",
+     "start": 91.567,
+     "end": 111.065,
+     "cap": "**Flux:** **Newton's Law**: **F = Gm₁m₂/r²** (**r = R + h** centre-to-centre). **g = F/m = GM/r²** (N kg⁻¹) points radially **inward**, uniform **9.81** locally, and linear **g ∝ r** inside a uniform sphere!",
+     "who": "flux"
+    },
+    {
+     "id": "orb1",
+     "start": 111.345,
+     "end": 129.351,
+     "cap": "**Vector:** Gravity supplies centripetal force: **GMm/r² = mv²/r** → **v = √(GM/r)** (**m** cancels; higher orbits are **SLOWER**!). With **v = 2πr/T**, **Kepler's 3rd Law**: **T² = (4π²/GM) r³** (plot **T²** vs **r³** to weigh stars!).",
+     "who": "vector"
+    },
+    {
+     "id": "geo1",
+     "start": 129.631,
+     "end": 142.644,
+     "cap": "**Quanta:** A **geostationary** satellite stays fixed over one spot by meeting three conditions: period **T = 24 h (86 400 s)**, directly above the **equator**, and moving **west-to-east** — locking at **r = 4.22 × 10⁷ m** (altitude **~35 800 km**)!",
+     "who": "quanta"
+    },
+    {
+     "id": "issEx",
+     "start": 142.924,
+     "end": 159.159,
+     "cap": "**Ethan:** ISS Example! **M = 5.97 × 10²⁴ kg**, **r = 6.37 × 10⁶ + 0.40 × 10⁶ = 6.77 × 10⁶ m**. **(a)** **g = 8.69 N kg⁻¹**! **(b)** **v = √(GM/r) = 7.67 × 10³ m s⁻¹**! **(c)** **T = 2πr/v = 5546 s = 92.4 min**!",
+     "who": "ethan"
+    },
+    {
+     "id": "kepEx",
+     "start": 159.439,
+     "end": 174.137,
+     "cap": "**Vector:** **Kepler Ratio Shortcut!** Moon A (**2.0 × 10⁵ km**) takes **3.0 days**; Moon B (**8.0 × 10⁵ km**, **4×** radius) orbits the same planet. Cancel **G** and **M**: **(T_B/T_A)² = 4³ = 64** → **T_B = 8 × 3.0 = 24 days**!",
+     "who": "vector"
+    }
+   ]
+  },
+  {
+   "id": "potentials",
+   "title": "D.1–D.2 [HL] Potentials & escape",
+   "short": "D.1–D.2 [HL] Potentials",
+   "card": true,
+   "start": 175.037,
+   "end": 308.913,
+   "lines": [
+    {
+     "id": "vg1",
+     "start": 176.837,
+     "end": 192.859,
+     "cap": "**Dr Lin:** **[HL]** **Gravitational potential V_g = −GM/r** (work per unit mass from **∞**, **J kg⁻¹**) and **E_p = −GMm/r** are **negative SCALARS** (**V_g = 0** at **∞**): climbing outward needs **W = m ΔV_g > 0**!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "drag1",
+     "start": 193.139,
+     "end": 212.957,
+     "cap": "**Flux:** **[HL]** Circular orbit triad: **E_k = +GMm/(2r)**, **E_p = −GMm/r**, **E_T = −GMm/(2r) < 0** (bound!). Atmospheric drag lowers **E_T** (more negative), shrinking **r** — so the satellite **SPEEDS UP**!",
+     "who": "flux"
+    },
+    {
+     "id": "esc1",
+     "start": 213.237,
+     "end": 230.368,
+     "cap": "**Vector:** **[HL]** To **escape** to infinity with zero speed, set **E_T = 0**: **½mv_esc² − GMm/r = 0** → **v_esc = √(2GM/r) = √(2gr) = √2 · v_orb ≈ 1.414 v_orb** — a **41.4%** boost doubles **E_k**, independent of mass or launch angle!",
+     "who": "vector"
+    },
+    {
+     "id": "marsEx",
+     "start": 230.648,
+     "end": 246.755,
+     "cap": "**Ethan:** **[HL]** Mars Example! **M = 6.42 × 10²³ kg**, **R = 3.39 × 10⁶ m**. **(a)** **V_g = −GM/R = −1.26 × 10⁷ J kg⁻¹** (keep the minus!). **(b)** **v_esc = √(−2V_g) = 5.03 × 10³ m s⁻¹** (**5.03 km s⁻¹**)!",
+     "who": "ethan"
+    },
+    {
+     "id": "ve1",
+     "start": 247.035,
+     "end": 261.947,
+     "cap": "**Quanta:** **[HL]** **Electric potential V_e = kq/r** (work per unit **POSITIVE** charge from **∞**, V; **W = q ΔV_e**) carries the sign of **q** (**+** hill, **−** well) — add scalar potentials **algebraically**, NEVER as components!",
+     "who": "quanta"
+    },
+    {
+     "id": "midEx",
+     "start": 262.227,
+     "end": 278.632,
+     "cap": "**Ethan:** **[HL]** Midpoint Example! **q₁ = +4.0 μC**, **q₂ = −2.0 μC**, **0.60 m** apart → midpoint **r = 0.30 m**. Add signs: **q₁ + q₂ = +2.0 μC** → **V_e = (8.99 × 10⁹ × 2.0 × 10⁻⁶)/0.30 = +6.0 × 10⁴ V**!",
+     "who": "ethan"
+    },
+    {
+     "id": "eqp1",
+     "start": 278.912,
+     "end": 294.912,
+     "cap": "**Dr Lin:** **[HL]** **g = −ΔV_g/Δr**, **E = −ΔV_e/Δr**: field lines cross **equipotentials at 90°** (zero work along them; equal **ΔV** steps widen outward!). **Scalar = Single r; Vector = Squared r²**!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "neut1",
+     "start": 295.192,
+     "end": 308.013,
+     "cap": "**Flux:** **[HL]** Earth–Moon trap! Where vector fields cancel (**g = 0**), is **V_g** zero? **NO!** Negative scalars add to a negative **saddle peak** (**V_total < 0**) where only the **gradient ΔV_g/Δr = 0**!",
+     "who": "flux"
+    }
+   ]
+  },
+  {
+   "id": "elecfields",
+   "title": "D.2 Coulomb, Millikan & B-fields",
+   "short": "D.2 Electric & B-Fields",
+   "card": true,
+   "start": 308.913,
+   "end": 413.195,
+   "lines": [
+    {
+     "id": "coul1",
+     "start": 310.713,
+     "end": 326.777,
+     "cap": "**Quanta:** For two protons, **F_e/F_g ≈ 1.2 × 10³⁶**, yet gravity rules stars because **±** cancel! Charge is **conserved & quantized** (**q = ne**). **Coulomb's Law**: **F = kq₁q₂/r²** — **EQUAL** Newton 3rd-law forces!",
+     "who": "quanta"
+    },
+    {
+     "id": "efld1",
+     "start": 327.057,
+     "end": 343.569,
+     "cap": "**Flux:** **E = F/q** is force per unit **POSITIVE** test charge (**N C⁻¹ ≡ V m⁻¹**). Lines leave **+**, enter **−**, never cross; negative charges accelerate **opposite** to **E**. Parallel plates give uniform **E = V/d**!",
+     "who": "flux"
+    },
+    {
+     "id": "zeroEx",
+     "start": 343.849,
+     "end": 362.239,
+     "cap": "**Vector:** Zero-field **square-root shortcut**! **q₁ = +3.0 μC**, **q₂ = +12.0 μC**, **0.30 m** apart: **((0.30 − x)/x)² = 12/3 = 4**. Root BOTH sides immediately: **(0.30 − x)/x = 2** → **3x = 0.30** → **x = 0.10 m** from **q₁**!",
+     "who": "vector"
+    },
+    {
+     "id": "mill1",
+     "start": 362.519,
+     "end": 377.58,
+     "cap": "**Dr Lin:** **Millikan** hovered charged oil drops between parallel plates when **qE = q(V/d) = mg** → **q = mgd/V**. Every drop held an integer multiple of **1.60 × 10⁻¹⁹ C**, proving **charge quantization**!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "millEx",
+     "start": 377.86,
+     "end": 394.777,
+     "cap": "**Ethan:** Millikan Example! **m = 3.2 × 10⁻¹⁵ kg**, **d = 0.010 m**, top plate **+981 V** → **E = 9.81 × 10⁴ V m⁻¹** down. Upward **F_e** → **negative** drop! **q = −3.2 × 10⁻¹⁹ C** (**2 excess electrons**)!",
+     "who": "ethan"
+    },
+    {
+     "id": "mag1",
+     "start": 395.057,
+     "end": 412.295,
+     "cap": "**Flux:** **Magnetic fields** (**B**, T) come from **moving charges** & spin — no monopoles, so lines form **closed loops**! **Right-Hand Grip**: wire (thumb = **I**, fingers = **B**); uniform solenoid (fingers = **I**, thumb = **North**)!",
+     "who": "flux"
+    }
+   ]
+  },
+  {
+   "id": "cyclotron",
+   "title": "D.3 Charges in B & mass spec",
+   "short": "D.3 Cyclotron & Spec",
+   "card": true,
+   "start": 413.195,
+   "end": 509.644,
+   "lines": [
+    {
+     "id": "lor1",
+     "start": 414.995,
+     "end": 434.387,
+     "cap": "**Vector:** Moving charges feel **F = qvB sin θ** (**0** if stationary or parallel). **Fleming Left-Hand (FBI)**: **Thumb = Force**, **1st = B**, **2nd = +current I**. **ELECTRON FLIP**: point 2nd finger **OPPOSITE** to **v**!",
+     "who": "vector"
+    },
+    {
+     "id": "cyc1",
+     "start": 434.667,
+     "end": 455.403,
+     "cap": "**Dr Lin:** Since **F ⊥ v**, static **B** does **ZERO work** (direction only, never **E_k**)! Perpendicular entry traces a **circle**: **r = mv/(qB)** and **T = 2πm/(qB)** (**independent of speed**; oblique entry → **helix**, Aurora Borealis)!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "vsel1",
+     "start": 455.683,
+     "end": 476.355,
+     "cap": "**Flux:** **Bainbridge Mass Spectrometer!** Crossed **E** and **B** select **v = E/B** (**qE = qvB**, independent of **q, m**!). Deflection **B'** bends semicircles **r = mv/(qB')**, separated on detector by **DIAMETER Δd = 2(r₂ − r₁)**!",
+     "who": "flux"
+    },
+    {
+     "id": "specEx",
+     "start": 476.635,
+     "end": 492.933,
+     "cap": "**Ethan:** Carbon-12 Example! **E = 4.0 × 10⁴ V m⁻¹**, **B = 0.20 T**, **q = +1.60 × 10⁻¹⁹ C**, **m = 1.992 × 10⁻²⁶ kg**. **(a)** **v = E/B = 2.0 × 10⁵ m s⁻¹**! **(b)** **r = mv/(qB) = 0.125 m (12.5 cm)** — detector hit at **diameter 2r = 25.0 cm**!",
+     "who": "ethan"
+    },
+    {
+     "id": "evsb1",
+     "start": 493.213,
+     "end": 508.744,
+     "cap": "**Quanta:** Perpendicular entry showdown! Uniform **E-field**: constant force direction → **PARABOLA**, speed & **E_k INCREASE**! Uniform **B-field**: force rotates **⊥ v** → **CIRCLE**, speed & **E_k CONSTANT**!",
+     "who": "quanta"
+    }
+   ]
+  },
+  {
+   "id": "wires",
+   "title": "D.3 Currents & parallel wires",
+   "short": "D.3 Currents & Wires",
+   "card": true,
+   "start": 509.644,
+   "end": 570.741,
+   "lines": [
+    {
+     "id": "bil1",
+     "start": 511.444,
+     "end": 527.807,
+     "cap": "**Vector:** Straight wire of length **L** in **B** feels **F = BIL sin θ** — from summing **N = nAL** electrons (**I = nAve**)! In motors, the **battery & Hall electric field** supply the work — NEVER static **B**!",
+     "who": "vector"
+    },
+    {
+     "id": "par1",
+     "start": 528.087,
+     "end": 543.745,
+     "cap": "**Flux:** Parallel wires give **F/L = μ₀I₁I₂/(2πr)** (**μ₀/2π = 2.00 × 10⁻⁷**). **Same direction = Friends (ATTRACT)**; **Opposite = Foes (REPEL)** — equal Newton 3rd-law forces even when **I₁ ≠ I₂**!",
+     "who": "flux"
+    },
+    {
+     "id": "parEx",
+     "start": 544.025,
+     "end": 558.681,
+     "cap": "**Ethan:** Power-Cable Example! **r = 0.10 m**, **I₁ = 5.0 A** & **I₂ = 8.0 A** same direction, **L = 2.0 m**: **F/L = (2.00 × 10⁻⁷ × 5.0 × 8.0)/0.10 = 8.0 × 10⁻⁵ N m⁻¹** → **F = 1.6 × 10⁻⁴ N**, **ATTRACTIVE** toward the **5.0 A** cable!",
+     "who": "ethan"
+    },
+    {
+     "id": "sumD",
+     "start": 558.961,
+     "end": 569.841,
+     "cap": "**Dr Lin:** Unified **Theme D**: Gravity (**1/r²** inward, negative **[HL]** wells) and Electricity (**1/r²** ± charges, **[HL]** signed potentials) share inverse-square geometry — while Magnetism acts ONLY on **moving** charges with **zero work**!",
+     "who": "prof_lin"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 570.741,
+   "end": 661.033,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 572.541,
+     "end": 578.216,
+     "cap": "**Dr Lin:** Three Theme D.1–D.3 memory hooks and six IB examiner traps — protect every field and orbit mark.",
+     "who": "prof_lin"
+    },
+    {
+     "id": "hooks",
+     "start": 578.496,
+     "end": 593.792,
+     "cap": "**Ethan:** **FBI** Left-Hand Rule (**F**orce, **B**-field, **I**)! **[HL] Scalar Potential = Single r; Vector Field = Squared r²**! Parallel wires: **Same = Friends (Attract); Opposite = Foes (Repel)**!",
+     "who": "ethan"
+    },
+    {
+     "id": "t1",
+     "start": 594.072,
+     "end": 604.653,
+     "cap": "**Flux:** Trap 1: forgetting **r = R + h** centre-to-centre, or skipping **cm/km → m** and **hours/days → s** in **E = V/d** and Kepler's Third Law!",
+     "who": "flux"
+    },
+    {
+     "id": "t2",
+     "start": 604.933,
+     "end": 616.709,
+     "cap": "**Dr Lin:** Trap 2 **[HL]**: dropping minus signs on **V_g = −GM/r** or **E_T = −GMm/(2r)**, or saying **V_g = 0** at the Earth–Moon neutral point (**gradient** is zero; **V_g < 0**!)!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "t3",
+     "start": 616.989,
+     "end": 627.656,
+     "cap": "**Ethan:** Trap 3 **[HL]**: mixing **1/r** (potential) with **1/r²** (field/force), forgetting to square **r**, or dropping **√2** between **v_esc** and **v_orb**!",
+     "who": "ethan"
+    },
+    {
+     "id": "t4",
+     "start": 627.936,
+     "end": 638.411,
+     "cap": "**Quanta:** Trap 4: omitting **POSITIVE** test charge when defining **E** or **V_e**, or saying bigger charges exert bigger forces (Newton's 3rd law: **EQUAL**!)!",
+     "who": "quanta"
+    },
+    {
+     "id": "t5",
+     "start": 638.691,
+     "end": 650.595,
+     "cap": "**Vector:** Trap 5: forgetting to flip your left-hand second finger **OPPOSITE** to an **electron's** velocity — or thinking static **B** speeds up protons (**zero work**; **E** = parabola, **B** = circle!)!",
+     "who": "vector"
+    },
+    {
+     "id": "t6",
+     "start": 650.875,
+     "end": 660.133,
+     "cap": "**Flux:** Trap 6: answering **radius r** instead of **diameter 2r** (**2[r₂ − r₁]**) on a mass spectrometer detector, or saying parallel currents repel (they **ATTRACT**!)!",
+     "who": "flux"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 661.033,
+   "end": 815.545,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 662.833,
+     "end": 668.935,
+     "cap": "**Ethan:** Five rapid D.1–D.3 questions! Say each answer out loud before the timer closes.",
+     "who": "ethan"
+    },
+    {
+     "id": "q1",
+     "start": 669.215,
+     "end": 680.671,
+     "cap": "**Vector:** Question 1: A planet orbits a star at radius **R** with period **2.0 years**. A second planet orbits the same star at **9R**. Find its orbital period!",
+     "who": "vector"
+    },
+    {
+     "id": "a1",
+     "start": 684.951,
+     "end": 692.161,
+     "cap": "**Vector:** **54 years!** **(T₂/T₁)² = 9³ = 729** → **T₂/T₁ = 27** → **27 × 2.0 = 54 years**!",
+     "who": "vector"
+    },
+    {
+     "id": "q2",
+     "start": 692.441,
+     "end": 706.607,
+     "cap": "**Dr Lin:** Question 2 **[HL]**: A **500 kg** probe moves from **V_g = −5.0 × 10⁷** to **−2.0 × 10⁷ J kg⁻¹**. Find the minimum work done against gravity in gigajoules!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "a2",
+     "start": 710.887,
+     "end": 717.927,
+     "cap": "**Dr Lin:** **15 GJ!** **ΔV_g = +3.0 × 10⁷ J kg⁻¹**, so **W = 500 × 3.0 × 10⁷ = 1.5 × 10¹⁰ J = 15 GJ**!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "q3",
+     "start": 718.207,
+     "end": 729.513,
+     "cap": "**Quanta:** Question 3: Two charges repel with **36 N** at distance **r**. Triple distance to **3r** — new force? And if **q₁ = 100q₂**, which feels the larger force?",
+     "who": "quanta"
+    },
+    {
+     "id": "a3",
+     "start": 733.793,
+     "end": 740.257,
+     "cap": "**Quanta:** **4 N** (**36 / 3²**), and **NEITHER — EQUAL magnitude on both** by Newton's Third Law!",
+     "who": "quanta"
+    },
+    {
+     "id": "q4",
+     "start": 740.537,
+     "end": 755.833,
+     "cap": "**Flux:** Question 4: A velocity selector uses **E = 6.0 × 10⁴ V m⁻¹** and **B = 0.15 T**. What speed passes undeflected — and does static **B** increase a proton's **E_k**?",
+     "who": "flux"
+    },
+    {
+     "id": "a4",
+     "start": 760.113,
+     "end": 766.94,
+     "cap": "**Flux:** **4.0 × 10⁵ m s⁻¹** (**v = E/B**), and **NO — ZERO work done** (**F ⊥ v**, direction only)!",
+     "who": "flux"
+    },
+    {
+     "id": "q5",
+     "start": 767.22,
+     "end": 781.471,
+     "cap": "**Ethan:** Question 5: A **0.50 m** wire carries **4.0 A** perpendicular to **0.30 T**. Find force **F**, and state whether same-direction parallel wires attract or repel!",
+     "who": "ethan"
+    },
+    {
+     "id": "a5",
+     "start": 785.751,
+     "end": 791.191,
+     "cap": "**Dr Lin:** **0.60 N** (**F = BIL = 0.30 × 4.0 × 0.50**), and **ATTRACT**! Same direction equals Friends!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "outro",
+     "start": 791.471,
+     "end": 798.575,
+     "cap": "**Dr Lin:** Field-line perfection. Now open **Practise** for the Quick check, flashcards, drills, and AI-marked IB exam questions!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "sting1",
+     "start": 798.855,
+     "end": 806.151,
+     "cap": "**Flux:** Five out of five, Ethan! Welcome to the **Negative Wells, Zero Work Club** — centre-to-centre locked, electrons flipped!",
+     "who": "flux"
+    },
+    {
+     "id": "sting2",
+     "start": 806.431,
+     "end": 814.345,
+     "cap": "**Ethan:** YES! Gravitational potential is **+GM/r** — WAIT, **−GM/r**! Negative wells, zero work!",
+     "who": "ethan"
+    }
+   ]
+  }
+ ],
+ "total": 815.545
+}

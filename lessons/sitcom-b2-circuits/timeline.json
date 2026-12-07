@@ -1,0 +1,535 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Charge Stays, Volts Drop!",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 68.345,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 8.152,
+     "cap": "IB Physics Lab P1, Singapore. Today on **Theme B.5**: **Current, Resistance, EMF & Circuits**.",
+     "who": "narr"
+    },
+    {
+     "id": "ethan1",
+     "start": 8.432,
+     "end": 20.528,
+     "cap": "**Ethan:** Grade this, Dr Lin! Current gets used up in lamps, lamp R is 1 over tangent slope, 1/4 + 1/12 gives R_p = 0.33 Ω, and flipping a cell cancels its r!",
+     "who": "ethan"
+    },
+    {
+     "id": "lin1",
+     "start": 20.808,
+     "end": 26.141,
+     "cap": "**Dr Lin:** Four classic B.5 traps in one breath, Ethan. Zero out of four before we plug in a cell.",
+     "who": "prof_lin"
+    },
+    {
+     "id": "flux1",
+     "start": 26.421,
+     "end": 37.408,
+     "cap": "**Flux:** **Charge stays conserved** around every loop — volts drop as energy! And resistance is ALWAYS the **chord ratio R = V/I**, never 1 over tangent slope!",
+     "who": "flux"
+    },
+    {
+     "id": "vec1",
+     "start": 37.688,
+     "end": 49.549,
+     "cap": "**Vector:** Invert **1/R_p** at the end, convert **mm to m** before squaring wire radius, and pick **I²R** in series versus **V²/R** in parallel!",
+     "who": "vector"
+    },
+    {
+     "id": "quanta1",
+     "start": 49.829,
+     "end": 57.339,
+     "cap": "**Quanta:** Reversed cells subtract **EMF** but ALWAYS **add internal resistance** — and real meters pull divider voltages **down**!",
+     "who": "quanta"
+    },
+    {
+     "id": "ethan2",
+     "start": 57.619,
+     "end": 61.757,
+     "cap": "**Ethan:** Unplug my mock paper and rebuild Theme B.5 before Paper 2!",
+     "who": "ethan"
+    },
+    {
+     "id": "title",
+     "start": 62.037,
+     "end": 66.645,
+     "cap": "**FRAME OF REFERENCE** — Episode 4: Charge Stays, Volts Drop!",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "current",
+   "title": "B.5 Current, drift speed & I–V curves",
+   "short": "B.5 Current & I–V",
+   "card": true,
+   "start": 68.345,
+   "end": 159.552,
+   "lines": [
+    {
+     "id": "cur1",
+     "start": 70.145,
+     "end": 81.58,
+     "cap": "**Dr Lin:** **Current** is rate of charge flow: **I = Δq/Δt** (**1 A = 1 C s⁻¹**). **Conventional current** runs **+ to −** outside the cell; metal electrons drift **− to +**.",
+     "who": "prof_lin"
+    },
+    {
+     "id": "drift1",
+     "start": 81.86,
+     "end": 98.073,
+     "cap": "**Flux:** **I = nAvq**! In copper (**A = 1.0 × 10⁻⁶ m²**, **n = 8.5 × 10²⁸ m⁻³**) at **1.6 A**, electrons crawl at **1.2 × 10⁻⁴ m s⁻¹** (0.12 mm s⁻¹) — yet the **electric field** moves near light speed like water in a full hose!",
+     "who": "flux"
+    },
+    {
+     "id": "pd1",
+     "start": 98.353,
+     "end": 111.345,
+     "cap": "**Vector:** **Potential difference V = W/q** (**1 J C⁻¹**) is electrical energy transferred per coulomb; **resistance** is purely the ratio **R = V/I** (**1 Ω = 1 V A⁻¹**).",
+     "who": "vector"
+    },
+    {
+     "id": "ohm1",
+     "start": 111.625,
+     "end": 121.417,
+     "cap": "**Dr Lin:** **Ohm's law** is NOT just **V = IR**! Current **I** is **directly proportional** to **V** only at **constant temperature and physical conditions** — straight line through the origin.",
+     "who": "prof_lin"
+    },
+    {
+     "id": "iv1",
+     "start": 121.697,
+     "end": 138.337,
+     "cap": "**Flux:** Three **I–V curves**: ohmic wire (straight through origin); **filament lamp** (flattens as heating widens lattice vibrations, raising **R**); **diode** (blocks reverse bias, surges past **~0.7 V**).",
+     "who": "flux"
+    },
+    {
+     "id": "lamp1",
+     "start": 138.617,
+     "end": 148.665,
+     "cap": "**Ethan:** Filament lamp: **0.40 A** at **2.0 V** gives **R₁ = 2.0/0.40 = 5.0 Ω**; **0.60 A** at **6.0 V** gives **R₂ = 6.0/0.60 = 10.0 Ω**!",
+     "who": "ethan"
+    },
+    {
+     "id": "lamp2",
+     "start": 148.945,
+     "end": 158.652,
+     "cap": "**Dr Lin:** Always use the **chord ratio R = V/I** from the origin (**10.0 Ω** at **6.0 V**) — NEVER differential slope **ΔV/ΔI = 4.0/0.20 = 20 Ω**!",
+     "who": "prof_lin"
+    }
+   ]
+  },
+  {
+   "id": "power",
+   "title": "B.5 Resistivity, wire scaling & power",
+   "short": "B.5 Resistivity & P",
+   "card": true,
+   "start": 159.552,
+   "end": 248.943,
+   "lines": [
+    {
+     "id": "rho1",
+     "start": 161.352,
+     "end": 171.101,
+     "cap": "**Dr Lin:** For a uniform wire, **R = ρL / A**. **Resistivity ρ** (**Ω m**) is intrinsic to the material at fixed temperature — shape never changes **ρ**!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "scale1",
+     "start": 171.381,
+     "end": 187.36,
+     "cap": "**Vector:** Since **A = πr² = πd²/4**, halving diameter divides **A** by 4 and **quadruples R**. Stretching a wire at constant volume (**AL**) to **2L** halves **A**, giving **R' = 4R**!",
+     "who": "vector"
+    },
+    {
+     "id": "nich1",
+     "start": 187.64,
+     "end": 206.221,
+     "cap": "**Ethan:** Nichrome wire: **L = 2.5 m**, **d = 0.40 mm**, **ρ = 1.10 × 10⁻⁶ Ω m**. Convert radius first: **r = 2.0 × 10⁻⁴ m**, **A = 1.257 × 10⁻⁷ m²** → **R = 21.9 ≈ 22 Ω**!",
+     "who": "ethan"
+    },
+    {
+     "id": "nich2",
+     "start": 206.501,
+     "end": 220.667,
+     "cap": "**Ethan:** On **12 V**, **P = V²/R = 144/21.88 = 6.6 W**! Double both **L** (**5.0 m**) and **d** (**0.80 mm**) of the same alloy: factor **2/4 = ½**, so **22.0 Ω** drops to **11 Ω**!",
+     "who": "ethan"
+    },
+    {
+     "id": "pow1",
+     "start": 220.947,
+     "end": 237.203,
+     "cap": "**Flux:** **P = IV = I²R = V²/R** and **E = Pt = VIt**. Pick the constant quantity: **series** (same **I**) uses **P = I²R** (larger **R** hotter); **parallel** (same **V**) uses **P = V²/R** (smaller **R** hotter)!",
+     "who": "flux"
+    },
+    {
+     "id": "grid1",
+     "start": 237.483,
+     "end": 248.043,
+     "cap": "**Quanta:** Power grids use this daily! For fixed **P = VI**, stepping voltage up **10×** cuts current **10×** and slashes cable heating **I²R_cable** by **100×**!",
+     "who": "quanta"
+    }
+   ]
+  },
+  {
+   "id": "kirchhoff",
+   "title": "B.5 Kirchhoff's laws & networks",
+   "short": "B.5 Kirchhoff & R",
+   "card": true,
+   "start": 248.943,
+   "end": 351.691,
+   "lines": [
+    {
+     "id": "kcl1",
+     "start": 250.743,
+     "end": 259.959,
+     "cap": "**Dr Lin:** **Kirchhoff's 1st Law (Junction Rule)**: currents in equal currents out (**ΣI = 0**) — **conservation of charge**. Current is NEVER used up around a loop!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "kvl1",
+     "start": 260.239,
+     "end": 272.527,
+     "cap": "**Flux:** **Kirchhoff's 2nd Law (Loop Rule)**: around any closed loop, **Σε = ΣIR** (**ΣV = 0**) — **conservation of energy**. Like hiking a mountain loop back to camp, climbs match descents!",
+     "who": "flux"
+    },
+    {
+     "id": "sp1",
+     "start": 272.807,
+     "end": 291.857,
+     "cap": "**Vector:** **Series**: **R_s = R₁ + R₂**. **Parallel**: **1/R_p = 1/R₁ + 1/R₂** (currents split inversely; beats smallest branch!). Extra paths draw MORE current: **(12 + 12) ∥ 12 = 8.0 Ω**!",
+     "who": "vector"
+    },
+    {
+     "id": "mix1",
+     "start": 292.137,
+     "end": 306.964,
+     "cap": "**Ethan:** Collapse inside-out! **18 V** battery feeds **3.0 Ω** series + parallel **4.0 Ω** and **12.0 Ω**: **R_p = 48/16 = 3.0 Ω**, **R_tot = 6.0 Ω**, so **I_tot = 18/6.0 = 3.0 A**!",
+     "who": "ethan"
+    },
+    {
+     "id": "mix2",
+     "start": 307.244,
+     "end": 322.412,
+     "cap": "**Ethan:** Now unfold! Parallel p.d. **V_p = 3.0 × 3.0 = 9.0 V**. Branch currents: **I₁₂ = 9.0/12.0 = 0.75 A**, **I₄ = 9.0/4.0 = 2.25 A** — KCL check: **2.25 + 0.75 = 3.0 A**!",
+     "who": "ethan"
+    },
+    {
+     "id": "meter1",
+     "start": 322.692,
+     "end": 336.857,
+     "cap": "**Dr Lin:** **Ideal ammeter**: **0 Ω** in **series** (no voltage drop). **Ideal voltmeter**: **∞ Ω** in **parallel** (zero current drawn). Closing a parallel switch across a lamp **short-circuits** it (**0 V**, lamp off, total **I** jumps)!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "load1",
+     "start": 337.137,
+     "end": 350.791,
+     "cap": "**Quanta:** Real-meter loading! Two **10 kΩ** series resistors on **12.0 V** sit at **6.0 V** each. Put a **10 kΩ** voltmeter across one: parallel pair drops to **5.0 kΩ** (total **15 kΩ**), reading **12.0 × 5.0/15.0 = 4.0 V**!",
+     "who": "quanta"
+    }
+   ]
+  },
+  {
+   "id": "emf",
+   "title": "B.5 EMF, internal resistance & cells",
+   "short": "B.5 EMF & Cell r",
+   "card": true,
+   "start": 351.691,
+   "end": 475.495,
+   "lines": [
+    {
+     "id": "emf1",
+     "start": 353.491,
+     "end": 370.472,
+     "cap": "**Dr Lin:** **EMF ε** converts chemical to electrical energy per coulomb; **p.d. V** converts electrical energy in the external load. **Primary cells** are disposable; charging a **secondary cell** pushes current into **+** so **V = ε + Ir > ε**!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "car1",
+     "start": 370.752,
+     "end": 391.339,
+     "cap": "**Flux:** Real cells have **internal resistance r**: **ε = I(R + r)** → terminal **V = ε − Ir** (**Ir** = **lost volts**). A **12.6 V** car battery drops to **9.6 V** at **150 A**: **3.0 V** lost gives **r = 0.020 Ω** — ageing phone batteries fail the same way!",
+     "who": "flux"
+    },
+    {
+     "id": "graph1",
+     "start": 391.619,
+     "end": 408.301,
+     "cap": "**Dr Lin:** On **V = (−r)I + ε**: **y-intercept = ε**, **gradient = −r**, **x-intercept = ε/r**. False-origin trap: if **I** doesn't start at **0**, NEVER read the intercept visually — find **r = −ΔV/ΔI**, then **ε = V + Ir**!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "loads1",
+     "start": 408.581,
+     "end": 426.821,
+     "cap": "**Ethan:** Two-load check: **5.0 Ω** draws **1.5 A** → **ε = 7.5 + 1.5r**; **11.0 Ω** draws **0.75 A** → **ε = 8.25 + 0.75r**. Equate them: **0.75r = 0.75** → **r = 1.0 Ω** and **ε = 9.0 V**!",
+     "who": "ethan"
+    },
+    {
+     "id": "pack1",
+     "start": 427.101,
+     "end": 443.379,
+     "cap": "**Vector:** **N** identical cells: **series** gives **Nε, Nr**; **parallel** gives **ε, r/N**. Reverse one series cell and EMFs subtract (**ε₁ − ε₂**), **but internal resistances ALWAYS ADD (r₁ + r₂)**!",
+     "who": "vector"
+    },
+    {
+     "id": "maxp1",
+     "start": 443.659,
+     "end": 458.208,
+     "cap": "**Quanta:** Load power **ε²R/(R + r)²** peaks at **R = r**, giving **P_max = ε²/(4r)** at **50% efficiency** (**η = R/(R + r)**). For **12.0 V**, **r = 1.5 Ω**: **R = 1.5 Ω** gives **I = 4.0 A**, **P_max = 24 W**!",
+     "who": "quanta"
+    },
+    {
+     "id": "eff1",
+     "start": 458.488,
+     "end": 474.595,
+     "cap": "**Dr Lin:** Match **R = r** for max power, but pick **R ≫ r** for high grid efficiency! And a **5 kV** lab supply is safe because **MΩ** internal resistance caps current to milliamps, while a **12 V** car battery (**0.01 Ω**) welds wrenches!",
+     "who": "prof_lin"
+    }
+   ]
+  },
+  {
+   "id": "dividers",
+   "title": "B.5 Potential dividers, sensors & faults",
+   "short": "B.5 Dividers & Sensors",
+   "card": true,
+   "start": 475.495,
+   "end": 582.829,
+   "lines": [
+    {
+     "id": "div1",
+     "start": 477.295,
+     "end": 490.052,
+     "cap": "**Dr Lin:** Two series resistors share current **I = V_in/(R₁ + R₂)**, so unloaded output across **R₂** is **V_out = V_in × R₂/(R₁ + R₂)** — or use the ratio shortcut **V₁/V₂ = R₁/R₂**!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "pot1",
+     "start": 490.332,
+     "end": 504.711,
+     "cap": "**Vector:** Pick a three-terminal **potentiometer** over a series **rheostat** for lamp I–V curves: a potentiometer slides **V_out** smoothly from **0 V to V_in**, whereas a rheostat never reaches **0 V**!",
+     "who": "vector"
+    },
+    {
+     "id": "sens1",
+     "start": 504.991,
+     "end": 523.956,
+     "cap": "**Flux:** **NTC thermistors** drop **R** as temperature rises; **LDRs** drop **R** as light rises — extra energy frees far more charge carriers (**n** surges!). Metallic **strain gauges** raise **R = ρL/A** when stretched on bridges.",
+     "who": "flux"
+    },
+    {
+     "id": "fan1",
+     "start": 524.236,
+     "end": 537.463,
+     "cap": "**Ethan:** Server-room cooling fan! To make output **RISE** when hot with an NTC thermistor, wire across the **fixed resistor R₁**: **T ↑ → R_therm ↓ → V_therm ↓ → V_fixed ↑**!",
+     "who": "ethan"
+    },
+    {
+     "id": "street1",
+     "start": 537.743,
+     "end": 554.532,
+     "cap": "**Ethan:** Streetlight trigger: **9.0 V** supply, fixed **R₁ = 4.0 kΩ**, LDR **R₂**. Switches ON at **V_out = 6.0 V** across LDR → **V₁ = 3.0 V**, so **V₂ = 2V₁** → **R₂ = 8.0 kΩ** at dusk!",
+     "who": "ethan"
+    },
+    {
+     "id": "dload1",
+     "start": 554.812,
+     "end": 568.401,
+     "cap": "**Quanta:** Loaded divider! **12.0 V** across two **600 Ω** resistors gives **6.0 V** unloaded. Add a **300 Ω** load across **R₂**: **R_eff = 200 Ω**, so **V_out = 12.0 × 200/800 = 3.0 V** — halved unless **R_L ≫ R₂**!",
+     "who": "quanta"
+    },
+    {
+     "id": "fault1",
+     "start": 568.681,
+     "end": 581.929,
+     "cap": "**Dr Lin:** Fault diagnostics! **Open-circuit break** in series: **I = 0 A**, **0 V** across intact resistors, and **full EMF ε** across the break! **Short circuit**: **0 V** across shorted part, total **R** drops, **I** rises!",
+     "who": "prof_lin"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 582.829,
+   "end": 670.156,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 584.629,
+     "end": 590.923,
+     "cap": "**Dr Lin:** Three Theme B.5 memory hooks and six IB examiner traps — protect every Circuits mark.",
+     "who": "prof_lin"
+    },
+    {
+     "id": "hooks",
+     "start": 591.203,
+     "end": 603.811,
+     "cap": "**Ethan:** **Ammeter = Almost zero Ω (Series), Voltmeter = Vast Ω (Parallel)**! **Junction = Charge, Loop = Energy**! **More energy in → More carriers free → Less resistance**!",
+     "who": "ethan"
+    },
+    {
+     "id": "t1",
+     "start": 604.091,
+     "end": 613.157,
+     "cap": "**Flux:** Trap 1: using tangent gradient **1/(dI/dV)** instead of **R = V/I**, or stating Ohm's law without **constant temperature**!",
+     "who": "flux"
+    },
+    {
+     "id": "t2",
+     "start": 613.437,
+     "end": 621.501,
+     "cap": "**Vector:** Trap 2: forgetting to **invert 1/R_p** at the end! Always check **R_p < R_smallest**!",
+     "who": "vector"
+    },
+    {
+     "id": "t3",
+     "start": 621.781,
+     "end": 633.621,
+     "cap": "**Ethan:** Trap 3: plugging **diameter** into **πr²** or forgetting **1 mm² = 10⁻⁶ m²** — convert mm to m BEFORE squaring! And stretching to **2L** gives **4R**!",
+     "who": "ethan"
+    },
+    {
+     "id": "t4",
+     "start": 633.901,
+     "end": 645.549,
+     "cap": "**Dr Lin:** Trap 4: reading a **false-origin V–I intercept** visually instead of computing **r = −ΔV/ΔI** then **ε = V + Ir** — and subtracting **r** on reversed cells when **r** ALWAYS adds!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "t5",
+     "start": 645.829,
+     "end": 656.837,
+     "cap": "**Vector:** Trap 5: assuming higher **R** always dissipates more power! **Series** uses **I²R** (larger **R**); **parallel** uses **V²/R** (smaller **R**)!",
+     "who": "vector"
+    },
+    {
+     "id": "t6",
+     "start": 657.117,
+     "end": 669.256,
+     "cap": "**Quanta:** Trap 6: ignoring **divider loading**, saying NTC resistance drops 'because atoms vibrate less' (**n** surges!), or skipping **mA × kΩ = V** unit checks!",
+     "who": "quanta"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 670.156,
+   "end": 813.084,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 671.956,
+     "end": 677.844,
+     "cap": "**Ethan:** Five rapid B.5 Circuit questions! Say each answer out loud before the timer closes.",
+     "who": "ethan"
+    },
+    {
+     "id": "q1",
+     "start": 678.124,
+     "end": 689.089,
+     "cap": "**Flux:** Question 1: A filament lamp carries **0.40 A** at **2.0 V** and **0.60 A** at **6.0 V**. Resistance at **6.0 V**, and why NOT **20 Ω**?",
+     "who": "flux"
+    },
+    {
+     "id": "a1",
+     "start": 693.369,
+     "end": 703.78,
+     "cap": "**Flux:** **10.0 Ω**! Always the ratio **R = V/I = 6.0/0.60 = 10.0 Ω**, never the differential slope **ΔV/ΔI**!",
+     "who": "flux"
+    },
+    {
+     "id": "q2",
+     "start": 704.06,
+     "end": 712.081,
+     "cap": "**Vector:** Question 2: A uniform wire of resistance **R** is stretched at constant volume to **twice its length**. New resistance?",
+     "who": "vector"
+    },
+    {
+     "id": "a2",
+     "start": 716.361,
+     "end": 722.868,
+     "cap": "**Vector:** **4R**! Constant volume halves area to **A/2**, so **ρ(2L)/(A/2) = 4R**!",
+     "who": "vector"
+    },
+    {
+     "id": "q3",
+     "start": 723.148,
+     "end": 730.849,
+     "cap": "**Ethan:** Question 3: Three identical **12 Ω** resistors: two in series wired in parallel with the third. Total resistance?",
+     "who": "ethan"
+    },
+    {
+     "id": "a3",
+     "start": 735.129,
+     "end": 742.063,
+     "cap": "**Dr Lin:** **8.0 Ω**! **24 Ω** parallel with **12 Ω** gives **(24 × 12)/36 = 8.0 Ω** — smaller than the smallest branch!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "q4",
+     "start": 742.343,
+     "end": 752.049,
+     "cap": "**Quanta:** Question 4: A **12.0 V** battery (**r = 1.5 Ω**) delivers maximum power to load **R**. Find **R**, **P_max**, and **η**!",
+     "who": "quanta"
+    },
+    {
+     "id": "a4",
+     "start": 756.329,
+     "end": 762.068,
+     "cap": "**Quanta:** **R = 1.5 Ω**, **P_max = 24 W**, **η = 50%**! Match **R = r** so **P_max = 144/6.0 = 24 W**!",
+     "who": "quanta"
+    },
+    {
+     "id": "q5",
+     "start": 762.348,
+     "end": 774.273,
+     "cap": "**Dr Lin:** Question 5: A **12.0 V** divider has fixed **R₁ = 6.0 kΩ** and NTC thermistor **R₂ = 2.0 kΩ**. Find **V_out** across **R₂**, and its trend if heated!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "a5",
+     "start": 778.553,
+     "end": 788.303,
+     "cap": "**Ethan:** **3.0 V**, and it **decreases**! **12.0 × 2.0/8.0 = 3.0 V**; heating lowers **R₂**, so **V_out** falls while **V₁** rises!",
+     "who": "ethan"
+    },
+    {
+     "id": "outro",
+     "start": 788.583,
+     "end": 795.452,
+     "cap": "**Dr Lin:** Clean circuit proofs. Now open **Practise** for the Quick check, flashcards, drills, and AI-marked IB exam questions!",
+     "who": "prof_lin"
+    },
+    {
+     "id": "sting1",
+     "start": 795.732,
+     "end": 804.521,
+     "cap": "**Flux:** Five out of five, Ethan! Welcome to the **Charge Stays, Volts Drop Club** — chord ratios locked and every parallel reciprocal inverted!",
+     "who": "flux"
+    },
+    {
+     "id": "sting2",
+     "start": 804.801,
+     "end": 811.884,
+     "cap": "**Ethan:** YES! Flipping a battery cancels its r — WAIT, **subtracts ε, ALWAYS adds r**, charge stays, volts drop!",
+     "who": "ethan"
+    }
+   ]
+  }
+ ],
+ "total": 813.084
+}
