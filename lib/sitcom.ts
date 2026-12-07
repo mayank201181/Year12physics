@@ -168,6 +168,66 @@ export const SITCOM_EPISODES: SitcomEpisode[] = [
     "chapters": [],
     "pauses": [],
     "youtubeId": "PGKCpNHx4uk"
+  },
+  {
+    "num": 11,
+    "topicId": "ep1-ia-investigation",
+    "topicShort": "Year 13 · Internal Assessment (Scientific Investigation)",
+    "title": "Three Thousand Words Or Bust",
+    "logline": "Dad urges Vani to write a five-thousand-word Physics IA and blame human error for any mismatch — so Atom and the Examiner break down the FA2025 Scientific Investigation's four equal criteria, strict three-thousand-word cap, max-min gradient analysis, percentage error test, and directional systematic evaluation.",
+    "src": "",
+    "poster": "https://i.ytimg.com/vi/d2DK3DcOztI/hqdefault.jpg",
+    "vtt": "",
+    "durationSec": 497,
+    "chapters": [],
+    "pauses": [],
+    "youtubeId": "d2DK3DcOztI",
+    "yearLabel": "Year 13"
+  },
+  {
+    "num": 12,
+    "topicId": "ep2-paper1-technique",
+    "topicShort": "Year 13 · Paper 1A & 1B Technique",
+    "title": "Data Booklet Power Play",
+    "logline": "Dad confiscates Vani's calculator and Data Booklet for Paper 1A and tells her to leave tough MCQs blank — so Atom and the Examiner reveal the FA2025 one-session Paper 1A plus 1B pacing plan, unit and ratio shortcuts, linearized graph traps, and power-rule uncertainty propagation.",
+    "src": "",
+    "poster": "https://i.ytimg.com/vi/tGEFfEXaiOc/hqdefault.jpg",
+    "vtt": "",
+    "durationSec": 486,
+    "chapters": [],
+    "pauses": [],
+    "youtubeId": "tGEFfEXaiOc",
+    "yearLabel": "Year 13"
+  },
+  {
+    "num": 13,
+    "topicId": "ep3-paper2-technique",
+    "topicShort": "Year 13 · Paper 2 Command Terms",
+    "title": "Show That, Explain Why",
+    "logline": "Dad asks which Paper 3 option Vani picked and tells her to plug 'Show that' answers backwards — so Atom and the Examiner unpack Paper 2's forty-four percent weighting, unrounded 'Show that' steps, bulleted 'Explain' physics points, 'Sketch' checklists, and Error Carried Forward.",
+    "src": "",
+    "poster": "https://i.ytimg.com/vi/lCHjrmlYdfs/hqdefault.jpg",
+    "vtt": "",
+    "durationSec": 487,
+    "chapters": [],
+    "pauses": [],
+    "youtubeId": "lCHjrmlYdfs",
+    "yearLabel": "Year 13"
+  },
+  {
+    "num": 14,
+    "topicId": "ep4-exam-day-plan",
+    "topicShort": "Year 13 · Final Revision & Exam Day Plan",
+    "title": "The May Game Plan",
+    "logline": "Dad stocks up on highlighters and plans a midnight cram session six weeks before May — so Atom and the Examiner build Vani's error-logged six-week DP2 revision block, Data Booklet blind-spot drill, five-minute reading protocol, GDC radian-versus-degree check, and May exam-day pacing plan.",
+    "src": "",
+    "poster": "https://i.ytimg.com/vi/sG0LeMv6mT8/hqdefault.jpg",
+    "vtt": "",
+    "durationSec": 470,
+    "chapters": [],
+    "pauses": [],
+    "youtubeId": "sG0LeMv6mT8",
+    "yearLabel": "Year 13"
   }
 ];
 
