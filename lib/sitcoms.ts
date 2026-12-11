@@ -8,6 +8,7 @@ export interface SitcomInfo {
   dek: string;
   minutes: number;
   chapters: number;
+  youtubeId?: string;
 }
 
 export const SITCOMS: Record<string, SitcomInfo> = {
@@ -17,7 +18,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Real Forces Only!",
     "dek": "Ethan draws centrifugal arrows on free-body diagrams, says acceleration is zero at a projectile's peak, drops the minus sign on a rebound, and sets static friction to its maximum everywhere, so Dr Lin, Vector, Flux and Quanta rebuild kinematics, forces, momentum, circular motion, and energy — nine scenes.",
     "minutes": 13,
-    "chapters": 9
+    "chapters": 9,
+    "youtubeId": "8ZXnq_8ueRc"
   },
   "a2-rotational-relativity": {
     "href": "/lessons/sitcom-a2-rotational-relativity.html",
@@ -25,7 +27,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Spin Faster, Tick Slower",
     "dek": "Ethan writes joules for torque, bets on a heavy hoop, flips gamma on a starship, and draws flat simultaneity lines, so Dr Lin, Vector, Flux and Quanta rebuild A.4 rigid body mechanics and A.5 special relativity — nine scenes.",
     "minutes": 13,
-    "chapters": 9
+    "chapters": 9,
+    "youtubeId": "6z85f4YXo8E"
   },
   "b1-thermal-gases": {
     "href": "/lessons/sitcom-b1-thermal-gases.html",
@@ -33,7 +36,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Always Use Kelvin!",
     "dek": "Ethan doubles Celsius inside Stefan–Boltzmann, forgets the melted-ice warming term, confuses albedo with absorption, and flips the First Law work sign, so Dr Lin, Vector, Flux and Quanta rebuild thermal transfers, the greenhouse effect, ideal gases, and Higher Level thermodynamics — nine scenes.",
     "minutes": 14,
-    "chapters": 9
+    "chapters": 9,
+    "youtubeId": "-wkvMtRMSNU"
   },
   "b2-circuits": {
     "href": "/lessons/sitcom-b2-circuits.html",
@@ -41,7 +45,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Charge Stays, Volts Drop!",
     "dek": "Ethan claims current gets used up around a loop, reads tangent slopes on filament lamp graphs, forgets to invert parallel resistance, and thinks reversing a battery cancels internal resistance, so Dr Lin, Vector, Flux and Quanta rebuild Theme B.5 electrical circuits — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "IAZ7ZAFVnnk"
   },
   "c1-shm-waves": {
     "href": "/lessons/sitcom-c1-shm-waves.html",
@@ -49,7 +54,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Mind the Minus, Read the Axis!",
     "dek": "Ethan calls a bouncing superball SHM, puts equal SHM energies at half amplitude, reads period off a distance graph, and claims doubling distance halves intensity, so Dr Lin, Vector, Flux and Quanta rebuild Theme C.1–C.2 oscillators and waves — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "eLJDiLVf6B0"
   },
   "c2-wave-phenomena": {
     "href": "/lessons/sitcom-c2-wave-phenomena.html",
@@ -57,7 +63,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Bend to the Normal, Mind the Shift!",
     "dek": "Ethan blames lower frequency for glass refraction, treats single-slit theta as a full degree width, puts adjacent nodes a whole wavelength apart, gives an open-closed pipe even harmonics, and flips Doppler signs, so Dr Lin, Vector, Flux and Quanta rebuild Theme C.3–C.5 — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "Olr7En4jRj0"
   },
   "d1-fields-motion": {
     "href": "/lessons/sitcom-d1-fields-motion.html",
@@ -65,7 +72,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Negative Wells, Zero Work!",
     "dek": "Ethan claims the ISS floats in zero gravity, thinks atmospheric drag slows satellites down, gives bigger charges larger forces, makes magnetic fields speed up protons, and says parallel currents repel, so Dr Lin, Vector, Flux and Quanta rebuild Theme D.1–D.3 — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "r5Zi79uwX4s"
   },
   "d2-induction": {
     "href": "/lessons/sitcom-d2-induction.html",
@@ -73,7 +81,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Change It or Lose It!",
     "dek": "Ethan parks a stationary coil in a 10-tesla MRI field expecting huge voltage, plugs the plane angle into cos θ, flips a loop 180° for zero change, hovers a magnet in copper, and doubles generator speed without doubling peak EMF, so Dr Lin, Flux, Vector and Quanta rebuild HL Topic D.4 — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "w2hWZbJutIo"
   },
   "e1-atom-quantum": {
     "href": "/lessons/sitcom-e1-atom-quantum.html",
@@ -81,7 +90,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "One Photon, One Electron!",
     "dek": "Ethan claims alpha particles bounce off electrons, thinks brighter red light boosts photoelectron speed, says heavier nuclei are denser, and plugs electrons into E = hc/λ, so Dr Lin, Vector, Flux and Quanta rebuild E.1–E.2 Atomic Structure and Quantum Physics — nine scenes.",
     "minutes": 14,
-    "chapters": 9
+    "chapters": 9,
+    "youtubeId": "fZCfEPf2w44"
   },
   "e2-nuclear-stars": {
     "href": "/lessons/sitcom-e2-nuclear-stars.html",
@@ -89,6 +99,7 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Climb to Iron-56!",
     "dek": "Ethan claims fission decreases binding energy, thinks heating uranium speeds up half-life while control rods slow neutrons, puts hot stars on the right of an HR diagram, and insists massive stars live longest, so Dr Lin, Vector, Flux and Quanta rebuild E.3–E.5 Nuclear Physics and Astrophysics — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "B5MipbyZVIo"
   }
 };
