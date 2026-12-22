@@ -196,7 +196,7 @@ export const morePapers: Paper[] = [
             keywords: ["+3.16", "3.158"],
           },
           {
-            point: "Equates ½mv² = ΔE_p to find impact speed v = 3.55 × 10³ m s⁻¹ (3550 m s⁻¹).",
+            point: "Equates ½mv² = ΔE_p to find impact speed v = 3.55 × 10³ m s⁻¹ (accept 3.56 × 10³ m s⁻¹, from the rounded 3.16 GJ).",
             keywords: ["3.55", "3554", "3550"],
           },
         ],
@@ -348,11 +348,11 @@ export const morePapers: Paper[] = [
             keywords: ["1.18", "1.177"],
           },
           {
-            point: "Adds downward magnetic force to weight upon current reversal to get R = 2W = 0.235 N.",
+            point: "Adds downward magnetic force to weight upon current reversal to get R = 2W = 0.235 N (accept 0.236 N, from W = 0.118 N).",
             keywords: ["0.235", "2(0.1177)", "w + f"],
           },
           {
-            point: "Applies F = BIL sin 30° accurately to obtain 0.0589 N.",
+            point: "Applies F = BIL sin 30° accurately to obtain 0.0589 N (accept 0.0590 N, from I = 1.18 A).",
             keywords: ["0.0589", "sin 30"],
           },
           {
@@ -609,8 +609,8 @@ export const morePapers: Paper[] = [
         question:
           "A point charge {{Q = +4.0}} μC is fixed in vacuum ({{k = 8.99 * 10^9}} N m² C⁻²). A tiny sphere of mass {{2.0 * 10^(-6)}} kg carrying charge {{q = +1.5}} μC is released from rest at distance {{r_1 = 0.20}} m from {{Q}}. Calculate (a) the initial electrostatic potential energy of the pair, (b) the sphere's kinetic energy as it passes {{r_2 = 0.60}} m, and (c) its maximum possible speed after travelling very far away ({{r -> ∞}}).",
         hints: [
-          "Compute {{E_p,1 = k Q q / r_1}} (positive because like charges repel).",
-          "Use conservation of energy: {{E_k,2 = E_p,1 - E_p,2}}, noting {{r_2 = 3 r_1}} means {{E_p,2 = E_p,1 / 3}}.",
+          "Compute {{E_(p,1) = (k Q q) / r_1}} (positive because like charges repel).",
+          "Use conservation of energy: {{E_(k,2) = E_(p,1) - E_(p,2)}}, noting {{r_2 = 3 r_1}} means {{E_(p,2) = E_(p,1) / 3}}.",
           "At infinity {{E_p = 0}}, so all initial potential energy converts into {{(1/2) m v_max^2}}.",
         ],
         modelAnswer:
@@ -629,7 +629,7 @@ export const morePapers: Paper[] = [
             keywords: ["0.180", "0.1798"],
           },
           {
-            point: "Equates ½mv_max² = 0.2697 J to find maximum speed v_max = 519 m s⁻¹.",
+            point: "Equates ½mv_max² = 0.2697 J to find maximum speed v_max = 519 m s⁻¹ (accept 520 m s⁻¹, from 0.270 J).",
             keywords: ["519", "2.697"],
           },
         ],
@@ -848,7 +848,7 @@ export const morePapers: Paper[] = [
             keywords: ["+gmm/r", "e∞ = 0", "direct escape"],
           },
           {
-            point: "Evaluates energy ratio ΔE₂ / ΔE₁ = 6/5 = 1.20 (only 20% more energy for full escape).",
+            point: "Evaluates the energy ratio ΔE₂ / ΔE₁ = 6/5 = 1.20 (or ΔE₁ / ΔE₂ = 5/6 = 0.83).",
             keywords: ["6/5", "1.20", "20%"],
           },
           {

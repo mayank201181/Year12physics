@@ -11,7 +11,7 @@ export const paper: ExamPaper = {
   paperType: "Paper 1A · Multiple Choice",
   level: "SL",
   calculator: true,
-  minutes: 60,
+  minutes: 50,
   questions: [
     // ===================== Q01: A.1 Projectiles (SL) ========================
     {
@@ -29,10 +29,10 @@ export const paper: ExamPaper = {
       answerIndex: 0,
       hints: [
         "Vertical and horizontal motions are independent: find the time of flight from the vertical drop first.",
-        "Since launch is horizontal, initial vertical velocity is `u_y = 0`, so `h = {{1/2}} g t²`.",
+        "Since launch is horizontal, initial vertical velocity is `u_y = 0`, so {{h = 1/2 g t^2}}.",
       ],
       explanation:
-        "From vertical free fall with `u_y = 0`, `t = {{sqrt(2h/g)}} = {{sqrt(2 * 19.6 / 9.81)}} = 2.00 s`. With constant horizontal velocity, the range is `x = v_x t = 12.0 × 2.00 = 24.0 m`. Omitting the factor of 2 inside the square root gives `17.0 m`, while forgetting the square root altogether (taking `2h/g = 4.00` as the time in seconds) yields `48.0 m`.",
+        "From vertical free fall with `u_y = 0`, {{t = sqrt(2h/g) = sqrt((2 * 19.6)/9.81) = 2.00 s}}. With constant horizontal velocity, the range is `x = v_x t = 12.0 × 2.00 = 24.0 m`. Omitting the factor of 2 inside the square root gives `17.0 m`, while forgetting the square root altogether (taking `2h/g = 4.00` as the time in seconds) yields `48.0 m`.",
     },
 
     // ===================== Q02: A.2 Static vs Dynamic Friction (SL) =========
@@ -78,7 +78,7 @@ export const paper: ExamPaper = {
         "The question asks for the fraction *dissipated*, namely `(E_k,i − E_k,f) / E_k,i`, not the fraction remaining.",
       ],
       explanation:
-        "By conservation of momentum, `v = (2.0 × 6.0) / (2.0 + 4.0) = 2.0 m s⁻¹`. The initial kinetic energy is `E_k,i = {{1/2}}(2.0)(6.0)² = 36 J`, and the final kinetic energy is `E_k,f = {{1/2}}(6.0)(2.0)² = 12 J`. Thus `24 J` is dissipated, giving a dissipated fraction of `{{24/36}} = {{2/3}}`. Selecting `{{1/3}}` gives the fraction of kinetic energy retained rather than lost.",
+        "By conservation of momentum, `v = (2.0 × 6.0) / (2.0 + 4.0) = 2.0 m s⁻¹`. The initial kinetic energy is {{E_(k,i) = 1/2(2.0)(6.0)^2 = 36 J}}, and the final kinetic energy is {{E_(k,f) = 1/2(6.0)(2.0)^2 = 12 J}}. Thus `24 J` is dissipated, giving a dissipated fraction of {{24/36 = 2/3}}. Selecting {{1/3}} gives the fraction of kinetic energy retained rather than lost.",
     },
 
     // ===================== Q04: A.3 Power on an Incline (SL) ================
@@ -115,16 +115,16 @@ export const paper: ExamPaper = {
       commandTerm: "Calculate",
       strategy: "Translational plus rotational energy conservation with v = ωR",
       question:
-        "A uniform solid sphere (`I = {{2/5}}MR²`) and a thin-walled hollow cylinder (`I = MR²`) of identical mass `M` and radius `R` are released from rest at the top of the same incline and roll without slipping. What is the ratio `v_sphere / v_cylinder` of their translational speeds at the bottom?",
+        "A uniform solid sphere ({{I = 2/5 M R^2}}) and a thin-walled hollow cylinder ({{I = M R^2}}) of identical mass `M` and radius `R` are released from rest at the top of the same incline and roll without slipping. What is the ratio `v_sphere / v_cylinder` of their translational speeds at the bottom?",
       options: ["1.20", "1.00", "1.43", "0.84"],
       answerIndex: 0,
       hints: [
-        "Set gravitational potential energy `Mgh` equal to translational plus rotational kinetic energy: `{{1/2}}Mv² + {{1/2}}Iω²`.",
+        "Set gravitational potential energy `Mgh` equal to translational plus rotational kinetic energy: {{1/2 M v^2 + 1/2 I ω^2}}.",
         "Substitute the rolling-without-slipping condition `ω = v/R` so `M` and `R` cancel out.",
         "Remember to take the square root of the ratio of `v²` values.",
       ],
       explanation:
-        "From `Mgh = {{1/2}}Mv²(1 + I/(MR²))`, the solid sphere has `v_sphere² = {{10/7}}gh` whereas the hollow cylinder has `v_cylinder² = gh`. Taking the square root gives `v_sphere / v_cylinder = {{sqrt(10/7)}} = 1.20`. Choosing `1.43` omits the square root (`10/7`), while `1.00` neglects rotational kinetic energy completely.",
+        "From {{Mgh = 1/2 M v^2 (1 + I/(M R^2))}}, the solid sphere has {{v_sphere^2 = 10/7 gh}} whereas the hollow cylinder has {{v_cylinder^2 = gh}}. Taking the square root gives {{v_sphere / v_cylinder = sqrt(10/7) = 1.20}}. Choosing `1.43` omits the square root (`10/7`), while `1.00` neglects rotational kinetic energy completely.",
     },
 
     // ===================== Q06: A.5 Muon Time Dilation (HL) =================
@@ -142,12 +142,12 @@ export const paper: ExamPaper = {
       options: ["0.647 km", "0.129 km", "3.25 km", "16.3 km"],
       answerIndex: 2,
       hints: [
-        "First compute the Lorentz factor `γ = 1 / {{sqrt(1 - v^2/c^2)}}` for `v/c = 0.980`.",
+        "First compute the Lorentz factor {{γ = 1 / sqrt(1 - v^2/c^2)}} for `v/c = 0.980`.",
         "In Earth's frame, the muon clock runs slower so the dilated lifetime is `Δt = γ Δt₀`.",
         "Multiply the Earth-frame speed `0.980 × 3.00 × 10⁸ m s⁻¹` by the dilated lifetime `Δt`.",
       ],
       explanation:
-        "With `v/c = 0.980`, `γ = 1 / {{sqrt(1 - 0.980^2)}} = 1 / {{sqrt(0.0396)}} = 5.025`. The dilated lifetime in Earth's frame is `Δt = 5.025 × 2.20 × 10⁻⁶ = 11.06 μs`, giving a distance `d = (0.980 × 3.00 × 10⁸)(11.06 × 10⁻⁶) = 3250 m = 3.25 km`. The value `0.647 km` ignores relativistic time dilation, and `0.129 km` divides by `γ` instead of multiplying.",
+        "With `v/c = 0.980`, {{γ = 1 / sqrt(1 - 0.980^2)}} {{= 1 / sqrt(0.0396) = 5.025}}. The dilated lifetime in Earth's frame is `Δt = 5.025 × 2.20 × 10⁻⁶ = 11.06 μs`, giving a distance `d = (0.980 × 3.00 × 10⁸)(11.06 × 10⁻⁶) = 3250 m = 3.25 km`. The value `0.647 km` ignores relativistic time dilation, and `0.129 km` divides by `γ` instead of multiplying.",
     },
 
     // ===================== Q07: B.1 Stefan-Boltzmann Luminosity (SL) ========
@@ -161,7 +161,7 @@ export const paper: ExamPaper = {
       commandTerm: "Calculate",
       strategy: "Proportional scaling with L ∝ R²T⁴",
       question:
-        "Star P has radius `R` and surface temperature `T`. Star Q has radius `{{R/2}}` and surface temperature `2T`. Both stars radiate as ideal black bodies. What is the ratio of their luminosities `L_Q / L_P`?",
+        "Star P has radius `R` and surface temperature `T`. Star Q has radius {{R/2}} and surface temperature `2T`. Both stars radiate as ideal black bodies. What is the ratio of their luminosities `L_Q / L_P`?",
       options: ["2", "4", "8", "16"],
       answerIndex: 1,
       hints: [
@@ -169,7 +169,7 @@ export const paper: ExamPaper = {
         "Evaluate `(R_Q / R_P)² × (T_Q / T_P)⁴` carefully.",
       ],
       explanation:
-        "Since `L = 4πR²σT⁴`, scaling radius by `{{1/2}}` multiplies surface area by `({{1/2}})² = {{1/4}}`, while doubling temperature multiplies `T⁴` by `2⁴ = 16`. Hence `L_Q / L_P = {{1/4}} × 16 = 4`. Choosing `8` mistakenly scales area linearly with radius, and `16` ignores the smaller radius.",
+        "Since `L = 4πR²σT⁴`, scaling radius by {{1/2}} multiplies surface area by {{(1/2)^2 = 1/4}}, while doubling temperature multiplies `T⁴` by `2⁴ = 16`. Hence {{L_Q / L_P = 1/4 * 16 = 4}}. Choosing `8` mistakenly scales area linearly with radius, and `16` ignores the smaller radius.",
     },
 
     // ===================== Q08: B.2 Greenhouse Mechanism (SL) ===============
@@ -237,11 +237,11 @@ export const paper: ExamPaper = {
       answerIndex: 2,
       hints: [
         "First find the mechanical work done by the gas during the isobaric expansion: `W = P ΔV`.",
-        "For an ideal monatomic gas, `U = {{3/2}} nRT = {{3/2}} PV`, so at constant pressure `ΔU = {{3/2}} P ΔV`.",
+        "For an ideal monatomic gas, {{U = 3/2 n R T = 3/2 P V}}, so at constant pressure {{ΔU = 3/2 P ΔV}}.",
         "Apply the First Law of Thermodynamics: `Q = ΔU + W`.",
       ],
       explanation:
-        "The work done by the gas is `W = P ΔV = (2.00 × 10⁵)(3.00 × 10⁻³) = 600 J`. Since `U = {{3/2}} PV` for a monatomic ideal gas, the increase in internal energy at constant pressure is `ΔU = {{3/2}} P ΔV = 900 J`. By the First Law, `Q = ΔU + W = 900 + 600 = 1500 J`. Choosing `600 J` forgets the temperature rise (`ΔU`), and `900 J` omits the expansion work.",
+        "The work done by the gas is `W = P ΔV = (2.00 × 10⁵)(3.00 × 10⁻³) = 600 J`. Since {{U = 3/2 P V}} for a monatomic ideal gas, the increase in internal energy at constant pressure is {{ΔU = 3/2 P ΔV = 900 J}}. By the First Law, `Q = ΔU + W = 900 + 600 = 1500 J`. Choosing `600 J` forgets the temperature rise (`ΔU`), and `900 J` omits the expansion work.",
     },
 
     // ===================== Q11: B.5 Resistivity Scaling (SL) ================
@@ -304,11 +304,11 @@ export const paper: ExamPaper = {
       options: ["0.32 m s⁻¹", "0.40 m s⁻¹", "0.24 m s⁻¹", "0.16 m s⁻¹"],
       answerIndex: 0,
       hints: [
-        "Use the displacement–velocity SHM relation `v = ±ω {{sqrt(x_0^2 - x^2)}}`.",
+        "Use the displacement–velocity SHM relation {{v = ±ω sqrt(x_0^2 - x^2)}}.",
         "Square both `0.10` and `0.060` *before* subtracting, then take the square root.",
       ],
       explanation:
-        "Substituting into `v = ω {{sqrt(x_0^2 - x^2)}}` gives `v = 4.0 × {{sqrt(0.10^2 - 0.060^2)}} = 4.0 × {{sqrt(0.0064)}} = 4.0 × 0.080 = 0.32 m s⁻¹`. The value `0.16 m s⁻¹` arises from the common error `ω(x₀ − x)`, while `0.40 m s⁻¹` is the maximum speed at equilibrium.",
+        "Substituting into {{v = ω sqrt(x_0^2 - x^2)}} gives {{v = 4.0 * sqrt(0.10^2 - 0.060^2)}} {{= 4.0 * sqrt(0.0064)}} {{= 4.0 * 0.080 = 0.32 m s^(-1)}}. The value `0.16 m s⁻¹` arises from the common error `ω(x₀ − x)`, while `0.40 m s⁻¹` is the maximum speed at equilibrium.",
     },
 
     // ===================== Q14: C.2 Intensity, Distance & Amplitude (SL) ====
@@ -322,7 +322,7 @@ export const paper: ExamPaper = {
       commandTerm: "Determine",
       strategy: "Combine I ∝ 1/r² with I ∝ A²",
       question:
-        "An isotropic point source emits sound waves of constant power into open air with negligible absorption. At a distance of `3.0 m` from the source, the wave amplitude is `A`. What is the wave amplitude at a distance of `6.0 m` from the source?",
+        "An isotropic point source emits sound waves of constant power into open air with negligible absorption. At a distance of `3.0 m` from the source, the wave amplitude is `A`. The intensity of a wave is proportional to the square of its amplitude. What is the wave amplitude at a distance of `6.0 m` from the source?",
       options: ["{{A/4}}", "{{A/sqrt(2)}}", "{{A/2}}", "{{A/8}}"],
       answerIndex: 2,
       hints: [
@@ -330,7 +330,7 @@ export const paper: ExamPaper = {
         "Now link intensity to amplitude via `I ∝ A²` — take the square root of the intensity factor.",
       ],
       explanation:
-        "By the inverse-square law `I ∝ 1/r²`, doubling the distance from `3.0 m` to `6.0 m` reduces intensity to one-quarter (`I/4`). Since intensity is proportional to amplitude squared (`I ∝ A²`), amplitude varies as `A ∝ 1/r`, so it halves to `{{A/2}}`. Selecting `{{A/4}}` confuses wave amplitude with wave intensity.",
+        "By the inverse-square law `I ∝ 1/r²`, doubling the distance from `3.0 m` to `6.0 m` reduces intensity to one-quarter (`I/4`). Since intensity is proportional to amplitude squared (`I ∝ A²`), amplitude varies as `A ∝ 1/r`, so it halves to {{A/2}}. Selecting {{A/4}} confuses wave amplitude with wave intensity.",
     },
 
     // ===================== Q15: C.3 Double-Slit Fringe Position (SL) ========
@@ -392,7 +392,7 @@ export const paper: ExamPaper = {
       options: ["300 Hz", "200 Hz", "100 Hz", "400 Hz"],
       answerIndex: 0,
       hints: [
-        "Sketch a displacement node at the closed end and an antinode at the open end: the fundamental fits `{{1/4}} λ` inside `L`.",
+        "Sketch a displacement node at the closed end and an antinode at the open end: the fundamental fits {{λ/4}} inside `L`.",
         "Calculate the fundamental frequency `f₁ = v / (4L)`.",
         "Remember that an open–closed pipe supports *only odd harmonics* (`f₁, 3f₁, 5f₁, …`).",
       ],
@@ -419,7 +419,7 @@ export const paper: ExamPaper = {
         "Take the square root of `4³` to find `T_Y / T_X`.",
       ],
       explanation:
-        "From Kepler's third law `T² = (4π² / GM) r³`, we have `T_Y / T_X = (4R / R)^(3/2) = 4^(3/2) = ({{sqrt(4)}})³ = 8`, so `T_Y = 8T`. Choosing `4T` treats period as directly proportional to radius, while `16T` squares the radius ratio instead of raising it to the `3/2` power.",
+        "From Kepler's third law `T² = (4π² / GM) r³`, we have {{T_Y / T_X = ((4R)/R)^(3/2) = 4^(3/2)}} {{= (sqrt(4))^3 = 8}}, so `T_Y = 8T`. Choosing `4T` treats period as directly proportional to radius, while `16T` squares the radius ratio instead of raising it to the `3/2` power.",
     },
 
     // ===================== Q19: D.3 Cyclotron Radius (SL) ===================
@@ -480,10 +480,10 @@ export const paper: ExamPaper = {
       question:
         "An ideal rotating-coil AC generator spins at constant angular speed `ω` in a uniform magnetic field, producing a sinusoidal EMF with peak value `ε₀` and period `T`. The angular speed is doubled to `2ω` while all other parameters stay unchanged. What are the new peak EMF and the new period?",
       options: [
-        "Peak EMF `2ε₀` and period `{{T/2}}`",
-        "Peak EMF `ε₀` and period `{{T/2}}`",
+        "Peak EMF `2ε₀` and period {{T/2}}",
+        "Peak EMF `ε₀` and period {{T/2}}",
         "Peak EMF `2ε₀` and period `2T`",
-        "Peak EMF `4ε₀` and period `{{T/2}}`",
+        "Peak EMF `4ε₀` and period {{T/2}}",
       ],
       answerIndex: 0,
       hints: [
@@ -491,7 +491,7 @@ export const paper: ExamPaper = {
         "Also check how period `T = 2π/ω` depends on angular speed `ω`.",
       ],
       explanation:
-        "From Faraday's law, `ε(t) = NBAω sin(ωt)`, so peak EMF `ε_max = NBAω` is directly proportional to `ω` and doubles to `2ε₀` when the coil spins twice as fast (magnetic flux lines are cut at twice the rate). Simultaneously, period `T = 2π/ω` is inversely proportional to `ω` and halves to `{{T/2}}`.",
+        "From Faraday's law, `ε(t) = NBAω sin(ωt)`, so peak EMF `ε_max = NBAω` is directly proportional to `ω` and doubles to `2ε₀` when the coil spins twice as fast (magnetic flux lines are cut at twice the rate). Simultaneously, period `T = 2π/ω` is inversely proportional to `ω` and halves to {{T/2}}.",
     },
 
     // ===================== Q22: E.1 Atomic Transition Wavelength (SL) =======
@@ -506,14 +506,14 @@ export const paper: ExamPaper = {
       strategy: "Convert ΔE from eV to J then solve λ = hc/ΔE",
       question:
         "An electron in a hydrogen atom transitions downward from an energy level at `−1.51 eV` to an energy level at `−3.40 eV`. Take `h = 6.63 × 10⁻³⁴ J s`, `c = 3.00 × 10⁸ m s⁻¹`, and `e = 1.60 × 10⁻¹⁹ C`. What is the wavelength of the emitted photon?",
-      options: ["365 nm", "823 nm", "253 nm", "658 nm"],
+      options: ["366 nm", "823 nm", "253 nm", "658 nm"],
       answerIndex: 3,
       hints: [
         "First find the energy difference `ΔE = (−1.51) − (−3.40)` in electronvolts, then convert to joules by multiplying by `1.60 × 10⁻¹⁹`.",
         "Use `λ = hc / ΔE` and express the answer in nanometres (`1 nm = 10⁻⁹ m`).",
       ],
       explanation:
-        "The emitted photon energy is `ΔE = (−1.51) − (−3.40) = 1.89 eV = 1.89 × 1.60 × 10⁻¹⁹ = 3.024 × 10⁻¹⁹ J`. Thus `λ = hc / ΔE = (6.63 × 10⁻³⁴ × 3.00 × 10⁸) / (3.024 × 10⁻¹⁹) = 6.58 × 10⁻⁷ m = 658 nm` (the red Balmer H-alpha line). Values of `365 nm` and `823 nm` use a single level energy rather than the difference, and `253 nm` adds the magnitudes of the two levels.",
+        "The emitted photon energy is `ΔE = (−1.51) − (−3.40) = 1.89 eV = 1.89 × 1.60 × 10⁻¹⁹ = 3.024 × 10⁻¹⁹ J`. Thus `λ = hc / ΔE = (6.63 × 10⁻³⁴ × 3.00 × 10⁸) / (3.024 × 10⁻¹⁹) = 6.58 × 10⁻⁷ m = 658 nm` (the red Balmer H-alpha line). Values of `366 nm` and `823 nm` use a single level energy rather than the difference, and `253 nm` adds the magnitudes of the two levels.",
     },
 
     // ===================== Q23: E.2 Photoelectric Intensity Effect (HL) =====

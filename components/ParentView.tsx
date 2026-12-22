@@ -1029,7 +1029,7 @@ function ReportedQuestions({ flags, titleOf }: { flags: Record<string, { at: num
     <section className="card p-4 sm:p-5" aria-label="Reported questions">
       <h3 className="section-title">Questions they reported</h3>
       <p className="mt-1 text-sm text-ink-2">
-        Your child tapped &ldquo;Something wrong?&rdquo; on these. Worth a look together — debugging a question is great computer science too.
+        Your child tapped &ldquo;Something wrong?&rdquo; on these. Worth a look together — checking a question together is good science too.
       </p>
       <ul className="mt-3 space-y-2">
         {ids.map((id) => (

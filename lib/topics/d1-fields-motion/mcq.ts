@@ -20,14 +20,14 @@ export const mcqPapers: Paper[] = [
         strategy: "Ratio scaling",
         question:
           "Planet X has twice the mass of Earth and twice the radius of Earth. If Earth's surface gravitational field strength is {{g}}, what is the surface gravitational field strength on Planet X?",
-        options: ["{{0.5 g}}", "{{1.0 g}}", "{{2.0 g}}", "{{4.0 g}}"],
+        options: ["{{0.5g}}", "{{1.0g}}", "{{2.0g}}", "{{4.0g}}"],
         answerIndex: 0,
         hints: [
           "Write the formula for gravitational field strength at a planet's surface: {{g = G M / R^2}}.",
           "Substitute {{M_X = 2 M}} and {{R_X = 2 R}} into the ratio {{g_X / g}}.",
         ],
         explanation:
-          "From {{g = G M / R^2}}, substituting {{2 M}} and {{2 R}} gives {{g_X = G(2 M)/(2 R)^2 = (2/4)(G M/R^2) = 0.5 g}}. Choosing {{1.0 g}} forgets to square the factor of 2 in the denominator.",
+          "From {{g = G M / R^2}}, substituting {{2 M}} and {{2 R}} gives {{g_X = G(2 M)/(2 R)^2 = (2/4)(G M/R^2) = 0.5g}}. Choosing {{1.0g}} forgets to square the factor of 2 in the denominator.",
       },
       {
         id: "d1-fields-motion-m1-q02",
@@ -40,8 +40,8 @@ export const mcqPapers: Paper[] = [
         question:
           "Two point charges {{+Q}} and {{+4Q}} are separated by a distance {{r}}. The electrostatic force exerted on {{+Q}} by {{+4Q}} has magnitude {{F}}. What is the electrostatic force exerted on {{+4Q}} by {{+Q}}?",
         options: [
-          "Magnitude {{4 F}} in the opposite direction",
-          "Magnitude {{0.25 F}} in the opposite direction",
+          "Magnitude {{4F}} in the opposite direction",
+          "Magnitude {{0.25F}} in the opposite direction",
           "Magnitude {{F}} in the opposite direction",
           "Magnitude {{F}} in the same direction",
         ],
@@ -106,14 +106,14 @@ export const mcqPapers: Paper[] = [
         strategy: "Kepler's Third Law ratio",
         question:
           "Moon P orbits a planet at circular radius {{R}} with orbital period {{T}}. Moon Q orbits the same planet at circular radius {{4 R}}. What is the orbital period of Moon Q?",
-        options: ["{{2 T}}", "{{4 T}}", "{{8 T}}", "{{16 T}}"],
+        options: ["{{2T}}", "{{4T}}", "{{8T}}", "{{16T}}"],
         answerIndex: 2,
         hints: [
           "Use Kepler's Third Law: {{T^2 ∝ r^3}} for satellites orbiting the same central mass.",
           "Evaluate {{(T_Q / T)^2 = (4 R / R)^3}} and take the square root.",
         ],
         explanation:
-          "By Kepler's Third Law, {{(T_Q / T)^2 = 4^3 = 64}}, so {{T_Q / T = sqrt(64) = 8}} and {{T_Q = 8 T}}. Confusing the exponents ({{T ∝ r^2}}) leads to {{16 T}}.",
+          "By Kepler's Third Law, {{(T_Q / T)^2 = 4^3 = 64}}, so {{T_Q / T = sqrt(64) = 8}} and {{T_Q = 8T}}. Confusing the exponents ({{T ∝ r^2}}) leads to {{16T}}.",
       },
       {
         id: "d1-fields-motion-m1-q06",
@@ -126,8 +126,8 @@ export const mcqPapers: Paper[] = [
         question:
           "A negatively charged oil drop hovers motionless between two horizontal parallel plates separated by {{d}} with constant potential difference {{V}}. If the plate separation is increased to {{2 d}} while {{V}} remains constant, how does the drop move?",
         options: [
-          "It accelerates downwards with acceleration {{0.5 g}}",
-          "It accelerates upwards with acceleration {{0.5 g}}",
+          "It accelerates downwards with acceleration {{0.5g}}",
+          "It accelerates upwards with acceleration {{0.5g}}",
           "It accelerates downwards with acceleration {{g}}",
           "It remains completely motionless in equilibrium",
         ],
@@ -137,7 +137,7 @@ export const mcqPapers: Paper[] = [
           "Compare the new upward electric force {{F_e'}} with the unchanged downward weight {{m g}}.",
         ],
         explanation:
-          "Initially {{q E = m g}}. Doubling {{d}} at constant {{V}} halves {{E = V / d}}, so the upward electric force halves to {{0.5 m g}}. The net force is {{m g - 0.5 m g = 0.5 m g}} downwards, giving downward acceleration {{a = 0.5 g}}.",
+          "Initially {{q E = m g}}. Doubling {{d}} at constant {{V}} halves {{E = V / d}}, so the upward electric force halves to {{0.5 m g}}. The net force is {{m g - 0.5 m g = 0.5 m g}} downwards, giving downward acceleration {{a = 0.5g}}.",
       },
       {
         id: "d1-fields-motion-m1-q07",
@@ -431,7 +431,7 @@ export const mcqPapers: Paper[] = [
         answerIndex: 3,
         hints: [
           "Invert the potential-gradient relation {{g = -ΔV_g / Δr}}.",
-          "Check the units of the area: {{(N kg^(-1)) * m = J kg^(-1)}}.",
+          "Check the units of the area: N kg⁻¹ × m = J kg⁻¹.",
         ],
         explanation:
           "Since {{g = -ΔV_g / Δr}}, summing {{g Δr}} (the area under the {{g}}–{{r}} graph) yields {{|ΔV_g|}}, the magnitude of the change in gravitational potential (work per unit mass, in J kg⁻¹). Students often pick change in gravitational potential energy, forgetting that potential energy requires multiplying by the mass {{m}}.",
@@ -529,7 +529,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "motion-em-fields",
         strategy: "Cyclotron radius ratio",
         question:
-          "A proton (mass {{m}}, charge {{+e}}) and an alpha particle (mass {{4 m}}, charge {{+2 e}}) enter the same uniform magnetic field perpendicular to the field lines with the **same speed** {{v}}. What is the ratio {{r_α / r_p}} of their circular path radii?",
+          "A proton (mass {{m}}, charge {{+e}}) and an alpha particle (mass {{4m}}, charge {{+2 e}}) enter the same uniform magnetic field perpendicular to the field lines with the **same speed** {{v}}. What is the ratio {{r_α / r_p}} of their circular path radii?",
         options: ["{{2}}", "{{4}}", "{{1}}", "{{0.5}}"],
         answerIndex: 0,
         hints: [
@@ -537,7 +537,7 @@ export const mcqPapers: Paper[] = [
           "Since {{v}} and {{B}} are identical, {{r ∝ m / q}}.",
         ],
         explanation:
-          "From {{r = m v / (q B)}}, with identical {{v}} and {{B}} we have {{r ∝ m / q}}. Thus {{r_α / r_p = (4 m / 2 e) / (m / e) = 4 / 2 = 2}}. Forgetting that the alpha particle has double the charge gives {{4}}.",
+          "From {{r = m v / (q B)}}, with identical {{v}} and {{B}} we have {{r ∝ m / q}}. Thus {{r_α / r_p = ((4 m) / (2 e)) / (m / e) = 4 / 2 = 2}}. Forgetting that the alpha particle has double the charge gives {{4}}.",
       },
       {
         id: "d1-fields-motion-m2-q04",
@@ -596,7 +596,7 @@ export const mcqPapers: Paper[] = [
           "{{F / 3}}, attractive",
           "{{F / 3}}, repulsive",
           "{{F / 4}}, repulsive",
-          "{{2 F / 3}}, attractive",
+          "{{2F / 3}}, attractive",
         ],
         answerIndex: 1,
         hints: [
@@ -752,8 +752,8 @@ export const mcqPapers: Paper[] = [
           "An ion of mass {{m}} and charge {{q}} moves perpendicular to a uniform magnetic field {{B}} in a circle of radius {{r}} and period {{T}}. If the ion's speed is doubled in the same magnetic field, what are its new circular radius and period?",
         options: [
           "Radius {{2 r}} and period {{T}}",
-          "Radius {{2 r}} and period {{2 T}}",
-          "Radius {{4 r}} and period {{2 T}}",
+          "Radius {{2 r}} and period {{2T}}",
+          "Radius {{4 r}} and period {{2T}}",
           "Radius {{2 r}} and period {{0.5 T}}",
         ],
         answerIndex: 0,
@@ -1006,7 +1006,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "gravitational-electric-potentials-hl",
         strategy: "Escape velocity scaling",
         question:
-          "Planet A and Planet B have the same radius {{R}}, but Planet B has four times the mass of Planet A ({{M_B = 4 M_A}}). What is the ratio of their surface escape velocities {{v_esc,B / v_esc,A}}?",
+          "Planet A and Planet B have the same radius {{R}}, but Planet B has four times the mass of Planet A ({{M_B = 4 M_A}}). What is the ratio of their surface escape velocities {{v_(esc,B) / v_(esc,A)}}?",
         options: ["{{sqrt(2)}}", "{{2}}", "{{4}}", "{{8}}"],
         answerIndex: 1,
         hints: [
@@ -1184,14 +1184,14 @@ export const mcqPapers: Paper[] = [
         strategy: "Permittivity of a medium",
         question:
           "Two point charges in vacuum repel each other with force {{F}}. They are then immersed at the same separation inside an insulating oil whose permittivity is {{ε = 2.5 ε_0}}. What is the new electrostatic force between the charges?",
-        options: ["{{0.40 F}}", "{{0.63 F}}", "{{1.58 F}}", "{{2.50 F}}"],
+        options: ["{{0.40F}}", "{{0.63F}}", "{{1.58F}}", "{{2.50F}}"],
         answerIndex: 0,
         hints: [
           "Inspect Coulomb's law written with permittivity: {{F = q_1 q_2 / (4 pi ε r^2)}}.",
           "How does multiplying {{ε}} by {{2.5}} change {{F}}?",
         ],
         explanation:
-          "Because {{F = q_1 q_2 / (4 pi ε r^2) ∝ 1 / ε}}, increasing permittivity by a factor of {{2.5}} reduces the force to {{F / 2.5 = 0.40 F}}. Polarised oil molecules partially screen the electric field.",
+          "Because {{F = q_1 q_2 / (4 pi ε r^2) ∝ 1 / ε}}, increasing permittivity by a factor of {{2.5}} reduces the force to {{F / 2.5 = 0.40F}}. Polarised oil molecules partially screen the electric field.",
       },
       {
         id: "d1-fields-motion-m3-q13",
@@ -1269,7 +1269,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "gravitational-fields-orbits",
         strategy: "Mass cancellation in circular orbits",
         question:
-          "Satellite X (mass {{m}}) and Satellite Y (mass {{3 m}}) move in the same circular orbit of radius {{r}} around Earth. How do Satellite Y's orbital speed and centripetal force compare with those of Satellite X?",
+          "Satellite X (mass {{m}}) and Satellite Y (mass {{3m}}) move in the same circular orbit of radius {{r}} around Earth. How do Satellite Y's orbital speed and centripetal force compare with those of Satellite X?",
         options: [
           "Three times the orbital speed and three times the centripetal force",
           "The same orbital speed and three times the centripetal force",
@@ -1341,7 +1341,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "motion-em-fields",
         strategy: "Cyclotron radius at equal kinetic energy",
         question:
-          "A proton (mass {{m}}, charge {{+e}}) and an alpha particle (mass {{4 m}}, charge {{+2 e}}) enter the same uniform magnetic field perpendicularly with the **same kinetic energy** {{E_k}}. What is the ratio of their circular path radii {{r_α / r_p}}?",
+          "A proton (mass {{m}}, charge {{+e}}) and an alpha particle (mass {{4m}}, charge {{+2 e}}) enter the same uniform magnetic field perpendicularly with the **same kinetic energy** {{E_k}}. What is the ratio of their circular path radii {{r_α / r_p}}?",
         options: ["{{2.0}}", "{{1.0}}", "{{0.50}}", "{{4.0}}"],
         answerIndex: 1,
         hints: [
@@ -1397,14 +1397,14 @@ export const mcqPapers: Paper[] = [
         strategy: "Universal gravitation scaling",
         question:
           "Two small asteroids attract each other with gravitational force {{F}} when separated by distance {{r}}. If one asteroid's mass is tripled, the other's mass is doubled, and their separation is halved to {{r / 2}}, what is the new gravitational force?",
-        options: ["{{6 F}}", "{{12 F}}", "{{24 F}}", "{{1.5 F}}"],
+        options: ["{{6F}}", "{{12F}}", "{{24F}}", "{{1.5F}}"],
         answerIndex: 2,
         hints: [
           "Write Newton's law of universal gravitation: {{F = G m_1 m_2 / r^2}}.",
           "Multiply the mass scaling factors in the numerator and divide by the square of the separation factor {{(1 / 2)^2}}.",
         ],
         explanation:
-          "From {{F ∝ m_1 m_2 / r^2}}, multiplying the masses gives {{3 * 2 = 6}} in the numerator, while halving {{r}} introduces {{(1 / 2)^2 = 1 / 4}} in the denominator. Dividing {{6}} by {{1 / 4}} yields {{24 F}}. Forgetting to square {{1 / 2}} gives the {{12 F}} distractor, while inverting the distance factor yields {{1.5 F}}.",
+          "From {{F ∝ m_1 m_2 / r^2}}, multiplying the masses gives {{3 * 2 = 6}} in the numerator, while halving {{r}} introduces {{(1 / 2)^2 = 1 / 4}} in the denominator. Dividing {{6}} by {{1 / 4}} yields {{24F}}. Forgetting to square {{1 / 2}} gives the {{12F}} distractor, while inverting the distance factor yields {{1.5F}}.",
       },
       {
         id: "d1-fields-motion-m4-q02",
@@ -1506,7 +1506,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "gravitational-electric-potentials-hl",
         strategy: "Escape speed invariance",
         question:
-          "From the surface of an airless moon, Probe P (mass {{m}}) is launched vertically upwards and Probe Q (mass {{4 m}}) is launched at {{45°}} above the horizontal. How does the minimum escape speed {{v_Q}} of Probe Q compare with {{v_P}} of Probe P?",
+          "From the surface of an airless moon, Probe P (mass {{m}}) is launched vertically upwards and Probe Q (mass {{4m}}) is launched at {{45°}} above the horizontal. How does the minimum escape speed {{v_Q}} of Probe Q compare with {{v_P}} of Probe P?",
         options: [
           "{{v_Q = 2 v_P}} because Probe Q has four times the mass",
           "{{v_Q = sqrt(2) * v_P}} because Probe Q is launched at {{45°}}",
@@ -1652,10 +1652,10 @@ export const mcqPapers: Paper[] = [
         question:
           "An oil droplet carrying {{4}} excess electrons hovers motionless between two horizontal parallel plates held at fixed potential difference {{V}}. A burst of radiation strips {{1}} electron from the droplet (leaving {{3}} excess electrons). What is the droplet's initial acceleration?",
         options: [
-          "{{0.25 g}} vertically upwards",
-          "{{0.25 g}} vertically downwards",
-          "{{0.75 g}} vertically downwards",
-          "{{0.75 g}} vertically upwards",
+          "{{0.25g}} vertically upwards",
+          "{{0.25g}} vertically downwards",
+          "{{0.75g}} vertically downwards",
+          "{{0.75g}} vertically upwards",
         ],
         answerIndex: 1,
         hints: [
@@ -1663,7 +1663,7 @@ export const mcqPapers: Paper[] = [
           "Find the net force {{m g - 3 e E}} and divide by {{m}}.",
         ],
         explanation:
-          "Originally {{4 e E = m g}}. With {{3}} excess electrons remaining, the upward electric force drops to {{(3 / 4) m g = 0.75 m g}}. The net downward force is {{m g - 0.75 m g = 0.25 m g}}, producing an initial acceleration of {{0.25 g}} downwards. Taking the remaining fraction directly gives the {{0.75 g}} trap.",
+          "Originally {{4 e E = m g}}. With {{3}} excess electrons remaining, the upward electric force drops to {{(3 / 4) m g = 0.75 m g}}. The net downward force is {{m g - 0.75 m g = 0.25 m g}}, producing an initial acceleration of {{0.25g}} downwards. Taking the remaining fraction directly gives the {{0.75g}} trap.",
       },
       {
         id: "d1-fields-motion-m4-q13",
@@ -1723,14 +1723,14 @@ export const mcqPapers: Paper[] = [
         strategy: "Combined dielectric and separation scaling",
         question:
           "Two point charges separated by distance {{r}} in vacuum repel each other with force {{F}}. The charges are then submerged in a liquid dielectric of permittivity {{ε = 4 ε_0}} and moved closer to separation {{r / 2}}. What is the new electrostatic force between them?",
-        options: ["{{F / 4}}", "{{4 F}}", "{{F}}", "{{F / 16}}"],
+        options: ["{{F / 4}}", "{{4F}}", "{{F}}", "{{F / 16}}"],
         answerIndex: 2,
         hints: [
           "Write Coulomb's law in a medium: {{F = q_1 q_2 / (4 pi ε r^2)}}.",
           "Combine the factor {{1 / 4}} from {{ε = 4 ε_0}} with the factor {{1 / (1 / 2)^2 = 4}} from halving {{r}}.",
         ],
         explanation:
-          "From {{F = q_1 q_2 / (4 pi ε r^2)}}, increasing permittivity to {{4 ε_0}} reduces the force by a factor of {{4}}, while halving separation {{r}} multiplies the force by {{2^2 = 4}}. The two factors cancel exactly, leaving the force unchanged at {{F}}. Applying only one of the two changes gives {{F / 4}} or {{4 F}}.",
+          "From {{F = q_1 q_2 / (4 pi ε r^2)}}, increasing permittivity to {{4 ε_0}} reduces the force by a factor of {{4}}, while halving separation {{r}} multiplies the force by {{2^2 = 4}}. The two factors cancel exactly, leaving the force unchanged at {{F}}. Applying only one of the two changes gives {{F / 4}} or {{4F}}.",
       },
       {
         id: "d1-fields-motion-m4-q16",
@@ -1773,7 +1773,7 @@ export const mcqPapers: Paper[] = [
           "Because {{v < E / B}}, compare {{e E}} against {{e v B}}.",
         ],
         explanation:
-          "Because the electron is negatively charged, the upward electric field pulls it **downwards** ({{F_e = e E}}), while Fleming's left-hand rule (first finger out of the page, second finger left) pushes it **upwards** ({{F_B = e v B}}). Since {{v < E / B}}, we have {{e E > e v B}}, so the net force bends the electron **downwards** towards the positive lower plate. Forgetting to reverse the electron's sign in either field predicts upward deflection.",
+          "Because the electron is negatively charged, the upward electric field pulls it **downwards** ({{F_e = e E}}), while Fleming's left-hand rule (first finger out of the page, second finger left) pushes it **upwards** ({{F_B = e v B}}). Since {{v < E / B}}, we have {{e E > e v B}}, so the net force bends the electron **downwards** towards the positive lower plate. Treating the electron as a positive charge (reversing neither force) predicts upward deflection.",
       },
       {
         id: "d1-fields-motion-m4-q18",
@@ -1784,7 +1784,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "motion-em-fields",
         strategy: "Cyclotron period mass-to-charge ratio",
         question:
-          "A proton (mass {{m}}, charge {{+e}}) and an alpha particle (mass {{4 m}}, charge {{+2 e}}) execute circular orbits perpendicular to the same uniform magnetic field {{B}}. What is the ratio of their orbital periods {{T_α / T_p}}?",
+          "A proton (mass {{m}}, charge {{+e}}) and an alpha particle (mass {{4m}}, charge {{+2 e}}) execute circular orbits perpendicular to the same uniform magnetic field {{B}}. What is the ratio of their orbital periods {{T_α / T_p}}?",
         options: ["{{2}}", "{{4}}", "{{1}}", "{{0.5}}"],
         answerIndex: 0,
         hints: [
@@ -1883,14 +1883,14 @@ export const mcqPapers: Paper[] = [
         strategy: "Surface g in terms of density and radius",
         question:
           "Exoplanet K has three times Earth's average density ({{ρ_K = 3 ρ_E}}) and half of Earth's radius ({{R_K = 0.5 R_E}}). If Earth's surface gravitational field strength is {{g}}, what is the surface gravitational field strength on Exoplanet K?",
-        options: ["{{0.75 g}}", "{{6.0 g}}", "{{3.0 g}}", "{{1.5 g}}"],
+        options: ["{{0.75g}}", "{{6.0g}}", "{{3.0g}}", "{{1.5g}}"],
         answerIndex: 3,
         hints: [
           "Substitute spherical mass {{M = (4 / 3) pi R^3 ρ}} into {{g = G M / R^2}}.",
           "Simplify to see how {{g}} scales with {{ρ}} and {{R}}.",
         ],
         explanation:
-          "Substituting {{M = (4 / 3) pi R^3 ρ}} into {{g = G M / R^2}} yields {{g = (4 / 3) pi G ρ R ∝ ρ R}}. Multiplying density by {{3}} and radius by {{0.5}} gives {{g_K = 3 * 0.5 g = 1.5 g}}. Dividing by {{R^2}} without accounting for volume {{R^3}} produces the {{6.0 g}} or {{12 g}} traps.",
+          "Substituting {{M = (4 / 3) pi R^3 ρ}} into {{g = G M / R^2}} yields {{g = (4 / 3) pi G ρ R ∝ ρ R}}. Multiplying density by {{3}} and radius by {{0.5}} gives {{g_K = 3 * 0.5g = 1.5g}}. Dividing by {{R^2}} without accounting for volume {{R^3}} produces the {{6.0g}} or {{12g}} traps.",
       },
       {
         id: "d1-fields-motion-m5-q03",
@@ -2432,14 +2432,14 @@ export const mcqPapers: Paper[] = [
         strategy: "Binary star period scaling",
         question:
           "Two identical stars, each of mass {{M}}, orbit their common centre of mass in circular paths of radius {{R}} (separation {{2 R}}) with orbital period {{T}}. If their orbital radii were increased to {{4 R}} (separation {{8 R}}) with the same masses, what would their new orbital period be?",
-        options: ["{{2 T}}", "{{4 T}}", "{{16 T}}", "{{8 T}}"],
+        options: ["{{2T}}", "{{4T}}", "{{16T}}", "{{8T}}"],
         answerIndex: 3,
         hints: [
           "Recall from {{G M^2 / (2 R)^2 = M (4 pi^2 R) / T^2}} how {{T^2}} relates to {{R^3}}.",
           "Evaluate {{(T' / T)^2 = 4^3 = 64}} and take the square root.",
         ],
         explanation:
-          "Equating {{G M^2 / (4 R^2) = M (4 pi^2 R) / T^2}} yields {{T^2 = (16 pi^2 / (G M)) R^3}}, so {{T^2 ∝ R^3}} holds for identical binary stars just as in Kepler's Third Law. Quadrupling {{R}} scales {{T}} by {{4^(3/2) = 8}}, giving {{8 T}}. Confusing {{T ∝ R^2}} yields the {{16 T}} distractor.",
+          "Equating {{G M^2 / (4 R^2) = M (4 pi^2 R) / T^2}} yields {{T^2 = (16 pi^2 / (G M)) R^3}}, so {{T^2 ∝ R^3}} holds for identical binary stars just as in Kepler's Third Law. Quadrupling {{R}} scales {{T}} by {{4^(3/2) = 8}}, giving {{8T}}. Confusing {{T ∝ R^2}} yields the {{16T}} distractor.",
       },
       {
         id: "d1-fields-motion-m6-q06",
@@ -2474,7 +2474,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "gravitational-electric-potentials-hl",
         strategy: "Escape speed at constant planetary density",
         question:
-          "Two spherical planets A and B have the **same uniform density** {{ρ}}, but Planet B has three times the radius of Planet A ({{R_B = 3 R_A}}). What is the ratio of their surface escape speeds {{v_esc,B / v_esc,A}}?",
+          "Two spherical planets A and B have the **same uniform density** {{ρ}}, but Planet B has three times the radius of Planet A ({{R_B = 3 R_A}}). What is the ratio of their surface escape speeds {{v_(esc,B) / v_(esc,A)}}?",
         options: ["{{sqrt(3)}}", "{{3}}", "{{9}}", "{{3 sqrt(3)}}"],
         answerIndex: 1,
         hints: [
@@ -2482,7 +2482,7 @@ export const mcqPapers: Paper[] = [
           "Simplify {{sqrt(R^3 / R)}} to find how {{v_esc}} depends on {{R}} at constant density.",
         ],
         explanation:
-          "With {{M = (4 / 3) pi R^3 ρ}}, escape velocity becomes {{v_esc = sqrt((8 / 3) pi G ρ R^2) = R sqrt((8 / 3) pi G ρ) ∝ R}}. Therefore tripling the radius at fixed density triples the escape velocity: {{v_esc,B / v_esc,A = 3}}. Forgetting that mass increases as {{R^3}} yields {{sqrt(3)}} or {{1 / sqrt(3)}}.",
+          "With {{M = (4 / 3) pi R^3 ρ}}, escape velocity becomes {{v_esc = sqrt((8 / 3) pi G ρ R^2) = R sqrt((8 / 3) pi G ρ) ∝ R}}. Therefore tripling the radius at fixed density triples the escape speed, so the ratio is {{3}}. Forgetting that mass increases as {{R^3}} yields {{sqrt(3)}} or {{1 / sqrt(3)}}.",
       },
       {
         id: "d1-fields-motion-m6-q08",
@@ -2526,11 +2526,11 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         hints: [
-          "At infinity {{E_p = 0}}, so final kinetic energy equals the initial electrostatic potential energy {{E_p,i = k Q e / r_start}}.",
+          "At infinity {{E_p = 0}}, so final kinetic energy equals the initial electrostatic potential energy {{E_(p,i) = (k Q e) / r_start}}.",
           "Check the power of {{r_start}} in {{E_p = k Q e / r_start}}.",
         ],
         explanation:
-          "By conservation of energy, {{E_k,final = k Q e / r_start ∝ 1 / r_start}}. Doubling the starting distance to {{2 r_0}} halves the initial potential energy and therefore halves the final kinetic energy at infinity to {{E_k / 2}}. Confusing potential energy ({{1 / r}}) with Coulomb force ({{1 / r^2}}) leads to the {{E_k / 4}} trap.",
+          "By conservation of energy, {{E_(k,final) = (k Q e) / r_start ∝ 1 / r_start}}. Doubling the starting distance to {{2 r_0}} halves the initial potential energy and therefore halves the final kinetic energy at infinity to {{E_k / 2}}. Confusing potential energy ({{1 / r}}) with Coulomb force ({{1 / r^2}}) leads to the {{E_k / 4}} trap.",
       },
       {
         id: "d1-fields-motion-m6-q10",
@@ -2614,14 +2614,14 @@ export const mcqPapers: Paper[] = [
         strategy: "Scaling uniform parallel-plate field",
         question:
           "An electron placed between two large parallel plates experiences an electric force of magnitude {{F}}. If the potential difference across the plates is halved ({{V / 2}}) and the plate separation is reduced to one-quarter ({{d / 4}}), what is the new magnitude of the electric force on the electron?",
-        options: ["{{F / 8}}", "{{F / 2}}", "{{8 F}}", "{{2 F}}"],
+        options: ["{{F / 8}}", "{{F / 2}}", "{{8F}}", "{{2F}}"],
         answerIndex: 3,
         hints: [
           "Write the electric force between parallel plates: {{F = e E = e V / d}}.",
           "Evaluate the scaling ratio {{(1 / 2) / (1 / 4)}}.",
         ],
         explanation:
-          "From {{F = e V / d}}, halving {{V}} multiplies {{F}} by {{1 / 2}}, while reducing {{d}} to {{d / 4}} multiplies {{F}} by {{4}}. Combining both gives {{F' = (1 / 2) * 4 F = 2 F}}. Multiplying {{1 / 2}} by {{1 / 4}} instead of dividing yields the {{F / 8}} distractor.",
+          "From {{F = e V / d}}, halving {{V}} multiplies {{F}} by {{1 / 2}}, while reducing {{d}} to {{d / 4}} multiplies {{F}} by {{4}}. Combining both gives {{F' = (1 / 2) * 4F = 2F}}. Multiplying {{1 / 2}} by {{1 / 4}} instead of dividing yields the {{F / 8}} distractor.",
       },
       {
         id: "d1-fields-motion-m6-q14",
@@ -2683,8 +2683,8 @@ export const mcqPapers: Paper[] = [
           "A beam of ions travels undeflected through a velocity selector with parallel plates (fixed separation {{d}}, potential difference {{V}}) crossed with a uniform magnetic field {{B}}. If {{B}} is tripled to {{3 B}}, how must {{V}} be changed so that ions of the **exact same speed** continue to pass undeflected?",
         options: [
           "Divided by {{3}} (to {{V / 3}})",
-          "Multiplied by {{9}} (to {{9 V}})",
-          "Multiplied by {{3}} (to {{3 V}})",
+          "Multiplied by {{9}} (to {{9V}})",
+          "Multiplied by {{3}} (to {{3V}})",
           "Kept unchanged at {{V}}",
         ],
         answerIndex: 2,
@@ -2693,7 +2693,7 @@ export const mcqPapers: Paper[] = [
           "Keep {{v}} and {{d}} constant in {{v = V / (d B)}} when {{B}} triples.",
         ],
         explanation:
-          "Since {{v = E / B = V / (d B)}}, keeping {{v}} and {{d}} fixed requires {{V ∝ B}}. Therefore tripling {{B}} requires **tripling {{V}}** to {{3 V}} so that the electric force {{q V / d}} matches the tripled magnetic force {{3 q v B}}. Inverting the ratio gives the {{V / 3}} distractor.",
+          "Since {{v = E / B = V / (d B)}}, keeping {{v}} and {{d}} fixed requires {{V ∝ B}}. Therefore tripling {{B}} requires **tripling {{V}}** to {{3V}} so that the electric force {{q V / d}} matches the tripled magnetic force {{3 q v B}}. Inverting the ratio gives the {{V / 3}} distractor.",
       },
       {
         id: "d1-fields-motion-m6-q17",

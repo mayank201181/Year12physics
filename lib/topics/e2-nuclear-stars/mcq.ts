@@ -31,7 +31,7 @@ export const mcqPapers: Paper[] = [
           "To reverse that assembly, you must supply energy to pull every nucleon far apart.",
         ],
         explanation:
-          "Nuclear binding energy {{E_B = Δm c^2}} is the minimum work required to completely separate a nucleus into free protons and neutrons at infinity (equivalently, the energy released when the nucleus forms). Stripping electrons is atomic ionization energy, which is millions of times smaller.",
+          "Nuclear binding energy {{E_B = Δm c^2}} is the minimum work required to completely separate a nucleus into free protons and neutrons at infinity (equivalently, the energy released when the nucleus forms). Stripping electrons is atomic ionization energy, which is at least a thousand times smaller.",
       },
       {
         id: "e2-nuclear-stars-m1-q02",
@@ -108,7 +108,7 @@ export const mcqPapers: Paper[] = [
         id: "e2-nuclear-stars-m1-q05",
         kind: "mcq",
         difficulty: "core",
-        level: "SL",
+        level: "HL",
         commandTerm: "Explain",
         guideRef: "binding-energy-decay",
         strategy: "Compare range of strong nuclear vs electrostatic force",
@@ -393,12 +393,12 @@ export const mcqPapers: Paper[] = [
         guideRef: "binding-energy-decay",
         strategy: "Apply spontaneity of radioactive decay to external physical/chemical changes",
         question:
-          "A pure metallic sample of radioactive cobalt-60 is heated from {{300}} K to {{1200}} K and chemically oxidized into cobalt oxide. How do its half-life {{T_½}} and decay constant {{λ}} change?",
+          "A pure metallic sample of radioactive cobalt-60 is heated from {{300}} K to {{1200}} K and chemically oxidized into cobalt oxide. How do its half-life {{T_½}} and each nucleus's chance of decaying per second change?",
         options: [
-          "Both the half-life {{T_½}} and the decay constant {{λ}} remain completely unchanged.",
-          "The half-life {{T_½}} decreases by half while the decay constant {{λ}} doubles.",
+          "Both the half-life {{T_½}} and the chance of decaying per second remain completely unchanged.",
+          "The half-life {{T_½}} decreases by half while the chance of decaying per second doubles.",
           "The half-life {{T_½}} increases because chemical bonds shield the nucleus from decaying.",
-          "The decay constant {{λ}} increases sharply because higher temperature speeds up nuclear collisions.",
+          "The chance of decaying per second increases sharply because higher temperature speeds up nuclear collisions.",
         ],
         answerIndex: 0,
         hints: [
@@ -406,7 +406,7 @@ export const mcqPapers: Paper[] = [
           "Recall what it means for radioactive decay to be **spontaneous**.",
         ],
         explanation:
-          "Radioactive decay is **spontaneous**: thermal energies (~0.03 eV) and chemical bonding energies (~eV) are millions of times smaller than nuclear energy scales (~MeV), so heating or chemical reactions have zero effect on {{T_½}} or {{λ}}. Assuming higher temperature speeds up decay confuses nuclear decay with chemical reaction rates.",
+          "Radioactive decay is **spontaneous**: thermal energies (~0.03 eV) and chemical bonding energies (~eV) are millions of times smaller than nuclear energy scales (~MeV), so heating or chemical reactions have zero effect on the half-life or on the chance of decaying. Assuming higher temperature speeds up decay confuses nuclear decay with chemical reaction rates.",
       },
       {
         id: "e2-nuclear-stars-m1-q18",
@@ -568,9 +568,9 @@ export const mcqPapers: Paper[] = [
         id: "e2-nuclear-stars-m2-q04",
         kind: "mcq",
         difficulty: "core",
-        level: "HL",
+        level: "SL",
         commandTerm: "Determine",
-        guideRef: "decay-law-hl",
+        guideRef: "binding-energy-decay",
         strategy: "Distinguish decayed nuclei N₀ − N from remaining nuclei N",
         question:
           "A pure radioactive sample starts with {{N_0}} undecayed nuclei. After a time equal to {{2 T_½}}, what fraction of the original nuclei have **decayed**?",
@@ -940,7 +940,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         hints: [
-          "Check the neutron-to-proton ratio {{N / Z}} of ²³⁵₉₂U ({{143 / 92 ≈ 1.55}}) versus stable medium-mass nuclei (around 1.2–1.3).",
+          "Check the neutron-to-proton ratio {{N / Z}} of ²³⁵₉₂U ({{143 / 92 ≈ 1.55}}) versus stable medium-mass nuclei (around 1.25–1.45).",
           "Which decay mode turns an excess neutron into a proton?",
         ],
         explanation:
@@ -1267,7 +1267,7 @@ export const mcqPapers: Paper[] = [
           "Why do space telescopes like Gaia extend parallax measurements far beyond ground-based limits?",
         ],
         explanation:
-          "At 100 pc, {{p = 1 / 100 = 0.01}} arcsec — a tiny angle comparable to blurring from Earth's turbulent atmosphere. Space observatories like ESA's Gaia operate above the atmosphere and measure micro-arcsecond parallaxes far further away.",
+          "At 100 pc, {{p = 1 / 100 = 0.01}} arcsec — a tiny angle, far smaller than the blurring (roughly 1 arcsec) caused by Earth's turbulent atmosphere, so it cannot be measured reliably from the ground. Space observatories such as ESA's Gaia (retired in 2025) work above the atmosphere and can measure much smaller parallaxes, so they reach much further.",
       },
       {
         id: "e2-nuclear-stars-m3-q13",
@@ -1395,9 +1395,9 @@ export const mcqPapers: Paper[] = [
         level: "SL",
         commandTerm: "Calculate",
         guideRef: "nuclear-fission",
-        strategy: "Equate thermal energy from 1.0 g of U-235 to mass of coal × coal energy density",
+        strategy: "Equate thermal energy from 1.0 g of U-235 to mass of coal × coal specific energy",
         question:
-          "Uranium-235 has a nuclear energy density of ~{{8.0 * 10^13}} J kg⁻¹, whereas coal has a chemical energy density of ~{{3.0 * 10^7}} J kg⁻¹. Approximately what mass of coal must be burned to release the same thermal energy as {{1.0}} g of fissioned ²³⁵U?",
+          "The specific energy (energy released per kilogram) of uranium-235 undergoing fission is ~{{8.0 * 10^13}} J kg⁻¹, whereas that of coal being burned is ~{{3.0 * 10^7}} J kg⁻¹. Approximately what mass of coal must be burned to release the same thermal energy as {{1.0}} g of fissioned ²³⁵U?",
         options: [
           "{{2.7 * 10^3}} kg",
           "{{2.7 * 10^6}} kg",
@@ -1595,9 +1595,9 @@ export const mcqPapers: Paper[] = [
         id: "e2-nuclear-stars-m4-q06",
         kind: "mcq",
         difficulty: "warmup",
-        level: "HL",
+        level: "SL",
         commandTerm: "Calculate",
-        guideRef: "decay-law-hl",
+        guideRef: "binding-energy-decay",
         strategy: "Use 1 Bq = 1 decay s⁻¹ and ΔN = A Δt for Δt ≪ T_½",
         question:
           "A long-lived radioactive source has an activity of {{2.4}} kBq. How many nuclei decay during a {{5.0}} s counting interval?",
@@ -1681,10 +1681,10 @@ export const mcqPapers: Paper[] = [
         answerIndex: 3,
         hints: [
           "Since the parent starts at rest, the two fragments fly apart with equal and opposite momenta: {{p_α = p_Rn}}.",
-          "Express kinetic energy in terms of momentum: {{E_k = p^2 / (2 m)}}. Which mass gets the larger share?",
+          "Express kinetic energy in terms of momentum: {{E_k = p^2 / (2m)}}. Which mass gets the larger share?",
         ],
         explanation:
-          "In a two-body decay from rest, conservation of momentum and energy fixes both kinetic energies to sharp discrete values. Since {{p_α = p_Rn}} and {{E_k = p^2 / (2 m)}}, the much lighter α-particle ({{A = 4}}) takes ~98% of the energy while the heavy daughter ({{A = 222}}) recoils gently. Claiming equal kinetic energies confuses equal momentum with equal energy.",
+          "In a two-body decay from rest, conservation of momentum and energy fixes both kinetic energies to sharp discrete values. Since {{p_α = p_Rn}} and {{E_k = p^2 / (2m)}}, the much lighter α-particle ({{A = 4}}) takes ~98% of the energy while the heavy daughter ({{A = 222}}) recoils gently. Claiming equal kinetic energies confuses equal momentum with equal energy.",
       },
       {
         id: "e2-nuclear-stars-m4-q10",
@@ -1721,23 +1721,23 @@ export const mcqPapers: Paper[] = [
         question:
           "Which sequence accurately traces the main energy transformations in a pressurized thermal nuclear power station?",
         options: [
-          "Nuclear binding energy → electrical energy in fuel rods → thermal energy of steam → mechanical energy.",
+          "Nuclear potential energy → electrical energy in fuel rods → thermal energy of steam → mechanical energy.",
           "Chemical potential energy → kinetic energy of moderator → thermal energy of coolant → electrical energy.",
-          "Nuclear binding energy → kinetic energy of fission fragments → thermal energy of core/coolant → kinetic energy of steam and turbine → electrical energy.",
-          "Nuclear binding energy → kinetic energy of control rods → gravitational potential energy → electrical energy.",
+          "Nuclear potential energy → kinetic energy of fission fragments → thermal energy of core/coolant → kinetic energy of steam and turbine → electrical energy.",
+          "Nuclear potential energy → kinetic energy of control rods → gravitational potential energy → electrical energy.",
         ],
         answerIndex: 2,
         hints: [
           "Start with fission fragments heating the fuel and coolant, then follow the steam loop through the turbine to the AC generator.",
         ],
         explanation:
-          "A fission station converts nuclear binding energy into the **kinetic energy of fission fragments**, which heats the fuel and coolant (**thermal energy**), boils secondary water to drive a turbine (**kinetic energy**), and turns an AC generator (**electrical energy**). Claiming electricity is produced directly inside fuel rods skips the entire thermodynamic steam cycle.",
+          "A fission station converts nuclear potential energy into the **kinetic energy of fission fragments**, which heats the fuel and coolant (**thermal energy**), boils secondary water to drive a turbine (**kinetic energy**), and turns an AC generator (**electrical energy**). Claiming electricity is produced directly inside fuel rods skips the entire thermodynamic steam cycle.",
       },
       {
         id: "e2-nuclear-stars-m4-q12",
         kind: "mcq",
         difficulty: "core",
-        level: "SL",
+        level: "HL",
         commandTerm: "Explain",
         guideRef: "nuclear-fission",
         strategy: "Link slower neutron speed to longer de Broglie wavelength and higher capture probability",
@@ -1982,7 +1982,7 @@ export const mcqPapers: Paper[] = [
           "Compare the charge and mass of a ⁴₂He nucleus with an uncharged, massless γ-ray photon.",
         ],
         explanation:
-          "Because α-particles are relatively heavy, slow-moving, and carry a **+2e** charge, they strongly ionize thousands of air molecules per centimetre, losing all their kinetic energy over ~5 cm of air (or a sheet of paper). Uncharged γ-photons interact far more weakly and penetrate much further.",
+          "Because α-particles are relatively heavy, slow-moving, and carry a **+2e** charge, they strongly ionize tens of thousands of air molecules per centimetre, losing all their kinetic energy over ~5 cm of air (or a sheet of paper). Uncharged γ-photons interact far more weakly and penetrate much further.",
       },
       {
         id: "e2-nuclear-stars-m5-q02",
@@ -2036,7 +2036,7 @@ export const mcqPapers: Paper[] = [
         id: "e2-nuclear-stars-m5-q04",
         kind: "mcq",
         difficulty: "core",
-        level: "SL",
+        level: "HL",
         commandTerm: "Explain",
         guideRef: "binding-energy-decay",
         strategy: "Contrast saturation of short-range strong force with cumulative long-range Coulomb repulsion",
@@ -2108,9 +2108,9 @@ export const mcqPapers: Paper[] = [
         id: "e2-nuclear-stars-m5-q07",
         kind: "mcq",
         difficulty: "core",
-        level: "HL",
+        level: "SL",
         commandTerm: "Determine",
-        guideRef: "decay-law-hl",
+        guideRef: "binding-energy-decay",
         strategy: "Count integer half-lives for each isotope separately before forming the ratio",
         question:
           "At {{t = 0}}, Sample X ({{T_½ = 2.0}} h) and Sample Y ({{T_½ = 6.0}} h) have the **same initial activity** {{A_0}}. What is the activity ratio {{A_Y / A_X}} after {{6.0}} hours?",
@@ -2137,7 +2137,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "decay-law-hl",
         strategy: "Connect dN/dt = −λN directly to the decreasing gradient of N(t)",
         question:
-          "Why does a graph of undecayed nuclei *N* against time *t* curve upward (becoming progressively less steep) rather than dropping linearly to zero?",
+          "Why does a graph of undecayed nuclei *N* against time *t* become progressively less steep rather than dropping linearly to zero?",
         options: [
           "The decay constant {{λ}} shrinks exponentially over time, causing each nucleus to stabilize.",
           "Half of all remaining nuclei decay every single second regardless of which isotope is present.",
@@ -2399,7 +2399,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "fusion-stars-hr",
         strategy: "Link endothermic synthesis beyond Fe-56 to Type II supernova energy",
         question:
-          "Where are naturally occurring elements heavier than iron-56 (such as gold and uranium) primarily synthesized in the universe?",
+          "In which of these places are elements heavier than iron-56 (such as gold and uranium) synthesized?",
         options: [
           "Inside the steady main-sequence cores of Sun-like stars via the proton–proton chain.",
           "Inside cooling carbon–oxygen white dwarfs stabilized by electron degeneracy pressure.",
@@ -2412,7 +2412,7 @@ export const mcqPapers: Paper[] = [
           "Which violent stellar event releases enough surplus energy to forge heavy nuclei past iron and scatter them across space?",
         ],
         explanation:
-          "Because forming nuclei heavier than ⁵⁶Fe requires an input of energy (descending past the binding-energy peak), heavy elements like gold and uranium cannot be forged in steady stellar cores. They are built up mainly by rapid neutron capture (the r-process) during violent **Type II supernovae** of high-mass stars (and in neutron-star mergers) and dispersed into space to seed future planets. Main-sequence stars only fuse H into He.",
+          "Because forming nuclei heavier than ⁵⁶Fe requires an input of energy (descending past the binding-energy peak), heavy elements like gold and uranium cannot be forged in steady stellar cores. They are built up mainly by rapid neutron capture (the r-process) in violent events — **Type II supernovae** of high-mass stars and neutron-star mergers — and dispersed into space to seed future planets. Main-sequence stars only fuse H into He.",
       },
       {
         id: "e2-nuclear-stars-m5-q20",
@@ -2477,7 +2477,7 @@ export const mcqPapers: Paper[] = [
         id: "e2-nuclear-stars-m6-q02",
         kind: "mcq",
         difficulty: "core",
-        level: "SL",
+        level: "HL",
         commandTerm: "Deduce",
         guideRef: "binding-energy-decay",
         strategy: "Match proton-rich nuclei to β⁺ decay (p → n + e⁺ + ν_e)",
@@ -2744,9 +2744,9 @@ export const mcqPapers: Paper[] = [
         level: "SL",
         commandTerm: "Calculate",
         guideRef: "nuclear-fission",
-        strategy: "Compute total daily thermal energy E = P_th t then divide by energy density",
+        strategy: "Compute total daily thermal energy E = P_th t then divide by specific energy",
         question:
-          "A fission reactor runs at a steady **thermal** power of {{1000}} MW ({{1.00 * 10^9}} W). Taking the energy density of fissioned ²³⁵U as {{8.0 * 10^13}} J kg⁻¹ and {{1 day = 8.64 * 10^4}} s, what mass of ²³⁵U undergoes fission in one day?",
+          "A fission reactor runs at a steady **thermal** power of {{1000}} MW ({{1.00 * 10^9}} W). Taking the specific energy of ²³⁵U undergoing fission as {{8.0 * 10^13}} J kg⁻¹ and {{1 day = 8.64 * 10^4}} s, what mass of ²³⁵U undergoes fission in one day?",
         options: [
           "{{0.0125}} kg",
           "{{0.926}} kg",
@@ -2772,7 +2772,7 @@ export const mcqPapers: Paper[] = [
         question:
           "Which statement accurately gives two major operational **advantages** of nuclear fission power stations compared with coal-fired power stations?",
         options: [
-          "Vastly higher fuel energy density (~{{8 * 10^13}} J kg⁻¹ vs ~{{3 * 10^7}} J kg⁻¹) and virtually zero operational CO₂ emissions.",
+          "Vastly higher fuel specific energy (~{{8 * 10^13}} J kg⁻¹ vs ~{{3 * 10^7}} J kg⁻¹) and virtually zero operational CO₂ emissions.",
           "Zero production of long-lived hazardous waste and significantly lower plant decommissioning costs.",
           "No need for a steam turbine or cooling water and complete immunity to nuclear proliferation concerns.",
           "Direct conversion of nuclear binding energy into DC electricity and unlimited global natural ²³⁵U reserves.",
@@ -2783,7 +2783,7 @@ export const mcqPapers: Paper[] = [
           "What are nuclear power's standout strengths regarding fuel mass and greenhouse gases?",
         ],
         explanation:
-          "Compared with coal, nuclear fission delivers roughly 2.7 million times greater **energy density** (~{{8 * 10^13}} J kg⁻¹ vs ~{{3 * 10^7}} J kg⁻¹), reliable baseload output, and **virtually zero operational CO₂ emissions**. High-level waste management, meltdown risk, proliferation, and decommissioning costs remain genuine disadvantages.",
+          "Compared with coal, nuclear fission delivers roughly 2.7 million times greater **specific energy** (~{{8 * 10^13}} J kg⁻¹ vs ~{{3 * 10^7}} J kg⁻¹), reliable baseload output, and **virtually zero operational CO₂ emissions**. High-level waste management, meltdown risk, proliferation, and decommissioning costs remain genuine disadvantages.",
       },
       {
         id: "e2-nuclear-stars-m6-q15",
@@ -2821,7 +2821,7 @@ export const mcqPapers: Paper[] = [
           "After a Sun-like star exhausts core hydrogen and evolves into a **Red Giant**, what core fusion reaction eventually ignites inside its contracted, hotter core?",
         options: [
           "Iron-56 nuclei fuse into uranium-235 to maintain outward radiation pressure.",
-          "Helium nuclei fuse into carbon and oxygen via the triple-alpha process.",
+          "Helium nuclei fuse into carbon by the triple-alpha process, and then into oxygen.",
           "Protons capture free core electrons to form a stable neutron-star interior.",
           "Hydrogen nuclei split into free quarks at lower temperatures than on the Main Sequence.",
         ],
@@ -2831,7 +2831,7 @@ export const mcqPapers: Paper[] = [
           "Remember that Sun-like stars never get hot enough to fuse all the way to iron.",
         ],
         explanation:
-          "Inside a Red Giant's contracted core, temperatures rise high enough for **helium nuclei to fuse into carbon and oxygen** (via the triple-alpha process), ultimately leaving a carbon–oxygen **White Dwarf** after the outer envelope forms a planetary nebula. Only massive stars ({{M > 8 M_☉}}) fuse heavier elements up to iron-56.",
+          "Inside a Red Giant's contracted core, temperatures rise high enough for **helium nuclei to fuse into carbon** (the triple-alpha process) **and then oxygen**, ultimately leaving a carbon–oxygen **White Dwarf** after the outer envelope forms a planetary nebula. Only massive stars ({{M > 8 M_☉}}) fuse heavier elements up to iron-56.",
       },
       {
         id: "e2-nuclear-stars-m6-q17",
@@ -2927,7 +2927,7 @@ export const mcqPapers: Paper[] = [
           "Since {{b_A = b_B}}, {{L_A / d_A^2 = L_B / d_B^2}}, so {{d_A / d_B = sqrt(L_A / L_B)}}.",
         ],
         explanation:
-          "Mass–luminosity gives {{L_A / L_B = 4.0^3.5 = 128}}. For identical apparent brightness, {{(d_A / d_B)^2 = L_A / L_B = 128}}, so {{d_A / d_B = sqrt(128) ≈ 11.3}}. Choosing 128 forgets to take the square root of the luminosity ratio, while 16 uses {{4^2}} instead of the {{M^3.5}} law.",
+          "Mass–luminosity gives {{L_A / L_B = 4.0^3.5 = 128}}. For identical apparent brightness, {{(d_A / d_B)^2 = L_A / L_B = 128}}, so {{d_A / d_B = sqrt(128) ≈ 11.3}}. Choosing 128 forgets to take the square root of the luminosity ratio, while 16 comes from using {{L ∝ M^4}} instead of {{M^3.5}} ({{sqrt(4^4) = 16}}).",
       },
     ],
   },

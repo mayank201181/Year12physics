@@ -253,7 +253,7 @@ export const drills: Drill[] = [
       const vMult = rng.pick([0.5, 1.0, 1.5, 2.0]);
       // q = n * 1.60e-19; choose V = 981 * vMult * (dCm / 1.0) so E = V/d = 9.81e4 * vMult
       // Then m = q * E / 9.81 = n * 1.60e-19 * 1e4 * vMult = n * 1.60 * vMult * 1e-15 kg!
-      const vVolts = roundTo(981 * vMult * dCm, 1);
+      const vVolts = roundTo(981 * vMult * dCm, 2);
       const mCoeff = roundTo(nElec * 1.6 * vMult, 2);
       return {
         prompt: `In a Millikan experiment, an oil drop of mass {{${num(mCoeff)} * 10^(-15)}} kg hovers motionless between horizontal parallel plates {{${num(dCm)}}} cm apart with potential difference {{${num(vVolts)}}} V ({{g = 9.81}} m s⁻², {{e = 1.60 * 10^(-19)}} C). Calculate the integer number of excess electrons on the drop.`,
@@ -290,7 +290,7 @@ export const drills: Drill[] = [
           const ans = roundTo(b * current * len, 3);
           return {
             prompt: `A straight wire of length {{${num(len)}}} m carries a current of {{${num(current)}}} A perpendicular to a uniform magnetic field of {{${num(b)}}} T. Calculate the magnitude of the magnetic force on the wire in N.`,
-            answer: { type: "number", value: ans, tolerance: 0.01, display: `${num(ans)} N` },
+            answer: { type: "number", value: ans, tolerance: Math.max(0.0005, clean(ans * 0.015, 3)), display: `${num(ans)} N` },
             hint: "Use {{F = B I L sin 90° = B I L}}.",
             solution: [`{{F = B I L = ${num(b)} * ${num(current)} * ${num(len)} = ${num(ans)}}} N.`],
           };
@@ -322,7 +322,7 @@ export const drills: Drill[] = [
         const fMilli = roundTo(qMicro * 1e-6 * vSpeed * b * 1000, 3);
         return {
           prompt: `A particle carrying charge {{+${qMicro}.0}} μC moves at {{${vSpeed}}} m s⁻¹ perpendicular to a uniform magnetic field of {{${num(b)}}} T. Calculate the magnitude of the magnetic force on the particle in mN ({{10^(-3)}} N).`,
-          answer: { type: "number", value: fMilli, tolerance: 0.02, display: `${num(fMilli)} mN` },
+          answer: { type: "number", value: fMilli, tolerance: Math.max(0.001, clean(fMilli * 0.015, 3)), display: `${num(fMilli)} mN` },
           hint: "Convert μC to C, compute {{F = q v B}} in N, then multiply by {{1000}} for mN.",
           solution: [
             `{{F = q v B = (${qMicro}.0 * 10^(-6)) * ${vSpeed} * ${num(b)} = ${num(clean(fMilli / 1000))}}} N.`,
@@ -344,7 +344,7 @@ export const drills: Drill[] = [
           const fCos = b * current * len * Math.cos((theta * Math.PI) / 180);
           const ans = sig3(fExact);
           const trapCos = sig3(fCos);
-          const tol = Math.max(0.01, clean(ans * 0.015, 3));
+          const tol = Math.max(0.0015, clean(ans * 0.015, 3));
           return {
             prompt: `A straight wire of length {{${num(len)}}} m carries a current of {{${num(current)}}} A at an angle of {{${theta}°}} to a uniform magnetic field of {{${num(b)}}} T. Calculate the magnitude of the magnetic force on the wire in N (to 3 s.f.).`,
             answer: { type: "number", value: ans, tolerance: tol, display: `${num(ans)} N` },
@@ -389,7 +389,7 @@ export const drills: Drill[] = [
         const rCm = rng.pick([2.0, 2.5, 4.0, 5.0, 8.0, 10.0]);
         const len = roundTo(rng.int(10, 40) / 10, 1); // 1.0 .. 4.0 m
         const fMilli = sig3(((MU0_OVER_2PI * i1 * i2 * len) / (rCm / 100)) * 1000);
-        const tol = Math.max(0.01, clean(fMilli * 0.015, 3));
+        const tol = Math.max(0.0005, clean(fMilli * 0.015, 3));
         return {
           prompt: `Two long parallel wires separated by {{${num(rCm)}}} cm carry steady currents of {{${i1}.0}} A and {{${i2}.0}} A. Using {{μ_0 = 4 pi * 10^(-7)}} T m A⁻¹, calculate the magnitude of the magnetic force on a {{${num(len)}}} m section of either wire in mN (to 3 s.f.).`,
           answer: { type: "number", value: fMilli, tolerance: tol, display: `${num(fMilli)} mN` },
@@ -615,13 +615,13 @@ export const drills: Drill[] = [
           traps: [
             {
               spec: { type: "number", value: trapAdd, tolerance: Math.max(0.3, clean(trapAdd * 0.02, 3)) },
-              feedback: "Electric potential is a signed scalar: add {{+${q1}.0}} μC and {{-${q2}.0}} μC algebraically (subtracting magnitudes).",
+              feedback: `Electric potential is a signed scalar: add {{+${q1}.0}} μC and {{-${q2}.0}} μC algebraically (subtracting magnitudes).`,
             },
           ],
           hint: `Distance to each charge is {{r = ${num(halfR)}}} m; sum {{V_e = k(q_1 + q_2) / r}} with signs.`,
           solution: [
             `Distance from midpoint to each charge: {{r = ${num(halfR)}}} m; {{q_1 + q_2 = +${q1 - q2}.0}} μC.`,
-            `{{V_e = (8.99 * 10^9 * ${q1 - q2}.0 * 10^(-6)) / ${num(halfR)} = ${num(vKv)}}} kV.`,
+            `{{V_e = (8.99 * 10^9 * ${q1 - q2}.0 * 10^(-6)) / ${num(halfR)} = ${num(clean(vKv * 1000))}}} V = {{${num(vKv)}}} kV.`,
           ],
         };
       }
@@ -648,7 +648,7 @@ export const drills: Drill[] = [
               feedback: "You computed {{ΔE_p}} alone! Use total orbital energy {{E_T = -G M m / (2 r)}} so {{ΔE_T = (1/2) ΔE_p}}.",
             },
           ],
-          hint: "Use {{ΔE_T = E_T2 - E_T1 = ((G M m) / 2)(1 / r_1 - 1 / r_2)}}.",
+          hint: "Use {{ΔE_T = E_(T2) - E_(T1) = ((G M m) / 2)(1 / r_1 - 1 / r_2)}}.",
           solution: [
             `{{ΔE_T = ((6.67 * 10^(-11) * 5.97 * 10^24 * ${mSat}) / 2) * (1 / (${num(r1Mant)} * 10^6) - 1 / (${num(r2Mant)} * 10^6))}}.`,
             `{{ΔE_T = ${num(ansGJ)} * 10^9}} J = {{${num(ansGJ)}}} GJ.`,

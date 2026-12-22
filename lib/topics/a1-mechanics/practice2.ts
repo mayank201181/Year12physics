@@ -229,7 +229,7 @@ export const morePapers: Paper[] = [
           "Because the steel hull encloses a huge volume of air, the ship's average density is well below water's density; it sinks only until the displaced water weight equals the vessel's total weight, achieving vertical equilibrium (F_b = ρ_fluid V_sub g = mg). Rearranging for the submerged volume gives V_sub = m / ρ_fluid. Since salty seawater has a higher density ρ_fluid than freshwater, a smaller displaced volume V_sub suffices to supply the same upward buoyancy matching mg, so the hull sits slightly higher in the ocean.",
         markScheme: [
           {
-            point: "Explains the hollow air-filled hull lowers overall average density below water's density.",
+            point: "Explains that the hollow, air-filled hull makes the average density less than water's (or: lets the ship displace a large enough volume of water).",
             keywords: ["encloses", "average density", "below water"],
           },
           {
@@ -320,7 +320,7 @@ export const morePapers: Paper[] = [
             keywords: ["72 000", "48 000", "24 000", "24.0 kj"],
           },
           {
-            point: "Identifies dissipated energy converts into thermal energy and sound through friction between gravel and wagon.",
+            point: "Identifies that the lost kinetic energy becomes thermal energy (sound, and friction as the cause, are not required).",
             keywords: ["thermal energy", "sound", "friction"],
           },
         ],
@@ -364,7 +364,7 @@ export const morePapers: Paper[] = [
             keywords: ["1200", "0.800", "0.8 m s"],
           },
           {
-            point: "Explains that as speed rises at fixed power, F_drive = P/v decreases while aerodynamic drag increases.",
+            point: "Explains that as speed rises at fixed power, F_drive = P/v decreases (drag also rises with speed, but this is not required).",
             keywords: ["p / v", "p/v", "steadily decreases", "drag simultaneously increases"],
           },
           {
@@ -376,7 +376,7 @@ export const morePapers: Paper[] = [
           { band: "0", marks: [0, 0], descriptor: "Incorrect power formula or fails to connect power to driving force." },
           { band: "1–2", marks: [1, 2], descriptor: "Finds cruise power (16.0 kW) but forgets to subtract drag when finding acceleration." },
           { band: "3–4", marks: [3, 4], descriptor: "Correct quantitative values (16.0 kW, 0.800 m s⁻²) and notes rising drag, but omits F_drive = P/v falling." },
-          { band: "5", marks: [5, 5], descriptor: "Exact calculations plus complete dual-factor explanation (F_drive = P/v decreasing AND drag rising until equilibrium)." },
+          { band: "5", marks: [5, 5], descriptor: "Exact calculations plus complete explanation (F_drive = P/v falls until it equals the drag, so net force and acceleration become zero)." },
         ],
         commonError:
           "Forgetting to subtract the 640 N resistive force from 1840 N before applying a = F_net / m (which wrongly gives 1.23 m s⁻²), or only mentioning rising air drag without noting that F_drive = P/v also decreases.",
@@ -422,7 +422,7 @@ export const morePapers: Paper[] = [
             keywords: ["does not change", "unchanged", "not alter"],
           },
           {
-            point: "Justifies via path independence of gravity and normal reaction being everywhere perpendicular to displacement (zero work).",
+            point: "Justifies it by EITHER gravitational PE depending only on vertical height (energy conservation) OR the normal reaction doing no work because it is perpendicular to the path.",
             keywords: ["everywhere perpendicular", "zero work", "vertical elevation"],
           },
         ],
@@ -430,7 +430,7 @@ export const morePapers: Paper[] = [
           { band: "0", marks: [0, 0], descriptor: "Omits elastic formula or confuses force kx with elastic energy." },
           { band: "1–2", marks: [1, 2], descriptor: "Finds E_H = 20.0 J and W_f = 1.77 J, with errors in speed or height." },
           { band: "3–4", marks: [3, 4], descriptor: "Accurately calculates v = 9.55 m s⁻¹ and h = 4.65 m, with incomplete path-independence justification." },
-          { band: "5–6", marks: [5, 6], descriptor: "Complete quantitative energy accounting (20.0 J, 1.77 J, 9.55 m s⁻¹, 4.65 m) plus rigorous explanation of zero normal work and gravitational path independence." },
+          { band: "5–6", marks: [5, 6], descriptor: "Complete quantitative energy accounting (20.0 J, 1.77 J, 9.55 m s⁻¹, 4.65 m) plus a valid reason for part (e): height depends only on energy, or the normal reaction does no work." },
         ],
         commonError:
           "Using the full 20.0 J to calculate height (forgetting to subtract the 1.77 J lost on the rough section), or claiming a steeper curved ramp reduces height because the block slows down faster.",
@@ -821,7 +821,7 @@ export const morePapers: Paper[] = [
             keywords: ["(m/m) q", "e_d = (m/m)"],
           },
           {
-            point: "Explains physically that since m << M, the much lighter alpha particle acquires much higher speed and takes nearly all of Q.",
+            point: "Explains that since m << M and the momenta are equal, the much lighter alpha particle takes nearly all of Q (by E_k ∝ 1/mass or by its much higher speed).",
             keywords: ["m << m", "far lighter", "much higher speed"],
           },
         ],
@@ -854,7 +854,7 @@ export const morePapers: Paper[] = [
           "(a) String tension acts perpendicularly to the circular arc and does zero work, so mechanical energy is conserved across the vertical drop h = L = 0.80 m: mgL = ½mv², giving v = √(2gL) = √(2 × 9.81 × 0.80) = √15.70 = 3.96 m s⁻¹. (b) At the bottom of the arc, upward tension opposes downward weight while resultant inward force supplies centripetal acceleration: T − mg = mv² / L. Substituting v² = 2gL yields T = mg + m(2gL)/L = mg + 2mg = 3mg, independent of L. Numerically, T = 3 × 0.30 × 9.81 = 8.83 N. (c) Writing T = mv²/L mistakes the *resultant* centripetal force for tension alone; because weight mg pulls radially outwards at the bottom, tension must BOTH balance weight AND provide mv²/L, so T = mg + mv²/L.",
         markScheme: [
           {
-            point: "Notes tension does zero work (perpendicular to motion) and equates mgL = ½mv² (vertical drop h = L).",
+            point: "Uses energy conservation with vertical drop h = L: mgL = ½mv² (a note that tension does no work is not required).",
             keywords: ["zero work", "mgl = ½mv", "v² = 2gl"],
           },
           {
@@ -882,7 +882,7 @@ export const morePapers: Paper[] = [
           { band: "0", marks: [0, 0], descriptor: "Uses SUVAT along the curved arc or assumes T = mg at the bottom." },
           { band: "1–2", marks: [1, 2], descriptor: "Calculates v = 3.96 m s⁻¹ accurately, but sets T = mv²/L = 5.89 N." },
           { band: "3–4", marks: [3, 4], descriptor: "Proves T = 3mg and finds 8.83 N, with incomplete explanation of why tension exceeds mv²/L." },
-          { band: "5–6", marks: [5, 6], descriptor: "Complete derivation of v = 3.96 m s⁻¹, algebraic proof of T = 3mg = 8.83 N, zero-work note, and crisp FBD critique of T = mv²/L." },
+          { band: "5–6", marks: [5, 6], descriptor: "Complete derivation of v = 3.96 m s⁻¹, algebraic proof of T = 3mg = 8.83 N, and crisp FBD critique of T = mv²/L." },
         ],
         commonError:
           "Setting string tension equal to mv²/L alone (yielding 2mg = 5.89 N instead of 3mg = 8.83 N), forgetting that tension at the lowest point must also support the bob's downward weight mg.",

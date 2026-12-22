@@ -162,7 +162,7 @@ export const morePapers: Paper[] = [
           { band: "3–4", marks: [3, 4], descriptor: "Accurate single-photon energies in J/eV, accurate emission rates for both lasers, and clear constant-power explanation." },
         ],
         commonError:
-          "Dividing power in watts (J s⁻¹) directly by photon energy in electronvolts instead of joules, which produces a rate off by a factor of 1.60 × 10¹⁹.",
+          "Dividing power in watts (J s⁻¹) directly by photon energy in electronvolts instead of joules, which makes the rate about 6 × 10¹⁸ times too small.",
       },
       {
         id: "e1-atom-quantum-p3-q05",
@@ -269,7 +269,7 @@ export const morePapers: Paper[] = [
           "Find {{E_5 = -13.6 / 25}} eV first, subtract {{E_2 = -3.40}} eV, convert to joules, then apply {{λ = hc / ΔE}}.",
         ],
         modelAnswer:
-          "(a) From Bohr's quantization rule L_n = nh / (2π), for n = 2 we get L₂ = 2(6.63 × 10⁻³⁴) / (2π) = 6.63 × 10⁻³⁴ / π = 2.11 × 10⁻³⁴ J s. (b) Rearranging L₂ = m_e v₂ r₂ gives v₂ = (2.110 × 10⁻³⁴) / (9.11 × 10⁻³¹ × 2.12 × 10⁻¹⁰) = 1.09 × 10⁶ m s⁻¹. (c) For n = 5, E₅ = −13.6 / 25 = −0.544 eV, so the transition gap is ΔE = −0.544 − (−3.40) = 2.856 eV = 2.856 × 1.60 × 10⁻¹⁹ = 4.570 × 10⁻¹⁹ J. The emitted wavelength is λ = hc / ΔE = (1.989 × 10⁻²⁵) / (4.570 × 10⁻¹⁹) = 4.35 × 10⁻⁷ m = 435 nm, which lies in the violet visible region (Balmer-γ line).",
+          "(a) From Bohr's quantization rule L_n = nh / (2π), for n = 2 we get L₂ = 2(6.63 × 10⁻³⁴) / (2π) = 6.63 × 10⁻³⁴ / π = 2.11 × 10⁻³⁴ J s. (b) Rearranging L₂ = m_e v₂ r₂ gives v₂ = (2.110 × 10⁻³⁴) / (9.11 × 10⁻³¹ × 2.12 × 10⁻¹⁰) = 1.09 × 10⁶ m s⁻¹. (c) For n = 5, E₅ = −13.6 / 25 = −0.544 eV, so the transition gap is ΔE = −0.544 − (−3.40) = 2.856 eV = 2.856 × 1.60 × 10⁻¹⁹ = 4.570 × 10⁻¹⁹ J. The emitted wavelength is λ = hc / ΔE = (1.989 × 10⁻²⁵) / (4.570 × 10⁻¹⁹) = 4.35 × 10⁻⁷ m = 435 nm, which lies in the blue–violet part of the visible region (Balmer-γ line).",
         markScheme: [
           {
             point: "Calculates L₂ = 2h / (2π) = 2.11 × 10⁻³⁴ J s.",
@@ -284,7 +284,7 @@ export const morePapers: Paper[] = [
             keywords: ["0.544", "2.856", "2.86", "4.57"],
           },
           {
-            point: "Computes λ = 435 nm and identifies it as visible (violet) light.",
+            point: "Computes λ = 435 nm and identifies it as visible (blue–violet) light.",
             keywords: ["435 nm", "violet", "visible"],
           },
         ],
@@ -357,7 +357,7 @@ export const morePapers: Paper[] = [
           "Link the huge contrast between bulk gold and nuclear density to Rutherford's discovery of empty atomic space.",
         ],
         modelAnswer:
-          "(a) With nuclear volume V = (4/3)π R³ = (4/3)π R₀³ A and mass M ≈ A u, nucleon number A cancels to give ρ = 3u / (4π R₀³) = (3 × 1.661 × 10⁻²⁷) / [4π (1.20 × 10⁻¹⁵)³] = (4.983 × 10⁻²⁷) / (2.171 × 10⁻⁴⁴) = 2.29 × 10¹⁷ kg m⁻³ (≈ 2.3 × 10¹⁷ kg m⁻³). (b) Helium-4 and uranium-238 have virtually identical nuclear densities because A cancels out completely (volume scales directly with nucleon count). Nuclear matter is ~10¹³ times denser than bulk gold because atoms are mostly empty space: practically all of an atom's mass sits inside a nucleus occupying roughly 10⁻¹⁵ of the atomic volume. (c) Constant density across all nuclides implies that nucleons pack tightly at uniform separation like incompressible marbles, confirming that the strong nuclear force is short-range so each nucleon interacts only with its immediate neighbours rather than pulling the whole nucleus tighter as A grows.",
+          "(a) With nuclear volume V = (4/3)π R³ = (4/3)π R₀³ A and mass M ≈ A u, nucleon number A cancels to give ρ = 3u / (4π R₀³) = (3 × 1.661 × 10⁻²⁷) / [4π (1.20 × 10⁻¹⁵)³] = (4.983 × 10⁻²⁷) / (2.171 × 10⁻⁴⁴) = 2.29 × 10¹⁷ kg m⁻³ (≈ 2.3 × 10¹⁷ kg m⁻³). (b) Helium-4 and uranium-238 have virtually identical nuclear densities because A cancels out completely (volume scales directly with nucleon count). Nuclear matter is ~10¹³ times denser than bulk gold because atoms are mostly empty space: practically all of a gold atom's mass sits inside a nucleus occupying only about 10⁻¹³ of the atom's volume. (c) Constant density across all nuclides implies that nucleons pack tightly at uniform separation like incompressible marbles, confirming that the strong nuclear force is short-range so each nucleon interacts only with its immediate neighbours rather than pulling the whole nucleus tighter as A grows.",
         markScheme: [
           {
             point: "Uses ρ = 3u / (4π R₀³) (showing A cancels between M ≈ Au and V = (4/3)π R₀³ A).",
@@ -372,8 +372,8 @@ export const morePapers: Paper[] = [
             keywords: ["virtually identical", "directly with nucleon", "identical nuclear"],
           },
           {
-            point: "Explains the ~10¹³× contrast with bulk gold because atoms are mostly empty space (mass packed into ~10⁻¹⁵ of atomic volume).",
-            keywords: ["mostly empty space", "10⁻¹⁵ of the atomic"],
+            point: "Explains the ~10¹³× contrast with bulk gold because atoms are mostly empty space (mass packed into a tiny fraction, ~10⁻¹³ for gold, of the atom's volume).",
+            keywords: ["mostly empty space", "10⁻¹³ of the atom"],
           },
           {
             point: "Interprets constant density physically: nucleons pack like incompressible marbles with a short-range strong force acting mainly on nearest neighbours.",
@@ -406,7 +406,7 @@ export const morePapers: Paper[] = [
           "Compare the energy-level gaps ending at n = 2 (Balmer) versus ending at n = 1 (Lyman) using {{E_n = -13.6/n^2}} eV.",
         ],
         modelAnswer:
-          "Every chemical element has a unique nuclear charge and electron structure, giving it a unique set of discrete energy-level gaps ΔE = hc/λ that act as unmistakable atomic fingerprints. (a) A hot, glowing, low-pressure emission nebula contains excited gas atoms whose electrons drop to lower levels, producing sharp bright coloured emission lines against a dark background. (b) In a star, the hot dense interior radiates a continuous rainbow spectrum; as that light passes through the cooler, lower-pressure outer stellar atmosphere, atoms absorb only photons matching their upward level gaps, leaving dark absorption lines at the exact same wavelengths as each element's emission lines. Although excited atmospheric atoms rapidly drop back down and re-emit those photons, re-emission occurs isotropically in all random directions rather than along the original line of sight toward Earth, so those wavelengths remain dark in the star's spectrum. Finally, in hydrogen (E_n = −13.6/n² eV), transitions down to n = 2 (Balmer series) span modest energy gaps of 1.89–3.40 eV (visible wavelengths ~400–658 nm observable optically), whereas transitions down to n = 1 (Lyman series) span much larger gaps of 10.2–13.6 eV, giving much shorter ultraviolet wavelengths (≤ 122 nm) because λ = hc/ΔE.",
+          "Every chemical element has a unique nuclear charge and electron structure, giving it a unique set of discrete energy-level gaps ΔE = hc/λ that act as unmistakable atomic fingerprints. (a) A hot, glowing, low-pressure emission nebula contains excited gas atoms whose electrons drop to lower levels, producing sharp bright coloured emission lines against a dark background. (b) In a star, the hot dense interior radiates a continuous rainbow spectrum; as that light passes through the cooler, lower-pressure outer stellar atmosphere, atoms absorb only photons matching their upward level gaps, leaving dark absorption lines at the exact same wavelengths as each element's emission lines. Although excited atmospheric atoms rapidly drop back down and re-emit those photons, re-emission occurs isotropically in all random directions rather than along the original line of sight toward Earth, so those wavelengths remain dark in the star's spectrum. Finally, in hydrogen (E_n = −13.6/n² eV), transitions down to n = 2 (Balmer series) span modest energy gaps of 1.89–3.40 eV (658 nm down to 366 nm, so the main lines are visible to optical telescopes), whereas transitions down to n = 1 (Lyman series) span much larger gaps of 10.2–13.6 eV, giving much shorter ultraviolet wavelengths (≤ 122 nm) because λ = hc/ΔE.",
         markScheme: [
           {
             point: "Explains atomic fingerprints: each element has unique discrete energy-level gaps ΔE = hc/λ producing unique spectral wavelengths.",
@@ -425,7 +425,7 @@ export const morePapers: Paper[] = [
             keywords: ["isotropically", "all random directions", "line of sight"],
           },
           {
-            point: "Links hydrogen level spacing (E_n = −13.6/n²) to spectral regions: Balmer (to n = 2, 1.89–3.40 eV, visible) vs Lyman (to n = 1, ≥ 10.2 eV, shorter UV wavelengths).",
+            point: "Links hydrogen level spacing (E_n = −13.6/n²) to spectral regions: Balmer (to n = 2, 1.89–3.40 eV, main lines visible) vs Lyman (to n = 1, ≥ 10.2 eV, shorter UV wavelengths).",
             keywords: ["1.89", "10.2", "shorter ultraviolet"],
           },
         ],
@@ -867,7 +867,7 @@ export const morePapers: Paper[] = [
             keywords: ["0.332 nm", "0.997 nm", "3.32", "9.97"],
           },
           {
-            point: "Explains v_n ∝ 1/n mathematically from v_n = L_n / (m_e r_n) ∝ n/n² (or h/(m_e λ_n)) and physically via weaker Coulomb force at larger radius.",
+            point: "Explains v_n ∝ 1/n from v_n = L_n / (m_e r_n) ∝ n/n² (or from h/(m_e λ_n), or from the weaker Coulomb force at larger radius).",
             keywords: ["grows faster as n²", "weaker coulomb attraction", "n / n²"],
           },
           {

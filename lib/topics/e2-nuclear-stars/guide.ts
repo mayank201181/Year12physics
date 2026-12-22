@@ -27,11 +27,11 @@ export const guide: TopicGuide = {
       body: `### Nuclide Notation, Isotopes & Nuclear Forces
 A nuclide is written as **ᴬ_Z X**, where **Z** is the proton (atomic) number, **A** is the nucleon (mass) number, and **N = A − Z** is the neutron number. **Isotopes** are nuclides of the same element (same Z, identical chemical behaviour) with different neutron numbers N (different nuclear stability and mass).
 
-Inside a nucleus (~{{10^(-15)}} m across), two forces compete:
+Inside a nucleus (from a few × {{10^(-15)}} m to about {{10^(-14)}} m across), two forces compete:
 - **Electrostatic (Coulomb) repulsion** between positively charged protons — **long-range** (acts across the entire nucleus).
 - **Strong nuclear force** between all adjacent nucleons (p–p, n–n, p–n) — overwhelmingly attractive at ~{{1–2}} fm, repulsive below ~{{0.5}} fm, and **very short-range** (drops to zero beyond ~{{3}} fm).
 
-For light stable nuclei (Z ≤ 20), **N ≈ Z**. As Z grows larger, every proton repels *every other* proton across the whole nucleus, whereas each nucleon only feels the strong force from its immediate neighbours. Heavy stable nuclei therefore require extra neutrons (**N > Z**) to add strong-force "glue" without adding electrostatic repulsion. Beyond Z = 82 (lead), no stable nuclei exist.
+**[HL]** For light stable nuclei (Z ≤ 20), **N ≈ Z**. As Z grows larger, every proton repels *every other* proton across the whole nucleus, whereas each nucleon only feels the strong force from its immediate neighbours. Heavy stable nuclei therefore require extra neutrons (**N > Z**) to add strong-force "glue" without adding electrostatic repulsion. Beyond Z = 82 (lead), no stable nuclei exist.
 
 ### Mass Defect & Binding Energy
 The **mass defect** {{Δm}} is the difference between the total mass of the separated nucleons and the mass of the bound nucleus:
@@ -55,7 +55,7 @@ Unstable nuclei decay **spontaneously** (unaffected by temperature, pressure, or
 | **Beta-plus (β⁺)** | Positron e⁺ + electron neutrino ν_e | A unchanged, Z → Z − 1 | Too proton-rich (p → n + e⁺ + ν_e) | Moderate / annihilates with e⁻ → 2γ |
 | **Gamma (γ)** | High-energy photon | A and Z unchanged | Excited daughter nucleus drops to ground state | Weak / reduced by thick Pb or concrete |
 
-The **half-life** T_½ is the average time taken for half of the undecayed radioactive nuclei in a sample to decay (equivalently, for the **corrected** activity or count rate to halve). After *n* half-lives, the fraction remaining is {{(1/2)^n}}. Always subtract the **background radiation** count rate (from cosmic rays, radon gas, rocks, medical sources) *before* applying halving, and add it back at the end if asked for the detector reading.`,
+The **half-life** T_½ is the average time taken for half of the undecayed radioactive nuclei in a sample to decay (equivalently, for the **activity** — the number of decays per second, in becquerel (Bq) — or the background-**corrected** count rate to halve). After *n* half-lives, the fraction remaining is {{(1/2)^n}}. Always subtract the **background radiation** count rate (from cosmic rays, radon gas, rocks, medical sources) *before* applying halving, and add it back at the end if asked for the detector reading.`,
       diagram: `<svg viewBox="0 0 640 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Binding energy per nucleon versus nucleon number A curve peaking at iron-56, showing fusion on the left and fission on the right">
   <rect x="0" y="0" width="640" height="340" rx="14" fill="var(--surface-2)"/>
   <!-- Grid & Axes -->
@@ -95,24 +95,24 @@ The **half-life** T_½ is the average time taken for half of the undecayed radio
   <!-- Vertical dashed line at Fe-56 (A=56 -> x=192.5, y=60.2) -->
   <line x1="192" y1="60" x2="192" y2="280" stroke="var(--accent)" stroke-width="1.5" stroke-dasharray="5 4"/>
   <!-- Shaded regions labels -->
-  <rect x="92" y="220" width="90" height="44" rx="8" fill="var(--good-soft)" opacity="0.9"/>
-  <text x="137" y="238" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="var(--good)" text-anchor="middle">FUSION</text>
-  <text x="137" y="253" font-family="system-ui, sans-serif" font-size="10" fill="var(--ink-2)" text-anchor="middle">Light → heavier</text>
+  <rect x="104" y="220" width="84" height="44" rx="8" fill="var(--good-soft)" opacity="0.9"/>
+  <text x="146" y="238" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="var(--good)" text-anchor="middle">FUSION</text>
+  <text x="146" y="253" font-family="system-ui, sans-serif" font-size="10" fill="var(--ink-2)" text-anchor="middle">Light → heavier</text>
   <rect x="330" y="138" width="136" height="44" rx="8" fill="var(--bad-soft)" opacity="0.9"/>
   <text x="398" y="156" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="var(--bad)" text-anchor="middle">FISSION</text>
   <text x="398" y="171" font-family="system-ui, sans-serif" font-size="10" fill="var(--ink-2)" text-anchor="middle">Heavy → medium fragments</text>
   <!-- Curve: H-2(80,252), He-4(84,103), Li-6(89,146), C-12(101,88), O-16(109,81), Fe-56(192,60), Ni-62(205,60), Kr-92(267,67), Ba-141(369,72), U-235(565,90) -->
   <path d="M 80 252 L 84 103 L 89 146 L 101 88 L 109 81 C 132 72, 165 61, 192 60 C 235 60, 310 66, 390 73 C 460 80, 520 85, 578 92" fill="none" stroke="var(--brand)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
   <!-- Arrows showing direction toward stability peak -->
-  <path d="M 108 195 Q 130 140 166 90" fill="none" stroke="var(--good)" stroke-width="2.4"/>
-  <polygon points="170,84 160,89 168,95" fill="var(--good)"/>
+  <path d="M 114 198 Q 138 146 174 98" fill="none" stroke="var(--good)" stroke-width="2.4"/>
+  <polygon points="178,92 168,97 176,103" fill="var(--good)"/>
   <path d="M 540 120 Q 410 100 245 80" fill="none" stroke="var(--bad)" stroke-width="2.4"/>
   <polygon points="237,79 247,85 248,75" fill="var(--bad)"/>
   <!-- Key nuclide markers -->
   <circle cx="80" cy="252" r="4" fill="var(--brand)"/>
   <text x="89" y="256" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="var(--ink)">²H</text>
   <circle cx="84" cy="103" r="4.5" fill="var(--good)"/>
-  <text x="92" y="101" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="var(--good)">⁴He (7.08)</text>
+  <text x="106" y="104" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="var(--good)">⁴He (7.08)</text>
   <circle cx="192" cy="60" r="5.5" fill="var(--accent)" stroke="var(--ink)" stroke-width="1.2"/>
   <text x="200" y="45" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="var(--ink)">⁵⁶Fe / ⁶²Ni peak (≈8.8 MeV)</text>
   <circle cx="565" cy="90" r="5" fill="var(--bad)"/>
@@ -169,14 +169,14 @@ The **half-life** T_½ is the average time taken for half of the undecayed radio
         "Always subtract background count rate *before* halving, and add it back *after* halving if asked for the measured detector reading.",
       ],
       whyItWorks:
-        "Why does binding energy per nucleon flatten and then gently decrease above A ≈ 60? Because the strong nuclear force saturates! Its range is only ~2–3 fm, so each nucleon only pulls on its immediate neighbours regardless of how huge the nucleus gets — contributing roughly a constant binding energy per nucleon. Meanwhile, the electrostatic repulsion between protons is infinite-range: every new proton repels ALL Z − 1 other protons, growing roughly as {{Z^2 / R ∝ Z^2 / A^(1/3)}}. Above Fe-56, that cumulative Coulomb penalty gradually reduces the net binding energy per nucleon.",
+        "[HL] Why does binding energy per nucleon flatten and then gently decrease above A ≈ 60? Because the strong nuclear force saturates! Its range is only ~2–3 fm, so each nucleon only pulls on its immediate neighbours regardless of how huge the nucleus gets — contributing roughly a constant binding energy per nucleon. Meanwhile, the electrostatic repulsion between protons is infinite-range: every new proton repels ALL Z − 1 other protons, growing roughly as {{Z^2 / R ∝ Z^2 / A^(1/3)}}. Above Fe-56, that cumulative Coulomb penalty gradually reduces the net binding energy per nucleon.",
       strategies: [
-        "Keep at least 5 decimal places for atomic masses in u until the very final step: mass defects are tiny (~0.01 u), so premature rounding destroys accuracy!",
+        "Keep at least 5 decimal places for atomic masses in u until the very final step: mass defects are tiny (~0.01–0.1 u for light nuclei), so premature rounding destroys accuracy!",
         "Check reaction energy release two equivalent ways: {{Q = (m_reactants - m_products) c^2}} OR {{Q = Σ E_(B,products) - Σ E_(B,reactants)}} — note the opposite order of subtraction!",
         "Use a quick halving table ({{t = 0, T_½, 2T_½, 3T_½ ...}}) on SL half-life questions rather than guessing exponentials.",
       ],
       thinkDeeper:
-        "Notice how much steeper the binding-energy curve is on the left (fusion) than on the right (fission). Fusing four protons into ⁴He releases ~6.7 MeV per nucleon (~0.7% of rest mass), whereas fissioning ²³⁵U releases only ~0.85 MeV per nucleon (~0.09% of rest mass). Why is fusion almost 8× more energy-dense per kilogram of fuel than fission, yet far harder to achieve on Earth?",
+        "Notice how much steeper the binding-energy curve is on the left (fusion) than on the right (fission). Fusing four protons into ⁴He releases ~6.7 MeV per nucleon (~0.7% of rest mass), whereas fissioning ²³⁵U releases only ~0.85 MeV per nucleon (~0.09% of rest mass). Why does fusion release almost 8× more energy per kilogram of fuel than fission, yet prove far harder to achieve on Earth?",
     },
 
     // =========================================================================
@@ -248,7 +248,7 @@ Spectroscopy of emitted radiation reveals deep nuclear structure:
     <text x="136" y="263" text-anchor="middle">2T½</text>
     <text x="182" y="263" text-anchor="middle">3T½</text>
   </g>
-  <text x="115" y="287" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="var(--brand)" text-anchor="middle">N = N₀ e⁻λᵗ</text>
+  <text x="115" y="287" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="var(--brand)" text-anchor="middle">N = N₀ e<tspan dy="-4" font-size="8">−λt</tspan></text>
 
   <!-- Panel 2: ln A vs t -->
   <rect x="223" y="16" width="194" height="288" rx="10" fill="var(--surface)" stroke="var(--line)" stroke-width="1.2"/>
@@ -275,10 +275,11 @@ Spectroscopy of emitted radiation reveals deep nuclear structure:
   <!-- Continuous beta curve filled -->
   <path d="M 462 248 C 474 140, 496 96, 514 114 C 532 132, 554 205, 578 248 Z" fill="var(--bad-soft)" opacity="0.75"/>
   <path d="M 462 248 C 474 140, 496 96, 514 114 C 532 132, 554 205, 578 248" fill="none" stroke="var(--bad)" stroke-width="2.6"/>
+  <text x="452" y="160" transform="rotate(-90 452 160)" font-family="system-ui, sans-serif" font-size="10" fill="var(--ink-2)" text-anchor="middle">Number of particles</text>
   <!-- Discrete alpha spike -->
   <line x1="598" y1="248" x2="598" y2="86" stroke="var(--brand)" stroke-width="3"/>
   <text x="515" y="102" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="var(--bad)" text-anchor="middle">β⁻ (continuous)</text>
-  <text x="598" y="78" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="var(--brand)" text-anchor="middle">α (discrete)</text>
+  <text x="592" y="78" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="var(--brand)" text-anchor="middle">α (discrete)</text>
   <text x="578" y="263" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="var(--bad)" text-anchor="middle">Emax</text>
   <text x="529" y="278" font-family="system-ui, sans-serif" font-size="10" fill="var(--ink-2)" text-anchor="middle">Kinetic energy, Ek</text>
   <text x="529" y="294" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="var(--bad)" text-anchor="middle">Missing E carried by ν̄ₑ</text>
@@ -353,7 +354,7 @@ Spectroscopy of emitted radiation reveals deep nuclear structure:
       level: "SL",
       discovery: {
         problem:
-          "Uranium-235 splits only when it captures a *slow* (thermal) neutron (~0.025 eV), yet each fission spits out 2 or 3 *fast* neutrons (~2 MeV). If you pile up pure natural uranium (99.3% U-238, 0.7% U-235), fast neutrons mostly bounce away or get swallowed by U-238 without causing fission. How would you redesign the pile so that one fission reliably triggers the next — without letting the reaction run away into a meltdown?",
+          "Uranium-235 is far more likely to split when it captures a *slow* (thermal) neutron (~0.025 eV) than a fast one, yet each fission spits out 2 or 3 *fast* neutrons (~2 MeV). If you pile up pure natural uranium (99.3% U-238, 0.7% U-235), fast neutrons mostly bounce away or get swallowed by U-238 without causing fission. How would you redesign the pile so that one fission reliably triggers the next — without letting the reaction run away into a meltdown?",
         idea:
           "You need two separate engineering tricks: (1) enrich the fuel slightly (~3–5% U-235) and surround the fuel rods with a **moderator** of light nuclei (like water or graphite) that slows fast neutrons down to thermal speeds via elastic collisions; and (2) insert neutron-absorbing **control rods** (boron or cadmium) to tune the chain reaction so on average *exactly one* neutron from each fission triggers the next fission.",
       },
@@ -365,7 +366,7 @@ Notice why the energy is released: the two fission fragments lie closer to the F
 
 Because each fission produces 2–3 neutrons, those neutrons can trigger further fissions in a **chain reaction**:
 - **Critical mass:** the minimum mass (and geometry) of fissile fuel needed for a self-sustaining chain reaction — below it, too many neutrons escape through the surface before hitting another ²³⁵U nucleus.
-- **Controlled chain reaction (power reactor):** exactly **one** neutron per fission goes on to cause another fission, keeping power output steady.
+- **Controlled chain reaction (power reactor):** on average exactly **one** neutron per fission goes on to cause another fission, keeping power output steady.
 - **Uncontrolled chain reaction (nuclear weapon):** more than one neutron per fission causes further fissions, producing exponential power growth in microseconds.
 
 ### Inside a Pressurized Thermal Nuclear Reactor
@@ -377,14 +378,14 @@ Every major component has a distinct IB exam role:
 5. **Turbine, Generator & Containment Shielding:** steam drives a turbine coupled to an AC electrical generator. Thick steel pressure vessels and reinforced concrete shielding absorb penetrating γ-rays and stray neutrons.
 
 ### Radioactive Waste, Advantages & Safety Challenges
-Fission fragments (like ¹³⁷Cs and ⁹⁰Sr) have far too many neutrons for their smaller proton numbers, making spent fuel rods intensely **β⁻ and γ radioactive** with half-lives ranging from seconds to tens of thousands of years (plus transuranic isotopes like ²³⁹Pu formed by neutron capture in ²³⁸U):
-- **Advantages:** extremely high energy density (~{{8 * 10^13}} J kg⁻¹ for ²³⁵U vs ~{{3 * 10^7}} J kg⁻¹ for coal), continuous baseload power, and virtually zero operational CO₂ emissions.
-- **Disadvantages:** high-level radioactive waste must be cooled in storage ponds for years, vitrified in glass, and isolated in deep geological repositories; risk of core meltdown if cooling fails (Chernobyl, Fukushima); high decommissioning costs; nuclear weapons proliferation risks.`,
+Fission fragments (like ¹³⁷Cs and ⁹⁰Sr) have far too many neutrons for their smaller proton numbers, making spent fuel rods intensely **β⁻ and γ radioactive** with half-lives from seconds up to about 30 years for the most active fragments, plus long-lived transuranic isotopes like ²³⁹Pu (half-life ~24 000 years) formed by neutron capture in ²³⁸U:
+- **Advantages:** extremely high specific energy (energy per kilogram: ~{{8 * 10^13}} J kg⁻¹ for ²³⁵U vs ~{{3 * 10^7}} J kg⁻¹ for coal), continuous baseload power, and virtually zero operational CO₂ emissions.
+- **Disadvantages:** high-level radioactive waste must be cooled in storage ponds for years, vitrified in glass, and isolated in deep geological repositories; risk of core meltdown if the chain reaction runs out of control (Chernobyl, 1986) or cooling fails (Fukushima, 2011); high decommissioning costs; nuclear weapons proliferation risks.`,
       diagram: `<svg viewBox="0 0 640 330" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Schematic of a pressurized water nuclear fission reactor showing fuel rods, moderator, movable control rods, primary coolant loop, heat exchanger, steam turbine and concrete shielding">
   <rect x="0" y="0" width="640" height="330" rx="14" fill="var(--surface-2)"/>
   <!-- Concrete Biological Shield -->
   <rect x="20" y="24" width="248" height="278" rx="12" fill="var(--line)" stroke="var(--ink-2)" stroke-width="2"/>
-  <text x="144" y="44" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="var(--ink)" text-anchor="middle">Concrete &amp; Steel Shielding</text>
+  <text x="144" y="37" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="var(--ink)" text-anchor="middle">Concrete &amp; Steel Shielding</text>
   <!-- Reactor Pressure Vessel -->
   <rect x="44" y="58" width="200" height="218" rx="22" fill="var(--info-soft)" stroke="var(--brand)" stroke-width="2.5"/>
   <!-- Moderator label -->
@@ -404,7 +405,7 @@ Fission fragments (like ¹³⁷Cs and ⁹⁰Sr) have far too many neutrons for t
   </g>
   <rect x="86" y="44" width="118" height="10" rx="3" fill="var(--ink-2)"/>
   <!-- Labels for rods -->
-  <text x="144" y="22" font-family="system-ui, sans-serif" font-size="10.5" font-weight="700" fill="var(--ink)" text-anchor="middle">Control rods (B/Cd — absorb n)</text>
+  <text x="144" y="16" font-family="system-ui, sans-serif" font-size="10.5" font-weight="700" fill="var(--ink)" text-anchor="middle">Control rods (B/Cd — absorb n)</text>
   <text x="144" y="294" font-family="system-ui, sans-serif" font-size="10.5" font-weight="700" fill="var(--bad)" text-anchor="middle">Fuel rods (enriched ²³⁵U)</text>
 
   <!-- Primary Coolant Hot Pipe (top right from core to heat exchanger) -->
@@ -413,13 +414,13 @@ Fission fragments (like ¹³⁷Cs and ⁹⁰Sr) have far too many neutrons for t
   <!-- Arrows on primary loop -->
   <polygon points="300,106 289,100 289,112" fill="var(--surface)"/>
   <polygon points="286,232 297,226 297,238" fill="var(--surface)"/>
-  <text x="296" y="96" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="var(--bad)" text-anchor="middle">Hot coolant</text>
-  <text x="296" y="250" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="var(--brand)" text-anchor="middle">Cooled return</text>
+  <text x="292" y="85" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="var(--bad)" text-anchor="middle">Hot<tspan x="292" dy="12">coolant</tspan></text>
+  <text x="292" y="248" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="var(--brand)" text-anchor="middle">Cooled<tspan x="292" dy="12">return</tspan></text>
 
   <!-- Heat Exchanger / Steam Generator -->
   <rect x="316" y="76" width="96" height="186" rx="14" fill="var(--surface)" stroke="var(--ink-2)" stroke-width="2" opacity="0.55"/>
   <rect x="316" y="76" width="96" height="186" rx="14" fill="none" stroke="var(--ink-2)" stroke-width="2"/>
-  <text x="364" y="66" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="var(--ink)" text-anchor="middle">Heat Exchanger</text>
+  <text x="378" y="66" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="var(--ink)" text-anchor="end">Heat Exchanger</text>
 
   <!-- Secondary Steam Loop -->
   <path d="M 384 76 L 384 52 L 504 52 L 504 114" fill="none" stroke="var(--accent)" stroke-width="5" stroke-linejoin="round"/>
@@ -490,14 +491,14 @@ Fission fragments (like ¹³⁷Cs and ⁹⁰Sr) have far too many neutrons for t
         "Elastic collisions transfer maximum kinetic energy when the target nucleus has a mass close to a neutron's mass — that is why light nuclei (¹H in water, ²H in heavy water, ¹²C in graphite) make ideal moderators, NOT heavy nuclei like lead!",
         "Energy released in fission = (total BE of products) − (total BE of reactants) = (total mass of reactants − total mass of products) × c².",
         "Always check whether a reactor question gives **electrical power** or **thermal power**: divide electrical power by efficiency {{η}} to get thermal power before dividing by energy per fission.",
-        "Energy in a fission reactor follows the Sankey chain: nuclear binding energy → KE of fission fragments → thermal energy of core/coolant → KE of steam & turbine → electrical energy.",
+        "Energy in a fission reactor follows the Sankey chain: nuclear potential energy → KE of fission fragments → thermal energy of core/coolant → KE of steam & turbine → electrical energy.",
       ],
       whyItWorks:
-        "Why does a slow (thermal) neutron split ²³⁵U far more effectively than a fast neutron, and why must a moderator use light nuclei? First, a slower neutron has a longer de Broglie wavelength and spends more time near a ²³⁵U nucleus, giving a dramatically larger nuclear capture cross-section (and ²³⁵U + n forms an even-even ²³⁶U* nucleus with extra pairing energy exceeding the fission barrier). Second, in a 1D head-on elastic collision between a moving neutron of mass *m* and a stationary moderator nucleus of mass *M*, the fraction of kinetic energy transferred is {{4 m M / (m + M)^2}}, which equals 100% when {{M = m}} (hydrogen) and approaches 0% when {{M >> m}} (heavy nuclei just bounce the neutron back at full speed!).",
+        "Why does a slow (thermal) neutron split ²³⁵U far more effectively than a fast neutron, and why must a moderator use light nuclei? First, a slower neutron spends more time near a ²³⁵U nucleus (HL: it also has a longer de Broglie wavelength), giving a dramatically larger nuclear capture cross-section (and ²³⁵U + n forms an even-even ²³⁶U* nucleus with extra pairing energy exceeding the fission barrier). Second, in a 1D head-on elastic collision between a moving neutron of mass *m* and a stationary moderator nucleus of mass *M*, the fraction of kinetic energy transferred is {{4 m M / (m + M)^2}}, which equals 100% when {{M = m}} (hydrogen) and approaches 0% when {{M >> m}} (heavy nuclei just bounce the neutron back at full speed!).",
       strategies: [
         "When balancing a fission equation, ALWAYS verify both top (nucleon A) and bottom (proton Z) numbers — remember to include the incident neutron (+1 to A) and multiply any emitted neutrons (e.g. 3 ¹₀n adds +3 to A)!",
         "On reactor efficiency problems, write {{P_elec = η P_th}} explicitly on line 1 so you never multiply by efficiency by mistake.",
-        "When comparing fuel mass vs mass defect: ~1.6 kg of U-235 fissions in a day, yet only ~0.1% (~1.5 g!) of that mass actually converts into energy via {{E = Δm c^2}} — distinguish total fuel mass from mass converted to energy!",
+        "When comparing fuel mass vs mass defect: ~1.6 kg of U-235 fissions in a day, yet only ~0.09% (~1.4 g!) of that mass actually converts into energy via {{E = Δm c^2}} — distinguish total fuel mass from mass converted to energy!",
       ],
       thinkDeeper:
         "Why does ²³⁸U NOT undergo fission with thermal neutrons even though it makes up 99.3% of natural uranium? Look at nucleon pairing: capturing a neutron turns odd-N ²³⁵U into even-N ²³⁶U, releasing extra pairing energy that pushes the nucleus over its fission threshold. Capturing a thermal neutron turns even-N ²³⁸U into odd-N ²³⁹U without that pairing bonus — instead it decays via two β⁻ emissions into fissile plutonium-239 (²³⁹Pu)!",
@@ -548,11 +549,11 @@ Four main regions appear:
 - **White Dwarfs (bottom-left):** very hot (~10,000–30,000 K) yet dim ({{10^(-4)–10^(-2) L_☉}}) → Earth-sized radii (~0.01 {{R_☉}}).
 
 **Two Evolutionary Fate Tracks (determined by initial mass):**
-- **Low/medium-mass star (like the Sun, {{M < 8 M_☉}}):** Core H runs out → core contracts & heats, outer envelope expands & cools → moves up-right to **Red Giant** (He fuses to C/O via triple-alpha) → outer layers ejected as a glowing **planetary nebula** → exposed hot C/O core cools along the bottom-left as a **White Dwarf**, stabilized against gravity by **electron degeneracy pressure** (possible only below the **Chandrasekhar limit ≈ 1.4 {{M_☉}}**).
+- **Low/medium-mass star (like the Sun, {{M < 8 M_☉}}):** Core H runs out → core contracts & heats, outer envelope expands & cools → moves up-right to **Red Giant** (He fuses to C by the triple-alpha process, then on to O) → outer layers ejected as a glowing **planetary nebula** → exposed hot C/O core cools along the bottom-left as a **White Dwarf**, stabilized against gravity by **electron degeneracy pressure** (possible only below the **Chandrasekhar limit ≈ 1.4 {{M_☉}}**).
 - **High-mass star ({{M > 8 M_☉}}):** Evolves across top of HR diagram into a **Red Supergiant**, fusing successively heavier shells (He → C → Ne → O → Si → **Fe-56**). Because fusing iron is *endothermic* (past the binding-energy peak!), outward pressure abruptly collapses → core implodes and rebounds in a catastrophic **Type II Supernova** (forging elements heavier than iron!) → remnant becomes an ultra-dense **Neutron Star** (held up by **neutron degeneracy pressure**, up to the **Oppenheimer–Volkoff limit ≈ 2–3 {{M_☉}}**) or, if heavier still, collapses into a **Black Hole**.`,
       diagram: `<svg viewBox="0 0 640 370" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hertzsprung-Russell diagram with inverted logarithmic surface temperature axis showing Main Sequence, Red Giants, Supergiants, White Dwarfs, constant-radius lines, and the Sun's evolutionary track">
   <rect x="0" y="0" width="640" height="370" rx="14" fill="var(--surface-2)"/>
-  <!-- Plot box: x from 84 to 596 (T: 40000K at x=96 -> 2500K at x=584, log2 scale), y from 44 to 306 (log10 L/L_sun: +6 at y=54 -> -4 at y=294, 24px per decade) -->
+  <!-- Plot box: x = 428 + 122*log2(5800/T): 40000 K at x=88, 2500 K at x=576, y from 44 to 306 (log10 L/L_sun: +6 at y=54 -> -4 at y=294, 24px per decade) -->
   <rect x="84" y="44" width="512" height="262" fill="var(--surface)" stroke="var(--ink)" stroke-width="1.6"/>
   <!-- Constant radius diagonal dashed lines -->
   <g stroke="var(--line)" stroke-width="1.2" stroke-dasharray="5 4">
@@ -573,20 +574,20 @@ Four main regions appear:
   <text x="430" y="80" font-family="system-ui, sans-serif" font-size="11.5" font-weight="800" fill="var(--bad)" text-anchor="middle">Supergiants (Betelgeuse, Rigel)</text>
   <!-- Red Giants region -->
   <ellipse cx="496" cy="146" rx="68" ry="28" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="1.5" opacity="0.92"/>
-  <text x="496" y="143" font-family="system-ui, sans-serif" font-size="11.5" font-weight="800" fill="var(--warn)" text-anchor="middle">Red Giants</text>
-  <text x="496" y="158" font-family="system-ui, sans-serif" font-size="9.5" fill="var(--ink-2)" text-anchor="middle">(Cool, huge R)</text>
+  <text x="522" y="143" font-family="system-ui, sans-serif" font-size="11.5" font-weight="800" fill="var(--warn)" text-anchor="middle">Red Giants</text>
+  <text x="522" y="158" font-family="system-ui, sans-serif" font-size="9.5" fill="var(--ink-2)" text-anchor="middle">(Cool, huge R)</text>
   <!-- Main Sequence band -->
   <path d="M 116 74 C 210 108, 325 160, 428 198 C 488 220, 535 256, 566 286" fill="none" stroke="var(--brand-soft)" stroke-width="30" stroke-linecap="round"/>
   <path d="M 116 74 C 210 108, 325 160, 428 198 C 488 220, 535 256, 566 286" fill="none" stroke="var(--brand)" stroke-width="3" stroke-linecap="round"/>
-  <text x="278" y="160" transform="rotate(24 278 160)" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="var(--brand)" text-anchor="middle">MAIN SEQUENCE (L ∝ M³·⁵)</text>
+  <text x="196" y="122" transform="rotate(22 196 122)" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="var(--brand)" text-anchor="middle">MAIN SEQUENCE (L ∝ M³·⁵)</text>
   <!-- White Dwarfs region -->
-  <ellipse cx="222" cy="264" rx="76" ry="22" fill="var(--info-soft)" stroke="var(--info)" stroke-width="1.5" opacity="0.92"/>
-  <text x="222" y="261" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="var(--info)" text-anchor="middle">White Dwarfs</text>
-  <text x="222" y="275" font-family="system-ui, sans-serif" font-size="9.5" fill="var(--ink-2)" text-anchor="middle">(Hot, tiny R)</text>
+  <ellipse cx="222" cy="250" rx="76" ry="22" fill="var(--info-soft)" stroke="var(--info)" stroke-width="1.5" opacity="0.92"/>
+  <text x="222" y="247" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="var(--info)" text-anchor="middle">White Dwarfs</text>
+  <text x="222" y="261" font-family="system-ui, sans-serif" font-size="9.5" fill="var(--ink-2)" text-anchor="middle">(Hot, tiny R)</text>
   <!-- Sun's evolutionary track (dashed green arrow) -->
-  <path d="M 428 198 C 455 186, 488 170, 502 146 C 460 112, 260 118, 224 238" fill="none" stroke="var(--good)" stroke-width="2.4" stroke-dasharray="5 3"/>
-  <polygon points="222,245 219,233 229,236" fill="var(--good)"/>
-  <text x="342" y="114" font-family="system-ui, sans-serif" font-size="10" font-weight="800" fill="var(--good)" text-anchor="middle">Sun's track → Red Giant → Planetary Nebula → White Dwarf</text>
+  <path d="M 428 198 C 448 189, 470 172, 478 150 C 448 112, 262 112, 225 221" fill="none" stroke="var(--good)" stroke-width="2.4" stroke-dasharray="5 3"/>
+  <polygon points="222,229 219,217 229,220" fill="var(--good)"/>
+  <text x="398" y="112" font-family="system-ui, sans-serif" font-size="10" font-weight="800" fill="var(--good)" text-anchor="middle">Sun's track → Red Giant → Planetary Nebula → White Dwarf</text>
   <!-- Sun dot -->
   <circle cx="428" cy="198" r="6" fill="var(--accent)" stroke="var(--ink)" stroke-width="1.6"/>
   <text x="415" y="216" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="var(--ink)" text-anchor="end">Sun (1 L☉, 5800 K)</text>
@@ -602,12 +603,13 @@ Four main regions appear:
   <text x="24" y="175" transform="rotate(-90 24 175)" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="var(--ink)" text-anchor="middle">Luminosity (L / L☉, log scale)</text>
   <!-- X-axis inverted temperature labels -->
   <g font-family="system-ui, sans-serif" font-size="10.5" fill="var(--ink-2)" text-anchor="middle">
-    <text x="108" y="324">40 000</text>
-    <text x="218" y="324">20 000</text>
-    <text x="330" y="324">10 000</text>
-    <text x="434" y="324">5 800</text>
-    <text x="562" y="324">3 000</text>
+    <text x="88" y="324">40 000</text>
+    <text x="210" y="324">20 000</text>
+    <text x="332" y="324">10 000</text>
+    <text x="428" y="324">5 800</text>
+    <text x="544" y="324">3 000</text>
   </g>
+  <path d="M 88 306 V 311 M 210 306 V 311 M 332 306 V 311 M 428 306 V 311 M 544 306 V 311" fill="none" stroke="var(--ink)" stroke-width="1.4"/>
   <!-- Spectral class top bar -->
   <g font-family="system-ui, sans-serif" font-size="11" font-weight="800" text-anchor="middle">
     <text x="112" y="34" fill="var(--brand)">O</text>
@@ -693,9 +695,9 @@ Four main regions appear:
         level: "SL",
       },
       {
-        front: "Why do stable heavy nuclei have more neutrons than protons (**N > Z**)?",
+        front: "Why do stable heavy nuclei have more neutrons than protons (**N > Z**)? [HL]",
         back: "Electrostatic repulsion between protons is long-range (every proton repels all others), while the attractive strong nuclear force is short-range (~2–3 fm). Extra neutrons add strong-force attraction and spacing without adding Coulomb repulsion.",
-        level: "SL",
+        level: "HL",
       },
       {
         front: "Write the nucleon-level equations for **β⁻** and **β⁺** decay, including leptons.",
@@ -799,7 +801,7 @@ Four main regions appear:
     ],
     examMistakes: [
       "Forgetting to subtract background count rate *before* halving (or forgetting to add it back when asked for the GM counter reading).",
-      "Rounding atomic masses to 3 s.f. before subtracting — mass defects occur in the 3rd–5th decimal place, so keep ALL given digits until the final energy calculation!",
+      "Rounding atomic masses to 3 s.f. before subtracting — mass defects of light nuclei are only a few hundredths or tenths of 1 u, so keep ALL given digits until the final energy calculation!",
       "[HL] Plugging {{λ}} in days⁻¹ or hours⁻¹ into {{A = λ N}} and labelling the answer 'Bq' — Bq strictly requires {{λ}} in **s⁻¹**!",
       "[HL] Forgetting the minus sign when reading {{λ}} from a {{ln(A)}} vs *t* graph (gradient is {{ -λ }}, so {{λ}} itself is positive).",
       "Multiplying electrical power by efficiency instead of **dividing** ({{P_th = P_elec / η}}) when calculating nuclear fuel consumption rate.",
@@ -840,17 +842,17 @@ Four main regions appear:
       {
         title: "ITER & Terrestrial Fusion Research",
         emoji: "🔥",
-        detail: "In southern France, the ITER tokamak uses superconducting magnets to confine deuterium–tritium plasma at 150 million K (10× hotter than the Sun's core!) to replicate stellar fusion cleanly without long-lived fission waste.",
+        detail: "The ITER tokamak, still being built in southern France, is designed to use superconducting magnets to confine deuterium–tritium plasma at 150 million K (10× hotter than the Sun's core!), releasing fusion energy without long-lived fission waste.",
       },
       {
         title: "ESA's Gaia Space Observatory",
         emoji: "🛰️",
-        detail: "Operating above Earth's turbulent atmosphere, Gaia has measured micro-arcsecond parallaxes and HR-diagram positions for nearly two billion Milky Way stars, mapping our galaxy in 3D.",
+        detail: "Observing from above Earth's turbulent atmosphere until it was retired in 2025, Gaia mapped nearly two billion Milky Way stars in 3D, with parallaxes good to a few tens of micro-arcseconds for the brighter ones.",
       },
       {
         title: "Supernovae & Cosmic Element Forging",
         emoji: "💥",
-        detail: "Every atom of gold, iodine, and uranium on Earth was forged beyond the Fe-56 binding-energy barrier in core-collapse supernovae and neutron-star mergers — you are literally made of stardust!",
+        detail: "Almost all the gold, iodine and uranium on Earth was forged beyond the Fe-56 binding-energy barrier in core-collapse supernovae and neutron-star mergers — you are literally made of stardust!",
       },
     ],
     videos: [
@@ -885,13 +887,13 @@ Four main regions appear:
       {
         name: "Nuclear mass defect",
         formula: "{{Δm = Z m_p + (A - Z) m_n - m_nucleus}}",
-        note: "Multiply Δm (in u) by 931.5 MeV u⁻¹ to get total binding energy E_B; divide by A for E_B / A",
+        note: "Multiply Δm (in u) by 931.5 MeV u⁻¹ to get total binding energy E_B; divide by A for E_B / A. Not in the data booklet",
         level: "SL",
       },
       {
         name: "Reaction energy release (Q-value)",
         formula: "{{Q = Σ E_(B,products) - Σ E_(B,reactants)}}",
-        note: "Equivalently Q = (Σm_reactants − Σm_products) c²",
+        note: "Equivalently Q = (Σm_reactants − Σm_products) c². Not in the data booklet",
         level: "SL",
       },
       {
@@ -939,7 +941,7 @@ Four main regions appear:
       {
         name: "Main-sequence mass–luminosity & lifetime",
         formula: "{{L / L_0 = (M / M_0)^3.5}}",
-        note: "Main-sequence lifetime scales as τ ∝ M / L ∝ M^(−2.5)",
+        note: "Not in the data booklet: use it when a question gives it. Main-sequence lifetime scales as τ ∝ M / L ∝ M^(−2.5)",
         level: "SL",
       },
       {

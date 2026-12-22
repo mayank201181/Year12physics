@@ -132,7 +132,7 @@ function DiffractionModulator() {
 
   return (
     <WidgetFrame
-      title="Double-Slit & Single-Slit Diffraction Modulator"
+      title="Double-Slit & Single-Slit Diffraction Modulator (HL)"
       tryThis={[
         "Keep {{d = 0.24}} mm fixed and slide slit width {{b}} from 0.04 mm to 0.08 mm: watch the envelope narrow while the fine fringe spacing stays locked!",
         "Set {{d / b = 4}} (e.g. {{d = 0.24}} mm, {{b = 0.06}} mm) to see orders {{n = ±4}} completely extinguished by the first single-slit zero.",
@@ -152,7 +152,7 @@ function DiffractionModulator() {
             </>
           ) : (
             <>
-              no order lands identically on a zero, leaving <strong>{peaksInCentral} bright fringes</strong> strictly
+              no order lands on the first single-slit zero, leaving <strong>{peaksInCentral} bright fringes</strong> strictly
               inside the central diffraction envelope.
             </>
           )}
@@ -269,7 +269,7 @@ function DiffractionModulator() {
               <g key={m.n}>
                 <circle cx={m.x} cy={graphBot} r={4.5} fill="#ffffff" stroke="#dc2626" strokeWidth={2} />
                 <text x={m.x} y={graphBot + 14} textAnchor="middle" fontSize={9} fontWeight={800} fill="#dc2626">
-                  ×{Math.abs(m.n)}
+                  n={m.n < 0 ? "−" : ""}{Math.abs(m.n)}
                 </text>
               </g>
             ))}
@@ -288,8 +288,8 @@ function DiffractionModulator() {
             <text x={14} y={(graphTop + graphBot) / 2} textAnchor="middle" fontSize={10} fontWeight={700} className="fill-ink-2" transform={`rotate(-90 14 ${(graphTop + graphBot) / 2})`}>
               Relative Intensity I / I₀
             </text>
-            <line x1={W - 148} y1={graphTop + 10} x2={W - 128} y2={graphTop + 10} stroke="#d97706" strokeWidth={1.8} strokeDasharray="4,3" />
-            <text x={W - 122} y={graphTop + 13} fontSize={9.5} fontWeight={700} fill="#d97706">
+            <line x1={W - 148} y1={graphTop - 10} x2={W - 128} y2={graphTop - 10} stroke="#d97706" strokeWidth={1.8} strokeDasharray="4,3" />
+            <text x={W - 122} y={graphTop - 7} fontSize={9.5} fontWeight={700} fill="#d97706">
               Single-slit envelope
             </text>
           </svg>
@@ -566,7 +566,7 @@ function StandingWaveLab() {
 export const widgets: WidgetDef[] = [
   {
     id: "double-slit-diffraction-modulator",
-    title: "Double-Slit & Single-Slit Diffraction Modulator",
+    title: "Double-Slit & Single-Slit Diffraction Modulator (HL)",
     blurb: "Adjust wavelength λ, slit separation d, and slit width b to see interference fringes modulated inside the single-slit envelope and trigger missing orders.",
     Component: DiffractionModulator,
   },

@@ -136,7 +136,7 @@ export const mcqPapers: Paper[] = [
           "Compare the applied pull (18.0 N) with F_s,max to decide whether the block moves.",
         ],
         explanation:
-          "Maximum static friction is {{F_s,max = 0.40 * 6.0 * 9.81 = 23.5}} N. Since the applied pull ({{18.0}} N) is less than {{23.5}} N, the block stays at rest in equilibrium, so static friction self-adjusts to match the pull at exactly {{18.0}} N (not 23.5 N, and not dynamic friction 14.7 N).",
+          "Maximum static friction is {{F_(s,max) = 0.40 * 6.0 * 9.81 = 23.5}} N. Since the applied pull ({{18.0}} N) is less than {{23.5}} N, the block stays at rest in equilibrium, so static friction self-adjusts to match the pull at exactly {{18.0}} N (not 23.5 N, and not dynamic friction 14.7 N).",
       },
       {
         id: "a1-mechanics-m1-q07",
@@ -971,7 +971,7 @@ export const mcqPapers: Paper[] = [
           "Since each cable is 30° from the horizontal, its vertical component is T sin 30°.",
         ],
         explanation:
-          "Vertical equilibrium gives {{2 T sin 30° = m g}}. Because {{2 sin 30° = 2(0.50) = 1}}, the tension in each cable equals the entire weight: {{T = 1.5 * 9.81 = 14.7}} N. Dividing weight by 2 gives {{7.36}} N, ignoring the angle.",
+          "Vertical equilibrium gives {{2T sin 30° = m g}}. Because {{2 sin 30° = 2(0.50) = 1}}, the tension in each cable equals the entire weight: {{T = 1.5 * 9.81 = 14.7}} N. Dividing weight by 2 gives {{7.36}} N, ignoring the angle.",
       },
       {
         id: "a1-mechanics-m3-q07",
@@ -1015,7 +1015,7 @@ export const mcqPapers: Paper[] = [
         id: "a1-mechanics-m3-q09",
         kind: "mcq",
         difficulty: "core",
-        level: "SL",
+        level: "HL",
         commandTerm: "Deduce",
         guideRef: "momentum-circular",
         strategy: "2D perpendicular momentum conservation",
@@ -1033,7 +1033,7 @@ export const mcqPapers: Paper[] = [
           "Because initial north–south momentum is zero, the final perpendicular momentum components must cancel.",
         ],
         explanation:
-          "Initial momentum is purely eastwards ({{p_y,initial = 0}}), so by 2D momentum conservation the northward momentum component of A must exactly match the southward momentum component of B. Kinetic energy is not necessarily conserved unless the collision is stated to be elastic.",
+          "Initial momentum is purely eastwards ({{p_(y,initial) = 0}}), so by 2D momentum conservation the northward momentum component of A must exactly match the southward momentum component of B. Kinetic energy is not necessarily conserved unless the collision is stated to be elastic.",
       },
       {
         id: "a1-mechanics-m3-q10",
@@ -1171,7 +1171,7 @@ export const mcqPapers: Paper[] = [
           "Test each proposed outcome against BOTH p_after = mu AND E_k,after = ½mu².",
         ],
         explanation:
-          "In a 1D elastic collision of equal masses, the balls exchange velocities: {{v_1 = 0}} and {{v_2 = u}}, which uniquely satisfies both {{p = mu}} and {{E_k = (1/2)m u^2}}. Sticking together at {{u/2}} conserves momentum but loses half the kinetic energy.",
+          "In a 1D elastic collision of equal masses, the balls exchange velocities: {{v_1 = 0}} and {{v_2 = u}}, which uniquely satisfies both {{p = m u}} and {{E_k = (1/2)m u^2}}. Sticking together at {{u/2}} conserves momentum but loses half the kinetic energy.",
       },
       {
         id: "a1-mechanics-m3-q16",
@@ -1191,7 +1191,7 @@ export const mcqPapers: Paper[] = [
   <text x="44" y="42" font-size="11" font-weight="700" text-anchor="end" fill="#1e293b">+3.0</text>
   <text x="44" y="114" font-size="11" font-weight="700" text-anchor="end" fill="#1e293b">0</text>
   <text x="44" y="162" font-size="11" font-weight="700" text-anchor="end" fill="#1e293b">−2.0</text>
-  <text x="196" y="102" font-size="11" font-weight="700" text-anchor="middle" fill="#1e293b">4.0</text>
+  <text x="201" y="102" font-size="11" font-weight="700" fill="#1e293b">4.0</text>
   <text x="304" y="102" font-size="11" font-weight="700" text-anchor="middle" fill="#1e293b">7.0</text>
   <text x="336" y="126" font-size="11" font-weight="700" text-anchor="end" fill="#334155">t / s</text>
   <text x="60" y="22" font-size="11" font-weight="700" fill="#334155">a / m s⁻²</text>
@@ -1621,7 +1621,7 @@ export const mcqPapers: Paper[] = [
           "Apply conservation of mechanical energy: mgh = ½mv².",
         ],
         explanation:
-          "On any frictionless track, the normal force acts perpendicular to displacement and does zero work, so conservation of mechanical energy gives {{v = sqrt(2 g h)}} depending solely on vertical drop {{h}}. While travel *times* differ across the three slides, the final speeds are identical.",
+          "On any frictionless track, the normal force acts perpendicular to displacement and does zero work, so conservation of mechanical energy gives {{v = sqrt(2gh)}} depending solely on vertical drop {{h}}. While travel *times* differ across the three slides, the final speeds are identical.",
       },
       {
         id: "a1-mechanics-m4-q17",
@@ -1838,7 +1838,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "forces-newton-friction",
         strategy: "Coupling tension in a multi-carriage train",
         question:
-          "A locomotive pulls two coupled carriages along a level frictionless track with a uniform acceleration of {{0.80}} m s⁻². The front carriage has mass {{20 000}} kg and the rear carriage has mass {{15 000}} kg. What is the tension in the coupling between the front and rear carriages?",
+          "A locomotive pulls two coupled carriages along a level track with a uniform acceleration of {{0.80}} m s⁻² (resistive forces on the carriages are negligible). The front carriage has mass {{20 000}} kg and the rear carriage has mass {{15 000}} kg. What is the tension in the coupling between the front and rear carriages?",
         options: ["28.0 kN", "12.0 kN", "16.0 kN", "4.00 kN"],
         answerIndex: 1,
         hints: [
@@ -1990,7 +1990,7 @@ export const mcqPapers: Paper[] = [
         id: "a1-mechanics-m5-q15",
         kind: "mcq",
         difficulty: "challenge",
-        level: "SL",
+        level: "HL",
         commandTerm: "Calculate",
         guideRef: "momentum-circular",
         strategy: "2D three-fragment explosion momentum balance",
@@ -2109,7 +2109,7 @@ export const mcqPapers: Paper[] = [
   <text x="44" y="42" font-size="11" font-weight="700" text-anchor="end" fill="#1e293b">+15</text>
   <text x="44" y="114" font-size="11" font-weight="700" text-anchor="end" fill="#1e293b">0</text>
   <text x="44" y="162" font-size="11" font-weight="700" text-anchor="end" fill="#1e293b">−10</text>
-  <text x="196" y="102" font-size="11" font-weight="700" text-anchor="middle" fill="#1e293b">4.0</text>
+  <text x="201" y="102" font-size="11" font-weight="700" fill="#1e293b">4.0</text>
   <text x="304" y="102" font-size="11" font-weight="700" text-anchor="middle" fill="#1e293b">7.0</text>
   <text x="336" y="126" font-size="11" font-weight="700" text-anchor="end" fill="#334155">x / m</text>
   <text x="60" y="22" font-size="11" font-weight="700" fill="#334155">F / N</text>
@@ -2182,7 +2182,7 @@ export const mcqPapers: Paper[] = [
           "With upwards positive, how does velocity change during the brief contact with the floor?",
         ],
         explanation:
-          "Both before and after floor contact, free-fall acceleration is constantly {{-g}}, so both airborne segments are parallel straight lines of negative slope {{-g}}. At impact, velocity reverses rapidly from {{-v}} to {{+v}}. Drawing a V-shaped graph with opposite slopes mistakes speed–time for velocity–time.",
+          "Both before and after floor contact, free-fall acceleration is constantly {{-g}}, so both airborne segments are parallel straight lines of negative slope {{-g}}. At impact, velocity reverses rapidly from {{-v}} to {{+v}}. Two lines of opposite slope would be the speed–time graph (an upside-down V with its peak at the impact), not the velocity–time graph.",
       },
       {
         id: "a1-mechanics-m6-q03",
@@ -2354,7 +2354,7 @@ export const mcqPapers: Paper[] = [
         options: [
           "At the top, because gravity adds to tension to pull the string",
           "At the horizontal sides, because gravity acts perpendicular to tension",
-          "At the bottom, because tension must balance weight plus centripetal force",
+          "At the bottom, because tension must support the weight and supply the centripetal force",
           "Equally likely everywhere, because speed and centripetal force are constant",
         ],
         answerIndex: 2,
@@ -2507,7 +2507,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "work-energy-power",
         strategy: "Acceleration under constant mechanical power",
         question:
-          "An electric racing car moves along a straight frictionless test track while its motor delivers a **constant** useful mechanical power {{P}}. As the car's speed {{v}} increases, how does its forward acceleration {{a}} behave?",
+          "An electric racing car moves along a straight, level test track with negligible resistive forces while its motor delivers a **constant** useful mechanical power {{P}}. As the car's speed {{v}} increases, how does its forward acceleration {{a}} behave?",
         options: [
           "Acceleration remains constant because power output is constant",
           "Acceleration increases linearly in direct proportion to speed v",
@@ -2532,14 +2532,14 @@ export const mcqPapers: Paper[] = [
         strategy: "Energy conservation combined with vertical circle tension",
         question:
           "A stone of mass {{m}} tied to a light string of length {{r}} swings freely in a vertical circle (negligible air drag), passing through the highest point at the exact minimum speed {{v_top = sqrt(g r)}} so tension there is zero. What is the tension in the string as the stone passes through the lowest point?",
-        options: ["5 mg", "6 mg", "4 mg", "2 mg"],
+        options: ["{{5mg}}", "{{6mg}}", "{{4mg}}", "{{2mg}}"],
         answerIndex: 1,
         hints: [
           "Use conservation of energy across vertical drop Δh = 2r to find v_bottom²: ½mv_bottom² = ½m(gr) + mg(2r).",
           "Substitute v_bottom² into the bottom-of-circle tension equation T_bottom = mg + mv_bottom²/r.",
         ],
         explanation:
-          "Dropping through diameter {{2r}} increases speed squared by {{4gr}}, giving {{v_bottom^2 = g r + 4 g r = 5 g r}}. At the lowest point, {{T_bottom = m g + (m v_bottom^2)/r = m g + 5 m g = 6 m g}}. Forgetting to add weight {{mg}} gives the common trap {{5 mg}}, while using drop {{r}} instead of {{2r}} gives {{4 mg}}.",
+          "Dropping through diameter {{2r}} increases speed squared by {{4gr}}, giving {{v_bottom^2 = g r + 4 g r = 5 g r}}. At the lowest point, {{T_bottom = m g + (m v_bottom^2)/r = m g + 5 m g = 6 m g}}. Forgetting to add weight {{mg}} gives the common trap {{5mg}}, while using drop {{r}} instead of {{2r}} gives {{4mg}}.",
       },
     ],
   },

@@ -125,9 +125,9 @@ function InternalResistanceLab() {
             {/* Wires */}
             <path d="M 16 44 H 66 M 78 44 H 134 M 196 44 H 544 V 92 H 416 M 332 92 H 158 M 126 92 H 16 V 44" fill="none" className="stroke-ink" strokeWidth={2.2} />
             {/* Ideal cell plates */}
-            <line x1="66" y1="29" x2="66" y2="59" className="stroke-ink" strokeWidth={2.2} />
-            <line x1="78" y1="35" x2="78" y2="53" className="stroke-ink" strokeWidth={4.5} />
-            <text x="72" y="64" fontSize="10.5" fontWeight="800" textAnchor="middle" className="fill-ink">
+            <line x1="66" y1="32" x2="66" y2="56" className="stroke-ink" strokeWidth={2.2} />
+            <line x1="78" y1="37" x2="78" y2="51" className="stroke-ink" strokeWidth={4.5} />
+            <text x="72" y="65.5" fontSize="10.5" fontWeight="800" textAnchor="middle" className="fill-ink">
               {emf.toFixed(1)} V
             </text>
             {/* Internal resistor r */}
@@ -188,13 +188,13 @@ function InternalResistanceLab() {
               {/* Intercept markers */}
               <circle cx={gx0} cy={emfY} r="3.5" className="fill-accent" />
               <text x={gx0 - 5} y={emfY + 3.5} fontSize="9.5" fontWeight="700" textAnchor="end" className="fill-warn">
-                {emf.toFixed(0)}V
+                {emf.toFixed(1)}
               </text>
               <text x={gx0 - 5} y={gy0 + 3} fontSize="9" textAnchor="end" className="fill-ink-2">
                 0
               </text>
               <text x={gx1} y={gy0 + 13} fontSize="9" textAnchor="end" className="fill-ink-2">
-                {iAxisMax} A
+                {iShort > 0.85 * iAxisMax ? "" : `${iAxisMax} A`}
               </text>
               <text x={scX} y={gy0 + 13} fontSize="9" fontWeight="700" textAnchor="middle" className="fill-bad">
                 {iShort <= iAxisMax ? `${iShort.toFixed(1)}A` : ""}
@@ -444,7 +444,7 @@ function PotentialDividerExplorer() {
                   {/* Top = Fixed R1 */}
                   <rect x="118" y="44" width="28" height="50" rx="3" className="fill-brand-soft stroke-brand" strokeWidth={2} />
                   <text x="110" y="65" fontSize="10.5" fontWeight="800" textAnchor="end" className="fill-brand">
-                    R₁ = {rFixed.toFixed(1)}k
+                    R₁ = {rFixed.toFixed(1)} kΩ
                   </text>
                   <text x="110" y="80" fontSize="9.5" fontWeight="700" textAnchor="end" className="fill-ink-2">
                     {vFixed.toFixed(2)} V
@@ -458,13 +458,15 @@ function PotentialDividerExplorer() {
                       <circle cx="132" cy="141" r="21" fill="none" className="stroke-good" strokeWidth={1.5} />
                       <line x1="99" y1="120" x2="110" y2="130" className="stroke-accent" strokeWidth={1.8} />
                       <line x1="103" y1="114" x2="114" y2="124" className="stroke-accent" strokeWidth={1.8} />
+                      <polygon points="111,131 105.8,129.3 108.8,126" className="fill-accent" />
+                      <polygon points="115,125 109.8,123.3 112.8,120" className="fill-accent" />
                     </>
                   )}
                   <text x="108" y="140" fontSize="10.5" fontWeight="800" textAnchor="end" className="fill-good">
                     {sensor === "ntc" ? "NTC" : "LDR"}
                   </text>
                   <text x="108" y="154" fontSize="9.5" fontWeight="700" textAnchor="end" className="fill-good">
-                    {rSens.toFixed(1)}k
+                    {rSens.toFixed(1)} kΩ
                   </text>
                 </>
               ) : (
@@ -478,18 +480,20 @@ function PotentialDividerExplorer() {
                       <circle cx="132" cy="69" r="21" fill="none" className="stroke-accent" strokeWidth={1.5} />
                       <line x1="99" y1="48" x2="110" y2="58" className="stroke-accent" strokeWidth={1.8} />
                       <line x1="103" y1="42" x2="114" y2="52" className="stroke-accent" strokeWidth={1.8} />
+                      <polygon points="111,59 105.8,57.3 108.8,54" className="fill-accent" />
+                      <polygon points="115,53 109.8,51.3 112.8,48" className="fill-accent" />
                     </>
                   )}
-                  <text x="108" y="66" fontSize="10.5" fontWeight="800" textAnchor="end" className="fill-warn">
-                    {sensor === "ntc" ? "NTC" : "LDR"} {rSens.toFixed(1)}k
+                  <text x="108" y="71" fontSize="10.5" fontWeight="800" textAnchor="end" className="fill-warn">
+                    {sensor === "ntc" ? "NTC" : "LDR"} {rSens.toFixed(1)} kΩ
                   </text>
-                  <text x="108" y="80" fontSize="9.5" fontWeight="700" textAnchor="end" className="fill-ink-2">
+                  <text x="108" y="83" fontSize="9.5" fontWeight="700" textAnchor="end" className="fill-ink-2">
                     {vSensor.toFixed(2)} V
                   </text>
                   {/* Bottom = Fixed R1 */}
                   <rect x="118" y="116" width="28" height="50" rx="3" className="fill-good-soft stroke-good" strokeWidth={2.2} />
                   <text x="110" y="139" fontSize="10.5" fontWeight="800" textAnchor="end" className="fill-good">
-                    R₁ = {rFixed.toFixed(1)}k
+                    R₁ = {rFixed.toFixed(1)} kΩ
                   </text>
                   <text x="110" y="154" fontSize="9.5" fontWeight="700" textAnchor="end" className="fill-good">
                     (output)

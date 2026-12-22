@@ -59,7 +59,7 @@ export const morePapers: Paper[] = [
           "(a) Measured to the normal, the angle of incidence is {{θ_1 = 90.0° - 28.0° = 62.0°}}. Applying Snell's law gives {{1.00 sin 62.0° = 1.47 sin θ_2}}, so {{sin θ_2 = 0.8829 / 1.47 = 0.6006}} and {{θ_2 = 36.9°}}. (b) Inside quartz, the wave speed is {{v = c / n_2 = (3.00 * 10^8) / 1.47 = 2.04 * 10^8}} m s⁻¹. (c) Since frequency remains constant across the boundary, the wavelength shrinks to {{λ_2 = 588 / 1.47 = 400}} nm.",
         markScheme: [
           {
-            point: "Finds normal incidence angle θ₁ = 62.0° and uses Snell's law to obtain θ₂ = 36.9°.",
+            point: "Finds the angle of incidence (to the normal) θ₁ = 62.0° and uses Snell's law to obtain θ₂ = 36.9°.",
             keywords: ["62.0°", "36.9°", "0.6006"],
           },
           {
@@ -97,7 +97,7 @@ export const morePapers: Paper[] = [
             keywords: ["48.8°", "48.8", "0.7519"],
           },
           {
-            point: "At 40.0° (< θ_c), the ray refracts into air bending away from the normal (at 58.8°) with partial reflection.",
+            point: "At 40.0° (< θ_c), the ray refracts out into the air, bending away from the normal (the angle 58.8° and the weak partial reflection are not needed for the mark).",
             keywords: ["away from the normal", "58.8°", "partially reflects"],
           },
           {
@@ -156,11 +156,11 @@ export const morePapers: Paper[] = [
           "Blue-green laser light of wavelength {{480}} nm illuminates two slits separated by {{0.32}} mm, forming interference fringes on a screen {{2.40}} m away in air. (a) Calculate the distance from the central bright fringe to the 3rd dark fringe on one side. (b) The entire apparatus is submerged in clear oil of refractive index {{1.20}}. Calculate the new adjacent bright-fringe spacing and explain why the fringes move closer together.",
         hints: [
           "First find the bright-fringe spacing {{s = (λ D) / d}} in air.",
-          "Carefully count the dark fringes from the centre: 1st dark at {{0.5 s}}, 2nd dark at {{1.5 s}}, 3rd dark at {{2.5 s}}.",
+          "Carefully count the dark fringes from the centre: 1st dark at {{0.5s}}, 2nd dark at {{1.5s}}, 3rd dark at {{2.5s}}.",
           "In oil, frequency stays constant so wavelength shrinks by {{1 / n}}; link this to {{s = (λ D) / d}}.",
         ],
         modelAnswer:
-          "(a) In air, the bright-fringe spacing is {{s = (λ D) / d = (480 * 10^(-9) * 2.40) / (0.32 * 10^(-3)) = 3.60 * 10^(-3)}} m = {{3.60}} mm. Counting outward from the central maximum, the 1st, 2nd, and 3rd dark fringes sit at {{0.5 s}}, {{1.5 s}}, and {{2.5 s}}, so the 3rd dark fringe lies at {{2.5 * 3.60 = 9.00}} mm. (b) Inside oil of index {{1.20}}, wave frequency remains fixed while speed drops, shortening the wavelength to {{λ_oil = 480 / 1.20 = 400}} nm. Because {{s = (λ D) / d}} is directly proportional to wavelength, the fringe spacing shrinks proportionally to {{3.60 / 1.20 = 3.00}} mm.",
+          "(a) In air, the bright-fringe spacing is {{s = (λ D) / d = (480 * 10^(-9) * 2.40) / (0.32 * 10^(-3)) = 3.60 * 10^(-3)}} m = {{3.60}} mm. Counting outward from the central maximum, the 1st, 2nd, and 3rd dark fringes sit at {{0.5s}}, {{1.5s}}, and {{2.5s}}, so the 3rd dark fringe lies at {{2.5 * 3.60 = 9.00}} mm. (b) Inside oil of index {{1.20}}, wave frequency remains fixed while speed drops, shortening the wavelength to {{λ_oil = 480 / 1.20 = 400}} nm. Because {{s = (λ D) / d}} is directly proportional to wavelength, the fringe spacing shrinks proportionally to {{3.60 / 1.20 = 3.00}} mm.",
         markScheme: [
           {
             point: "Calculates bright-fringe spacing in air s = λD / d = 3.60 mm.",
@@ -205,14 +205,14 @@ export const morePapers: Paper[] = [
         strategy: "String harmonic wavelength, wave speed, and tension T = μ v²",
         marks: 4,
         question:
-          "A steel string of length {{0.60}} m and total mass {{1.50}} g is fixed at both ends and vibrates in its 3rd harmonic at {{750}} Hz. Calculate (a) the standing-wave wavelength, (b) the distance between adjacent nodes, (c) the transverse wave speed on the string, and (d) the tension in the string.",
+          "A steel string of length {{0.60}} m and total mass {{1.50}} g is fixed at both ends and vibrates in its 3rd harmonic at {{750}} Hz. Calculate (a) the standing-wave wavelength, (b) the distance between adjacent nodes, (c) the transverse wave speed on the string, and (d) the tension in the string, using {{v = sqrt(T / μ)}} where {{μ}} is the mass per unit length.",
         hints: [
-          "For a fixed string in harmonic {{n = 3}}, use {{λ_3 = (2 L) / 3}} and remember adjacent nodes are {{λ / 2}} apart.",
+          "For a fixed string in harmonic {{n = 3}}, use {{λ_3 = (2L) / 3}} and remember adjacent nodes are {{λ / 2}} apart.",
           "Calculate wave speed from {{v = f λ_3}}.",
           "Convert total mass to kg and divide by length {{0.60}} m to get linear mass density {{μ}} before using {{T = μ v^2}}.",
         ],
         modelAnswer:
-          "(a) For the 3rd harmonic on a fixed string, {{λ_3 = (2 L) / 3 = (2 * 0.60) / 3 = 0.40}} m. (b) Adjacent nodes are separated by half a wavelength: {{λ_3 / 2 = 0.20}} m. (c) Transverse wave speed is {{v = f λ_3 = 750 * 0.40 = 300}} m s⁻¹. (d) The linear mass density is {{μ = m / L = (1.50 * 10^(-3)) / 0.60 = 2.50 * 10^(-3)}} kg m⁻¹. Rearranging {{v = sqrt(T / μ)}} gives tension {{T = μ v^2 = 2.50 * 10^(-3) * 300^2 = 225}} N.",
+          "(a) For the 3rd harmonic on a fixed string, {{λ_3 = (2L) / 3 = (2 * 0.60) / 3 = 0.40}} m. (b) Adjacent nodes are separated by half a wavelength: {{λ_3 / 2 = 0.20}} m. (c) Transverse wave speed is {{v = f λ_3 = 750 * 0.40 = 300}} m s⁻¹. (d) The linear mass density is {{μ = m / L = (1.50 * 10^(-3)) / 0.60 = 2.50 * 10^(-3)}} kg m⁻¹. Rearranging {{v = sqrt(T / μ)}} gives tension {{T = μ v^2 = 2.50 * 10^(-3) * 300^2 = 225}} N.",
         markScheme: [
           {
             point: "Calculates 3rd-harmonic wavelength λ₃ = 2L / 3 = 0.40 m.",
@@ -264,7 +264,7 @@ export const morePapers: Paper[] = [
           "Recall how displacement nodes/antinodes correspond oppositely to pressure nodes/antinodes at open ends.",
         ],
         modelAnswer:
-          "(a) The ratio of the consecutive resonances is {{340 / 510 = 2 / 3}}, showing the 2nd and 3rd harmonics. Because an even harmonic (the 2nd) is present, the tube must be open–open. For an open–open tube, consecutive harmonics differ by the fundamental frequency: {{f_1 = 510 - 340 = 170}} Hz. (b) Using {{f_1 = v / (2 L)}} gives {{L = 340 / (2 * 170) = 1.00}} m. (c) Both open ends are displacement antinodes (air oscillates freely with maximum amplitude) and pressure nodes (pressure remains fixed at atmospheric pressure).",
+          "(a) The ratio of the consecutive resonances is {{340 / 510 = 2 / 3}}, showing the 2nd and 3rd harmonics. Because an even harmonic (the 2nd) is present, the tube must be open–open. For an open–open tube, consecutive harmonics differ by the fundamental frequency: {{f_1 = 510 - 340 = 170}} Hz. (b) Using {{f_1 = v / (2L)}} gives {{L = 340 / (2 * 170) = 1.00}} m. (c) Both open ends are displacement antinodes (air oscillates freely with maximum amplitude) and pressure nodes (pressure remains fixed at atmospheric pressure).",
         markScheme: [
           {
             point: "Identifies ratio 340 : 510 = 2 : 3 and deduces open–open pipe because an even harmonic is present.",
@@ -319,7 +319,7 @@ export const morePapers: Paper[] = [
           "All three damping regimes dissipate mechanical energy through resistive forces so the oscillator eventually settles at equilibrium. Under light damping (underdamping), the oscillator swings back and forth past equilibrium with exponentially decaying amplitude over many cycles. Under heavy damping (overdamping), no oscillation occurs, but the system creeps slowly back to rest. Critical damping returns the displaced oscillator to equilibrium in the shortest possible time without overshooting or oscillating. Analogue voltmeters use critical damping so the pointer moves rapidly to the exact reading and stops dead without bouncing or lagging sluggishly.",
         markScheme: [
           {
-            point: "Similarity + light vs heavy: all dissipate energy to equilibrium; light damping oscillates with exponential decay whereas heavy damping creeps slowly without oscillating.",
+            point: "Light vs heavy damping: light damping oscillates with decreasing amplitude, whereas heavy damping returns slowly without oscillating. (A clear similarity, e.g. all three lose energy to resistive forces and end at equilibrium, may replace one half of this contrast.)",
             keywords: ["exponentially decaying", "creeps slowly", "dissipate mechanical energy"],
           },
           {
@@ -351,7 +351,7 @@ export const morePapers: Paper[] = [
           "Contrast nearby gravitationally bound galaxies with very distant galaxies carried by cosmic expansion.",
         ],
         modelAnswer:
-          "(a) Andromeda is approaching Earth because its observed wavelength ({{588.4}} nm) is shorter than the laboratory wavelength ({{589.0}} nm), indicating a blueshift (higher observed frequency). (b) Using {{Δλ / λ_0 ≈ v / c}} with {{Δλ = 589.0 - 588.4 = 0.6}} nm gives {{v = 3.00 * 10^8 * (0.6 / 589.0) = 3.06 * 10^5}} m s⁻¹ (about {{306}} km s⁻¹). (c) At relatively small intergalactic separations within our Local Group, mutual gravitational attraction between the Milky Way and Andromeda overcomes the small local expansion rate, whereas at vast cosmological distances the expansion of the Universe dominates and produces cosmological redshift.",
+          "(a) Andromeda is approaching Earth because its observed wavelength ({{588.4}} nm) is shorter than the laboratory wavelength ({{589.0}} nm), indicating a blueshift (higher observed frequency). (b) Using {{Δλ / λ_0 ≈ v / c}} with {{Δλ = 589.0 - 588.4 = 0.6}} nm gives {{v = 3.00 * 10^8 * (0.6 / 589.0) = 3.06 * 10^5}} m s⁻¹, which is {{3 * 10^5}} m s⁻¹ (about {{300}} km s⁻¹) to the 1 significant figure that {{Δλ = 0.6}} nm allows. (c) At relatively small intergalactic separations within our Local Group, mutual gravitational attraction between the Milky Way and Andromeda overcomes the small local expansion rate, whereas at vast cosmological distances the expansion of the Universe dominates and produces cosmological redshift.",
         markScheme: [
           {
             point: "States Andromeda is approaching because observed wavelength is shorter (blueshift).",
@@ -362,8 +362,8 @@ export const morePapers: Paper[] = [
             keywords: ["0.6 nm", "0.6 / 589", "= 0.6"],
           },
           {
-            point: "Calculates radial speed v = 3.06 × 10⁵ m s⁻¹ (or 306 km s⁻¹).",
-            keywords: ["3.06 * 10^5", "3.06 × 10", "306 km", "3.1 * 10^5"],
+            point: "Calculates radial speed v ≈ 3 × 10⁵ m s⁻¹ (accept 3.06 × 10⁵ or 3.1 × 10⁵ m s⁻¹, or the same in km s⁻¹; Δλ = 0.6 nm has only 1 s.f.).",
+            keywords: ["3.06 * 10^5","3.06 × 10","306 km","3.1 * 10^5","3 * 10^5","3 × 10","300 km"],
           },
           {
             point: "Explains local gravitational attraction overcomes cosmic expansion for nearby galaxies, while expansion dominates at vast distances.",
@@ -380,7 +380,7 @@ export const morePapers: Paper[] = [
           {
             band: "3–4",
             marks: [3, 4],
-            descriptor: "Correct blueshift diagnosis, exact radial speed 3.06 × 10⁵ m s⁻¹, and clear distinction between local gravitational motion and cosmological expansion.",
+            descriptor: "Correct blueshift diagnosis, correct radial speed (about 3 × 10⁵ m s⁻¹), and clear distinction between local gravitational motion and cosmological expansion.",
           },
         ],
         commonError:
@@ -398,12 +398,12 @@ export const morePapers: Paper[] = [
         question:
           "A metal flute modelled as an open–open pipe of length {{0.75}} m is played first in a cold hall where sound speed is {{330}} m s⁻¹ and later in a warm auditorium where sound speed rises to {{346.5}} m s⁻¹ (ignore thermal expansion of the metal). (a) Calculate the fundamental frequency in each room and the percentage increase. (b) Explain why the fundamental wavelength inside the flute does not change when the air warms. (c) When the flute sounds its 2nd harmonic, determine the phase difference between air oscillations at {{0.10}} m and {{0.65}} m from one open end by locating the displacement nodes.",
         hints: [
-          "For an open–open pipe, {{λ_1 = 2 L = 1.50}} m and {{f_1 = v / (2 L)}}.",
+          "For an open–open pipe, {{λ_1 = 2L = 1.50}} m and {{f_1 = v / (2L)}}.",
           "Think about what enforces the standing-wave wavelength inside a pipe: air temperature or boundary conditions?",
           "In the 2nd harmonic of an open–open pipe ({{λ_2 = L}}), displacement antinodes sit at {{0}}, {{L / 2}}, and {{L}} — where do the two displacement nodes sit?",
         ],
         modelAnswer:
-          "(a) For an open–open pipe of length {{0.75}} m, {{λ_1 = 2 L = 1.50}} m. In the cold hall, {{f_cold = 330 / 1.50 = 220}} Hz; in the warm auditorium, {{f_warm = 346.5 / 1.50 = 231}} Hz. The percentage increase is {{((231 - 220) / 220) * 100% = 5.0%}}. (b) The fundamental wavelength is strictly fixed by the pipe's physical length and open–open boundary conditions (displacement antinodes at both ends enforce {{λ_1 = 2 L}}), so faster sound speed raises frequency rather than stretching {{λ_1}}. (c) In the 2nd harmonic ({{λ_2 = L = 0.75}} m), displacement antinodes sit at {{0}}, {{0.375}} m, and {{0.75}} m, placing the two displacement nodes at {{L / 4 = 0.1875}} m and {{3 L / 4 = 0.5625}} m. Because {{0.10}} m and {{0.65}} m are separated by two nodes, the phase flips twice ({{2 π}}), so the air particles oscillate in phase (phase difference {{0}} rad).",
+          "(a) For an open–open pipe of length {{0.75}} m, {{λ_1 = 2L = 1.50}} m. In the cold hall, {{f_cold = 330 / 1.50 = 220}} Hz; in the warm auditorium, {{f_warm = 346.5 / 1.50 = 231}} Hz. The percentage increase is {{((231 - 220) / 220) * 100% = 5.0%}}. (b) The fundamental wavelength is strictly fixed by the pipe's physical length and open–open boundary conditions (displacement antinodes at both ends enforce {{λ_1 = 2L}}), so faster sound speed raises frequency rather than stretching {{λ_1}}. (c) In the 2nd harmonic ({{λ_2 = L = 0.75}} m), displacement antinodes sit at {{0}}, {{0.375}} m, and {{0.75}} m, placing the two displacement nodes at {{L / 4 = 0.1875}} m and {{3L / 4 = 0.5625}} m. Because {{0.10}} m and {{0.65}} m are separated by two nodes, the phase flips twice ({{2 π}}), so the air particles oscillate in phase (phase difference {{0}} rad).",
         markScheme: [
           {
             point: "Calculates cold fundamental frequency f_cold = 330 / 1.50 = 220 Hz.",
@@ -486,7 +486,7 @@ export const morePapers: Paper[] = [
             keywords: ["36.0 mm", "36 mm"],
           },
           {
-            point: "Predicts doubling b halves the central width and increases central peak intensity (by 4×).",
+            point: "Predicts doubling b halves the central width and increases central peak intensity (the factor of 4 is not needed for the mark).",
             keywords: ["halves", "increases the central peak intensity", "factor of 4"],
           },
         ],

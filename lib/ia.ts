@@ -41,8 +41,8 @@ export const IA_GUIDE = {
   keyChanges2025: [
     "Old 'Personal Engagement' and 'Communication' standalone criteria are GONE — replaced by 4 equally weighted 6-mark criteria (A Research Design, B Data Analysis, C Conclusion, D Evaluation).",
     "Strict **3,000-word cap** replaces the old 12-page limit (data tables, graphs, equations, citations, and bibliography are excluded from the word count; examiners stop reading at 3,000 words).",
-    "Collaborative data collection (small groups up to 3 sharing raw setup) is permitted only if each student has a distinct **independent or dependent variable** and writes a 100% independent report.",
-    "Secondary databases and validated physics simulations (e.g. PhET, Tracker video analysis, astronomical/CERN open datasets) are explicitly permitted alongside wet-lab experiments.",
+    "Working in a group (up to 3 students) is permitted only if each student answers their **own research question**: with a different independent variable, or the same independent variable and a different dependent variable, or different data from a larger shared set. No two students may present the same raw data, and each writes the whole report alone, including the method.",
+    "Databases, simulations and computer modelling (e.g. astronomical or CERN open data, PhET, a spreadsheet model) are explicitly permitted as well as hands-on experiments, including video analysis with Tracker.",
   ],
   criteria: [
     {
@@ -77,7 +77,7 @@ export const IA_GUIDE = {
       ],
       bands: [
         { marks: "5–6", descriptor: "Recording and processing are clear, precise, and free of major errors; uncertainties are appropriately propagated and shown on graphs; impact of uncertainties on processing is accurately addressed." },
-        { marks: "3–4", descriptor: "Data are processed appropriately with minor omissions or inconsistencies in significant figures, decimal places, or uncertainty propagation." },
+        { marks: "3–4", descriptor: "Recording is either clear or precise, but not both; uncertainties are considered and the data are processed, but with some significant omissions, inaccuracies or inconsistencies (for example in uncertainty propagation)." },
         { marks: "1–2", descriptor: "Major errors in processing, missing uncertainties, or inappropriate graph choice (e.g. connect-the-dots instead of best-fit)." },
       ],
     },
@@ -94,7 +94,7 @@ export const IA_GUIDE = {
       ],
       bands: [
         { marks: "5–6", descriptor: "Conclusion is fully justified by processed data and uncertainties, directly addresses the RQ, and is rigorously compared with accepted scientific context." },
-        { marks: "3–4", descriptor: "Conclusion is relevant and uses processed data, but comparison with scientific literature or treatment of uncertainties is superficial." },
+        { marks: "3–4", descriptor: "Conclusion is relevant but not fully consistent with the analysis; it makes some relevant comparison with the accepted scientific context." },
         { marks: "1–2", descriptor: "Conclusion merely restates raw observations without quantitative justification or scientific context." },
       ],
     },
@@ -108,7 +108,7 @@ export const IA_GUIDE = {
         "Classifies each error as **systematic** (shifts all points in one direction — state whether it makes your final result too HIGH or too LOW!) or **random** (increases scatter/error-bar size).",
         "Assesses the relative significance of each error (which one dominates the total % uncertainty budget?).",
         "Proposes concrete, realistic physics improvements that specifically target each named weakness (e.g. photogates/video tracking at 240 fps instead of stopwatch reaction time, thermal insulation jacket, larger coil diameter).",
-        "Brief, realistic extension linked to the investigation's physics (optional, keep concise within the 3,000-word cap).",
+        "No extension is needed. The 2025 criterion asks only for weaknesses or limitations (with their relative impact) and improvements, so spend the words there.",
       ],
       bands: [
         { marks: "5–6", descriptor: "Specific methodological weaknesses and limitations are explained clearly with their relative impact and direction of effect; realistic, directly linked improvements are justified." },
@@ -131,7 +131,7 @@ export const IA_GUIDE = {
       phase: "2. Lab Execution & Raw Data",
       timing: "DP2 Term 4 Early (Aug–Sep Year 13)",
       tasks: [
-        "Collect ≥ 5–7 IV levels × 5 repeat trials (10 hours statutory IA lab allocation).",
+        "Collect ≥ 5–7 IV levels × 5 repeat trials. (The 10 hours for the IA cover the whole investigation: explaining the task, class time, meetings with your teacher and lab work.)",
         "Record instrument resolution uncertainties and qualitative anomalies live in your lab book.",
         "Check your quick scatter plot in the lab before dismantling apparatus so you can spot outliers or extend the range immediately!",
       ],
@@ -149,7 +149,7 @@ export const IA_GUIDE = {
       timing: "DP2 Term 5 Early (Jan–Feb Year 13)",
       tasks: [
         "Act on teacher feedback: tighten systematic-error directionality, verify decimal places & significant figures, check % error vs % uncertainty.",
-        "Verify word count ≤ 3,000 words, anonymise candidate identifiers, and upload final PDF.",
+        "Verify word count ≤ 3,000 words. Put the title, your IB candidate code (and those of any group partners) and the word count at the start, leave out your name and school, then submit it the way your teacher asks.",
       ],
     },
   ] as IaMilestone[],
@@ -162,7 +162,7 @@ export const IA_GUIDE = {
     { heading: "6. Critical Evaluation & Targeted Improvements", targetWords: "~700 words", whatToInclude: "Table/prose of 4–5 specific weaknesses (random vs systematic, direction of bias on final value, dominant uncertainty source) paired with realistic, targeted apparatus/method improvements." },
   ] as IaSectionGuide[],
   moderatorTraps: [
-    "Writing 'human error' as an evaluation point — IB moderators award 0 credit for vague 'human error'; name the exact physical mechanism (e.g. parallax reading error of ±0.5 mm on a ruler, or 0.15 s stopwatch latency).",
+    "Writing 'human error' as an evaluation point — a vague, generic weakness keeps Evaluation in the lowest level (1–2 marks); name the exact physical mechanism (e.g. parallax reading error of ±0.5 mm on a ruler, or 0.15 s stopwatch latency).",
     "Mismatched decimal places in data tables (e.g. writing `2.453 ± 0.1 s` instead of `2.5 ± 0.1 s`, or raw trials with 2 d.p. alongside a mean with 5 d.p.).",
     "Forgetting to draw BOTH maximum and minimum gradient lines passing through ALL error bars when finding gradient uncertainty.",
     "Choosing a trivial IGCSE-level experiment (e.g. basic Hooke's law with a standard school spring or basic pendulum period vs length without deeper modelling like damping, large-angle anharmonicity, or fluid drag).",

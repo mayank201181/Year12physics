@@ -3,6 +3,12 @@
 import { useState } from "react";
 import { M, Readout, Segmented, Slider, WidgetFrame, type WidgetDef } from "./kit";
 
+/** Fixed decimals with a proper minus sign, and never "-0.00". */
+function fx(v: number, dp: number): string {
+  const s = Math.abs(v).toFixed(dp);
+  return v < 0 && Number(s) !== 0 ? `−${s}` : s;
+}
+
 // =============================================================================
 // WIDGET 1: AC GENERATOR FLUX & EMF SYNCHRONISER
 // =============================================================================
@@ -39,7 +45,8 @@ function ACGeneratorSynchroniser() {
 
   const emfCy = 226;
   const emfHalfH = 56;
-  const emfMaxScale = peakEmf <= 200 ? 200 : 400;
+  // Set from the fastest spin (50 Hz), so the axis never rescales while f changes and doubling f always doubles the drawn height
+  const emfMaxScale = peakFlux * 2 * Math.PI * 50 <= 200 ? 200 : 400;
 
   const samples = 160;
   const fluxPts: string[] = [];
@@ -83,8 +90,8 @@ function ACGeneratorSynchroniser() {
       caption={
         <>
           At <strong>t = {cursorMs} ms</strong> (θ = {angleDeg.toFixed(0)}°): instantaneous flux linkage is{" "}
-          <strong>{instFlux.toFixed(3)} Wb</strong> and induced EMF is{" "}
-          <strong>{instEmf.toFixed(1)} V</strong>. Because{" "}
+          <strong>{fx(instFlux, 3)} Wb</strong> and {commutation === "dc" ? "the output EMF (now always one way round)" : "induced EMF"} is{" "}
+          <strong>{fx(instEmf, 1)} V</strong>. Because{" "}
           <M>{"ε(t) = -d(NΦ)/dt = 2 pi f N B A sin(2 pi f t)"}</M>, flux and EMF are always{" "}
           <strong>90° out of phase</strong>, and doubling <M>{"f"}</M> doubles both frequency and peak EMF{" "}
           <M>{"ε_0"}</M>.
@@ -114,7 +121,7 @@ function ACGeneratorSynchroniser() {
             className="block h-auto w-full"
           >
             {/* Left panel: Live coil orientation in uniform horizontal B */}
-            <rect x="8" y="20" width="118" height="270" rx="10" className="fill-surface stroke-line" strokeWidth="1.2" />
+            <rect x="8" y="20" width="114" height="270" rx="10" className="fill-surface stroke-line" strokeWidth="1.2" />
             <text x="67" y="42" fontSize="11" fontWeight="700" textAnchor="middle" className="fill-ink">
               Coil at t = {cursorMs} ms
             </text>
@@ -164,15 +171,15 @@ function ACGeneratorSynchroniser() {
             <circle cx={coilCx + dxNorm} cy={coilCy + dyNorm} r="2.6" fill="#dc2626" />
 
             <text x="67" y="218" fontSize="10" fontWeight="700" textAnchor="middle" className="fill-brand">
-              NΦ = {instFlux.toFixed(2)} Wb
+              NΦ = {fx(instFlux, 2)} Wb
             </text>
             <text x="67" y="236" fontSize="10" fontWeight="700" textAnchor="middle" className="fill-bad">
-              ε = {instEmf.toFixed(1)} V
+              ε = {fx(instEmf, 1)} V
             </text>
             <text x="67" y="264" fontSize="9.5" textAnchor="middle" className="fill-ink-2">
-              {Math.abs(Math.cos(angleRad)) > 0.92
+              {Math.abs(Math.sin(angleRad)) < 0.01
                 ? "Max flux · Zero EMF"
-                : Math.abs(Math.sin(angleRad)) > 0.92
+                : Math.abs(Math.cos(angleRad)) < 0.01
                   ? "Zero flux · Peak EMF!"
                   : "Rotating in B-field"}
             </text>
@@ -209,7 +216,7 @@ function ACGeneratorSynchroniser() {
 
             {/* BOTTOM GRAPH: Induced EMF e(t) */}
             <text x={gx0} y={162} fontSize="11.5" fontWeight="700" className="fill-bad">
-              Induced EMF {commutation === "ac" ? "ε(t) = ε₀ sin(ωt) [AC]" : "|ε₀ sin(ωt)| [Split-Ring DC]"}
+              {commutation === "ac" ? "Induced EMF ε(t) = ε₀ sin(ωt) [AC]" : "Output EMF |ε₀ sin(ωt)| [Split-Ring DC]"}
             </text>
             <line x1={gx0} y1={emfCy - emfHalfH} x2={gx0} y2={emfCy + emfHalfH} className="stroke-ink-2" strokeWidth="1.4" />
             <line x1={gx0} y1={emfCy} x2={gx1} y2={emfCy} className="stroke-ink-2" strokeWidth="1.2" />
@@ -390,7 +397,7 @@ function MotionalEmfBrakingLab() {
               strokeWidth="1.2"
               strokeDasharray="5,4"
             />
-            <text x="404" y="34" fontSize="10.5" fontWeight="700" textAnchor="end" className="fill-brand">
+            <text x="404" y="212" fontSize="10.5" fontWeight="700" textAnchor="end" className="fill-brand">
               B = {fieldB.toFixed(2)} T (into page ⊗)
             </text>
 
@@ -433,7 +440,7 @@ function MotionalEmfBrakingLab() {
                 <line x1="54" y1="138" x2="68" y2={Math.min(railBotY - 16, 152)} stroke="#dc2626" strokeWidth="2.8" />
                 <circle cx="54" cy="138" r="2.6" fill="#dc2626" />
                 <circle cx="54" cy={railBotY - 14} r="2.6" fill="#dc2626" />
-                <text x="72" y="156" fontSize="9.5" fontWeight="700" fill="#dc2626">
+                <text x="46" y="152" fontSize="9.5" fontWeight="700" textAnchor="end" fill="#dc2626">
                   OPEN
                 </text>
               </g>
@@ -565,7 +572,7 @@ function MotionalEmfBrakingLab() {
             </text>
 
             <text x="478" y="210" fontSize="10" fontWeight="700" textAnchor="middle" className="fill-good">
-              {powerElec.toFixed(2)} W = {powerMech.toFixed(2)} W
+              {powerElec.toFixed(powerElec >= 100 ? 1 : 2)} W = {powerMech.toFixed(powerElec >= 100 ? 1 : 2)} W
             </text>
           </svg>
         </div>

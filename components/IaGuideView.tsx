@@ -116,7 +116,7 @@ export function IaGuideView() {
                 </ul>
               </div>
               <details className="rounded-xl border border-line bg-surface-2 p-3 text-sm">
-                <summary className="cursor-pointer font-bold">View official markband descriptors</summary>
+                <summary className="cursor-pointer font-bold">View the mark levels (our summary, not the IB&apos;s own wording)</summary>
                 <div className="mt-2 space-y-2">
                   {c.bands.map((b, i) => (
                     <div key={i} className="rounded-lg border border-line bg-surface p-2.5">
@@ -132,7 +132,7 @@ export function IaGuideView() {
       </section>
 
       <section className="card p-5 space-y-4">
-        <h2 className="section-title">🗓️ Tanglin DP1 → DP2 Milestone Timeline</h2>
+        <h2 className="section-title">🗓️ Suggested DP1 → DP2 Timeline (your teacher&apos;s dates come first)</h2>
         <div className="grid gap-3 sm:grid-cols-2">
           {IA_GUIDE.milestones.map((m, i) => (
             <div key={i} className="rounded-xl border border-line bg-surface-2 p-4">

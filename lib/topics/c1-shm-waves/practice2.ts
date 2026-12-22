@@ -28,7 +28,7 @@ export const morePapers: Paper[] = [
           "Because the spring obeys Hooke's law ({{F = -kx}}), doubling the extension doubles the restoring force and therefore doubles the acceleration at every corresponding point in the motion. Although the block covers twice the distance per cycle, its average speed also doubles, so the two factors cancel exactly and the period {{T = 2π sqrt(m/k)}} remains independent of amplitude.",
         markScheme: [
           {
-            point: "Hooke's law linearity: doubling extension doubles restoring force and acceleration everywhere.",
+            point: "Hooke's law linearity: doubling extension doubles restoring force and acceleration at every corresponding point of the motion.",
             keywords: ["hooke", "restoring force", "doubles the acceleration", "linear"],
           },
           {
@@ -269,7 +269,7 @@ export const morePapers: Paper[] = [
         strategy: "String linear density μ = m/L, v = √(F_T/μ), and tension scaling",
         marks: 4,
         question:
-          "A steel cello string of length {{0.70}} m has mass {{5.6}} g and is tightened to a tension of {{180}} N. (a) Calculate the linear mass density {{μ}} and transverse wave speed {{v}} along the string. (b) If the string is vibrated at {{250}} Hz, calculate the wavelength of the travelling wave, and calculate the new wave speed if the tension is raised to {{320}} N.",
+          "A steel cello string of length {{0.70}} m has mass {{5.6}} g and is tightened to a tension of {{180}} N. (a) Calculate the linear mass density {{μ}} and transverse wave speed {{v}} along the string. (b) If the string is vibrated at {{250}} Hz, calculate the wavelength of the travelling wave, and calculate the new wave speed if the tension is raised to {{320}} N. (Wave speed on a stretched string: {{v = sqrt(F_T / μ)}}.)",
         hints: [
           "Convert {{5.6}} g to kilograms first: {{m = 5.6 * 10^(-3)}} kg, then compute {{μ = m / L}}.",
           "Substitute into {{v = sqrt(F_T / μ)}} and then {{λ = v / f}}.",
@@ -389,7 +389,7 @@ export const morePapers: Paper[] = [
           "Part (c): combine {{I ∝ 1 / r^2}} with {{I ∝ A^2}} to find how amplitude scales with {{r}}, and state the two assumptions behind {{I = P / (4π r^2)}}.",
         ],
         modelAnswer:
-          "(a) At {{1.0}} AU, the incident radiant power is {{P_1 = I_1 A = 1360 * 4.0 = 5440}} W ({{5.44}} kW). (b) Moving out from {{1.0}} AU to {{2.5}} AU multiplies distance by {{2.5}}, so by {{I ∝ 1 / r^2}} the solar intensity falls by {{2.5^2 = 6.25}} to {{I_2 = 1360 / 6.25 = 217.6}} W m⁻² (≈ {{218}} W m⁻²). The power striking the same {{4.0}} m² array drops to {{P_2 = 217.6 * 4.0 = 870.4}} W (≈ {{870}} W). (c) Since {{I ∝ A^2}} and {{I ∝ 1 / r^2}}, electric-field amplitude obeys {{A ∝ 1 / r}}, so amplitude falls to {{1 / 2.5 = 0.40}} ({{40}}%, or two-fifths) of its value at {{1.0}} AU. The inverse-square law applies accurately because interplanetary space is a near-vacuum with negligible absorption, and at AU distances the Sun acts as an isotropic emitter spreading power evenly over concentric spherical surfaces of area {{4π r^2}}.",
+          "(a) At {{1.0}} AU, the incident radiant power is {{P_1 = I_1 A = 1360 * 4.0 = 5440}} W ({{5.44}} kW). (b) Moving out from {{1.0}} AU to {{2.5}} AU multiplies distance by {{2.5}}, so by {{I ∝ 1 / r^2}} the solar intensity falls by {{2.5^2 = 6.25}} to {{I_2 = 1360 / 6.25 = 217.6}} W m⁻² (≈ {{218}} W m⁻²). The power striking the same {{4.0}} m² array drops to {{P_2 = 217.6 * 4.0 = 870.4}} W (≈ {{870}} W). (c) Since {{I ∝ A^2}} and {{I ∝ 1 / r^2}}, electric-field amplitude obeys {{A ∝ 1 / r}}, so amplitude decreases by a factor of {{2.5}}, to {{1 / 2.5 = 0.40}} ({{40}}%, or two-fifths) of its value at {{1.0}} AU. The inverse-square law applies accurately because interplanetary space is a near-vacuum with negligible absorption, and at AU distances the Sun acts as an isotropic emitter spreading power evenly over concentric spherical surfaces of area {{4π r^2}}.",
         markScheme: [
           {
             point: "Calculates incident power at 1.0 AU: P₁ = 1360 × 4.0 = 5440 W (5.44 kW).",
@@ -404,11 +404,11 @@ export const morePapers: Paper[] = [
             keywords: ["870.4", "870"],
           },
           {
-            point: "Uses I ∝ A² and I ∝ 1/r² ⇒ A ∝ 1/r to show amplitude drops to 0.40 (40% / two-fifths).",
+            point: "Uses I ∝ A² and I ∝ 1/r² ⇒ A ∝ 1/r to show amplitude decreases by a factor of 2.5 (to 0.40, 40% or two-fifths of its value).",
             keywords: ["0.40", "40%", "1 / r", "1/r", "two-fifths"],
           },
           {
-            point: "Explains vacuum (negligible absorption) and isotropic spherical spreading over area 4πr².",
+            point: "Explains why the law holds: space is a near-vacuum so negligible energy is absorbed, and/or the Sun's power simply spreads over spheres of area 4πr² (either idea earns the mark).",
             keywords: ["vacuum", "negligible absorption", "spherical", "4π r"],
           },
         ],
@@ -510,7 +510,7 @@ export const morePapers: Paper[] = [
           "Differentiating gives {{v(t) = ω x_0 cos(ωt) = ω x_0 sin(ωt + π/2)}}. Physically, velocity reaches its positive peak at {{t = 0}}, exactly one quarter-period ({{T/4}}) earlier than displacement reaches {{+x_0}} at {{t = T/4}}, so velocity leads displacement by {{π/2}} rad. Differentiating again yields {{a(t) = -ω^2 x_0 sin(ωt) = ω^2 x_0 sin(ωt + π)}}, meaning acceleration is always opposite in sign to displacement—peaking negatively when {{x = +x_0}} and positively when {{x = -x_0}}—which is a half-cycle ({{T/2}}, {{π}} rad) antiphase shift.",
         markScheme: [
           {
-            point: "Differentiates to obtain v(t) = ωx₀ cos(ωt) = ωx₀ sin(ωt + π/2).",
+            point: "Obtains v(t) = ωx₀ cos(ωt) = ωx₀ sin(ωt + π/2), by differentiating or by quoting the data-booklet equation.",
             keywords: ["cos(ωt)", "sin(ωt + π/2)", "differentiating"],
           },
           {
@@ -716,14 +716,14 @@ export const morePapers: Paper[] = [
         strategy: "Separating string wave speed from particle SHM kinematics",
         marks: 5,
         question:
-          "A sinusoidal transverse wave of amplitude {{A = 0.015}} m and frequency {{f = 40}} Hz travels along a string of length {{1.50}} m and mass {{9.0}} g stretched to a tension of {{86.4}} N. (a) Calculate the wave propagation speed {{v}} and wavelength {{λ}}. (b) Calculate the maximum transverse speed {{v_y,max}} and maximum transverse acceleration {{a_y,max}} of a point on the string. (c) Explain briefly why the wave speed {{v}} stays constant while a string particle's transverse speed varies continuously.",
+          "A sinusoidal transverse wave of amplitude {{A = 0.015}} m and frequency {{f = 40}} Hz travels along a string of length {{1.50}} m and mass {{9.0}} g stretched to a tension of {{86.4}} N. (a) Calculate the wave propagation speed {{v}} and wavelength {{λ}}. (b) Calculate the maximum transverse speed {{v_(y,max)}} and maximum transverse acceleration {{a_(y,max)}} of a point on the string. (c) Explain briefly why the wave speed {{v}} stays constant while a string particle's transverse speed varies continuously. (Wave speed on a stretched string: {{v = sqrt(F_T / μ)}}, where {{μ}} is the mass per unit length.)",
         hints: [
           "Convert {{9.0}} g to {{9.0 * 10^(-3)}} kg to find {{μ = m / L}}, then {{v = sqrt(F_T / μ)}} and {{λ = v / f}}.",
-          "Every point on the string executes SHM with {{ω = 2πf}}, so {{v_y,max = ω A}} and {{a_y,max = ω^2 A}}.",
-          "Contrast what controls wave propagation speed (medium properties) vs what governs a single particle's transverse speed (SHM energy exchange).",
+          "Every point on the string executes SHM with {{ω = 2πf}}, so {{v_(y,max) = ω A}} and {{a_(y,max) = ω^2 A}}.",
+          "Contrast what controls wave propagation speed (medium properties) vs what governs a single particle's transverse speed (its SHM about equilibrium).",
         ],
         modelAnswer:
-          "(a) Linear mass density is {{μ = (9.0 * 10^(-3)) / 1.50 = 6.0 * 10^(-3)}} kg m⁻¹ ({{0.0060}} kg m⁻¹). Wave speed is {{v = sqrt(86.4 / 0.0060) = sqrt(14400) = 120}} m s⁻¹, giving wavelength {{λ = v / f = 120 / 40 = 3.00}} m. (b) Angular frequency is {{ω = 2πf = 80π ≈ 251.3}} rad s⁻¹, so maximum transverse particle speed is {{v_y,max = ω A = 80π * 0.015 = 1.20π ≈ 3.77}} m s⁻¹ ({{3.8}} m s⁻¹), and maximum transverse acceleration is {{a_y,max = ω^2 A = (80π)^2 * 0.015 = 96π^2 ≈ 947}} m s⁻² ({{950}} m s⁻²). (c) Wave speed {{v = sqrt(F_T / μ)}} is fixed strictly by the uniform medium properties (constant tension and linear density), whereas each individual string particle executes vertical SHM, accelerating from zero at crests/troughs to {{v_y,max}} at equilibrium as energy oscillates between {{E_k}} and {{E_p}}.",
+          "(a) Linear mass density is {{μ = (9.0 * 10^(-3)) / 1.50 = 6.0 * 10^(-3)}} kg m⁻¹ ({{0.0060}} kg m⁻¹). Wave speed is {{v = sqrt(86.4 / 0.0060) = sqrt(14400) = 120}} m s⁻¹, giving wavelength {{λ = v / f = 120 / 40 = 3.00}} m. (b) Angular frequency is {{ω = 2πf = 80π ≈ 251.3}} rad s⁻¹, so maximum transverse particle speed is {{v_(y,max) = ω A = 80π * 0.015 = 1.20π ≈ 3.77}} m s⁻¹ ({{3.8}} m s⁻¹), and maximum transverse acceleration is {{a_(y,max) = ω^2 A = (80π)^2 * 0.015 = 96π^2 ≈ 947}} m s⁻² ({{950}} m s⁻²). (c) Wave speed {{v = sqrt(F_T / μ)}} is fixed strictly by the uniform medium properties (constant tension and linear density), whereas each individual string particle executes vertical SHM, accelerating from zero at crests/troughs to {{v_(y,max)}} at equilibrium because the net force on it from the neighbouring string keeps changing.",
         markScheme: [
           {
             point: "Finds μ = 0.0060 kg m⁻¹ and wave speed v = √(86.4 / 0.0060) = 120 m s⁻¹.",

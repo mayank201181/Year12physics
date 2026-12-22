@@ -23,17 +23,17 @@ export const guide: TopicGuide = {
         problem:
           "Imagine firing thousands of heavy, positively charged α-particles at a tissue-thin sheet of gold foil. Under J. J. Thomson's 'plum pudding' model (positive charge spread smoothly across the whole atom), what deflections would you expect? And what single observation would shatter that model instantly?",
         idea:
-          "A smeared-out positive charge creates only weak electric fields, so every fast α-particle should pass straight through with deflections of at most a degree or two. When Geiger and Marsden saw roughly 1 in 8000 α-particles bounce almost straight back (θ > 90°), Rutherford realized the atom's positive charge and nearly all its mass must be packed into a tiny, super-dense central nucleus — leaving the rest of the atom almost entirely empty space.",
+          "A smeared-out positive charge creates only weak electric fields, so every fast α-particle should pass straight through with deflections of at most a degree or two. When Geiger and Marsden saw roughly 1 in 8000 α-particles bounce back towards the source (θ > 90°), Rutherford realized the atom's positive charge and nearly all its mass must be packed into a tiny, super-dense central nucleus — leaving the rest of the atom almost entirely empty space.",
       },
       body: `### Geiger–Marsden–Rutherford α-Scattering
 
-In 1909–1911, Hans Geiger and Ernest Marsden directed a narrow beam of mono-energetic α-particles ({{^4_2}}He nuclei, charge +2*e*) at ultra-thin gold foil inside an evacuated chamber and counted flashes on a movable zinc sulfide (ZnS) screen.
+In 1909–1911, Hans Geiger and Ernest Marsden directed a narrow beam of mono-energetic α-particles (⁴₂He nuclei, charge +2*e*) at ultra-thin gold foil inside an evacuated chamber and counted flashes on a movable zinc sulfide (ZnS) screen.
 
 | Observation | Conclusion about atomic structure |
 |---|---|
 | Most α-particles (> 99%) pass straight through with tiny or zero deflection | The atom is **mostly empty space**; the nucleus occupies a minuscule fraction of the atomic volume (nuclear radius ~ {{10^(-15)}} m vs atomic radius ~ {{10^(-10)}} m). |
 | A small fraction are deflected through moderate angles | The nucleus carries a **positive charge** that electrostatically repels the positive α-particles via Coulomb's law. |
-| Very few (~1 in 8000) scatter through angles > 90° (nearly straight back) | Almost all of the atom's **mass** and positive charge are concentrated in a tiny, dense central **nucleus** — heavy enough not to recoil away when hit. |
+| Very few (~1 in 8000) scatter through angles > 90° (back towards the source) | Almost all of the atom's **mass** and positive charge are concentrated in a tiny, dense central **nucleus** — heavy enough not to recoil away when hit. |
 
 *Why gold foil and vacuum?* Gold is malleable enough to be hammered only a few hundred atoms thick (minimizing multiple scattering), and the vacuum prevents α-particles from losing energy by ionizing air molecules before reaching the foil or screen.
 
@@ -63,12 +63,13 @@ In hydrogen, transitions down to *n* = 1 form the ultraviolet **Lyman series** (
   <text x="166" y="34" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle">Rutherford α-Scattering (Gold Foil)</text>
   <!-- Atom outline -->
   <circle cx="205" cy="145" r="88" fill="#eff6ff" fill-opacity="0.55" stroke="#93c5fd" stroke-width="1.5" stroke-dasharray="5 4"/>
-  <text x="205" y="72" font-family="system-ui, sans-serif" font-size="10.5" fill="#1d4ed8" text-anchor="middle">Mostly empty space (~10⁻¹⁰ m)</text>
+  <text x="166" y="51" font-family="system-ui, sans-serif" font-size="10.5" fill="#1d4ed8" text-anchor="middle">Mostly empty space (atom radius ~10⁻¹⁰ m)</text>
   <!-- Nucleus -->
   <circle cx="205" cy="145" r="10" fill="#dc2626" stroke="#7f1d1d" stroke-width="1.5"/>
   <text x="205" y="149" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">+</text>
-  <text x="248" y="168" font-family="system-ui, sans-serif" font-size="10.5" font-weight="600" fill="#991b1b">Gold nucleus</text>
-  <text x="248" y="180" font-family="system-ui, sans-serif" font-size="9.5" fill="#991b1b">(+79e, ~10⁻¹⁵ m)</text>
+  <text x="221" y="138" font-family="system-ui, sans-serif" font-size="10" font-weight="600" fill="#991b1b">Gold nucleus</text>
+  <text x="221" y="150" font-family="system-ui, sans-serif" font-size="9.5" fill="#991b1b">charge +79e</text>
+  <text x="221" y="162" font-family="system-ui, sans-serif" font-size="9.5" fill="#991b1b">R ≈ 7 × 10⁻¹⁵ m</text>
   <!-- Straight-through alpha rays -->
   <defs>
     <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
@@ -76,6 +77,9 @@ In hydrogen, transitions down to *n* = 1 form the ultraviolet **Lyman series** (
     </marker>
     <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
       <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
     </marker>
     <marker id="arrPurp" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
       <path d="M 0 1 L 10 5 L 0 9 z" fill="#7c3aed"/>
@@ -90,12 +94,13 @@ In hydrogen, transitions down to *n* = 1 form the ultraviolet **Lyman series** (
   <path d="M 28 88 L 300 88" stroke="#2563eb" stroke-width="2" fill="none" marker-end="url(#arrBlue)"/>
   <path d="M 28 214 L 300 214" stroke="#2563eb" stroke-width="2" fill="none" marker-end="url(#arrBlue)"/>
   <!-- Moderate deflection -->
-  <path d="M 28 118 Q 185 118 286 64" stroke="#d97706" stroke-width="2" fill="none" marker-end="url(#arrRed)"/>
-  <path d="M 28 182 Q 185 182 284 238" stroke="#d97706" stroke-width="2" fill="none" marker-end="url(#arrRed)"/>
+  <path d="M 28 118 Q 185 118 286 66" stroke="#d97706" stroke-width="2" fill="none" marker-end="url(#arrAmber)"/>
+  <path d="M 28 182 Q 185 182 286 227" stroke="#d97706" stroke-width="2" fill="none" marker-end="url(#arrAmber)"/>
   <!-- Backscatter (>90 deg) -->
   <path d="M 28 140 Q 178 140 178 145 Q 178 152 60 164" stroke="#dc2626" stroke-width="2.2" fill="none" marker-end="url(#arrRed)"/>
   <text x="32" y="135" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#dc2626">α beam (+2e)</text>
-  <text x="32" y="246" font-family="system-ui, sans-serif" font-size="10" fill="#334155">Blue: straight (&gt;99%) · Red: backscatter (~1 in 8000)</text>
+  <text x="166" y="247" font-family="system-ui, sans-serif" font-size="9.5" fill="#334155" text-anchor="middle">Blue: straight through (&gt;99%) · Orange: small deflection</text>
+  <text x="166" y="260" font-family="system-ui, sans-serif" font-size="9.5" fill="#334155" text-anchor="middle">Red: turned back, &gt;90° (~1 in 8000) · Not to scale</text>
 
   <!-- Right Panel: Hydrogen Energy Levels -->
   <rect x="332" y="12" width="316" height="256" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
@@ -134,12 +139,12 @@ In hydrogen, transitions down to *n* = 1 form the ultraviolet **Lyman series** (
 
   <!-- Balmer visible n=3 -> n=2 (red) & n=4 -> n=2 (cyan) -->
   <line x1="514" y1="109" x2="514" y2="149" stroke="#dc2626" stroke-width="2.2" marker-end="url(#arrRed)"/>
-  <text x="514" y="100" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#dc2626" text-anchor="middle">656 nm</text>
+  <text x="509" y="133" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#dc2626" text-anchor="end">656 nm</text>
   <line x1="556" y1="81" x2="556" y2="149" stroke="#0891b2" stroke-width="2.2" marker-end="url(#arrCyan)"/>
-  <text x="556" y="72" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#0e7490" text-anchor="middle">486 nm</text>
+  <text x="551" y="133" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#0e7490" text-anchor="end">486 nm</text>
   <text x="536" y="170" font-family="system-ui, sans-serif" font-size="9.5" font-weight="700" fill="#0f172a" text-anchor="middle">Balmer (Visible)</text>
 
-  <text x="490" y="256" font-family="system-ui, sans-serif" font-size="10" fill="#334155" text-anchor="middle">ΔE = hf = hc/λ (levels converge toward n = ∞)</text>
+  <text x="490" y="256" font-family="system-ui, sans-serif" font-size="10" fill="#334155" text-anchor="middle">ΔE = hf = hc/λ (levels get closer towards n = ∞; not to scale)</text>
 </svg>`,
       diagramCaption:
         "Rutherford scattering proves the atom has a compact positive nucleus; discrete atomic energy levels produce sharp emission and absorption lines.",
@@ -157,7 +162,7 @@ In hydrogen, transitions down to *n* = 1 form the ultraviolet **Lyman series** (
           answer: "λ ≈ 658 nm (red visible light, H-α line)",
           yourTurn: {
             question:
-              "An electron in a mercury atom drops from an excited level at −3.70 eV to a lower level at −6.70 eV. Using h = 6.63 × 10⁻³⁴ J s, c = 3.00 × 10⁸ m s⁻¹ and e = 1.60 × 10⁻¹⁹ C, calculate the wavelength of the emitted photon in nm (to 3 significant figures).",
+              "An electron in an atom drops from an excited level at −3.70 eV to a lower level at −6.70 eV. Using h = 6.63 × 10⁻³⁴ J s, c = 3.00 × 10⁸ m s⁻¹ and e = 1.60 × 10⁻¹⁹ C, calculate the wavelength of the emitted photon in nm (to 3 significant figures).",
             answer: { type: "number", value: 414, tolerance: 2, display: "414 nm" },
             solution:
               "ΔE = −3.70 − (−6.70) = 3.00 eV = 3.00 × 1.60 × 10⁻¹⁹ = 4.80 × 10⁻¹⁹ J. Then λ = hc/ΔE = (6.63 × 10⁻³⁴ × 3.00 × 10⁸) / (4.80 × 10⁻¹⁹) = 4.14 × 10⁻⁷ m = 414 nm (violet light).",
@@ -223,7 +228,7 @@ For a head-on collision of an α-particle (charge {{q_1 = +2e}}, initial kinetic
 where {{k = 1/(4π ε_0) = 8.99 * 10^9}} N m² C⁻².
 
 - At moderate α-energies (~5 MeV), *d* is still several times larger than the gold nucleus, so *d* provides an **upper limit** for the nuclear radius (and assumes the heavy nucleus does not recoil).
-- At very high α-energies (~25–30 MeV for light/medium nuclei), α-particles approach within ~{{10^(-15)}} m of the nuclear surface and experience the **attractive, short-range strong nuclear force**. Scattering intensities then **deviate below** Rutherford's purely electrostatic formula — directly signalling nuclear contact!
+- At very high α-energies (~25–30 MeV for heavy nuclei such as gold and lead, less for lighter nuclei), α-particles approach within ~{{10^(-15)}} m of the nuclear surface and experience the **attractive, short-range strong nuclear force**. Scattering intensities then **deviate below** Rutherford's purely electrostatic formula — directly signalling nuclear contact!
 
 ### Nuclear Radius Law & Constant Nuclear Density [HL]
 
@@ -237,7 +242,7 @@ Measurements across the periodic table follow the empirical nuclear radius relat
 
 where {{R_0 = 1.20 * 10^(-15)}} m (1.20 fm) is the Fermi radius and *A* is the nucleon (mass) number.
 
-**Proving nuclear density is constant:** Modeling the nucleus as a sphere of volume {{V = (4/3)π R^3 = (4/3)π R_0^3 A}} and mass {{M ≈ A u}} (where {{u = 1.661 * 10^(-27)}} kg):
+**Proving nuclear density is constant:** Modelling the nucleus as a sphere of volume {{V = (4/3)π R^3 = (4/3)π R_0^3 A}} and mass {{M ≈ A u}} (where {{u = 1.661 * 10^(-27)}} kg):
 
 {{ρ = M/V = (A u)/((4/3)π R_0^3 A) = (3u)/(4π R_0^3) ≈ 2.3 * 10^(17)}} kg m⁻³
 
@@ -271,7 +276,7 @@ Combining this quantization rule with Coulomb centripetal force {{m v^2/r = k e^
   <circle cx="52" cy="86" r="8" fill="#2563eb"/>
   <text x="52" y="90" font-family="system-ui, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle">α</text>
   <line x1="64" y1="86" x2="156" y2="86" stroke="#2563eb" stroke-width="2" marker-end="url(#arrDark)"/>
-  <text x="108" y="76" font-family="system-ui, sans-serif" font-size="10" font-weight="600" fill="#1d4ed8" text-anchor="middle">E_k → 0 at turn</text>
+  <text x="108" y="76" font-family="system-ui, sans-serif" font-size="10" font-weight="600" fill="#1d4ed8" text-anchor="middle">E<tspan dy="2.5" font-size="7.5">k</tspan><tspan dy="-2.5"> → 0 at turn</tspan></text>
   <!-- Turning point dashed line -->
   <line x1="166" y1="62" x2="166" y2="112" stroke="#ea580c" stroke-width="1.5" stroke-dasharray="4 3"/>
   <circle cx="166" cy="86" r="5" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
@@ -281,7 +286,7 @@ Combining this quantization rule with Coulomb centripetal force {{m v^2/r = k e^
   <text x="264" y="90" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#ffffff" text-anchor="middle">+Ze</text>
   <!-- Dimension arrow d -->
   <line x1="168" y1="108" x2="262" y2="108" stroke="#0f172a" stroke-width="1.4" marker-start="url(#arrDark)" marker-end="url(#arrDark)"/>
-  <text x="215" y="122" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#0f172a" text-anchor="middle">d = k(2e)(Ze)/E_k</text>
+  <text x="215" y="122" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#0f172a" text-anchor="middle">d = k(2e)(Ze)/E<tspan dy="2.5" font-size="7.5">k</tspan></text>
 
   <!-- Bottom half: Scattering intensity vs angle / energy -->
   <line x1="50" y1="234" x2="296" y2="234" stroke="#334155" stroke-width="1.6" marker-end="url(#arrDark)"/>
@@ -290,14 +295,14 @@ Combining this quantization rule with Coulomb centripetal force {{m v^2/r = k e^
   <text x="36" y="190" font-family="system-ui, sans-serif" font-size="10" fill="#334155" text-anchor="middle" transform="rotate(-90 36 190)">Intensity</text>
   <!-- Pure Rutherford curve -->
   <path d="M 62 152 Q 115 190 282 214" stroke="#2563eb" stroke-width="2" stroke-dasharray="5 3" fill="none"/>
-  <text x="234" y="200" font-family="system-ui, sans-serif" font-size="9.5" font-weight="600" fill="#2563eb">Rutherford</text>
+  <text x="196" y="186" font-family="system-ui, sans-serif" font-size="9.5" font-weight="600" fill="#2563eb">Rutherford prediction</text>
   <!-- Actual curve with strong force deviation -->
   <path d="M 62 152 Q 115 190 165 204 Q 210 218 282 228" stroke="#dc2626" stroke-width="2.2" fill="none"/>
-  <text x="228" y="226" font-family="system-ui, sans-serif" font-size="9.5" font-weight="700" fill="#dc2626">Strong force</text>
+  <text x="60" y="226" font-family="system-ui, sans-serif" font-size="9.5" font-weight="700" fill="#dc2626">Measured (strong force acts)</text>
 
   <!-- Right Panel: R = R0 A^(1/3) & Electron Diffraction -->
   <rect x="334" y="12" width="314" height="256" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
-  <text x="491" y="34" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle">Nuclear Sizing: R = R₀A¹/³ &amp; e⁻ Diffraction</text>
+  <text x="491" y="34" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle">Nuclear Sizing: R = R₀A<tspan dy="-4" font-size="9">1/3</tspan><tspan dy="4"> &amp; e⁻ Diffraction</tspan></text>
 
   <!-- Top: R vs A graph -->
   <line x1="382" y1="146" x2="622" y2="146" stroke="#334155" stroke-width="1.5" marker-end="url(#arrDark)"/>
@@ -305,25 +310,25 @@ Combining this quantization rule with Coulomb centripetal force {{m v^2/r = k e^
   <text x="502" y="162" font-family="system-ui, sans-serif" font-size="10" fill="#334155" text-anchor="middle">Nucleon number A</text>
   <text x="358" y="100" font-family="system-ui, sans-serif" font-size="10" fill="#334155" text-anchor="middle" transform="rotate(-90 358 100)">R (fm)</text>
   <!-- Cube root curve -->
-  <path d="M 382 146 C 392 108 442 84 612 68" stroke="#0d9488" stroke-width="2.6" fill="none"/>
-  <!-- Sample nuclei dots: He-4, C-12, Fe-56, Au-197 -->
-  <circle cx="395" cy="123" r="3.5" fill="#0f766e"/>
-  <text x="404" y="129" font-family="system-ui, sans-serif" font-size="9" fill="#0f766e">He-4</text>
-  <circle cx="448" cy="96" r="3.5" fill="#0f766e"/>
-  <text x="453" y="91" font-family="system-ui, sans-serif" font-size="9" fill="#0f766e">Fe-56</text>
-  <circle cx="585" cy="71" r="3.5" fill="#0f766e"/>
+  <path d="M 382.0 146.0 L 382.0 142.5 L 382.1 140.0 L 382.3 137.4 L 382.7 134.6 L 383.4 131.6 L 384.6 128.5 L 386.1 125.5 L 388.2 122.6 L 391.3 119.2 L 395.4 115.7 L 400.5 112.2 L 407.8 108.3 L 416.0 104.7 L 426.3 100.8 L 439.7 96.7 L 454.1 92.9 L 469.6 89.3 L 485.0 86.2 L 505.7 82.4 L 526.3 79.1 L 546.9 76.0 L 567.5 73.2 L 585.0 71.0 L 611.8 67.8" stroke="#0d9488" stroke-width="2.6" stroke-linejoin="round" fill="none"/>
+  <!-- Sample nuclei, plotted to scale: He-4 (1.9 fm), Fe-56 (4.6 fm), Au-197 (7.0 fm) -->
+  <circle cx="386.1" cy="125.5" r="3.5" fill="#0f766e"/>
+  <text x="394" y="133" font-family="system-ui, sans-serif" font-size="9" fill="#0f766e">He-4 (1.9 fm)</text>
+  <circle cx="439.7" cy="96.7" r="3.5" fill="#0f766e"/>
+  <text x="445" y="110" font-family="system-ui, sans-serif" font-size="9" fill="#0f766e">Fe-56 (4.6 fm)</text>
+  <circle cx="585.0" cy="71.0" r="3.5" fill="#0f766e"/>
   <text x="580" y="62" font-family="system-ui, sans-serif" font-size="9" fill="#0f766e" text-anchor="middle">Au-197 (7.0 fm)</text>
-  <text x="530" y="114" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#0f766e">V ∝ A ⇒ ρ = const</text>
+  <text x="534" y="128" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#0f766e">V ∝ A ⇒ ρ = const</text>
 
   <!-- Bottom: Electron diffraction intensity vs angle -->
   <line x1="382" y1="242" x2="622" y2="242" stroke="#334155" stroke-width="1.5" marker-end="url(#arrDark)"/>
   <line x1="382" y1="242" x2="382" y2="178" stroke="#334155" stroke-width="1.5" marker-end="url(#arrDark)"/>
-  <text x="502" y="258" font-family="system-ui, sans-serif" font-size="10" fill="#334155" text-anchor="middle">Diffraction angle θ (sin θ_min ≈ λ / D)</text>
+  <text x="502" y="258" font-family="system-ui, sans-serif" font-size="10" fill="#334155" text-anchor="middle">Diffraction angle θ (sin θ<tspan dy="2.5" font-size="7.5">min</tspan><tspan dy="-2.5"> ≈ λ / D)</tspan></text>
   <text x="364" y="212" font-family="system-ui, sans-serif" font-size="9.5" fill="#334155" text-anchor="middle" transform="rotate(-90 364 212)">log I</text>
   <path d="M 384 184 Q 440 202 474 234 Q 492 214 522 222 Q 554 238 578 228 Q 600 232 616 238" stroke="#7c3aed" stroke-width="2.2" fill="none"/>
   <circle cx="474" cy="234" r="3.5" fill="#dc2626"/>
   <line x1="474" y1="234" x2="474" y2="242" stroke="#dc2626" stroke-width="1.5"/>
-  <text x="488" y="202" font-family="system-ui, sans-serif" font-size="9.5" font-weight="700" fill="#dc2626">1st min: θ_min</text>
+  <text x="488" y="202" font-family="system-ui, sans-serif" font-size="9.5" font-weight="700" fill="#dc2626">1st min: θ<tspan dy="2.5" font-size="7.5">min</tspan></text>
 </svg>`,
       diagramCaption:
         "Energy conservation gives the closest-approach upper limit, while high-energy electron diffraction and R = R₀A¹/³ confirm constant nuclear density.",
@@ -336,7 +341,7 @@ Combining this quantization rule with Coulomb centripetal force {{m v^2/r = k e^
             "Convert kinetic energy to joules: {{E_k = 5.00 * 10^6 * 1.60 * 10^(-19) = 8.00 * 10^(-13)}} J.",
             "Equate initial {{E_k}} to electrostatic potential energy at rest: {{E_k = (k (2e)(79e))/d}}.",
             "Solve for *d*: {{d = (8.99 * 10^9 * 158 * (1.60 * 10^(-19))^2) / (8.00 * 10^(-13)) = (3.636 * 10^(-26)) / (8.00 * 10^(-13)) = 4.55 * 10^(-14)}} m (45.5 fm).",
-            "Compare with gold-197 radius: {{R = 1.20 * 10^(-15) * 197^(1/3) = 6.98 * 10^(-15)}} m (6.98 fm). Since {{d >> R}}, the α-particle turns back well outside the nucleus, so *d* is an upper bound only.",
+            "Compare with gold-197 radius: {{R = 1.20 * 10^(-15) * 197^(1/3) = 6.98 * 10^(-15)}} m (6.98 fm). Since {{d ≫ R}}, the α-particle turns back well outside the nucleus, so *d* is an upper bound only.",
           ],
           answer: "d = 4.55 × 10⁻¹⁴ m (45.5 fm), about 6.5× larger than R_Au = 6.98 fm",
           yourTurn: {
@@ -372,7 +377,7 @@ Combining this quantization rule with Coulomb centripetal force {{m v^2/r = k e^
         "Bohr quantized orbital angular momentum as {{mvr = nh/(2π)}}, deriving hydrogen's energy levels {{E_n = -13.6/n^2}} eV.",
       ],
       whyItWorks:
-        "Why does electron diffraction outperform α-scattering for measuring nuclear radius? First, electrons are leptons so they interact only electromagnetically (no messy strong-force distortion). Second, their tiny rest mass means relativistic energies of a few hundred MeV give de Broglie wavelengths of a few fm — comparable to nuclear diameters so crisp diffraction minima appear.",
+        "Why does electron diffraction outperform α-scattering for measuring nuclear radius? First, electrons are leptons, so they do not feel the strong force and probe the nucleus through the electromagnetic force (no messy strong-force distortion). Second, their tiny rest mass means relativistic energies of a few hundred MeV give de Broglie wavelengths of a few fm — comparable to nuclear diameters so crisp diffraction minima appear.",
       strategies: [
         "For ratio problems with {{R = R_0 A^(1/3)}}, never plug in {{R_0}} unnecessarily — just take {{R_2/R_1 = (A_2/A_1)^(1/3)}} directly!",
         "When computing closest approach, remember the α-particle charge is **+2e** (not +e) and convert MeV to joules by multiplying by {{1.60 * 10^(-13)}}.",
@@ -451,12 +456,12 @@ where the **Compton wavelength** of the electron is {{h/(m_e c) ≈ 2.43 * 10^(-
 
   <!-- Left Panel: Millikan V_s vs f graph -->
   <rect x="12" y="12" width="318" height="256" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
-  <text x="171" y="34" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle">Photoelectric Millikan Graph (V_s vs f)</text>
+  <text x="171" y="34" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle">Photoelectric Millikan Graph (V<tspan dy="3" font-size="9.5">s</tspan><tspan dy="-3"> vs f)</tspan></text>
 
   <!-- Axes -->
   <line x1="68" y1="246" x2="68" y2="48" stroke="#1e293b" stroke-width="1.7" marker-end="url(#arrBlk)"/>
   <line x1="56" y1="166" x2="312" y2="166" stroke="#1e293b" stroke-width="1.7" marker-end="url(#arrBlk)"/>
-  <text x="58" y="56" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#0f172a" text-anchor="end">V_s</text>
+  <text x="58" y="56" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#0f172a" text-anchor="end">V<tspan dy="2.5" font-size="8">s</tspan></text>
   <text x="312" y="182" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#0f172a" text-anchor="end">f</text>
 
   <!-- Metal 1 (Na, lower work function) -->
@@ -464,22 +469,22 @@ where the **Compton wavelength** of the electron is {{h/(m_e c) ≈ 2.43 * 10^(-
   <line x1="68" y1="214" x2="136" y2="166" stroke="#2563eb" stroke-width="1.8" stroke-dasharray="4 3"/>
   <line x1="136" y1="166" x2="276" y2="67" stroke="#2563eb" stroke-width="2.6"/>
   <circle cx="136" cy="166" r="3.5" fill="#2563eb"/>
-  <text x="136" y="182" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#2563eb" text-anchor="middle">f₀(Na)</text>
+  <text x="131" y="160" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#2563eb" text-anchor="end">f₀(Na)</text>
   <text x="62" y="218" font-family="system-ui, sans-serif" font-size="9.5" font-weight="600" fill="#2563eb" text-anchor="end">−Φ₁/e</text>
-  <text x="242" y="76" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#2563eb">Metal 1 (Na)</text>
+  <text x="262" y="67" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#2563eb" text-anchor="end">Metal 1 (Na)</text>
 
   <!-- Metal 2 (Zn, higher work function, strictly parallel!) -->
   <line x1="68" y1="244" x2="178" y2="166" stroke="#0d9488" stroke-width="1.8" stroke-dasharray="4 3"/>
   <line x1="178" y1="166" x2="304" y2="77" stroke="#0d9488" stroke-width="2.6"/>
   <circle cx="178" cy="166" r="3.5" fill="#0d9488"/>
-  <text x="184" y="182" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#0f766e" text-anchor="middle">f₀(Zn)</text>
+  <text x="184" y="180" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#0f766e">f₀(Zn)</text>
   <text x="62" y="248" font-family="system-ui, sans-serif" font-size="9.5" font-weight="600" fill="#0f766e" text-anchor="end">−Φ₂/e</text>
   <text x="266" y="120" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#0f766e">Metal 2 (Zn)</text>
 
   <!-- Slope triangle -->
   <polyline points="178,136 226,136 226,102" fill="none" stroke="#ea580c" stroke-width="1.5" stroke-dasharray="3 2"/>
-  <text x="150" y="96" font-family="system-ui, sans-serif" font-size="10.5" font-weight="700" fill="#c2410c">Gradient = h / e</text>
-  <text x="150" y="109" font-family="system-ui, sans-serif" font-size="9.5" fill="#c2410c">(same for all metals)</text>
+  <text x="204" y="94" font-family="system-ui, sans-serif" font-size="10.5" font-weight="700" fill="#c2410c" text-anchor="end">Gradient = h / e</text>
+  <text x="204" y="107" font-family="system-ui, sans-serif" font-size="9.5" fill="#c2410c" text-anchor="end">(same for all metals)</text>
 
   <!-- Right Panel: Compton Scattering -->
   <rect x="342" y="12" width="306" height="256" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
@@ -491,7 +496,7 @@ where the **Compton wavelength** of the electron is {{h/(m_e c) ≈ 2.43 * 10^(-
   <!-- Incident X-ray wavy photon -->
   <path d="M 364 146 Q 371 136 378 146 T 392 146 T 406 146 T 420 146 T 434 146 T 448 146" fill="none" stroke="#2563eb" stroke-width="2.2" marker-end="url(#arrP1)"/>
   <text x="406" y="122" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#1d4ed8" text-anchor="middle">Incident photon</text>
-  <text x="406" y="134" font-family="system-ui, sans-serif" font-size="9.5" fill="#1d4ed8" text-anchor="middle">λ_i, p_i = h/λ_i</text>
+  <text x="406" y="134" font-family="system-ui, sans-serif" font-size="9.5" fill="#1d4ed8" text-anchor="middle">λ<tspan dy="2.5" font-size="7">i</tspan><tspan dy="-2.5">, p</tspan><tspan dy="2.5" font-size="7">i</tspan><tspan dy="-2.5"> = h/λ</tspan><tspan dy="2.5" font-size="7">i</tspan></text>
 
   <!-- Target electron at rest -->
   <circle cx="468" cy="146" r="9" fill="#0f172a"/>
@@ -501,7 +506,7 @@ where the **Compton wavelength** of the electron is {{h/(m_e c) ≈ 2.43 * 10^(-
   <!-- Scattered longer-wavelength photon at angle theta -->
   <path d="M 477 139 L 604 72" stroke="#dc2626" stroke-width="2.2" stroke-dasharray="8 4" marker-end="url(#arrP2)"/>
   <text x="562" y="64" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#dc2626" text-anchor="middle">Scattered photon</text>
-  <text x="566" y="106" font-family="system-ui, sans-serif" font-size="9.5" font-weight="600" fill="#dc2626">λ_f &gt; λ_i</text>
+  <text x="566" y="106" font-family="system-ui, sans-serif" font-size="9.5" font-weight="600" fill="#dc2626">λ<tspan dy="2.5" font-size="7">f</tspan><tspan dy="-2.5"> &gt; λ</tspan><tspan dy="2.5" font-size="7">i</tspan></text>
 
   <!-- Angle arc theta -->
   <path d="M 518 146 A 50 50 0 0 0 512 121" fill="none" stroke="#dc2626" stroke-width="1.8"/>
@@ -511,11 +516,11 @@ where the **Compton wavelength** of the electron is {{h/(m_e c) ≈ 2.43 * 10^(-
   <line x1="476" y1="154" x2="584" y2="218" stroke="#0d9488" stroke-width="2.2" marker-end="url(#arrBlk)"/>
   <circle cx="592" cy="222" r="7" fill="#0d9488"/>
   <text x="592" y="225" font-family="system-ui, sans-serif" font-size="8.5" font-weight="700" fill="#ffffff" text-anchor="middle">e⁻</text>
-  <text x="515" y="216" font-family="system-ui, sans-serif" font-size="9.5" font-weight="700" fill="#0f766e">Recoil electron</text>
+  <text x="545" y="222" font-family="system-ui, sans-serif" font-size="9.5" font-weight="700" fill="#0f766e" text-anchor="end">Recoil electron</text>
 
   <!-- Formula box -->
   <rect x="366" y="236" width="258" height="24" rx="6" fill="#eff6ff" stroke="#bfdbfe"/>
-  <text x="495" y="252" font-family="system-ui, sans-serif" font-size="10.5" font-weight="700" fill="#1e3a8a" text-anchor="middle">Δλ = (h / m_e c)(1 − cos θ),  h/m_e c = 2.43 pm</text>
+  <text x="495" y="252" font-family="system-ui, sans-serif" font-size="10.5" font-weight="700" fill="#1e3a8a" text-anchor="middle">Δλ = [h/(m<tspan dy="2.5" font-size="7.5">e</tspan><tspan dy="-2.5">c)](1 − cos θ),  h/(m</tspan><tspan dy="2.5" font-size="7.5">e</tspan><tspan dy="-2.5">c) = 2.43 pm</tspan></text>
 </svg>`,
       diagramCaption:
         "Millikan's V_s–f graph directly measures h/e and Φ/e; Compton's angle-dependent wavelength shift proves photons carry momentum p = h/λ.",
@@ -563,7 +568,7 @@ where the **Compton wavelength** of the electron is {{h/(m_e c) ≈ 2.43 * 10^(-
         "Above {{f_0}}, increasing intensity increases the **number** of photoelectrons per second (current) while leaving {{E_(k,max)}} and {{V_s}} unchanged.",
         "On a {{V_s}} vs *f* graph, all metals produce parallel straight lines of gradient {{h/e}}, x-intercept {{f_0}}, and y-intercept {{-Φ/e}}.",
         "Compton scattering {{Δλ = (h/(m_e c))(1 - cos θ)}} depends ONLY on scattering angle θ (not on {{λ_i}}) and confirms photons carry momentum {{p = h/λ}}.",
-        "Compton shifts are fractional ~{{10^(-5)}} for visible light (negligible) but several percent for X-rays and γ-rays.",
+        "Compton shifts are fractional ~{{10^(-5)}} for visible light (negligible) but several percent for X-rays, and they can exceed 100% for γ-rays.",
       ],
       whyItWorks:
         "Why doesn't the stopping potential change when you double the light intensity? Because stopping potential measures the kinetic energy of the *single fastest electron*. Doubling intensity at constant frequency doubles the arrival rate of photons — like throwing twice as many identical tennis balls per second — so twice as many electrons get knocked out, but no single electron receives more energy.",
@@ -606,7 +611,7 @@ Notice the key scaling laws:
 
 ### Experimental Evidence: Electron Diffraction [HL]
 
-In 1927, Clinton Davisson and Lester Germer (scattering electrons off a nickel crystal) and George Paget Thomson (passing fast electrons through thin polycrystalline gold/graphite film) independently observed electron diffraction — sharp intensity peaks at particular angles for Davisson and Germer, **concentric circular diffraction rings** on a screen for Thomson — a hallmark exclusively of wave interference!
+In 1927, Clinton Davisson and Lester Germer (scattering electrons off a nickel crystal) and George Paget Thomson (passing fast electrons through thin polycrystalline metal films such as gold) independently observed electron diffraction — sharp intensity peaks at particular angles for Davisson and Germer, **concentric circular diffraction rings** on a screen for Thomson — a hallmark exclusively of wave interference!
 
 - Each tiny crystal grain acts like a miniature diffraction grating with interatomic spacing *d* (~0.2 nm). Because the grains are randomly oriented around the beam axis, constructive interference spots smear into concentric bright rings at angles satisfying {{sin θ ∝ λ/d}}.
 - **Crucial diagnostic test**: Increasing the accelerating voltage *V* increases electron momentum *p*, which **decreases** de Broglie wavelength λ — causing the **diffraction rings to contract (shrink in diameter)**!
@@ -673,14 +678,15 @@ Only those discrete standing-wave orbits survive — explaining why atomic energ
   <circle cx="430" cy="136" r="50" fill="none" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="4 3"/>
   <circle cx="430" cy="136" r="5" fill="#dc2626"/>
   <!-- 4-wavelength closed standing wave around r=50 centered at (430,136) -->
-  <path d="M 488 136 C 488 150 472 161 465 171 C 458 181 444 194 430 194 C 416 194 405 178 395 171 C 385 164 372 150 372 136 C 372 122 388 111 395 101 C 402 91 416 78 430 78 C 444 78 455 94 465 101 C 475 108 488 122 488 136 Z" fill="none" stroke="#2563eb" stroke-width="2.4"/>
+  <path d="M 488.0 136.0 L 487.7 139.2 L 486.8 142.4 L 485.5 145.4 L 483.6 148.2 L 481.4 150.8 L 478.9 153.1 L 476.2 155.1 L 473.4 156.9 L 470.7 158.5 L 468.1 159.9 L 465.7 161.3 L 463.5 162.7 L 461.5 164.1 L 459.7 165.7 L 458.1 167.5 L 456.7 169.5 L 455.3 171.7 L 453.9 174.1 L 452.5 176.7 L 450.9 179.4 L 449.1 182.2 L 447.1 184.9 L 444.8 187.4 L 442.2 189.6 L 439.4 191.5 L 436.4 192.8 L 433.2 193.7 L 430.0 194.0 L 426.8 193.7 L 423.6 192.8 L 420.6 191.5 L 417.8 189.6 L 415.2 187.4 L 412.9 184.9 L 410.9 182.2 L 409.1 179.4 L 407.5 176.7 L 406.1 174.1 L 404.7 171.7 L 403.3 169.5 L 401.9 167.5 L 400.3 165.7 L 398.5 164.1 L 396.5 162.7 L 394.3 161.3 L 391.9 159.9 L 389.3 158.5 L 386.6 156.9 L 383.8 155.1 L 381.1 153.1 L 378.6 150.8 L 376.4 148.2 L 374.5 145.4 L 373.2 142.4 L 372.3 139.2 L 372.0 136.0 L 372.3 132.8 L 373.2 129.6 L 374.5 126.6 L 376.4 123.8 L 378.6 121.2 L 381.1 118.9 L 383.8 116.9 L 386.6 115.1 L 389.3 113.5 L 391.9 112.1 L 394.3 110.7 L 396.5 109.3 L 398.5 107.9 L 400.3 106.3 L 401.9 104.5 L 403.3 102.5 L 404.7 100.3 L 406.1 97.9 L 407.5 95.3 L 409.1 92.6 L 410.9 89.8 L 412.9 87.1 L 415.2 84.6 L 417.8 82.4 L 420.6 80.5 L 423.6 79.2 L 426.8 78.3 L 430.0 78.0 L 433.2 78.3 L 436.4 79.2 L 439.4 80.5 L 442.2 82.4 L 444.8 84.6 L 447.1 87.1 L 449.1 89.8 L 450.9 92.6 L 452.5 95.3 L 453.9 97.9 L 455.3 100.3 L 456.7 102.5 L 458.1 104.5 L 459.7 106.3 L 461.5 107.9 L 463.5 109.3 L 465.7 110.7 L 468.1 112.1 L 470.7 113.5 L 473.4 115.1 L 476.2 116.9 L 478.9 118.9 L 481.4 121.2 L 483.6 123.8 L 485.5 126.6 L 486.8 129.6 L 487.7 132.8 Z" fill="none" stroke="#2563eb" stroke-width="2.4" stroke-linejoin="round"/>
   <text x="430" y="210" font-family="system-ui, sans-serif" font-size="10.5" font-weight="700" fill="#15803d" text-anchor="middle">Allowed: n = 4</text>
   <text x="430" y="224" font-family="system-ui, sans-serif" font-size="9.5" fill="#15803d" text-anchor="middle">Closed standing wave</text>
 
-  <!-- Forbidden non-integer orbit (right sub-circle) -->
+  <!-- Forbidden non-integer orbit: 3.5 wavelengths, so a crest meets a trough where the wave should join (right-hand side) -->
   <circle cx="574" cy="136" r="44" fill="none" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="4 3"/>
   <circle cx="574" cy="136" r="5" fill="#dc2626"/>
-  <path d="M 624 136 Q 618 164 596 174 Q 568 188 548 168 Q 524 148 536 116 Q 548 86 580 92 Q 614 96 618 124 Q 620 144 606 146" fill="none" stroke="#dc2626" stroke-width="2.2" stroke-dasharray="5 3"/>
+  <path d="M 626.0 136.0 L 625.8 138.9 L 625.1 141.8 L 623.9 144.5 L 622.4 147.0 L 620.6 149.4 L 618.4 151.5 L 616.1 153.4 L 613.6 155.1 L 611.1 156.5 L 608.7 157.8 L 606.3 158.9 L 604.0 159.9 L 601.8 160.9 L 599.9 161.9 L 598.1 163.0 L 596.4 164.1 L 594.9 165.5 L 593.5 167.0 L 592.1 168.7 L 590.6 170.5 L 589.1 172.5 L 587.5 174.6 L 585.7 176.8 L 583.8 178.9 L 581.6 180.9 L 579.3 182.8 L 576.7 184.4 L 574.0 185.7 L 571.2 186.6 L 568.2 187.1 L 565.3 187.1 L 562.4 186.7 L 559.6 185.8 L 557.0 184.5 L 554.6 182.8 L 552.5 180.7 L 550.6 178.4 L 549.0 175.8 L 547.6 173.2 L 546.6 170.4 L 545.7 167.6 L 545.1 164.9 L 544.5 162.4 L 544.0 159.9 L 543.5 157.6 L 543.0 155.5 L 542.4 153.5 L 541.6 151.6 L 540.6 149.8 L 539.4 148.1 L 538.1 146.3 L 536.6 144.5 L 535.0 142.6 L 533.3 140.6 L 531.6 138.4 L 530.0 136.0 L 528.5 133.4 L 527.2 130.7 L 526.2 127.9 L 525.6 125.0 L 525.3 122.0 L 525.5 119.0 L 526.1 116.2 L 527.1 113.4 L 528.6 110.9 L 530.5 108.7 L 532.7 106.7 L 535.2 105.0 L 537.9 103.7 L 540.7 102.7 L 543.6 102.0 L 546.6 101.6 L 549.4 101.4 L 552.2 101.3 L 554.9 101.4 L 557.4 101.5 L 559.7 101.5 L 561.9 101.4 L 564.0 101.3 L 566.0 100.9 L 567.9 100.4 L 569.9 99.6 L 571.9 98.7 L 574.0 97.7 L 576.2 96.5 L 578.6 95.3 L 581.1 94.2 L 583.8 93.1 L 586.6 92.2 L 589.5 91.6 L 592.5 91.2 L 595.5 91.3 L 598.5 91.7 L 601.3 92.5 L 604.0 93.7 L 606.4 95.3 L 608.5 97.3 L 610.3 99.7 L 611.8 102.2 L 612.8 105.0 L 613.5 108.0 L 613.8 111.0 L 613.9 114.0 L 613.6 116.9 L 613.2 119.8 L 612.6 122.5 L 612.0 125.0 L 611.4 127.5 L 610.8 129.7 L 610.4 131.9 L 610.1 134.0 L 610.0 136.0" fill="none" stroke="#dc2626" stroke-width="2.4" stroke-linejoin="round"/>
+  <line x1="607" y1="136" x2="629" y2="136" stroke="#7f1d1d" stroke-width="1.2" stroke-dasharray="2 2"/>
   <text x="574" y="210" font-family="system-ui, sans-serif" font-size="10.5" font-weight="700" fill="#dc2626" text-anchor="middle">Forbidden: n = 3.5</text>
   <text x="574" y="224" font-family="system-ui, sans-serif" font-size="9.5" fill="#dc2626" text-anchor="middle">Destructive interference</text>
 
@@ -699,7 +705,7 @@ Only those discrete standing-wave orbits survive — explaining why atomic energ
             "Find kinetic energy gained: {{E_k = eV = 1.60 * 10^(-19) * 2500 = 4.00 * 10^(-16)}} J.",
             "Calculate momentum: {{p = sqrt(2 m_e E_k) = sqrt(2 * 9.11 * 10^(-31) * 4.00 * 10^(-16)) = 2.70 * 10^(-23)}} kg m s⁻¹.",
             "Compute de Broglie wavelength: {{λ = h/p = (6.63 * 10^(-34)) / (2.70 * 10^(-23)) = 2.46 * 10^(-11)}} m = 0.0246 nm.",
-            "Because λ is comparable to (within an order of magnitude of) the ~0.14–0.21 nm spacing between carbon atomic planes in graphite, electrons diffract measurably into concentric rings.",
+            "Because λ is comparable to (within an order of magnitude of) the ~0.12–0.21 nm spacing between carbon atomic planes in graphite, electrons diffract measurably into concentric rings.",
           ],
           answer: "λ = 2.46 × 10⁻¹¹ m (0.0246 nm)",
           yourTurn: {
@@ -739,7 +745,7 @@ Only those discrete standing-wave orbits survive — explaining why atomic energ
       whyItWorks:
         "Why do electron microscopes resolve features a thousand times smaller than optical microscopes? Resolution is limited by diffraction to roughly one wavelength λ. Visible light has λ ~ 500 nm, whereas electrons accelerated through 50 kV have λ ~ 0.005 nm — enabling scientists to image individual virus capsids and atomic lattices!",
       strategies: [
-        "Never use {{E = hc/λ}} for electrons or protons! Electrons have rest mass and travel below *c*, so use {{λ = h/p = h/sqrt(2mE_k)}} (whereas {{E = hc/λ}} applies strictly to massless photons).",
+        "Don't use {{E = hc/λ}} for non-relativistic electrons or protons! They have rest mass and travel well below *c*, so use {{λ = h/p = h/sqrt(2mE_k)}} ({{E = hc/λ}} is for photons, and only approximately right for particles moving at almost *c*).",
         "Memorize the two proportionalities for quick Paper 1 MCQs: for the same charge accelerated through *V*, {{λ ∝ 1/sqrt(m V)}}; at fixed speed *v*, {{λ ∝ 1/m}}.",
         "When describing single-electron double-slit experiments, mention BOTH aspects: localized single dots on the detector (particle) AND interference maxima/minima building up over many detections (wave probability).",
       ],
@@ -964,7 +970,7 @@ Only those discrete standing-wave orbits survive — explaining why atomic energ
       {
         name: "Distance of closest approach",
         formula: "{{E_k = (k q_1 q_2)/d = (2 Z k e^2)/d}}",
-        note: "Head-on α-particle (+2e) on nucleus (+Ze); upper bound on nuclear radius",
+        note: "Head-on α-particle (+2e) on nucleus (+Ze); upper bound on nuclear radius. Not in the data booklet: set E_k equal to the electric potential energy kq₁q₂/r",
         level: "HL",
       },
       {
@@ -976,7 +982,7 @@ Only those discrete standing-wave orbits survive — explaining why atomic energ
       {
         name: "Electron diffraction nuclear sizing",
         formula: "{{sin θ ≈ λ/D}}",
-        note: "First diffraction minimum for high-energy electrons scattered off a nucleus of diameter D = 2R",
+        note: "First diffraction minimum for high-energy electrons scattered off a nucleus of diameter D = 2R. Not in the 2025 data booklet: a question that needs it should give it",
         level: "HL",
       },
       {
@@ -1000,13 +1006,13 @@ Only those discrete standing-wave orbits survive — explaining why atomic energ
       {
         name: "Stopping potential relation",
         formula: "{{e V_s = E_(k,max) = hf - Φ}}",
-        note: "V_s vs f graph has gradient h/e and y-intercept −Φ/e",
+        note: "V_s vs f graph has gradient h/e and y-intercept −Φ/e. The booklet prints only E_max = hf − Φ",
         level: "HL",
       },
       {
         name: "Photon momentum",
         formula: "{{p = E/c = h/λ}}",
-        note: "Massless photons carry momentum proportional to frequency",
+        note: "Massless photons carry momentum proportional to frequency. The booklet prints λ = h/p, not p = E/c",
         level: "HL",
       },
       {
@@ -1018,7 +1024,7 @@ Only those discrete standing-wave orbits survive — explaining why atomic energ
       {
         name: "de Broglie matter wavelength",
         formula: "{{λ = h/p = h/(mv) = h/sqrt(2 m e V)}}",
-        note: "Non-relativistic particle accelerated from rest through potential difference V",
+        note: "Non-relativistic particle accelerated from rest through potential difference V. The booklet prints only λ = h/p: get p from eV = p²/(2m)",
         level: "HL",
       },
     ],

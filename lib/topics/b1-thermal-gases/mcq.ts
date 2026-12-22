@@ -7,7 +7,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "b1-thermal-gases-m1",
-    title: "Paper 1 · Thermal Transfers, Greenhouse & Gas Foundations",
+    title: "Paper 1A · Set 1: Thermal Transfers, Greenhouse & Gas Foundations",
     level: "SL",
     questions: [
       {
@@ -437,7 +437,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         explanation:
-          "Because volume is fixed ({{ΔV = 0}}), the process is a vertical line on a {{P}}–{{V}} graph with zero enclosed area, so {{W = 0}}. Substituting {{W = 0}} into {{Q = ΔU + W}} yields {{Q = ΔU = (3/2) V ΔP}}. Claiming {{Q = W}} confuses an isovolumetric process with an isothermal process ({{ΔU = 0}}).",
+          "Because volume is fixed ({{ΔV = 0}}), the process is a vertical line on a {{P}}–{{V}} graph with zero area under it, so {{W = 0}}. Substituting {{W = 0}} into {{Q = ΔU + W}} yields {{Q = ΔU = (3/2) V ΔP}}. Claiming {{Q = W}} confuses an isovolumetric process with an isothermal process ({{ΔU = 0}}).",
         hints: [
           "Can a gas push a boundary and perform work {{W}} if the volume cannot change?",
           "Substitute {{W = 0}} directly into the IB First Law {{Q = ΔU + W}}.",
@@ -453,7 +453,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "b1-thermal-gases-m2",
-    title: "Paper 2 · Quantitative Calorimetry, Radiation & Gas Problems",
+    title: "Paper 1A · Set 2: Quantitative Calorimetry, Radiation & Gas Problems",
     level: "SL",
     questions: [
       {
@@ -502,11 +502,11 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Determine",
         guideRef: "thermal-transfers-radiation",
         question:
-          "Star P has luminosity {{L}} and sits at distance {{d}} from Earth, producing apparent brightness {{b}}. Star Q has luminosity {{9 L}} and sits at distance {{3 d}} from Earth. What is the apparent brightness of Star Q?",
+          "Star P has luminosity {{L}} and sits at distance {{d}} from Earth, producing apparent brightness {{b}}. Star Q has luminosity {{9L}} and sits at distance {{3 d}} from Earth. What is the apparent brightness of Star Q?",
         options: ["{{b / 3}}", "{{3 b}}", "{{9 b}}", "{{b}}"],
         answerIndex: 3,
         explanation:
-          "Apparent brightness follows {{b = L / (4 pi d^2)}}. For Star Q, {{b_Q = (9 L) / (4 pi (3 d)^2) = (9 L) / (9 * 4 pi d^2) = b}}. The factor of 9 in luminosity cancels exactly with the {{3^2 = 9}} from the inverse-square distance law.",
+          "Apparent brightness follows {{b = L / (4 pi d^2)}}. For Star Q, {{b_Q = (9L) / (4 pi (3 d)^2) = (9L) / (9 * 4 pi d^2) = b}}. The factor of 9 in luminosity cancels exactly with the {{3^2 = 9}} from the inverse-square distance law.",
         hints: [
           "Write {{b = L / (4 pi d^2)}} for both stars.",
           "Remember that distance {{d}} is **squared** in the denominator.",
@@ -587,7 +587,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         explanation:
-          "Bright ice has high albedo (~0.85), while exposed dark ocean water has very low albedo (~0.06). Melting ice lowers global albedo {{α}}, raising absorbed solar intensity {{(1 - α) S / 4}} and amplifying the initial warming (positive feedback).",
+          "Snow-covered ice has high albedo (~0.85), while exposed dark ocean water has very low albedo (~0.06). Melting ice lowers global albedo {{α}}, raising absorbed solar intensity {{(1 - α) S / 4}} and amplifying the initial warming (positive feedback).",
         hints: [
           "Which surface has higher albedo: bright white sea ice or dark open ocean water?",
           "If global albedo {{α}} falls, does {{1 - α}} increase or decrease?",
@@ -754,13 +754,13 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Calculate",
         guideRef: "thermal-transfers-radiation",
         question:
-          "The cosmic microwave background behaves as an ideal black body at temperature {{2.90}} K. Using Wien's displacement law ({{λ_max T = 2.90 * 10^(-3)}} m K), what is its peak emission wavelength {{λ_max}}?",
-        options: ["0.10 mm", "1.00 mm", "10.0 mm", "1.00 μm"],
+          "The cosmic microwave background behaves as an ideal black body at temperature {{2.73}} K. Using Wien's displacement law ({{λ_max T = 2.90 * 10^(-3)}} m K), what is its peak emission wavelength {{λ_max}}?",
+        options: ["0.106 mm", "1.06 mm", "10.6 mm", "1.06 μm"],
         answerIndex: 1,
         explanation:
-          "Rearranging Wien's displacement law gives {{λ_max = (2.90 * 10^(-3)) / 2.90 = 1.00 * 10^(-3)}} m = {{1.00}} mm (in the microwave region). Getting {{1.00}} μm comes from confusing {{10^(-3)}} m (millimetres) with {{10^(-6)}} m (micrometres).",
+          "Rearranging Wien's displacement law gives {{λ_max = (2.90 * 10^(-3)) / 2.73 = 1.06 * 10^(-3)}} m = {{1.06}} mm (in the microwave region). Getting {{1.06}} μm comes from confusing {{10^(-3)}} m (millimetres) with {{10^(-6)}} m (micrometres).",
         hints: [
-          "Divide Wien's constant {{2.90 * 10^(-3)}} m K by {{T = 2.90}} K.",
+          "Divide Wien's constant {{2.90 * 10^(-3)}} m K by {{T = 2.73}} K.",
           "Convert the result in metres into millimetres ({{1}} m = {{1000}} mm).",
         ],
         strategy: "Wien's law with metric prefix conversion",
@@ -855,7 +855,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "b1-thermal-gases-m3",
-    title: "Set 3 · Graphs, Models & HL Thermodynamic Cycles",
+    title: "Paper 1A · Set 3: Graphs, Models & HL Thermodynamic Cycles",
     level: "HL",
     questions: [
       {
@@ -1004,7 +1004,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Calculate",
         guideRef: "gas-laws-kmt",
         question:
-          "Two rigid vessels at the same constant temperature are connected by a closed tap. Vessel X has volume {{2 V}} and contains an ideal gas at {{300}} kPa; Vessel Y has volume {{V}} and contains the same gas at {{60}} kPa. The tap is opened at constant temperature. What is the final equilibrium pressure?",
+          "Two rigid vessels at the same constant temperature are connected by a closed tap. Vessel X has volume {{2V}} and contains an ideal gas at {{300}} kPa; Vessel Y has volume {{V}} and contains the same gas at {{60}} kPa. The tap is opened at constant temperature. What is the final equilibrium pressure?",
         options: ["220 kPa", "180 kPa", "240 kPa", "360 kPa"],
         answerIndex: 0,
         explanation:
@@ -1448,7 +1448,7 @@ export const mcqPapers: Paper[] = [
         id: "b1-thermal-gases-m4-q08",
         kind: "mcq",
         difficulty: "core",
-        level: "SL",
+        level: "HL",
         commandTerm: "Explain",
         guideRef: "greenhouse-effect",
         question:
@@ -1776,7 +1776,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Calculate",
         guideRef: "thermal-transfers-radiation",
         question:
-          "An exterior house wall consists of a brick section (area {{8.0}} m², thickness {{0.20}} m, {{k = 0.60}} W m⁻¹ K⁻¹) beside a single-glazed glass window (area {{2.0}} m², thickness {{0.0080}} m, {{k = 0.80}} W m⁻¹ K⁻¹). Inside air is at {{22}} °C and outside air is at {{2}} °C. What is the combined steady-state rate of heat conduction through the brick and glass together?",
+          "An exterior house wall consists of a brick section (area {{8.0}} m², thickness {{0.20}} m, {{k = 0.60}} W m⁻¹ K⁻¹) beside a single-glazed glass window (area {{2.0}} m², thickness {{0.0080}} m, {{k = 0.80}} W m⁻¹ K⁻¹). The inner faces are at {{22}} °C and the outer faces are at {{2}} °C. What is the combined steady-state rate of heat conduction through the brick and glass together?",
         options: ["4.48 kW", "0.48 kW", "4.00 kW", "3.52 kW"],
         answerIndex: 0,
         explanation:
@@ -1814,7 +1814,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Describe",
         guideRef: "thermal-transfers-radiation",
         question:
-          "When the Kelvin temperature of an ideal black body is doubled from {{T}} to {{2 T}}, how does its spectral intensity versus wavelength graph change?",
+          "When the Kelvin temperature of an ideal black body is doubled from {{T}} to {{2T}}, how does its spectral intensity versus wavelength graph change?",
         options: [
           "The peak shifts to double the wavelength, while the total area under the curve quadruples.",
           "The peak shifts to half the wavelength, intensity rises at every wavelength, and total area increases 16-fold.",
@@ -1918,14 +1918,14 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Determine",
         guideRef: "greenhouse-effect",
         question:
-          "Planet P orbits Star 1 (luminosity {{L}}) at orbital distance {{d}}. Planet Q orbits Star 2 (luminosity {{2 L}}) at orbital distance {{2 d}}. Both planets have identical global albedo {{α = 0.20}}. What is the ratio of average absorbed stellar intensity {{I_Q / I_P}}?",
+          "Planet P orbits Star 1 (luminosity {{L}}) at orbital distance {{d}}. Planet Q orbits Star 2 (luminosity {{2L}}) at orbital distance {{2 d}}. Both planets have identical global albedo {{α = 0.20}}. What is the ratio of average absorbed stellar intensity {{I_Q / I_P}}?",
         options: ["1.00", "0.25", "0.50", "2.00"],
         answerIndex: 2,
         explanation:
           "Since both planets have the same albedo, {{I_Q / I_P = S_Q / S_P}}. From the inverse-square law {{S = L / (4 pi d^2)}}, {{S_Q / S_P = (L_2 / L_1)(d_1 / d_2)^2 = 2 * (1/2)^2 = 2 / 4 = 0.50}}. Choosing 1.00 forgets to square the distance ratio in the denominator.",
         hints: [
           "Notice {{(1 - α) / 4}} cancels in the ratio {{I_Q / I_P}} because both planets share the same albedo.",
-          "Evaluate {{S_Q / S_P = (2 L / (2 d)^2) / (L / d^2)}}.",
+          "Evaluate {{S_Q / S_P = (2L / (2 d)^2) / (L / d^2)}}.",
         ],
         strategy: "Luminosity and inverse-square scaling for planetary irradiance",
       },
@@ -2207,11 +2207,11 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Calculate",
         guideRef: "thermal-transfers-radiation",
         question:
-          "A blue-white blackbody star has peak emission wavelength {{λ_max = 290}} nm and radius {{2.0 R_Sun}}, whereas a Sun-like blackbody star has peak emission wavelength {{580}} nm and radius {{R_Sun}}. What is the luminosity ratio {{L_blue / L_Sun}}?",
+          "A blue-white blackbody star has peak emission wavelength {{λ_max = 250}} nm and radius {{2.0 R_Sun}}, whereas a Sun-like blackbody star has peak emission wavelength {{500}} nm and radius {{R_Sun}}. What is the luminosity ratio {{L_blue / L_Sun}}?",
         options: ["16", "32", "64", "128"],
         answerIndex: 2,
         explanation:
-          "By Wien's displacement law, {{T_blue / T_Sun = λ_Sun / λ_blue = 580 / 290 = 2.0}}. Substituting into Stefan–Boltzmann ({{L = 4 pi R^2 σ T^4}}) yields {{L_blue / L_Sun = (2.0)^2 * (2.0)^4 = 4 * 16 = 64}}. Getting 16 ignores the doubled radius ({{R^2 = 4}}), while 32 multiplies by {{2}} instead of {{2^2}} for surface area.",
+          "By Wien's displacement law, {{T_blue / T_Sun = λ_Sun / λ_blue = 500 / 250 = 2.0}}. Substituting into Stefan–Boltzmann ({{L = 4 pi R^2 σ T^4}}) yields {{L_blue / L_Sun = (2.0)^2 * (2.0)^4 = 4 * 16 = 64}}. Getting 16 ignores the doubled radius ({{R^2 = 4}}), while 32 multiplies by {{2}} instead of {{2^2}} for surface area.",
         hints: [
           "Use Wien's law ({{λ_max ∝ 1/T}}) to determine the temperature ratio {{T_blue / T_Sun}}.",
           "Substitute both radius and temperature ratios into {{L ∝ R^2 T^4}}.",
@@ -2269,7 +2269,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Calculate",
         guideRef: "greenhouse-effect",
         question:
-          "Airless blackbody Exoplanet 1 has albedo {{α_1 = 0.36}} and orbits a star of luminosity {{L}} at distance {{d}}. Airless blackbody Exoplanet 2 has albedo {{α_2 = 0.84}} and orbits a star of luminosity {{4 L}} at the exact same distance {{d}}. What is the ratio of their radiative equilibrium surface temperatures {{T_2 / T_1}}?",
+          "Airless blackbody Exoplanet 1 has albedo {{α_1 = 0.36}} and orbits a star of luminosity {{L}} at distance {{d}}. Airless blackbody Exoplanet 2 has albedo {{α_2 = 0.84}} and orbits a star of luminosity {{4L}} at the exact same distance {{d}}. What is the ratio of their radiative equilibrium surface temperatures {{T_2 / T_1}}?",
         options: ["0.50", "1.41", "1.00", "2.00"],
         answerIndex: 2,
         explanation:
@@ -2498,7 +2498,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 1,
         explanation:
-          "Work done BY the gas equals the trapezoidal area under the straight segment {{B -> C}}: {{W_BC = (1/2)(5 P_0 + P_0)(3 V_0 - V_0) = (3 P_0)(2 V_0) = +6 P_0 V_0}}. The internal energy change is {{ΔU_BC = (3/2)(P_C V_C - P_B V_B) = (3/2)(3 P_0 V_0 - 5 P_0 V_0) = -3 P_0 V_0}}. By the First Law, {{Q_BC = ΔU_BC + W_BC = -3 P_0 V_0 + 6 P_0 V_0 = +3 P_0 V_0}} (heat actually ENTERS even though the gas cools!). Getting {{+9 P_0 V_0}} adds magnitudes instead of respecting the negative sign of {{ΔU_BC}}.",
+          "Work done BY the gas equals the trapezoidal area under the straight segment {{B -> C}}: {{W_BC = (1/2)(5 P_0 + P_0)(3 V_0 - V_0) = (3 P_0)(2 V_0) = +6 P_0 V_0}}. The internal energy change is {{ΔU_BC = (3/2)(P_C V_C - P_B V_B) = (3/2)(3 P_0 V_0 - 5 P_0 V_0) = -3 P_0 V_0}}. By the First Law, {{Q_BC = ΔU_BC + W_BC = -3 P_0 V_0 + 6 P_0 V_0 = +3 P_0 V_0}} (overall, heat ENTERS even though the gas ends up cooler!). Getting {{+9 P_0 V_0}} adds magnitudes instead of respecting the negative sign of {{ΔU_BC}}.",
         hints: [
           "Compute {{W_BC}} as the area of the trapezium under the straight line from {{V_0}} to {{3 V_0}}.",
           "Compute {{ΔU_BC = (3/2)(P_C V_C - P_B V_B)}} with careful signs, then add {{ΔU_BC + W_BC}}.",

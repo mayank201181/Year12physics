@@ -117,7 +117,7 @@ export const mcqPapers: Paper[] = [
           "At equilibrium all mechanical energy is kinetic because potential energy is at its minimum.",
         ],
         explanation:
-          "At equilibrium ({{x = 0}}), the restoring force and tangential acceleration {{a = -ω^2 x = 0}} vanish, while speed and kinetic energy reach their maximum values. At the turning points ({{x = ±x_0}}) the roles reverse.",
+          "At equilibrium ({{x = 0}}), the restoring force and acceleration {{a = -ω^2 x = 0}} vanish, while speed and kinetic energy reach their maximum values. At the turning points ({{x = ±x_0}}) the roles reverse.",
       },
       {
         id: "c1-shm-waves-m1-q06",
@@ -171,7 +171,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "wave-model-graphs",
         strategy: "String wave speed",
         question:
-          "A taut string with linear mass density {{μ = 5.0 * 10^(-3)}} kg m⁻¹ is held at a tension of {{72}} N. What is the speed of transverse waves along the string?",
+          "A taut string with linear mass density {{μ = 5.0 * 10^(-3)}} kg m⁻¹ is held at a tension of {{72}} N. What is the speed of transverse waves along the string? (Wave speed on a stretched string: {{v = sqrt(F_T / μ)}}.)",
         options: [
           "{{120}} m s⁻¹",
           "{{60}} m s⁻¹",
@@ -702,7 +702,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "wave-model-graphs",
         strategy: "Proportionality in v = √(F_T/μ)",
         question:
-          "Transverse waves travel along a wire at speed {{v_0}}. If the wire is replaced with one of half the linear mass density ({{μ/2}}) and the tension is doubled ({{2 F_T}}), what is the new wave speed?",
+          "Transverse waves travel along a wire at speed {{v_0}}. If the wire is replaced with one of half the linear mass density ({{μ/2}}) and the tension is doubled ({{2 F_T}}), what is the new wave speed? (Wave speed on a stretched string: {{v = sqrt(F_T / μ)}}.)",
         options: ["{{2 v_0}}", "{{4 v_0}}", "{{sqrt(2) v_0}}", "{{v_0}}"],
         answerIndex: 0,
         hints: [
@@ -1157,7 +1157,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "wave-model-graphs",
         strategy: "Two-step string wave calculation",
         question:
-          "A string of length {{0.80}} m and mass {{4.0}} g is stretched under a tension of {{50}} N. Waves of frequency {{250}} Hz are sent along the string. What is their wavelength?",
+          "A string of length {{0.80}} m and mass {{4.0}} g is stretched under a tension of {{50}} N. Waves of frequency {{250}} Hz are sent along the string. What is their wavelength? (Wave speed on a stretched string: {{v = sqrt(F_T / μ)}}, where {{μ}} is the mass per unit length.)",
         options: ["{{2.5}} m", "{{0.20}} m", "{{0.80}} m", "{{0.40}} m"],
         answerIndex: 3,
         hints: [
@@ -1300,7 +1300,7 @@ export const mcqPapers: Paper[] = [
         id: "c1-shm-waves-m3-q19",
         kind: "mcq",
         difficulty: "challenge",
-        level: "HL",
+        level: "SL",
         commandTerm: "Calculate",
         guideRef: "wave-model-graphs",
         strategy: "Maximum transverse particle acceleration a_max = ω²A",
@@ -1324,7 +1324,7 @@ export const mcqPapers: Paper[] = [
         id: "c1-shm-waves-m3-q20",
         kind: "mcq",
         difficulty: "challenge",
-        level: "HL",
+        level: "SL",
         commandTerm: "Determine",
         guideRef: "em-spectrum-intensity",
         strategy: "Combining I = P/(4πr²) with I ∝ A² for amplitude scaling",
@@ -1610,7 +1610,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "wave-model-graphs",
         strategy: "Finding string mass from v = √(F_T / μ)",
         question:
-          "Transverse waves travel at {{80}} m s⁻¹ along a {{2.0}} m guitar string held under a tension of {{64}} N. What is the total mass of the {{2.0}} m string?",
+          "Transverse waves travel at {{80}} m s⁻¹ along a {{2.0}} m guitar string held under a tension of {{64}} N. What is the total mass of the {{2.0}} m string? (Wave speed on a stretched string: {{v = sqrt(F_T / μ)}}, where {{μ}} is the mass per unit length.)",
         options: ["{{5.0}} g", "{{10}} g", "{{40}} g", "{{20}} g"],
         answerIndex: 3,
         hints: [
@@ -1629,7 +1629,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "wave-model-graphs",
         strategy: "Quadratic tension scaling F_T ∝ v²",
         question:
-          "A musician wishes to triple the speed of transverse waves along a fixed string without changing the string itself. By what factor must the string's tension {{F_T}} be multiplied?",
+          "A musician wishes to triple the speed of transverse waves along a fixed string without changing the string itself. By what factor must the string's tension {{F_T}} be multiplied? (Wave speed on a stretched string: {{v = sqrt(F_T / μ)}}, where {{μ}} is the mass per unit length.)",
         options: ["{{9}}", "{{3}}", "{{6}}", "{{sqrt(3)}}"],
         answerIndex: 0,
         hints: [
@@ -2122,7 +2122,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "wave-model-graphs",
         strategy: "Combining v = √(F_T / μ) with λ = v / f",
         question:
-          "Two strings X and Y have identical length {{L}} and are held under identical tension {{F_T}}. String Y has {{4}} times the mass of string X. If the same wave generator drives both strings at frequency {{f}}, what is the wavelength ratio {{λ_Y / λ_X}}?",
+          "Two strings X and Y have identical length {{L}} and are held under identical tension {{F_T}}. String Y has {{4}} times the mass of string X. If the same wave generator drives both strings at frequency {{f}}, what is the wavelength ratio {{λ_Y / λ_X}}? (Wave speed on a stretched string: {{v = sqrt(F_T / μ)}}, where {{μ}} is the mass per unit length.)",
         options: ["{{1 / 4}}", "{{1 / 2}}", "{{2}}", "{{4}}"],
         answerIndex: 1,
         hints: [
@@ -2184,15 +2184,15 @@ export const mcqPapers: Paper[] = [
         guideRef: "em-spectrum-intensity",
         strategy: "Order-of-magnitude wavelength ratio across EM bands",
         question:
-          "A microwave signal has frequency {{3.0 * 10^10}} Hz and an X-ray beam has frequency {{3.0 * 10^18}} Hz. In vacuum, what is the ratio of the microwave wavelength to the X-ray wavelength, {{λ_microwave / λ_X-ray}}?",
+          "A microwave signal has frequency {{3.0 * 10^10}} Hz and an X-ray beam has frequency {{3.0 * 10^18}} Hz. In vacuum, what is the ratio of the microwave wavelength to the X-ray wavelength, {{λ_microwave / λ_Xray}}?",
         options: ["{{10^(-8)}}", "{{10^4}}", "{{10^(-4)}}", "{{10^8}}"],
         answerIndex: 3,
         hints: [
           "Use {{c = fλ}} with the same vacuum speed {{c}} for both EM waves.",
-          "Because {{λ ∝ 1 / f}}, the wavelength ratio equals the inverted frequency ratio {{f_X-ray / f_microwave}}.",
+          "Because {{λ ∝ 1 / f}}, the wavelength ratio equals the inverted frequency ratio {{f_Xray / f_microwave}}.",
         ],
         explanation:
-          "Since both waves travel at {{c}} in vacuum, {{λ = c / f}} gives {{λ_microwave / λ_X-ray = f_X-ray / f_microwave = (3.0 * 10^18) / (3.0 * 10^10) = 10^8}}. Selecting {{10^(-8)}} inverts the ratio, forgetting that lower frequency means **longer** wavelength.",
+          "Since both waves travel at {{c}} in vacuum, {{λ = c / f}} gives {{λ_microwave / λ_Xray = f_Xray / f_microwave = (3.0 * 10^18) / (3.0 * 10^10) = 10^8}}. Selecting {{10^(-8)}} inverts the ratio, forgetting that lower frequency means **longer** wavelength.",
       },
       {
         id: "c1-shm-waves-m5-q19",
@@ -2257,10 +2257,10 @@ export const mcqPapers: Paper[] = [
         answerIndex: 3,
         hints: [
           "Maximum tension occurs at the lowest turning point, where the block accelerates **upwards** with magnitude {{a_max = ω^2 x_0}}.",
-          "Apply Newton's second law upwards: {{F_T,max - mg = m ω^2 x_0}}.",
+          "Apply Newton's second law upwards: {{F_(T,max) - mg = m ω^2 x_0}}.",
         ],
         explanation:
-          "At the bottom turning point, upward acceleration is {{a_max = ω^2 x_0 = 6.0^2 * 0.10 = 3.6}} m s⁻². By Newton's second law, {{F_T,max = m(g + a_max) = 0.50 * (9.8 + 3.6) = 6.7}} N. Selecting {{1.8}} N computes only the net restoring force {{m ω^2 x_0}} (omitting weight {{mg = 4.9}} N), while {{3.1}} N computes the **minimum** tension at the highest point.",
+          "At the bottom turning point, upward acceleration is {{a_max = ω^2 x_0 = 6.0^2 * 0.10 = 3.6}} m s⁻². By Newton's second law, {{F_(T,max) = m(g + a_max) = 0.50 * (9.8 + 3.6) = 6.7}} N. Selecting {{1.8}} N computes only the net restoring force {{m ω^2 x_0}} (omitting weight {{mg = 4.9}} N), while {{3.1}} N computes the **minimum** tension at the highest point.",
       },
       {
         id: "c1-shm-waves-m6-q02",
@@ -2272,7 +2272,7 @@ export const mcqPapers: Paper[] = [
         strategy: "Period scaling when a spring is cut in half",
         question:
           "A uniform helical spring of spring constant {{k}} carries a mass {{m}} oscillating with period {{T}}. The spring is cut cleanly into two identical halves; because each half stretches only half as far under the same load, each half has spring constant {{2k}}. The same mass {{m}} is now hung from one of the halves. What is the new oscillation period?",
-        options: ["{{T / 2}}", "{{T / sqrt(2)}}", "{{sqrt(2) T}}", "{{2 T}}"],
+        options: ["{{T / 2}}", "{{T / sqrt(2)}}", "{{sqrt(2) T}}", "{{2T}}"],
         answerIndex: 1,
         hints: [
           "Substitute {{k -> 2k}} into the mass–spring period formula {{T = 2π sqrt(m / k)}}.",
@@ -2438,10 +2438,10 @@ export const mcqPapers: Paper[] = [
         answerIndex: 3,
         hints: [
           "For a mass–spring oscillator, {{E_p = 1/2 m ω^2 x^2 = 1/2 k x^2}}.",
-          "Rearrange {{E_p,max = 1/2 k x_0^2}} to solve for {{k = 2 E_p,max / x_0^2}}.",
+          "Rearrange {{E_(p,max) = 1/2 k x_0^2}} to solve for {{k = 2 E_(p,max) / x_0^2}}.",
         ],
         explanation:
-          "Because {{ω^2 = k / m}}, elastic potential energy is {{E_p = 1/2 k x^2}}. At the turning points {{x_0 = 0.15}} m, {{k = (2 E_p,max) / x_0^2 = (2 * 0.45) / (0.15)^2 = 0.90 / 0.0225 = 40}} N m⁻¹. Choosing {{20}} N m⁻¹ drops the factor of {{1/2}}, while {{6.0}} N m⁻¹ forgets to square {{0.15}} m.",
+          "Because {{ω^2 = k / m}}, elastic potential energy is {{E_p = 1/2 k x^2}}. At the turning points {{x_0 = 0.15}} m, {{k = (2 E_(p,max)) / x_0^2 = (2 * 0.45) / (0.15)^2 = 0.90 / 0.0225 = 40}} N m⁻¹. Choosing {{20}} N m⁻¹ drops the factor of {{1/2}}, while {{6.0}} N m⁻¹ forgets to square {{0.15}} m.",
       },
       {
         id: "c1-shm-waves-m6-q10",
@@ -2548,7 +2548,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "wave-model-graphs",
         strategy: "Wave crossing from a light string into a heavier string",
         question:
-          "A light string of linear mass density {{μ}} is tied end-to-end to a heavier string of linear mass density {{4μ}}, and both are pulled tight under the same tension {{F_T}}. A sinusoidal wave of frequency {{f}} and wavelength {{λ}} travels from the light string into the heavy string. What are its frequency and wavelength in the heavy string?",
+          "A light string of linear mass density {{μ}} is tied end-to-end to a heavier string of linear mass density {{4μ}}, and both are pulled tight under the same tension {{F_T}}. A sinusoidal wave of frequency {{f}} and wavelength {{λ}} travels from the light string into the heavy string. What are its frequency and wavelength in the heavy string? (Wave speed on a stretched string: {{v = sqrt(F_T / μ)}}.)",
         options: [
           "Frequency {{f / 2}} and wavelength {{λ}}",
           "Frequency {{f}} and wavelength {{2λ}}",

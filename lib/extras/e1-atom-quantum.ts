@@ -2,14 +2,14 @@ import type { TopicExtras } from "../types";
 
 export const extras: TopicExtras = {
   hook:
-    "If you expanded a hydrogen atom's nucleus to the size of a marble sitting on the centre spot of the Singapore National Stadium pitch, the nearest electron would be orbiting somewhere out in the top-tier car park — and yet a single faint ultraviolet photon can knock that electron clean out of a slab of metal in less than a femtosecond!",
+    "If you expanded a hydrogen atom's nucleus to the size of a marble sitting on the centre spot of the Singapore National Stadium pitch, the nearest electron would be orbiting somewhere out in the top-tier car park — and yet a single faint ultraviolet photon can knock an electron clean out of a slab of metal in less than a femtosecond!",
 
   didYouKnow: [
     "Albert Einstein won the 1921 Nobel Prize in Physics primarily for explaining the **photoelectric effect** (1905) — not for special or general relativity!",
     "J. J. Thomson won the 1906 Nobel Prize for proving the electron is a **particle**; 31 years later, his son George Paget Thomson won the 1937 Nobel Prize for diffracting electrons through gold foil and proving the electron is a **wave**.",
-    "Nuclear matter has a density of ~{{2.3 * 10^(17)}} kg m⁻³ — a single teaspoon of pure nuclear matter (like the core of a neutron star) would weigh over **one billion tonnes**, more than all the cars on Earth combined.",
+    "Nuclear matter has a density of ~{{2.3 * 10^(17)}} kg m⁻³ — a single teaspoon of pure nuclear matter (like the core of a neutron star) would weigh over **one billion tonnes**, more than twice the mass of all the people on Earth combined.",
     "Helium was discovered in the Sun's spectrum **27 years before** anyone ever isolated it on Earth! Astronomers noticed an unknown bright yellow emission line during the 1868 solar eclipse and named the element after *Helios*, the Greek Sun god.",
-    "In 1924, Louis de Broglie's doctoral thesis proposing matter waves was so radical that his Paris examiners nearly rejected it — until Paul Langevin sent a copy to Albert Einstein, who replied: 'He has lifted a corner of the great veil!'",
+    "In 1924, Louis de Broglie's doctoral thesis proposing matter waves was so radical that his Paris examiners were unsure what to make of it. Paul Langevin sent a copy to Albert Einstein, who wrote back: 'He has lifted a corner of the great veil!'",
     "Modern transmission electron microscopes accelerate electrons past 200 kV to shrink their de Broglie wavelength to ~2.5 picometres, resolving individual columns of carbon and gold atoms in real time.",
   ],
 
@@ -25,7 +25,7 @@ export const extras: TopicExtras = {
       ],
       steps: [
         "Tape the two index cards across one end of the tube leaving a crisp 0.5 mm vertical slit.",
-        "Mount a wedge of the CD/DVD inside the far end angled at 30°–45° toward a viewing peephole cut in the side of the tube.",
+        "Mount a wedge of the CD/DVD (cut it with strong scissors under a cloth and wear eye protection: discs can splinter) inside the far end, angled at 30°–45° toward a viewing peephole cut in the side of the tube.",
         "Point the slit toward a sunlit white wall (never directly at the Sun!) to observe a smooth continuous rainbow spectrum.",
         "Now point the slit at a fluorescent tube lamp or yellow street light: instead of a smooth rainbow, spot the razor-sharp mercury (green 546 nm, violet 436 nm) or sodium (yellow 589 nm) atomic emission lines!",
       ],
@@ -69,6 +69,6 @@ export const extras: TopicExtras = {
   history: {
     title: "Artillery Shells, Tissue Paper, and the Wave–Particle Revolution (1905–1927)",
     story:
-      "In 1905 — his legendary *annus mirabilis* — a 26-year-old patent clerk named Albert Einstein published a daring paper proposing that light itself travels in discrete energy quanta ({{E = hf}}). Almost nobody believed him at first; even Max Planck wrote in a 1913 recommendation letter that Einstein 'may sometimes have missed the target, as for example in his hypothesis of light-quanta.' Robert Millikan spent a decade building ultra-clean vacuum photocells specifically to **disprove** Einstein's equation — only to measure straight-line {{V_s}} vs *f* graphs whose universal gradient {{h/e}} vindicated Einstein to astonishing precision and earned both men Nobel Prizes! Meanwhile, in Manchester (1909), Ernest Rutherford asked young undergraduate Ernest Marsden to look for α-particles bouncing backward off gold foil, fully expecting zero hits. When Marsden found ~1 in 8000 rebounding past 90°, Rutherford famously remarked: *'It was almost as incredible as if you fired a 15-inch shell at a piece of tissue paper and it came back and hit you.'* Within four years, Niels Bohr merged Rutherford's tiny nucleus with Planck's quantum to explain hydrogen's exact spectral lines. Finally, in 1924, French physicist Prince Louis de Broglie turned Einstein's photon symmetry upside down by proposing that electrons themselves are waves ({{λ = h/p}}). When Davisson and Germer measured sharp electron-diffraction peaks from a nickel crystal and G. P. Thomson photographed glowing concentric diffraction rings in 1927, the classical wall between waves and particles vanished forever.",
+      "In 1905 — his legendary *annus mirabilis* — a 26-year-old patent clerk named Albert Einstein published a daring paper proposing that light itself travels in discrete energy quanta ({{E = hf}}). Almost nobody believed him at first; even Max Planck wrote in a 1913 recommendation letter that Einstein 'may sometimes have missed the target in his speculations, as, for example, in his hypothesis of light-quanta.' Robert Millikan spent a decade building ultra-clean vacuum photocells specifically to **disprove** Einstein's equation — only to measure straight-line {{V_s}} vs *f* graphs whose universal gradient {{h/e}} vindicated Einstein to astonishing precision and earned both men Nobel Prizes! Meanwhile, in Manchester (1909), Ernest Rutherford asked young undergraduate Ernest Marsden to look for α-particles bouncing backward off gold foil, fully expecting zero hits. When Marsden found ~1 in 8000 rebounding past 90°, Rutherford famously remarked: *'It was almost as incredible as if you fired a 15-inch shell at a piece of tissue paper and it came back and hit you.'* Within four years, Niels Bohr merged Rutherford's tiny nucleus with Planck's quantum to explain hydrogen's exact spectral lines. Finally, in 1924, French physicist Prince Louis de Broglie turned Einstein's photon symmetry upside down by proposing that electrons themselves are waves ({{λ = h/p}}). When Davisson and Germer measured sharp electron-diffraction peaks from a nickel crystal and G. P. Thomson photographed glowing concentric diffraction rings in 1927, the classical wall between waves and particles vanished forever.",
   },
 };

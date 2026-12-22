@@ -6,7 +6,7 @@ export const morePapers: Paper[] = [
   // ===========================================================================
   {
     id: "b2-circuits-p3",
-    title: "Written Paper 3",
+    title: "Paper 2 · Set 3: Mixed Practice",
     level: "SL",
     questions: [
       {
@@ -140,20 +140,20 @@ export const morePapers: Paper[] = [
           "Applying R = V² / P gives R_A = 240² / 40 = 1440 Ω and R_B = 240² / 100 = 576 Ω, so Lamp A has the larger resistance. In a parallel connection both bulbs experience the identical 240 V drop, making P = V² / R the right test: smaller resistance means greater dissipation, so Lamp B (100 W) shines brighter. Wired in series, both bulbs carry identical current I, making P = I²R the decisive form: larger resistance dissipates more power, so Lamp A shines brighter.",
         markScheme: [
           {
-            point: "Calculates R_A = 1440 Ω and R_B = 576 Ω via R = V² / P.",
-            keywords: ["1440", "576"],
+            point: "Uses R = V² / P to find R_A = 240² / 40 = 1440 Ω.",
+            keywords: ["1440"],
+          },
+          {
+            point: "Finds R_B = 240² / 100 = 576 Ω (so Lamp A has the larger resistance).",
+            keywords: ["576"],
           },
           {
             point: "In parallel, shared 240 V means P = V² / R gives greater power to lower-resistance Lamp B.",
-            keywords: ["v² / r", "v^2 / r", "smaller resistance means greater"],
+            keywords: ["v² / r","v^2 / r","smaller resistance means greater"],
           },
           {
             point: "In series, identical current I means P = I²R gives greater power to higher-resistance Lamp A.",
-            keywords: ["identical current", "i²r", "i^2r", "larger resistance dissipates more"],
-          },
-          {
-            point: "Clearly concludes Lamp B shines brighter in parallel while Lamp A shines brighter in series.",
-            keywords: ["lamp b (100 w) shines brighter", "lamp a shines brighter", "b is brighter in parallel"],
+            keywords: ["identical current","i²r","i^2r","larger resistance dissipates more"],
           },
         ],
         markbands: [
@@ -226,7 +226,7 @@ export const morePapers: Paper[] = [
             keywords: ["zero resistance", "short-circuits", "bypasses"],
           },
           {
-            point: "Produces an excessively large/unbounded surge current risking blown fuses or meter damage.",
+            point: "The current through the ammeter, and so its reading, becomes extremely large (no limit for an ideal battery).",
             keywords: ["surge current", "unbounded", "damaging", "dangerously large"],
           },
           {
@@ -461,7 +461,7 @@ export const morePapers: Paper[] = [
   // ===========================================================================
   {
     id: "b2-circuits-p4",
-    title: "Written Paper 4",
+    title: "Paper 2 · Set 4: Mixed Practice",
     level: "SL",
     questions: [
       {
@@ -505,8 +505,8 @@ export const morePapers: Paper[] = [
           "A uniform copper wire of length {{L}} and resistance 6.0 Ω is drawn uniformly through a die at constant temperature until its length doubles to {{2L}}, with no loss of metal. Determine its new resistance and explain why doubling the length does not merely double the resistance.",
         marks: 3,
         hints: [
-          "Write down volume conservation {{V = A L = A' (2 L)}} to find the new cross-sectional area {{A'}}.",
-          "Substitute both {{L' = 2 L}} and {{A'}} into {{R = ρ L / A}}.",
+          "Write down volume conservation {{V = A L = A' (2L)}} to find the new cross-sectional area {{A'}}.",
+          "Substitute both {{L' = 2L}} and {{A'}} into {{R = ρ L / A}}.",
         ],
         modelAnswer:
           "Because the total volume of copper remains constant (A L = A' L'), stretching the length to 2L simultaneously compresses the cross-sectional area to half its original value (A / 2). Substituting both changes into R' = ρ(2L) / (A / 2) = 4(ρL / A) proves resistance quadruples rather than doubling. Therefore the stretched wire's resistance becomes 4 × 6.0 = 24 Ω, as electrons now face both twice the path length and half the cross-sectional pathway.",
@@ -551,7 +551,7 @@ export const morePapers: Paper[] = [
             keywords: ["40 ω", "40"],
           },
           {
-            point: "Halves diameter to obtain radius r = 0.20 mm = 2.0 × 10⁻⁴ m.",
+            point: "Halves diameter to obtain radius r = 0.20 mm = 2.0 × 10⁻⁴ m (or uses A = πd² / 4 with d = 4.0 × 10⁻⁴ m).",
             keywords: ["0.20 mm", "2.0 × 10⁻⁴", "2.0 * 10^-4", "halving"],
           },
           {

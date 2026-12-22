@@ -715,7 +715,8 @@ function WrittenBody({ q, mode, restored, onDone, onAnswer, topicId, onNext, nex
           </div>
           {q.markbands?.length ? (
             <details className="rounded-xl border border-line bg-surface p-3 text-sm">
-              <summary className="cursor-pointer font-bold">📊 IB Markband Rubric ({q.marks} marks)</summary>
+              <summary className="cursor-pointer font-bold">📊 What a weak, good or full answer looks like ({q.marks} marks)</summary>
+              <p className="mt-2 text-xs text-ink-2">A guide only. IB Physics papers are marked point by point, as in the mark scheme above.</p>
               <div className="mt-2 space-y-2">
                 {q.markbands.map((b, bi) => (
                   <div key={bi} className="rounded-lg border border-line bg-surface-2 p-2.5">

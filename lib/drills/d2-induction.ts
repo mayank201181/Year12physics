@@ -1,15 +1,29 @@
 import type { Drill, DrillItem, Rng } from "./types.ts";
 import { clean, num, roundTo } from "./helpers.ts";
 
-/** Round a positive number cleanly to 3 significant figures with zero FP noise. */
+/** Round a positive number cleanly to 3 significant figures (an exact half rounds up: 0.3375 → 0.338). */
 function sig3(x: number): number {
   if (x === 0) return 0;
-  return clean(Number(x.toPrecision(3)));
+  return clean(Number((x * (1 + 1e-12)).toPrecision(3)));
 }
 
-/** Reasonable tolerance (~1.5%) for 3 s.f. physics calculations. */
+/** A final answer written with all 3 significant figures: 0.3 → "0.300", 12 → "12.0". */
+function show3(x: number): string {
+  const r = sig3(Math.abs(x));
+  if (r === 0) return "0";
+  const dp = Math.max(0, 2 - Math.floor(Math.log10(r) + 1e-9));
+  return (x < 0 ? "−" : "") + r.toFixed(dp);
+}
+
+/** A value in the middle of the working, kept to 5 figures so the printed line gives the printed answer. */
+function mid(x: number): number {
+  return clean(Number(x.toPrecision(5)));
+}
+
+/** Tolerance of about 1.5% for 3 s.f. physics calculations. The floor never exceeds 3% of the value. */
 function tol3(x: number, floor = 0.01): number {
-  return clean(Math.max(floor, Number((Math.abs(x) * 0.015).toPrecision(2))));
+  const a = Math.abs(x);
+  return clean(Number(Math.max(a * 0.015, Math.min(floor, a * 0.03)).toPrecision(2)));
 }
 
 export const drills: Drill[] = [
@@ -45,13 +59,13 @@ export const drills: Drill[] = [
             : undefined;
         return {
           prompt: `A flat coil of {{${N}}} turns and area {{${aCm2} cm^2}} lies with its plane perpendicular to a uniform magnetic field of {{${num(B)} T}}. Calculate the magnetic flux linkage in webers (Wb) to 3 significant figures.`,
-          answer: { type: "number", value: ans, tolerance: tol, display: `${num(ans)} Wb` },
+          answer: { type: "number", value: ans, tolerance: tol, display: `${show3(ans)} Wb` },
           traps,
           hint: "Convert {{cm^2}} to {{m^2}} using {{1 cm^2 = 10^(-4) m^2}}, then use {{NΦ = N B A}} (since {{theta = 0°}}).",
           solution: [
             `Convert area: {{A = ${aCm2} * 10^(-4) = ${num(A)} m^2}}.`,
             `Plane perpendicular to {{B}} means {{theta = 0°}} ({{cos 0° = 1}}).`,
-            `{{NΦ = N B A = ${N} * ${num(B)} * ${num(A)} = ${num(ans)} Wb}}.`,
+            `{{NΦ = N B A = ${N} * ${num(B)} * ${num(A)} = ${show3(ans)} Wb}}.`,
           ],
         };
       }
@@ -86,7 +100,7 @@ export const drills: Drill[] = [
           : `The **normal to the coil** makes an angle of {{${deg}°}} with the magnetic field lines.`;
         return {
           prompt: `A rectangular coil of {{${N}}} turns measures {{${wCm} cm * ${hCm} cm}} in a uniform magnetic field of {{${num(B)} T}}. ${anglePhrase} Calculate the magnetic flux linkage in mWb to 3 significant figures.`,
-          answer: { type: "number", value: ansMwb, tolerance: tol, display: `${num(ansMwb)} mWb` },
+          answer: { type: "number", value: ansMwb, tolerance: tol, display: `${show3(ansMwb)} mWb` },
           traps,
           hint: planeGiven
             ? `First convert the plane angle to the normal angle: {{theta = 90° - ${deg}° = ${theta}°}}, then use {{NΦ = NBA cos theta}}.`
@@ -96,7 +110,7 @@ export const drills: Drill[] = [
             planeGiven
               ? `Normal angle {{theta = 90° - ${deg}° = ${theta}°}}.`
               : `Normal angle is given directly as {{theta = ${theta}°}}.`,
-            `{{NΦ = ${N} * ${num(B)} * ${num(A)} * cos ${theta}° = ${num(sig3(ansMwb / 1000))} Wb = ${num(ansMwb)} mWb}}.`,
+            `{{NΦ = ${N} * ${num(B)} * ${num(A)} * cos ${theta}° = ${show3(ansMwb / 1000)} Wb = ${show3(ansMwb)} mWb}}.`,
           ],
         };
       }
@@ -114,7 +128,7 @@ export const drills: Drill[] = [
         const halfTrap = sig3(single);
         return {
           prompt: `A circular coil of {{${N}}} turns and radius {{${num(rCm)} cm}} initially lies with its plane perpendicular to a uniform {{${num(B)} T}} magnetic field. It is flipped completely over through {{180°}}. Calculate the magnitude of the change in magnetic flux linkage {{|Δ(NΦ)|}} in Wb to 3 significant figures.`,
-          answer: { type: "number", value: ans, tolerance: tol, display: `${num(ans)} Wb` },
+          answer: { type: "number", value: ans, tolerance: tol, display: `${show3(ans)} Wb` },
           traps: [
             {
               spec: { type: "number", value: halfTrap, tolerance: tol3(halfTrap, 0.003) },
@@ -127,9 +141,9 @@ export const drills: Drill[] = [
           ],
           hint: "Compute {{A = pi r^2}} with {{r}} in metres, then remember flipping {{180°}} gives {{|Δ(NΦ)| = 2 N B A}}.",
           solution: [
-            `Area {{A = pi * (${num(r)})^2 = ${num(sig3(A))} m^2}}.`,
-            `Initial flux linkage {{NΦ_1 = +NBA = +${num(halfTrap)} Wb}}; after {{180°}} flip, {{NΦ_2 = -${num(halfTrap)} Wb}}.`,
-            `{{|Δ(NΦ)| = 2 N B A = ${num(ans)} Wb}} (3 s.f.).`,
+            `Area {{A = pi * (${num(r)})^2 = ${num(mid(A))} m^2}}.`,
+            `Initial flux linkage {{NΦ_1 = +NBA = +${num(mid(single))} Wb}}; after {{180°}} flip, {{NΦ_2 = -${num(mid(single))} Wb}}.`,
+            `{{|Δ(NΦ)| = 2 N B A = ${show3(ans)} Wb}} (3 s.f.).`,
           ],
         };
       }
@@ -145,12 +159,12 @@ export const drills: Drill[] = [
       const tol = tol3(ans, 0.004);
       return {
         prompt: `A {{${N}}}-turn flat coil of area {{${num(aM2)} m^2}} sits in a uniform {{${num(B)} T}} magnetic field. The angle {{theta}} between the magnetic field and the coil's normal changes from {{${t1}°}} to {{${t2}°}}. Calculate the magnitude of the change in magnetic flux linkage in Wb to 3 significant figures.`,
-        answer: { type: "number", value: ans, tolerance: tol, display: `${num(ans)} Wb` },
+        answer: { type: "number", value: ans, tolerance: tol, display: `${show3(ans)} Wb` },
         hint: "Watch the sign of {{cos theta}} when {{theta > 90°}}: compute {{|Δ(NΦ)| = N B A |cos theta_2 - cos theta_1|}}.",
         solution: [
           `{{N B A = ${N} * ${num(B)} * ${num(aM2)} = ${num(clean(N * B * aM2))} Wb}}.`,
           `{{cos ${t1}° = ${num(roundTo(c1, 4))}}} and {{cos ${t2}° = ${num(roundTo(c2, 4))}}}.`,
-          `{{|Δ(NΦ)| = ${num(clean(N * B * aM2))} * |${num(roundTo(c2, 4))} - ${num(roundTo(c1, 4))}| = ${num(ans)} Wb}}.`,
+          `{{|Δ(NΦ)| = ${num(clean(N * B * aM2))} * |${num(roundTo(c2, 4))} - ${num(roundTo(c1, 4))}| = ${show3(ans)} Wb}}.`,
         ],
       };
     },
@@ -179,7 +193,7 @@ export const drills: Drill[] = [
           const trapNoN = sig3((dPhi * 1e-3) / dt);
           return {
             prompt: `The magnetic flux through one turn of a {{${N}}}-turn coil increases uniformly from {{${num(phi1)} mWb}} to {{${num(phi2)} mWb}} in {{${num(dt)} s}}. Calculate the magnitude of the induced EMF in volts to 3 significant figures.`,
-            answer: { type: "number", value: ans, tolerance: tol, display: `${num(ans)} V` },
+            answer: { type: "number", value: ans, tolerance: tol, display: `${show3(ans)} V` },
             traps:
               Math.abs(trapNoN - ans) > tol * 3
                 ? [
@@ -192,7 +206,7 @@ export const drills: Drill[] = [
             hint: "Find {{ΔΦ = Φ_2 - Φ_1}} in webers ({{1 mWb = 10^(-3) Wb}}), then apply {{|ε| = N (ΔΦ / Δt)}}.",
             solution: [
               `{{ΔΦ = (${num(phi2)} - ${num(phi1)}) * 10^(-3) = ${num(clean(dPhi * 1e-3))} Wb}}.`,
-              `{{|ε| = ${N} * ${num(clean(dPhi * 1e-3))} / ${num(dt)} = ${num(ans)} V}}.`,
+              `{{|ε| = ${N} * ${num(clean(dPhi * 1e-3))} / ${num(dt)} = ${show3(ans)} V}}.`,
             ],
           };
         }
@@ -204,9 +218,9 @@ export const drills: Drill[] = [
         const tol = tol3(ans, 0.01);
         return {
           prompt: `A straight conducting rod of length {{${num(L)} m}} moves at {{${num(v)} m s^(-1)}} perpendicular to a uniform magnetic field of {{${num(B)} T}}. Calculate the motional EMF induced across its ends in volts to 3 significant figures.`,
-          answer: { type: "number", value: ans, tolerance: tol, display: `${num(ans)} V` },
+          answer: { type: "number", value: ans, tolerance: tol, display: `${show3(ans)} V` },
           hint: "Apply the motional EMF relation {{ε = B v L}}.",
-          solution: [`{{ε = B v L = ${num(B)} * ${num(v)} * ${num(L)} = ${num(ans)} V}}.`],
+          solution: [`{{ε = B v L = ${num(B)} * ${num(v)} * ${num(L)} = ${show3(ans)} V}}.`],
         };
       }
 
@@ -246,13 +260,13 @@ export const drills: Drill[] = [
             : `increases uniformly from {{${num(B1)} T}} to {{${num(B2)} T}}`;
           return {
             prompt: `A {{${N}}}-turn closed coil of area {{${aCm2} cm^2}} and total resistance {{${num(R)} Ω}} sits perpendicular to a uniform magnetic field that ${fieldPhrase} in {{${num(dt)} s}}. Calculate the magnitude of the induced current in amperes (A) to 3 significant figures.`,
-            answer: { type: "number", value: I, tolerance: tol, display: `${num(I)} A` },
+            answer: { type: "number", value: I, tolerance: tol, display: `${show3(I)} A` },
             traps: traps.length ? traps : undefined,
             hint: "Convert {{cm^2}} to {{m^2}}, find {{|ε| = N A |ΔB| / Δt}}, then divide by {{R}}.",
             solution: [
               `{{A = ${aCm2} * 10^(-4) = ${num(A)} m^2}} and {{|ΔB| = ${num(dB)} T}}.`,
-              `{{|ε| = ${N} * ${num(A)} * ${num(dB)} / ${num(dt)} = ${num(sig3(emf))} V}}.`,
-              `{{I = ε / R = ${num(sig3(emf))} / ${num(R)} = ${num(I)} A}}.`,
+              `{{|ε| = ${N} * ${num(A)} * ${num(dB)} / ${num(dt)} = ${num(mid(emf))} V}}.`,
+              `{{I = ε / R = ${num(mid(emf))} / ${num(R)} = ${show3(I)} A}}.`,
             ],
           };
         }
@@ -271,7 +285,7 @@ export const drills: Drill[] = [
           const trapF = sig3(Fb);
           return {
             prompt: `A conducting rod of length {{${num(L)} m}} is pulled at constant speed {{${num(v)} m s^(-1)}} along frictionless rails connected across a {{${num(R)} Ω}} resistor in a perpendicular {{${num(B)} T}} magnetic field. Calculate the external mechanical power input in watts (W) to 3 significant figures.`,
-            answer: { type: "number", value: ans, tolerance: tol, display: `${num(ans)} W` },
+            answer: { type: "number", value: ans, tolerance: tol, display: `${show3(ans)} W` },
             traps:
               Math.abs(trapF - ans) > tol * 3
                 ? [
@@ -283,8 +297,8 @@ export const drills: Drill[] = [
                 : undefined,
             hint: "Use energy balance: {{P_mech = P_elec = ε^2 / R = (B v L)^2 / R}}.",
             solution: [
-              `{{ε = B v L = ${num(B)} * ${num(v)} * ${num(L)} = ${num(sig3(emf))} V}}.`,
-              `{{P = ε^2 / R = (${num(sig3(emf))})^2 / ${num(R)} = ${num(ans)} W}}.`,
+              `{{ε = B v L = ${num(B)} * ${num(v)} * ${num(L)} = ${num(mid(emf))} V}}.`,
+              `{{P = ε^2 / R = (${num(mid(emf))})^2 / ${num(R)} = ${show3(ans)} W}}.`,
             ],
           };
         }
@@ -293,7 +307,7 @@ export const drills: Drill[] = [
         const trapP = sig3(P);
         return {
           prompt: `A conducting rod of length {{${num(L)} m}} slides at {{${num(v)} m s^(-1)}} along smooth horizontal rails joined by a {{${num(R)} Ω}} resistor in a perpendicular {{${num(B)} T}} magnetic field. Calculate the magnetic braking force on the rod in newtons (N) to 3 significant figures.`,
-          answer: { type: "number", value: ans, tolerance: tol, display: `${num(ans)} N` },
+          answer: { type: "number", value: ans, tolerance: tol, display: `${show3(ans)} N` },
           traps:
             Math.abs(trapP - ans) > tol * 3
               ? [
@@ -305,8 +319,8 @@ export const drills: Drill[] = [
               : undefined,
           hint: "Compute {{ε = BvL}}, {{I = ε / R}}, then {{F_B = B I L = B^2 L^2 v / R}}.",
           solution: [
-            `{{ε = ${num(B)} * ${num(v)} * ${num(L)} = ${num(sig3(emf))} V}}, {{I = ${num(sig3(emf / R))} A}}.`,
-            `{{F_B = B I L = (${num(B)}^2 * ${num(L)}^2 * ${num(v)}) / ${num(R)} = ${num(ans)} N}}.`,
+            `{{ε = ${num(B)} * ${num(v)} * ${num(L)} = ${num(mid(emf))} V}}, {{I = ${num(mid(emf / R))} A}}.`,
+            `{{F_B = B I L = (${num(B)}^2 * ${num(L)}^2 * ${num(v)}) / ${num(R)} = ${show3(ans)} N}}.`,
           ],
         };
       }
@@ -319,17 +333,17 @@ export const drills: Drill[] = [
         const L = rng.pick([0.25, 0.3, 0.4, 0.5, 0.6, 0.8]);
         const B = rng.pick([0.3, 0.4, 0.5, 0.6, 0.75, 0.8, 1.0]);
         const R = rng.pick([0.25, 0.4, 0.5, 0.6, 0.8, 1.0, 1.2, 1.5]);
-        const g = 9.81;
+        const g = 9.8;
         const ans = sig3((m * g * R) / (B * B * L * L));
         const tol = tol3(ans, 0.02);
         return {
-          prompt: `A metal rod of mass {{${mG} g}} and length {{${num(L)} m}} slides without friction down vertical conducting rails joined at the top by a {{${num(R)} Ω}} resistor in a perpendicular horizontal {{${num(B)} T}} field. Taking {{g = 9.81 m s^(-2)}}, calculate its terminal speed in {{m s^(-1)}} to 3 significant figures.`,
-          answer: { type: "number", value: ans, tolerance: tol, display: `${num(ans)} m s^-1` },
+          prompt: `A metal rod of mass {{${mG} g}} and length {{${num(L)} m}} slides without friction down vertical conducting rails joined at the top by a {{${num(R)} Ω}} resistor in a perpendicular horizontal {{${num(B)} T}} field. Taking {{g = 9.8 m s^(-2)}}, calculate its terminal speed in {{m s^(-1)}} to 3 significant figures.`,
+          answer: { type: "number", value: ans, tolerance: tol, display: `${show3(ans)} m s^-1` },
           hint: "Equate upward magnetic braking force to weight: {{B^2 L^2 v_T / R = m g}}.",
           solution: [
             `Convert mass: {{m = ${num(m)} kg}}.`,
             `At terminal speed, {{(B^2 L^2 v_T) / R = m g ⇒ v_T = (m g R) / (B^2 L^2)}}.`,
-            `{{v_T = (${num(m)} * 9.81 * ${num(R)}) / (${num(B)}^2 * ${num(L)}^2) = ${num(ans)} m s^(-1)}}.`,
+            `{{v_T = (${num(m)} * 9.8 * ${num(R)}) / (${num(B)}^2 * ${num(L)}^2) = ${show3(ans)} m s^(-1)}}.`,
           ],
         };
       }
@@ -342,7 +356,7 @@ export const drills: Drill[] = [
         const trapDouble = sig3(B * omega * L * L);
         return {
           prompt: `A straight conducting rod of length {{${num(L)} m}} rotates in a flat plane about one fixed pivot end at {{ω = ${omega} rad s^(-1)}}, perpendicular to a uniform {{${num(B)} T}} magnetic field. Calculate the induced EMF between the pivot and outer tip in volts to 3 significant figures.`,
-          answer: { type: "number", value: ans, tolerance: tol, display: `${num(ans)} V` },
+          answer: { type: "number", value: ans, tolerance: tol, display: `${show3(ans)} V` },
           traps: [
             {
               spec: { type: "number", value: trapDouble, tolerance: tol3(trapDouble, 0.02) },
@@ -352,7 +366,7 @@ export const drills: Drill[] = [
           hint: "Average linear speed along the rod is {{v_avg = 1/2 ω L}}, so {{ε = 1/2 B ω L^2}}.",
           solution: [
             `Speed varies linearly from {{0}} at pivot to {{ωL}} at tip, so {{v_avg = 1/2 ωL}}.`,
-            `{{ε = 1/2 B ω L^2 = 0.5 * ${num(B)} * ${omega} * (${num(L)})^2 = ${num(ans)} V}}.`,
+            `{{ε = 1/2 B ω L^2 = 0.5 * ${num(B)} * ${omega} * (${num(L)})^2 = ${show3(ans)} V}}.`,
           ],
         };
       }
@@ -367,11 +381,11 @@ export const drills: Drill[] = [
       const tol = tol3(ans, 0.004);
       return {
         prompt: `A {{${N}}}-turn closed coil of area {{${aCm2} cm^2}} and resistance {{${num(R)} Ω}} sits perpendicular to a uniform {{${num(B)} T}} field. The field drops to zero in {{${num(dt)} s}}. Calculate the total charge {{Q}} in coulombs (C) that circulates around the coil to 3 significant figures.`,
-        answer: { type: "number", value: ans, tolerance: tol, display: `${num(ans)} C` },
+        answer: { type: "number", value: ans, tolerance: tol, display: `${show3(ans)} C` },
         hint: "Notice {{Q = I Δt = (N ΔΦ / (R Δt)) * Δt = N ΔΦ / R}} — the time {{Δt}} cancels completely!",
         solution: [
           `{{A = ${aCm2} * 10^(-4) = ${num(A)} m^2}}.`,
-          `{{Q = N B A / R = (${N} * ${num(B)} * ${num(A)}) / ${num(R)} = ${num(ans)} C}} (independent of {{Δt = ${num(dt)} s}}).`,
+          `{{Q = N B A / R = (${N} * ${num(B)} * ${num(A)}) / ${num(R)} = ${show3(ans)} C}} (independent of {{Δt = ${num(dt)} s}}).`,
         ],
       };
     },
@@ -398,9 +412,9 @@ export const drills: Drill[] = [
           const tol = tol3(ans, 0.05);
           return {
             prompt: `A rotating AC generator coil has {{${N}}} turns and cross-sectional area {{${num(A)} m^2}}, spinning at angular speed {{ω = ${omega} rad s^(-1)}} in a uniform magnetic field of {{${num(B)} T}}. Calculate the peak induced EMF in volts to 3 significant figures.`,
-            answer: { type: "number", value: ans, tolerance: tol, display: `${num(ans)} V` },
+            answer: { type: "number", value: ans, tolerance: tol, display: `${show3(ans)} V` },
             hint: "Use {{ε_0 = N B A ω}} directly (since {{ω}} is already in {{rad s^(-1)}}).",
-            solution: [`{{ε_0 = N B A ω = ${N} * ${num(B)} * ${num(A)} * ${omega} = ${num(ans)} V}}.`],
+            solution: [`{{ε_0 = N B A ω = ${N} * ${num(B)} * ${num(A)} * ${omega} = ${show3(ans)} V}}.`],
           };
         }
 
@@ -440,7 +454,7 @@ export const drills: Drill[] = [
           const trapNo2Pi = sig3(N * B * A * f);
           return {
             prompt: `A {{${N}}}-turn generator coil of area {{${aCm2} cm^2}} rotates at frequency {{${f} Hz}} inside a uniform magnetic field of {{${num(B)} T}}. Calculate the peak induced EMF in volts to 3 significant figures.`,
-            answer: { type: "number", value: ans, tolerance: tol, display: `${num(ans)} V` },
+            answer: { type: "number", value: ans, tolerance: tol, display: `${show3(ans)} V` },
             traps: [
               {
                 spec: { type: "number", value: trapNo2Pi, tolerance: tol3(trapNo2Pi, 0.05) },
@@ -449,8 +463,8 @@ export const drills: Drill[] = [
             ],
             hint: "Convert {{cm^2}} to {{m^2}} and use {{ε_0 = 2 pi f N B A}}.",
             solution: [
-              `{{A = ${aCm2} * 10^(-4) = ${num(A)} m^2}} and {{ω = 2 pi (${f}) = ${num(sig3(omega))} rad s^(-1)}}.`,
-              `{{ε_0 = ${N} * ${num(B)} * ${num(A)} * ${num(sig3(omega))} = ${num(ans)} V}}.`,
+              `{{A = ${aCm2} * 10^(-4) = ${num(A)} m^2}} and {{ω = 2 pi (${f}) = ${num(mid(omega))} rad s^(-1)}}.`,
+              `{{ε_0 = ${N} * ${num(B)} * ${num(A)} * ${num(mid(omega))} = ${show3(ans)} V}}.`,
             ],
           };
         }
@@ -463,11 +477,11 @@ export const drills: Drill[] = [
         const tol = tol3(ansMwb, 0.1);
         return {
           prompt: `An oscilloscope trace of an AC generator shows a sinusoidal EMF of peak amplitude {{${e0} V}} and period {{${num(tMs)} ms}}. Calculate the maximum magnetic flux linkage {{NΦ_0}} of the coil in mWb to 3 significant figures.`,
-          answer: { type: "number", value: ansMwb, tolerance: tol, display: `${num(ansMwb)} mWb` },
+          answer: { type: "number", value: ansMwb, tolerance: tol, display: `${show3(ansMwb)} mWb` },
           hint: "Compute {{ω = 2π / T}} (with {{T}} in seconds), then rearrange {{ε_0 = (NΦ_0) ω}} for {{NΦ_0}}.",
           solution: [
-            `{{T = ${num(T)} s}}, so {{ω = 2 pi / ${num(T)} = ${num(sig3(omega))} rad s^(-1)}}.`,
-            `{{NΦ_0 = ε_0 / ω = ${e0} / ${num(sig3(omega))} = ${num(sig3(ansMwb / 1000))} Wb = ${num(ansMwb)} mWb}}.`,
+            `{{T = ${num(T)} s}}, so {{ω = 2 pi / ${num(T)} = ${num(mid(omega))} rad s^(-1)}}.`,
+            `{{NΦ_0 = ε_0 / ω = ${e0} / ${num(mid(omega))} = ${show3(ansMwb / 1000)} Wb = ${show3(ansMwb)} mWb}}.`,
           ],
         };
       }
@@ -492,12 +506,12 @@ export const drills: Drill[] = [
             : undefined;
         return {
           prompt: `A rotating AC generator coil has a peak induced EMF of {{${e0} V}}. At an instant when the magnetic flux linkage through the coil is {{${pct}%}} of its maximum value, calculate the magnitude of the instantaneous induced EMF in volts to 3 significant figures.`,
-          answer: { type: "number", value: ans, tolerance: tol, display: `${num(ans)} V` },
+          answer: { type: "number", value: ans, tolerance: tol, display: `${show3(ans)} V` },
           traps,
           hint: "Set {{cos(ωt) = " + num(fracPhi) + "}}, find {{|sin(ωt)| = sqrt(1 - cos^2(ωt))}}, and multiply by {{ε_0}}.",
           solution: [
             `{{cos(ωt) = ${num(fracPhi)}}} ⇒ {{|sin(ωt)| = sqrt(1 - ${num(fracPhi)}^2) = ${num(roundTo(sinVal, 4))}}}.`,
-            `{{|ε| = ε_0 |sin(ωt)| = ${e0} * ${num(roundTo(sinVal, 4))} = ${num(ans)} V}}.`,
+            `{{|ε| = ε_0 |sin(ωt)| = ${e0} * ${num(roundTo(sinVal, 4))} = ${show3(ans)} V}}.`,
           ],
         };
       }
@@ -513,8 +527,8 @@ export const drills: Drill[] = [
       const tol = tol3(ans, 0.1);
       const trapPeak = sig3(pPeak);
       return {
-        prompt: `An ideal AC generator ({{N = ${N}}}, {{A = ${num(A)} m^2}}, {{B = ${num(B)} T}}) rotates at {{${f} Hz}} across a pure {{${R} Ω}} resistive load. Calculate the **average** electrical power dissipated in the resistor in watts (W) to 3 significant figures.`,
-        answer: { type: "number", value: ans, tolerance: tol, display: `${num(ans)} W` },
+        prompt: `An ideal AC generator ({{N = ${N}}}, {{A = ${num(A)} m^2}}, {{B = ${num(B)} T}}) rotates at {{${f} Hz}} across a pure {{${R} Ω}} resistive load. Given that the mean value of {{sin^2(ωt)}} over a full cycle is {{1/2}}, calculate the **average** electrical power dissipated in the resistor in watts (W) to 3 significant figures.`,
+        answer: { type: "number", value: ans, tolerance: tol, display: `${show3(ans)} W` },
         traps: [
           {
             spec: { type: "number", value: trapPeak, tolerance: tol3(trapPeak, 0.2) },
@@ -523,8 +537,8 @@ export const drills: Drill[] = [
         ],
         hint: "Find peak EMF {{ε_0 = 2π f N B A}}, then compute average power {{P_avg = ε_0^2 / (2R)}}.",
         solution: [
-          `Peak EMF {{ε_0 = 2 pi (${f})(${N})(${num(B)})(${num(A)}) = ${num(sig3(e0))} V}}.`,
-          `Average power {{P_avg = ε_0^2 / (2R) = (${num(sig3(e0))})^2 / (2 * ${R}) = ${num(ans)} W}}.`,
+          `Peak EMF {{ε_0 = 2 pi (${f})(${N})(${num(B)})(${num(A)}) = ${num(mid(e0))} V}}.`,
+          `Average power {{P_avg = ε_0^2 / (2R) = (${num(mid(e0))})^2 / (2 * ${R}) = ${show3(ans)} W}}.`,
         ],
       };
     },

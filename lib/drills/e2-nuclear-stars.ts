@@ -237,7 +237,7 @@ export const drills: Drill[] = [
           const tRatio = rng.pick([0.5, 1.5, 2, 2.5, 3]);
           const lExact = clean(rRatio * rRatio * tRatio ** 4);
           const lAns = roundSig(lExact, 3);
-          const tol = Math.max(0.02, roundTo(lAns * 0.015, 3));
+          const tol = Math.max(0.0005, roundTo(lAns * 0.015, 4));
           const trapSquared = roundSig(rRatio * rRatio * tRatio * tRatio, 3);
           const traps =
             Math.abs(trapSquared - lAns) > tol * 2
@@ -467,8 +467,8 @@ export const drills: Drill[] = [
           },
         ],
         solution: [
-          `Total binding energy {{E_B = ${num(dm)} * 931.5 = ${num(ebTotal)}}} MeV.`,
-          `Binding energy per nucleon = {{${num(ebTotal)} / ${aNum} = ${num(ebPer)}}} MeV.`,
+          `Total binding energy {{E_B = ${num(dm)} * 931.5 = ${num(roundTo(dm * 931.5, 2))}}} MeV.`,
+          `Binding energy per nucleon = {{${num(roundTo(dm * 931.5, 2))} / ${aNum} = ${num(ebPer)}}} MeV (to 3 s.f.).`,
         ],
       };
     },

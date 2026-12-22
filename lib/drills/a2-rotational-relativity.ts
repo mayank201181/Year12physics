@@ -93,12 +93,12 @@ export const drills: Drill[] = [
               : [];
           return {
             prompt: `A ${shape} of mass {{${m} kg}} and radius {{${num(R)} m}} rotates freely on a central axle. A constant tangential force of {{${F} N}} acts on its rim. Calculate its angular acceleration in rad s⁻² (to 2 decimal places).`,
-            answer: { type: "number", value: alpha, tolerance: 0.02, display: `${num(alpha)} rad s⁻²` },
+            answer: { type: "number", value: alpha, tolerance: 0.02, display: `${alpha.toFixed(2)} rad s⁻²` },
             traps,
             hint: "Compute {{I}}, find {{τ = F R}}, then use {{α = τ / I}}.",
             solution: [
               `{{I = ${isDisc ? "(1/2)" : ""}(${m})(${num(R)})^2 = ${num(roundTo(I, 4))} kg m^2}} and {{τ = ${F} * ${num(R)} = ${num(roundTo(tau, 3))} N m}}.`,
-              `{{α = τ / I = ${num(roundTo(tau, 3))} / ${num(roundTo(I, 4))} = ${num(alpha)} rad s^(-2)}}.`,
+              `{{α = τ / I = ${num(roundTo(tau, 3))} / ${num(roundTo(I, 4))} = ${alpha.toFixed(2)} rad s^(-2)}}.`,
             ],
           };
         }
@@ -120,11 +120,11 @@ export const drills: Drill[] = [
             : [];
         return {
           prompt: `An isolated spinning platform with moment of inertia {{${num(I1)} kg m^2}} rotates at {{${w1} rad s^(-1)}}. Its moment of inertia changes internally to {{${num(I2)} kg m^2}} with zero external torque. Calculate the new angular velocity in rad s⁻¹ (to 2 decimal places).`,
-          answer: { type: "number", value: w2, tolerance: 0.02, display: `${num(w2)} rad s⁻¹` },
+          answer: { type: "number", value: w2, tolerance: 0.02, display: `${w2.toFixed(2)} rad s⁻¹` },
           traps,
           hint: "Conserve angular momentum: {{I_1 ω_1 = I_2 ω_2}}.",
           solution: [
-            `{{ω_2 = (I_1 ω_1) / I_2 = (${num(I1)} * ${w1}) / ${num(I2)} = ${num(w2)} rad s^(-1)}}.`,
+            `{{ω_2 = (I_1 ω_1) / I_2 = (${num(I1)} * ${w1}) / ${num(I2)} = ${w2.toFixed(2)} rad s^(-1)}}.`,
           ],
         };
       }
@@ -143,7 +143,7 @@ export const drills: Drill[] = [
         const slideV = roundTo(Math.sqrt(2 * g * h), 2);
         return {
           prompt: `A uniform ${body.name} ({{I = ${body.formula}}}) rolls without slipping from rest down an incline of vertical height {{${num(h)} m}}. Taking {{g = 9.81 m s^(-2)}}, calculate its linear speed at the bottom in m s⁻¹ (to 2 decimal places).`,
-          answer: { type: "number", value: v, tolerance: 0.02, display: `${num(v)} m s⁻¹` },
+          answer: { type: "number", value: v, tolerance: 0.02, display: `${v.toFixed(2)} m s⁻¹` },
           traps: [
             {
               spec: { type: "number", value: slideV, tolerance: 0.02 },
@@ -153,7 +153,7 @@ export const drills: Drill[] = [
           hint: "Use energy conservation: {{mgh = (1/2)mv^2 (1 + I/(mR^2))}}.",
           solution: [
             `With {{c = ${num(body.c)}}}, {{mgh = (1/2)mv^2 (1 + ${num(body.c)}) = ${num(clean(0.5 * (1 + body.c)))} mv^2}}.`,
-            `{{v = sqrt((2 * 9.81 * ${num(h)}) / ${num(clean(1 + body.c))}) = ${num(v)} m s^(-1)}}.`,
+            `{{v = sqrt((2 * 9.81 * ${num(h)}) / ${num(clean(1 + body.c))}) = ${v.toFixed(2)} m s^(-1)}}.`,
           ],
         };
       }
@@ -166,7 +166,7 @@ export const drills: Drill[] = [
       const noHalf = roundTo((L * L) / I, 1);
       return {
         prompt: `A flywheel of moment of inertia {{${num(I)} kg m^2}}, initially at rest, experiences a constant net torque of {{${tau} N m}} for {{${t} s}}. Calculate its final rotational kinetic energy in joules (to 1 decimal place).`,
-        answer: { type: "number", value: Ek, tolerance: 0.1, display: `${num(Ek)} J` },
+        answer: { type: "number", value: Ek, tolerance: 0.1, display: `${Ek.toFixed(1)} J` },
         traps: [
           {
             spec: { type: "number", value: noHalf, tolerance: 0.1 },
@@ -176,7 +176,7 @@ export const drills: Drill[] = [
         hint: "Find angular momentum {{L = τ t}}, then use {{E_k = L^2 / (2I)}}.",
         solution: [
           `Angular impulse: {{L = τ t = ${tau} * ${t} = ${L} N m s}}.`,
-          `Rotational KE: {{E_k = L^2 / (2I) = ${L}^2 / (2 * ${num(I)}) = ${num(Ek)} J}}.`,
+          `Rotational KE: {{E_k = L^2 / (2I) = ${L}^2 / (2 * ${num(I)}) = ${Ek.toFixed(1)} J}}.`,
         ],
       };
     },
@@ -201,7 +201,7 @@ export const drills: Drill[] = [
         const noSqrt = roundTo(1 / (1 - beta * beta), 2);
         const invGamma = roundTo(Math.sqrt(1 - beta * beta), 2);
         return {
-          prompt: `A ${obj} travels through a laboratory at speed {{${beta.toFixed(2)}c}}. Calculate its Lorentz factor {{γ}} (to 2 decimal places).`,
+          prompt: `${obj === "electron" ? "An" : "A"} ${obj} travels through a laboratory at speed {{${beta.toFixed(2)}c}}. Calculate its Lorentz factor {{γ}} (to 2 decimal places).`,
           answer: { type: "number", value: gamma, tolerance: 0.02, display: gamma.toFixed(2) },
           traps: [
             {
@@ -231,7 +231,7 @@ export const drills: Drill[] = [
           const divTrap = roundTo(t0 / gammaExact, 2);
           return {
             prompt: `An unstable particle has proper lifetime {{${num(t0)} μs}} and moves through a detector at {{${beta.toFixed(2)}c}}. Calculate its dilated lifetime measured in the detector frame, in μs (to 2 decimal places).`,
-            answer: { type: "number", value: dt, tolerance: 0.05, display: `${num(dt)} μs` },
+            answer: { type: "number", value: dt, tolerance: 0.05, display: `${dt.toFixed(2)} μs` },
             traps: [
               {
                 spec: { type: "number", value: divTrap, tolerance: 0.05 },
@@ -241,7 +241,7 @@ export const drills: Drill[] = [
             hint: "Find {{γ = 1 / sqrt(1 - v^2/c^2)}}, then apply {{Δt = γ Δt_0}}.",
             solution: [
               `{{γ = 1 / sqrt(1 - ${beta.toFixed(2)}^2) = ${roundTo(gammaExact, 4)}}}.`,
-              `{{Δt = γ Δt_0 = ${roundTo(gammaExact, 4)} * ${num(t0)} = ${num(dt)} μs}}.`,
+              `{{Δt = γ Δt_0 = ${roundTo(gammaExact, 4)} * ${num(t0)} = ${dt.toFixed(2)} μs}}.`,
             ],
           };
         }
@@ -251,7 +251,7 @@ export const drills: Drill[] = [
         const mulTrap = roundTo(L0 * gammaExact, 1);
         return {
           prompt: `A starship of proper length {{${L0} m}} flies past an orbital station at {{${beta.toFixed(2)}c}}. Calculate the length of the starship measured by the station, in metres (to 1 decimal place).`,
-          answer: { type: "number", value: L, tolerance: 0.2, display: `${num(L)} m` },
+          answer: { type: "number", value: L, tolerance: 0.2, display: `${L.toFixed(1)} m` },
           traps: [
             {
               spec: { type: "number", value: mulTrap, tolerance: 0.2 },
@@ -261,7 +261,7 @@ export const drills: Drill[] = [
           hint: "Find {{γ = 1 / sqrt(1 - v^2/c^2)}}, then apply {{L = L_0 / γ}}.",
           solution: [
             `{{γ = 1 / sqrt(1 - ${beta.toFixed(2)}^2) = ${roundTo(gammaExact, 4)}}}.`,
-            `{{L = L_0 / γ = ${L0} / ${roundTo(gammaExact, 4)} = ${num(L)} m}}.`,
+            `{{L = L_0 / γ = ${L0} / ${roundTo(gammaExact, 4)} = ${L.toFixed(1)} m}}.`,
           ],
         };
       }
@@ -299,7 +299,7 @@ export const drills: Drill[] = [
       const shipTime = roundTo(L0 / (beta * gammaExact), 2);
       return {
         prompt: `A spacecraft flies from Earth to a star at Earth proper distance {{${num(L0)} ly}} at constant speed {{${beta.toFixed(2)}c}}. Calculate the journey time measured on the spacecraft's onboard clock, in years (to 2 decimal places).`,
-        answer: { type: "number", value: shipTime, tolerance: 0.03, display: `${num(shipTime)} years` },
+        answer: { type: "number", value: shipTime, tolerance: 0.03, display: `${shipTime.toFixed(2)} years` },
         traps: [
           {
             spec: { type: "number", value: earthTime, tolerance: 0.03 },
@@ -309,7 +309,7 @@ export const drills: Drill[] = [
         hint: "Find Earth time {{Δt = L_0 / v}}, then divide by {{γ}} (or contract {{L = L_0 / γ}} first).",
         solution: [
           `Earth time: {{Δt = ${num(L0)} / ${beta.toFixed(2)} = ${num(earthTime)} years}}; {{γ = ${roundTo(gammaExact, 4)}}}.`,
-          `Spacecraft proper time: {{Δt_0 = Δt / γ = ${num(shipTime)} years}}.`,
+          `Spacecraft proper time: {{Δt_0 = Δt / γ = ${shipTime.toFixed(2)} years}}.`,
         ],
       };
     },

@@ -4,6 +4,9 @@ import { clean, num, roundTo } from "./helpers.ts";
 
 const G = 9.81;
 
+/** A rounded answer written with the decimal places the question asks for: 24 → "24.0", −3.5 → "−3.50". */
+const dp = (n: number, places: number) => n.toFixed(places).replace("-", "−");
+
 function safeTrap(traps: Trap[], ans: number, tol: number, wrongVal: number, feedback: string) {
   const w = clean(wrongVal);
   if (!Number.isFinite(w)) return;
@@ -57,7 +60,7 @@ export const drills: Drill[] = [
           safeTrap(traps, s, 0.1, clean((u + v) * t), "Divide (u + v) by 2 to get average velocity before multiplying by t.");
           safeTrap(traps, s, 0.1, clean(u * t), "That uses only the initial velocity — average u and v first.");
           return {
-            prompt: `A cyclist accelerates uniformly from **${num(u)} m s⁻¹** to **${num(v)} m s⁻¹** in **${num(t)} s**. Calculate the distance covered in metres.`,
+            prompt: `A motorcyclist accelerates uniformly from **${num(u)} m s⁻¹** to **${num(v)} m s⁻¹** in **${num(t)} s**. Calculate the distance covered in metres.`,
             answer: { type: "number", value: s, tolerance: 0.1, display: `${num(s)} m` },
             traps,
             hint: "Acceleration is not given, so use s = ((u + v)/2)t.",
@@ -75,7 +78,7 @@ export const drills: Drill[] = [
         const traps: Trap[] = [];
         safeTrap(traps, a, 0.02, roundTo(v / t, 2), "Subtract initial velocity u from final velocity v before dividing by t.");
         return {
-          prompt: `A train accelerates uniformly from **${num(u)} m s⁻¹** to **${num(v)} m s⁻¹** over **${num(t)} s**. Calculate its acceleration in m s⁻².`,
+          prompt: `A test sled accelerates uniformly from **${num(u)} m s⁻¹** to **${num(v)} m s⁻¹** over **${num(t)} s**. Calculate its acceleration in m s⁻².`,
           answer: { type: "number", value: a, tolerance: 0.02, display: `${num(a)} m s⁻²` },
           traps,
           hint: "Rearrange v = u + at to give a = (v − u) / t.",
@@ -136,12 +139,12 @@ export const drills: Drill[] = [
         safeTrap(traps, h, 0.15, roundTo(u / G, 1), "u/g is the time to peak — use H = u²/(2g) for maximum height.");
         return {
           prompt: `A ball is thrown vertically upwards at **${num(u)} m s⁻¹** (take {{g = 9.81}} m s⁻² and neglect air resistance). Calculate the maximum height reached in metres, to 1 decimal place.`,
-          answer: { type: "number", value: h, tolerance: 0.15, display: `${num(h)} m` },
+          answer: { type: "number", value: h, tolerance: 0.15, display: `${dp(h, 1)} m` },
           traps,
           hint: "At the peak v = 0; rearrange 0 = u² − 2gH.",
           solution: [
             `At maximum height, {{v = 0}} and {{a = -9.81}} m s⁻².`,
-            `{{H = u^2 / (2g) = ${u}^2 / (2 * 9.81) = ${u * u} / 19.62 ≈ ${num(h)}}} m.`,
+            `{{H = u^2 / (2g) = ${u}^2 / (2 * 9.81) = ${u * u} / 19.62 ≈ ${dp(h, 1)}}} m.`,
           ],
         };
       }
@@ -156,12 +159,12 @@ export const drills: Drill[] = [
         safeTrap(traps, x, 0.2, roundTo(ux * Math.sqrt(h / G), 1), "In h = ½gt², solve t = √(2h/g) — don't forget the factor of 2!");
         return {
           prompt: `A stone is launched horizontally at **${num(ux)} m s⁻¹** from the edge of a **${num(h)} m** vertical cliff ({{g = 9.81}} m s⁻², negligible air resistance). Calculate the horizontal distance from the base of the cliff where it lands, in metres to 1 decimal place.`,
-          answer: { type: "number", value: x, tolerance: 0.2, display: `${num(x)} m` },
+          answer: { type: "number", value: x, tolerance: 0.2, display: `${dp(x, 1)} m` },
           traps,
           hint: "Find fall time t = √(2h/g) from vertical motion (u_y = 0), then compute x = u_x t.",
           solution: [
-            `Vertically ({{u_y = 0}}): {{${h} = (1/2)(9.81)t^2}} ⇒ {{t = sqrt(${2 * h} / 9.81) ≈ ${num(roundTo(t, 3))}}} s.`,
-            `Horizontally (constant velocity): {{x = ${ux} * ${num(roundTo(t, 3))} ≈ ${num(x)}}} m.`,
+            `Vertically ({{u_y = 0}}): {{${h} = (1/2)(9.81)t^2}} ⇒ {{t = sqrt(${2 * h} / 9.81) ≈ ${num(roundTo(t, 4))}}} s.`,
+            `Horizontally (constant velocity): {{x = ${ux} * ${num(roundTo(t, 4))} ≈ ${dp(x, 1)}}} m.`,
           ],
         };
       }
@@ -227,13 +230,13 @@ export const drills: Drill[] = [
         safeTrap(traps, v, 0.03, roundTo((m1 * u1) / m2, 2), "After sticking together, divide total momentum by the COMBINED mass (m₁ + m₂).");
         return {
           prompt: `A **${num(m1)} kg** glider moving at **${num(u1)} m s⁻¹** collides with and sticks to a stationary **${num(m2)} kg** glider on a frictionless air track. Calculate their common speed after impact in m s⁻¹, to 2 decimal places.`,
-          answer: { type: "number", value: v, tolerance: 0.02, display: `${num(v)} m s⁻¹` },
+          answer: { type: "number", value: v, tolerance: 0.02, display: `${dp(v, 2)} m s⁻¹` },
           traps,
           hint: "Conserve linear momentum: m₁ u₁ = (m₁ + m₂) v.",
           solution: [
             `Initial momentum: {{p = ${m1} * ${u1} = ${m1 * u1}}} kg m s⁻¹.`,
             `Combined mass: {{M = ${m1} + ${m2} = ${m1 + m2}}} kg.`,
-            `Common speed: {{v = ${m1 * u1} / ${m1 + m2} ≈ ${num(v)}}} m s⁻¹.`,
+            `Common speed: {{v = ${m1 * u1} / ${m1 + m2} ≈ ${dp(v, 2)}}} m s⁻¹.`,
           ],
         };
       }
@@ -251,12 +254,12 @@ export const drills: Drill[] = [
           safeTrap(traps, f, 0.5, roundTo(m * (u + v), 2), "That is the impulse Δp in N s — divide by contact time Δt to get force in newtons.");
           return {
             prompt: `A **${num(m)} kg** ball travelling at **${num(u)} m s⁻¹** hits a rigid wall perpendicularly and rebounds straight back at **${num(v)} m s⁻¹**. Contact lasts **${num(dt)} s**. Calculate the magnitude of the average force exerted by the wall on the ball in newtons, to 1 decimal place.`,
-            answer: { type: "number", value: f, tolerance: 0.5, display: `${num(f)} N` },
+            answer: { type: "number", value: f, tolerance: 0.5, display: `${dp(f, 1)} N` },
             traps,
             hint: "Take rebound direction as positive: Δp = m(v − (−u)) = m(v + u), then F = Δp / Δt.",
             solution: [
               `Rebound reverses velocity sign: {{Δp = ${m} * (${v} - (-${u})) = ${m} * ${u + v} = ${num(clean(m * (u + v)))}}} N s.`,
-              `Average force: {{F = Δp / Δt = ${num(clean(m * (u + v)))} / ${dt} = ${num(f)}}} N.`,
+              `Average force: {{F = Δp / Δt = ${num(clean(m * (u + v)))} / ${dt} = ${dp(f, 1)}}} N.`,
             ],
           };
         }
@@ -270,12 +273,12 @@ export const drills: Drill[] = [
         safeTrap(traps, v, 0.03, roundTo((fMax * dt) / m, 2), "The F–t graph is a TRIANGLE: area = ½ × base × height, not base × height.");
         return {
           prompt: `A triangular force–time pulse acts on a stationary **${num(m)} kg** puck on smooth ice for **${num(dt)} s**, rising linearly from 0 N to a peak of **${num(fMax)} N** and returning to 0 N. Calculate the puck's final speed in m s⁻¹, to 2 decimal places.`,
-          answer: { type: "number", value: v, tolerance: 0.02, display: `${num(v)} m s⁻¹` },
+          answer: { type: "number", value: v, tolerance: 0.02, display: `${dp(v, 2)} m s⁻¹` },
           traps,
           hint: "Impulse equals the triangular area ½ F_max Δt, then v = J / m.",
           solution: [
             `Impulse (area of triangle): {{J = (1/2)(${dt})(${fMax}) = ${num(j)}}} N s.`,
-            `Final speed: {{v = J / m = ${num(j)} / ${m} = ${num(v)}}} m s⁻¹.`,
+            `Final speed: {{v = J / m = ${num(j)} / ${m} ≈ ${dp(v, 2)}}} m s⁻¹.`,
           ],
         };
       }
@@ -293,11 +296,11 @@ export const drills: Drill[] = [
           const v = roundTo((m1 * u1Adj - m2 * u2) / (m1 + m2), 2);
           return {
             prompt: `A **${num(m1)} kg** trolley moving right at **${num(u1Adj)} m s⁻¹** collides head-on with a **${num(m2)} kg** trolley moving left at **${num(u2)} m s⁻¹** on a frictionless track, and they stick together. Taking right as positive, calculate their common velocity after impact in m s⁻¹, to 2 decimal places.`,
-            answer: { type: "number", value: v, tolerance: 0.02, display: `${num(v)} m s⁻¹` },
+            answer: { type: "number", value: v, tolerance: 0.02, display: `${dp(v, 2)} m s⁻¹` },
             hint: "Assign u₂ a negative sign because it moves left: (m₁ u₁ − m₂ u₂) / (m₁ + m₂).",
             solution: [
               `Total initial momentum: {{p = (${m1})(${u1Adj}) + (${m2})(-${u2}) = ${num(m1 * u1Adj - m2 * u2)}}} kg m s⁻¹.`,
-              `Common velocity: {{v = ${num(m1 * u1Adj - m2 * u2)} / ${m1 + m2} ≈ ${num(v)}}} m s⁻¹.`,
+              `Common velocity: {{v = ${num(m1 * u1Adj - m2 * u2)} / ${m1 + m2} ≈ ${dp(v, 2)}}} m s⁻¹.`,
             ],
           };
         }
@@ -306,12 +309,12 @@ export const drills: Drill[] = [
         safeTrap(traps, v, 0.03, roundTo((m1 * u1 + m2 * u2) / (m1 + m2), 2), "The second trolley moves LEFT — give its velocity a negative sign!");
         return {
           prompt: `A **${num(m1)} kg** trolley moving right at **${num(u1)} m s⁻¹** collides head-on with a **${num(m2)} kg** trolley moving left at **${num(u2)} m s⁻¹** on a frictionless track, and they stick together. Taking right as positive, calculate their common velocity after impact in m s⁻¹, to 2 decimal places.`,
-          answer: { type: "number", value: v, tolerance: 0.02, display: `${num(v)} m s⁻¹` },
+          answer: { type: "number", value: v, tolerance: 0.02, display: `${dp(v, 2)} m s⁻¹` },
           traps,
           hint: "Assign u₂ a negative sign because it moves left: v = (m₁ u₁ − m₂ u₂) / (m₁ + m₂).",
           solution: [
             `Total initial momentum: {{p = (${m1})(${u1}) + (${m2})(-${u2}) = ${num(pNet)}}} kg m s⁻¹.`,
-            `Common velocity: {{v = ${num(pNet)} / ${m1 + m2} ≈ ${num(v)}}} m s⁻¹.`,
+            `Common velocity: {{v = ${num(pNet)} / ${m1 + m2} ≈ ${dp(v, 2)}}} m s⁻¹.`,
           ],
         };
       }
@@ -323,12 +326,12 @@ export const drills: Drill[] = [
       safeTrap(traps, vMax, 0.15, roundTo(mu * G * r, 1), "Remember to take the square root of μ_s g r!");
       return {
         prompt: `A car negotiates a flat circular bend of radius **${num(r)} m** where the coefficient of static friction between tyres and road is **${num(mu)}** ({{g = 9.81}} m s⁻²). Calculate the maximum safe cornering speed without skidding in m s⁻¹, to 1 decimal place.`,
-        answer: { type: "number", value: vMax, tolerance: 0.15, display: `${num(vMax)} m s⁻¹` },
+        answer: { type: "number", value: vMax, tolerance: 0.15, display: `${dp(vMax, 1)} m s⁻¹` },
         traps,
         hint: "Set maximum static friction equal to centripetal force: μ_s mg = mv²/r ⇒ v = √(μ_s g r).",
         solution: [
           `Static friction provides centripetal force: {{μ_s m g = (m v^2)/r}} ⇒ {{v = sqrt(μ_s g r)}}.`,
-          `{{v = sqrt(${mu} * 9.81 * ${r}) = sqrt(${num(roundTo(mu * G * r, 2))}) ≈ ${num(vMax)}}} m s⁻¹.`,
+          `{{v = sqrt(${mu} * 9.81 * ${r}) = sqrt(${num(roundTo(mu * G * r, 2))}) ≈ ${dp(vMax, 1)}}} m s⁻¹.`,
         ],
       };
     },
@@ -416,12 +419,12 @@ export const drills: Drill[] = [
           safeTrap(traps, v, 0.15, roundTo(Math.sqrt(G * h), 1), "Equating mgh = ½mv² gives v = √(2gh) — don't drop the factor of 2!");
           return {
             prompt: `A sled starts from rest at the top of a frictionless hill of vertical height **${num(h)} m** ({{g = 9.81}} m s⁻²). Calculate its speed at the bottom of the hill in m s⁻¹, to 1 decimal place.`,
-            answer: { type: "number", value: v, tolerance: 0.15, display: `${num(v)} m s⁻¹` },
+            answer: { type: "number", value: v, tolerance: 0.15, display: `${dp(v, 1)} m s⁻¹` },
             traps,
             hint: "Use mechanical energy conservation: mgh = ½mv² ⇒ v = √(2gh).",
             solution: [
-              `Mass cancels from {{m g h = (1/2) m v^2}}, giving {{v = sqrt(2 g h)}}.`,
-              `{{v = sqrt(2 * 9.81 * ${h}) = sqrt(${num(roundTo(2 * G * h, 2))}) ≈ ${num(v)}}} m s⁻¹.`,
+              `Mass cancels from {{m g h = (1/2) m v^2}}, giving {{v = sqrt(2gh)}}.`,
+              `{{v = sqrt(2 * 9.81 * ${h}) = sqrt(${num(roundTo(2 * G * h, 2))}) ≈ ${dp(v, 1)}}} m s⁻¹.`,
             ],
           };
         }
@@ -437,12 +440,12 @@ export const drills: Drill[] = [
         safeTrap(traps, pInKw, 0.04, roundTo((pOutW * (eff / 100)) / 1000, 2), "Input power must exceed output power — divide by efficiency rather than multiplying.");
         return {
           prompt: `An electric crane of efficiency **${num(eff)}%** lifts a **${num(m)} kg** load vertically through **${num(h)} m** at constant speed in **${num(t)} s** ({{g = 9.81}} m s⁻²). Calculate the electrical input power in kilowatts (kW), to 2 decimal places.`,
-          answer: { type: "number", value: pInKw, tolerance: 0.03, display: `${num(pInKw)} kW` },
+          answer: { type: "number", value: pInKw, tolerance: Math.max(0.015, clean(pInKw * 0.002)), display: `${dp(pInKw, 2)} kW` },
           traps,
           hint: "Find P_out = mgh / t first, convert to kW, then compute P_in = P_out / η.",
           solution: [
             `Useful output power: {{P_out = (${m} * 9.81 * ${h}) / ${t} ≈ ${num(roundTo(pOutW, 1))}}} W = ${num(roundTo(pOutW / 1000, 3))} kW.`,
-            `Electrical input power: {{P_in = P_out / ${num(eff / 100)} ≈ ${num(pInKw)}}} kW.`,
+            `Electrical input power: {{P_in = P_out / ${num(eff / 100)} ≈ ${dp(pInKw, 2)}}} kW.`,
           ],
         };
       }
@@ -465,13 +468,13 @@ export const drills: Drill[] = [
         safeTrap(traps, loss, 0.25, roundTo(ek, 1), "That is the final kinetic energy — friction loss is mgh − ½mv².");
         return {
           prompt: `A **${num(m)} kg** crate starts from rest at the top of a rough ramp of vertical height **${num(h)} m** ({{g = 9.81}} m s⁻²) and reaches the foot of the ramp at **${num(v)} m s⁻¹**. Calculate the mechanical energy dissipated against friction in joules, to 1 decimal place.`,
-          answer: { type: "number", value: loss, tolerance: 0.25, display: `${num(loss)} J` },
+          answer: { type: "number", value: loss, tolerance: 0.25, display: `${dp(loss, 1)} J` },
           traps,
           hint: "Energy dissipated against friction equals initial gravitational PE minus final kinetic energy: mgh − ½mv².",
           solution: [
             `Initial gravitational PE: {{E_p = ${m} * 9.81 * ${h} = ${num(roundTo(ep, 2))}}} J.`,
             `Final kinetic energy: {{E_k = (1/2)(${m})(${v})^2 = ${num(roundTo(ek, 2))}}} J.`,
-            `Energy dissipated by friction: {{W_f = ${num(roundTo(ep, 2))} - ${num(roundTo(ek, 2))} ≈ ${num(loss)}}} J.`,
+            `Energy dissipated by friction: {{W_f = ${num(roundTo(ep, 2))} - ${num(roundTo(ek, 2))} ≈ ${dp(loss, 1)}}} J.`,
           ],
         };
       }
@@ -487,13 +490,13 @@ export const drills: Drill[] = [
       safeTrap(traps, pKw, 0.2, roundTo((m * G * sinT * v) / 1000, 1), "Add the resistive drag force to mg sin θ before multiplying by v.");
       return {
         prompt: `A **${num(m)} kg** car climbs a straight hill with slope {{sin θ = ${num(sinT)}}} at a steady speed of **${num(v)} m s⁻¹** against a constant resistive drag of **${num(fd)} N** ({{g = 9.81}} m s⁻²). Calculate the useful driving power of the engine in kilowatts (kW), to 1 decimal place.`,
-        answer: { type: "number", value: pKw, tolerance: 0.2, display: `${num(pKw)} kW` },
+        answer: { type: "number", value: pKw, tolerance: 0.2, display: `${dp(pKw, 1)} kW` },
         traps,
         hint: "At steady speed uphill, F_drive = F_drag + mg sin θ, and useful power P = F_drive v.",
         solution: [
           `Downhill weight component: {{m g sin θ = ${m} * 9.81 * ${sinT} = ${num(roundTo(m * G * sinT, 1))}}} N.`,
           `Total driving force: {{F_drive = ${num(roundTo(m * G * sinT, 1))} + ${fd} = ${num(roundTo(fDrive, 1))}}} N.`,
-          `Useful power: {{P = F_drive v = ${num(roundTo(fDrive, 1))} * ${v} ≈ ${num(pKw)}}} kW.`,
+          `Useful power: {{P = F_drive v = ${num(roundTo(fDrive, 1))} * ${v} ≈ ${num(roundTo(fDrive * v, 0))}}} W ≈ ${dp(pKw, 1)} kW.`,
         ],
       };
     },

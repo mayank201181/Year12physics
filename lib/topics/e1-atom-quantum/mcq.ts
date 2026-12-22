@@ -1058,7 +1058,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         explanation:
-          "Observable diffraction requires λ to be comparable to the aperture/spacing d. Because a tennis ball has huge momentum p = mv, its de Broglie wavelength λ = h/p (~10⁻³³ m) is utterly minuscule compared with a ~1 m doorway, making diffraction angles zero.",
+          "Observable diffraction requires λ to be comparable to the aperture/spacing d. Because a tennis ball has huge momentum p = mv, its de Broglie wavelength λ = h/p (~10⁻³³ m) is utterly minuscule compared with a ~1 m doorway, making any diffraction angle far too small to observe.",
         hints: [
           "Estimate the order of magnitude of {{λ = h/(mv)}} for a 0.06 kg ball at 10 m s⁻¹.",
           "Compare that wavelength with a 1 m doorway.",
@@ -1218,7 +1218,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         explanation:
-          "Electrons are leptons that interact strictly via the electromagnetic force, avoiding the complex strong-nuclear-force distortion that affects α-particles (hadrons) at femtometre separations.",
+          "Electrons are leptons, so they do not feel the strong nuclear force and probe the nucleus through the electromagnetic force, avoiding the complex strong-nuclear-force distortion that affects α-particles (hadrons) at femtometre separations.",
         hints: [
           "Which fundamental force complicates high-energy α-particle scattering close to a nucleus?",
           "Do electrons feel the strong nuclear force?",
@@ -1826,7 +1826,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         explanation:
-          "By Bohr's quantization condition, L = mvr = nh/(2π) ∝ n, so dropping from n = 4 to n = 2 halves L. Since orbital radius scales as r_n ∝ n² (falling to 1/4 of its value), orbital speed v = L/(mr) scales as n/n² = 1/n — so speed DOUBLES from n = 4 to n = 2. Assuming speed halves alongside L forgets that the electron spirals closer to the nucleus where Coulomb attraction is stronger.",
+          "By Bohr's quantization condition, L = mvr = nh/(2π) ∝ n, so dropping from n = 4 to n = 2 halves L. Since orbital radius scales as r_n ∝ n² (falling to 1/4 of its value), orbital speed v = L/(mr) scales as n/n² = 1/n — so speed DOUBLES from n = 4 to n = 2. Assuming speed halves alongside L forgets that the electron is now in a smaller orbit, where the Coulomb attraction is stronger.",
         hints: [
           "Check {{L = nh/(2π)}} directly to see how L changes from n = 4 to n = 2.",
           "Combine {{m v r ∝ n}} with {{r ∝ n^2}} to deduce how orbital speed v scales with n.",
@@ -2018,7 +2018,7 @@ export const mcqPapers: Paper[] = [
           "{{h / e}}",
           "{{h c}}",
           "{{e / (h c)}}",
-          "{{h c / e}}",
+          "{{hc / e}}",
         ],
         answerIndex: 3,
         explanation:
@@ -2740,12 +2740,12 @@ export const mcqPapers: Paper[] = [
         options: [
           "37.7 eV",
           "0.0205 eV",
-          "6210 eV",
+          "6220 eV",
           "0.0410 eV",
         ],
         answerIndex: 1,
         explanation:
-          "Momentum is p = h / λ = (6.63 × 10⁻³⁴) / (2.00 × 10⁻¹⁰) = 3.315 × 10⁻²⁴ kg m s⁻¹. Kinetic energy is E_k = p² / (2 m_n) = (3.315 × 10⁻²⁴)² / (2 × 1.675 × 10⁻²⁷) = 3.280 × 10⁻²¹ J, which equals 3.280 × 10⁻²¹ / 1.60 × 10⁻¹⁹ = 0.0205 eV (a typical room-temperature thermal neutron). Getting 37.7 eV substitutes electron mass instead of neutron mass, and 6210 eV misapplies the photon formula hc/λ.",
+          "Momentum is p = h / λ = (6.63 × 10⁻³⁴) / (2.00 × 10⁻¹⁰) = 3.315 × 10⁻²⁴ kg m s⁻¹. Kinetic energy is E_k = p² / (2 m_n) = (3.315 × 10⁻²⁴)² / (2 × 1.675 × 10⁻²⁷) = 3.280 × 10⁻²¹ J, which equals 3.280 × 10⁻²¹ / 1.60 × 10⁻¹⁹ = 0.0205 eV (a typical room-temperature thermal neutron). Getting 37.7 eV substitutes electron mass instead of neutron mass, and 6220 eV misapplies the photon formula hc/λ.",
         hints: [
           "Find neutron momentum {{p = h/λ}}, then calculate {{E_k = p^2 / (2 m_n)}} in joules.",
           "Divide by {{1.60 * 10^(-19)}} to convert joules to eV — watch that you use neutron mass, not electron mass!",

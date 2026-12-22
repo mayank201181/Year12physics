@@ -237,7 +237,7 @@ export const paper: ExamPaper = {
         "Why do wall collisions happen more often per second when the volume decreases, and how does Newton's second law connect this to pressure?",
       ],
       modelAnswer:
-        "Because the water bath maintains constant temperature, the average translational kinetic energy of the molecules (`{{3/2}} k_B T`) and their average speed stay unchanged. Consequently, each elastic impact with the walls transfers the same average impulse (`Δp`). However, shrinking the volume increases the number density of molecules and shortens the distance between opposite walls, so molecules strike each unit area of the wall far more frequently. By Newton's second law (`F = Δp/Δt`), this greater rate of momentum change produces a larger average force per unit area (`P = F/A`), raising the pressure.",
+        "Because the water bath maintains constant temperature, the average translational kinetic energy of the molecules ({{3/2 k_B T}}) and their average speed stay unchanged. Consequently, each elastic impact with the walls transfers the same average impulse (`Δp`). However, shrinking the volume increases the number density of molecules and shortens the distance between opposite walls, so molecules strike each unit area of the wall far more frequently. By Newton's second law (`F = Δp/Δt`), this greater rate of momentum change produces a larger average force per unit area (`P = F/A`), raising the pressure.",
       markScheme: [
         {
           point: "Constant temperature means average molecular kinetic energy and average/rms speed remain unchanged.",
@@ -334,8 +334,8 @@ export const paper: ExamPaper = {
           keywords: ["conservation of", "charge", "leaving"],
         },
         {
-          point: "Explains that heating raises lattice vibrations / electron collisions in the tungsten filament, increasing its resistance.",
-          keywords: ["lattice", "temperature", "resistance rises", "resistance increases"],
+          point: "Explains that the filament gets hotter as the voltage (and current) rises, so its resistance increases. (Lattice vibrations or electron collisions are a good reason, but not required.)",
+          keywords: ["lattice","temperature","hotter","heats","resistance rises","resistance increases"],
         },
         {
           point: "Concludes that since `R_resistor` stays constant while `R_lamp` rises at the same parallel `V`, `I_lamp / I_resistor` decreases.",
@@ -366,11 +366,11 @@ export const paper: ExamPaper = {
       ],
       hints: [
         "Convert mass to kilograms (`1.95 g = 1.95 × 10⁻³ kg`) and compute linear mass density `μ = m / L`.",
-        "Apply `v = {{sqrt(T / μ)}}`.",
+        "Apply {{v = sqrt(T/μ)}}.",
       ],
       solution: [
         "Linear mass density: `μ = (1.95 × 10⁻³ kg) / 0.650 m = 3.00 × 10⁻³ kg m⁻¹`.",
-        "Wave speed: `v = {{sqrt(75.0 / 0.00300)}} = {{sqrt(25000)}} = 158 m s⁻¹`.",
+        "Wave speed: {{v = sqrt(75.0/0.00300)}} {{= sqrt(25000) = 158 m s^(-1)}}.",
       ],
       commonError: "Leaving mass in grams instead of converting to SI kilograms, making `v` too small by `√1000 ≈ 31.6`.",
     },
@@ -409,7 +409,7 @@ export const paper: ExamPaper = {
           keywords: ["speed peaks", "kinetic energy is maximum", "potential energy is zero"],
         },
         {
-          point: "Energy interchanges continuously twice per period while total mechanical energy stays constant (no friction/damping).",
+          point: "States that total mechanical energy stays constant throughout (no friction or damping) while kinetic and elastic potential energy interchange. (That this happens twice per period is not required.)",
           keywords: ["twice per period", "constant", "dissipative"],
         },
       ],
@@ -549,11 +549,11 @@ export const paper: ExamPaper = {
       ],
       hints: [
         "Always measure orbital radius `r` from Earth's *centre*: `r = R_E + h = 6.37 × 10⁶ + 0.80 × 10⁶ m`.",
-        "Equate `mv²/r = GMm/r²` to get `v = {{sqrt(GM / r)}}`.",
+        "Equate `mv²/r = GMm/r²` to get {{v = sqrt((G M)/r)}}.",
       ],
       solution: [
         "Orbital radius from Earth's centre: `r = 6.37 × 10⁶ + 8.00 × 10⁵ = 7.17 × 10⁶ m`.",
-        "`v = {{sqrt(GM / r)}} = {{sqrt(6.67 * 10^(-11) * 5.97 * 10^24 / (7.17 * 10^6))}} = {{sqrt(5.554 * 10^7)}} = 7450 m s⁻¹`.",
+        "Gravity provides the centripetal force: {{(G M m)/r^2 = (m v^2)/r}}, so {{v = sqrt((G M)/r)}} {{= sqrt((6.67 * 10^(-11) * 5.97 * 10^24)/(7.17 * 10^6))}} {{= sqrt(5.554 * 10^7) = 7450 m s^(-1)}}.",
       ],
       commonError: "Substituting altitude `h = 800 km` directly for orbital radius `r` instead of `R_E + h`.",
     },
@@ -571,7 +571,7 @@ export const paper: ExamPaper = {
       strategy: "Find directions of F_E and F_B on negative charge, equate magnitudes, then note B does zero work",
       diagram: SVG_VELOCITY_SELECTOR,
       question:
-        "An electron enters a region of crossed uniform electric field `E` (directed vertically downward) and uniform magnetic field `B` (directed into the page), moving horizontally from left to right at speed `v` as shown above. Explain how this arrangement selects only electrons of speed `v = E/B` to pass straight through undeflected, and state what happens to the electron's kinetic energy if the electric field is switched off while the magnetic field stays on.",
+        "An electron enters a region of crossed uniform electric field `E` (directed vertically downward) and uniform magnetic field `B` (directed into the page), moving horizontally from left to right at speed `v` as shown below. Explain how this arrangement selects only electrons of speed `v = E/B` to pass straight through undeflected, and state what happens to the electron's kinetic energy if the electric field is switched off while the magnetic field stays on.",
       hints: [
         "Remember the electron carries a *negative* charge (`−e`): which way does the electric force act relative to a downward `E`-field?",
         "Apply Fleming's left-hand rule (with conventional current opposite to electron motion!) to find the direction of the magnetic force `F_B`.",
@@ -593,7 +593,7 @@ export const paper: ExamPaper = {
           keywords: ["balance", "zero", "e/b"],
         },
         {
-          point: "States that with `E` off, magnetic force is always perpendicular to velocity, does zero work, and kinetic energy remains constant (circular path).",
+          point: "States that with `E` off the electron's kinetic energy stays constant. (Reason, not required: the magnetic force is always perpendicular to the velocity, so it does no work; the path is circular.)",
           keywords: ["perpendicular", "zero", "constant", "circular"],
         },
       ],
@@ -612,7 +612,7 @@ export const paper: ExamPaper = {
         {
           band: "3–4",
           marks: [3, 4],
-          descriptor: "Accurately justifies upward `F_E` and downward `F_B` on the electron, derives `v = E/B`, and explains constant kinetic energy via perpendicular magnetic force doing zero work.",
+          descriptor: "Accurately justifies upward `F_E` and downward `F_B` on the electron, derives `v = E/B`, and states that the kinetic energy stays constant in the magnetic field alone.",
           indicators: ["Correct negative-charge directions and explicit zero-work explanation"],
         },
       ],
@@ -687,7 +687,7 @@ export const paper: ExamPaper = {
       guideRef: "fusion-stars-hr",
       level: "SL",
       difficulty: "challenge",
-      commandTerm: "Discuss",
+      commandTerm: "Compare",
       marks: 6,
       strategy: "Anchor both processes to the Fe-56 BE/A peak, compare operating conditions, then explain stellar hydrostatic balance",
       question:
@@ -710,7 +710,7 @@ export const paper: ExamPaper = {
           keywords: ["helium", "mass decreases", "mc²", "mc^2"],
         },
         {
-          point: "Fission is induced by thermal neutrons (no Coulomb barrier), slowed by a moderator and controlled by neutron-absorbing control rods.",
+          point: "Fission: slow (thermal) neutrons, which feel no Coulomb repulsion, are absorbed by U-235; a moderator slows the neutrons so that the chain reaction keeps going. (Control rods or critical mass are useful extra detail, not required.)",
           keywords: ["thermal neutrons", "moderator", "control rods"],
         },
         {
@@ -722,7 +722,7 @@ export const paper: ExamPaper = {
           keywords: ["radiation pressure", "gravitational", "balances"],
         },
         {
-          point: "Identifies this stable balance as hydrostatic equilibrium, keeping radius and luminosity steady on the main sequence.",
+          point: "States the result of this balance: the star is in equilibrium, so its radius (and luminosity) stays steady on the main sequence. (The name \"hydrostatic equilibrium\" is not required.)",
           keywords: ["hydrostatic equilibrium", "radius", "luminosity"],
         },
       ],
@@ -747,7 +747,7 @@ export const paper: ExamPaper = {
         {
           band: "5–6",
           marks: [5, 6],
-          descriptor: "Comprehensive, well-structured IB synthesis linking the Fe-56 curve and `ΔE = Δmc²`, contrasting thermal-neutron reactor control with extreme-temperature Coulomb overcoming, and explaining stellar hydrostatic equilibrium.",
+          descriptor: "Comprehensive, well-structured IB synthesis linking the Fe-56 curve and `ΔE = Δmc²`, contrasting the slow (thermal) neutrons that keep fission going with the very high temperature that fusion needs to overcome Coulomb repulsion, and explaining why the star is stable.",
           indicators: ["All 6 physical pillars addressed rigorously with precise IB terminology"],
         },
       ],

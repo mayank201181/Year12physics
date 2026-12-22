@@ -90,7 +90,7 @@ function BlackbodyGreenhouseWidget() {
   const activeFill = `${activePath} L ${toX(lamMax).toFixed(1)} ${(padT + plotH).toFixed(1)} L ${toX(lamMin).toFixed(1)} ${(padT + plotH).toFixed(1)} Z`;
 
   const refPath = refVals
-    .map((p, i) => `${i === 0 ? "M" : "L"} ${toX(p.lam).toFixed(1)} ${toY(Math.min(p.y, yScaleMax * 1.05)).toFixed(1)}`)
+    .map((p, i) => `${i === 0 ? "M" : "L"} ${toX(p.lam).toFixed(1)} ${toY(p.y).toFixed(1)}`)
     .join(" ");
 
   const visX1 = toX(0.38);
@@ -170,6 +170,9 @@ function BlackbodyGreenhouseWidget() {
             <stop offset="78%" stopColor="#eab308" stopOpacity="0.34" />
             <stop offset="100%" stopColor="#dc2626" stopOpacity="0.32" />
           </linearGradient>
+          <clipPath id="plotAreaB1">
+            <rect x={padL} y={padT} width={plotW} height={plotH} />
+          </clipPath>
         </defs>
 
         {/* Spectral regions */}
@@ -215,7 +218,7 @@ function BlackbodyGreenhouseWidget() {
         </text>
 
         {/* Reference 5800 K curve */}
-        <path d={refPath} fill="none" className="stroke-ink-2" strokeWidth={1.3} strokeDasharray="4 3" opacity={0.6} />
+        <path d={refPath} fill="none" className="stroke-ink-2" strokeWidth={1.3} strokeDasharray="4 3" opacity={0.6} clipPath="url(#plotAreaB1)" />
 
         {/* Active curve */}
         <path d={activeFill} fill={glowColor} opacity={0.18} />
@@ -241,6 +244,9 @@ function BlackbodyGreenhouseWidget() {
               fontSize={10}
               fontWeight={700}
               fill={glowColor}
+              stroke="var(--surface-2)"
+              strokeWidth={3}
+              paintOrder="stroke"
             >
               λmax = {lambdaMaxNm} nm
             </text>
@@ -426,8 +432,8 @@ function PVThermodynamicExplorerWidget() {
     const kBC = pAt(VB, safeTHot) * Math.pow(VB, 5 / 3);
     const kDA = pAt(VA, safeTHot) * Math.pow(VA, 5 / 3);
 
-    for (let i = 0; i <= 24; i++) {
-      const f = i / 24;
+    for (let i = 0; i <= 120; i++) {
+      const f = i / 120;
       const vAB = VA + f * (VB - VA);
       legAB.push([vAB, pAt(vAB, safeTHot)]);
       const vBC = VB + f * (VC - VB);
@@ -479,7 +485,7 @@ function PVThermodynamicExplorerWidget() {
       tryThis={[
         "Switch between **Isothermal** and **Adiabatic** to verify why an adiabat always falls steeper than an isotherm.",
         "In **Carnot Cycle**, lower {{T_C}} by 100 K vs raising {{T_H}} by 100 K — which boosts {{η_Carnot}} more?",
-        "Inspect **Isobaric** vs **Isochoric** to see why {{Q > ΔU}} when a gas expands against constant pressure.",
+        "Inspect **Isobaric** vs **Isovolumetric** to see why {{Q > ΔU}} when a gas expands against constant pressure.",
       ]}
       caption={<span>{summaryLine}</span>}
     >
@@ -491,7 +497,7 @@ function PVThermodynamicExplorerWidget() {
           options={[
             { value: "carnot", label: "Carnot Cycle" },
             { value: "isobaric", label: "Isobaric" },
-            { value: "isochoric", label: "Isochoric" },
+            { value: "isochoric", label: "Isovolumetric" },
             { value: "isothermal", label: "Isothermal" },
             { value: "adiabatic", label: "Adiabatic" },
           ]}
@@ -647,7 +653,7 @@ function PVThermodynamicExplorerWidget() {
         <Readout label={mode === "carnot" ? "Net Work Wnet" : "Work W"} value={`${Math.round(workJ)} J`} tone="brand" />
         <Readout
           label="ΔU (1 mol)"
-          value={`${dUJ >= 0 ? `+${Math.round(dUJ)}` : `−${Math.abs(Math.round(dUJ))}`} J`}
+          value={`${dUJ >= 0 ? `+${Math.round(dUJ)}` : `−${Math.round(Math.abs(dUJ))}`} J`}
           tone={dUJ === 0 ? "ink" : dUJ > 0 ? "good" : "bad"}
         />
         <Readout label={mode === "carnot" ? "Heat Input QH" : "Heat Q"} value={`${Math.round(heatJ)} J`} tone="ink" />
@@ -667,7 +673,7 @@ export const widgets: WidgetDef[] = [
   {
     id: "pv-thermodynamic-cycle-hl",
     title: "p–V Thermodynamic Cycle Explorer (HL)",
-    blurb: "Compare Isobaric, Isochoric, Isothermal, Adiabatic and Carnot cycles with live W, ΔU, Q and η.",
+    blurb: "Compare isobaric, isovolumetric, isothermal and adiabatic processes and the Carnot cycle with live W, ΔU, Q and η.",
     Component: PVThermodynamicExplorerWidget,
   },
 ];

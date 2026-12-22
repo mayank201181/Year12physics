@@ -5,8 +5,8 @@ export const extras: TopicExtras = {
     "How can an Apollo astronaut drop a falcon feather and a geology hammer on the Moon and watch them strike the dust together — while a badminton shuttlecock slammed at 110 m s⁻¹ barely crosses a 13 m court? Welcome to Theme A: where four lines of SUVAT, three laws of Newton, and one energy-conservation equation explain everything from Formula 1 cornering at Marina Bay to slingshot planetary orbits.",
   didYouKnow: [
     "In 1971 during Apollo 15, Commander David Scott dropped a 1.32 kg aluminium hammer and a 0.03 kg falcon feather simultaneously on the airless Moon. Both struck the lunar regolith at the exact same instant — proving Galileo's free-fall law 380 years after he proposed it!",
-    "A modern Formula 1 car racing around Singapore's Marina Bay Street Circuit generates so much aerodynamic downforce above 200 km h⁻¹ that its total vertical force exceeds its own weight — theoretically allowing it to drive upside down on the ceiling of a tunnel!",
-    "The fastest recorded badminton smash exceeds 155 m s⁻¹ (560 km h⁻¹) right off the strings, yet drag slows the shuttlecock to under 20 m s⁻¹ before it crosses the net — an extreme real-world example of asymmetric projectile motion with fluid resistance.",
+    "A modern Formula 1 car racing around Singapore's Marina Bay Street Circuit generates so much aerodynamic downforce above 200 km h⁻¹ that this downforce is greater than the car's own weight — theoretically allowing it to drive upside down on the ceiling of a tunnel!",
+    "The fastest recorded badminton smash exceeds 155 m s⁻¹ (560 km h⁻¹) right off the strings, yet drag is so strong that the shuttlecock loses most of that speed before it reaches the far end of the court — an extreme real-world example of asymmetric projectile motion with fluid resistance.",
     "In an explosion or recoil from rest, momentum splits 50/50 in magnitude, yet kinetic energy splits inversely with mass via E_k = p²/(2m). That single equation explains why a 4 g bullet carries over 99.5% of the kinetic energy while a 4 kg rifle takes less than 0.5%.",
   ],
   activities: [
@@ -33,7 +33,7 @@ export const extras: TopicExtras = {
       materials: [
         "A basketball or football (heavy ball)",
         "A tennis ball or ping-pong ball (light ball)",
-        "An open outdoor space (never do this near ceilings or lights!)",
+        "An open outdoor space (never do this near ceilings or lights!). Keep your face well back and never lean over the balls: the small one can shoot straight up",
       ],
       steps: [
         "Hold the tennis ball resting directly on top of the basketball at waist height (about 1.0 m above flat concrete).",

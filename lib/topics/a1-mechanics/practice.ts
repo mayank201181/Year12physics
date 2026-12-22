@@ -413,7 +413,7 @@ export const practice: TopicPractice = {
           guideRef: "forces-newton-friction",
           strategy: "Stokes' law viscous drag",
           question:
-            "A small steel sphere of radius {{2.0 * 10^(-3)}} m falls steadily at {{0.15}} m s⁻¹ in laminar flow through oil of viscosity {{0.80}} Pa s. Using Stokes' law, calculate the viscous drag force on the sphere in millinewtons (mN), to 3 significant figures.",
+            "A small tungsten carbide sphere of radius {{2.0 * 10^(-3)}} m falls steadily at {{0.15}} m s⁻¹ in laminar flow through oil of viscosity {{0.80}} Pa s. Using Stokes' law, calculate the viscous drag force on the sphere in millinewtons (mN), to 3 significant figures.",
           answer: { type: "number", value: 4.52, tolerance: 0.04, display: "4.52 mN" },
           traps: [
             { spec: { type: "number", value: 0.00452, tolerance: 0.0001 }, feedback: "That is the value in newtons (N) — multiply by 1000 to convert to millinewtons (mN)." },
@@ -794,7 +794,7 @@ export const practice: TopicPractice = {
           ],
           solution: [
             "Dynamic friction on bench block: {{F_f = 0.25 * 6.0 * 9.81 = 14.72}} N.",
-            "Driving weight of hanging mass: {{m_2 g = 4.0 * 9.81 = 39.24}} N.",
+            "Driving weight of hanging mass: {{m_2g = 4.0 * 9.81 = 39.24}} N.",
             "Net system force {{F_net = 39.24 - 14.72 = 24.53}} N over total mass {{10.0}} kg ⇒ {{a = 24.53 / 10.0 = 2.45}} m s⁻².",
           ],
         },
@@ -869,7 +869,7 @@ export const practice: TopicPractice = {
           id: "a1-mechanics-p2-q07",
           kind: "short",
           difficulty: "core",
-          level: "SL",
+          level: "HL",
           commandTerm: "Calculate",
           guideRef: "momentum-circular",
           strategy: "2D vector momentum conservation",
@@ -885,8 +885,8 @@ export const practice: TopicPractice = {
             "Combine perpendicular components via Pythagoras: v_2 = √(v_2x² + v_2y²).",
           ],
           solution: [
-            "Equal masses cancel. East component: {{v_2x = 4.0 - 2.4(0.600) = 4.0 - 1.44 = 2.56}} m s⁻¹.",
-            "North component: {{v_2y = 0 - 2.4(0.800) = -1.92}} m s⁻¹ (south).",
+            "Equal masses cancel. East component: {{v_(2x) = 4.0 - 2.4(0.600) = 4.0 - 1.44 = 2.56}} m s⁻¹.",
+            "North component: {{v_(2y) = 0 - 2.4(0.800) = -1.92}} m s⁻¹ (south).",
             "Resultant speed: {{v_2 = sqrt(2.56^2 + (-1.92)^2) = sqrt(6.5536 + 3.6864) = sqrt(10.24) = 3.20}} m s⁻¹.",
           ],
         },
@@ -943,7 +943,7 @@ export const practice: TopicPractice = {
               keywords: ["centripetal acceleration", "inward", "toward the centre"],
             },
             {
-              point: "When the string snaps, horizontal net force becomes zero so by inertia / Newton's 1st law it moves in a straight line along the tangent.",
+              point: "When the string snaps, the bung moves in a straight line along the tangent to the circle (the reason, zero horizontal net force, is not required).",
               keywords: ["tangent", "straight line", "newton's first law"],
             },
           ],
@@ -1094,7 +1094,7 @@ export const practice: TopicPractice = {
             "Compare initial bullet KE (1600 J) with post-impact KE (16 J) to show why energy is dissipated during embedding.",
           ],
           modelAnswer:
-            "Stage (i) is a brief isolated horizontal impact where net external horizontal impulse is negligible, so linear momentum is conserved: (0.020)(400) = (0.020 + 1.98)v, giving 8.00 = 2.00v and post-impact speed v = 4.00 m s⁻¹. Kinetic energy is NOT conserved during embedding because friction and plastic wood deformation convert 99% of initial kinetic energy (1600 J down to 16.0 J, losing 1584 J) into thermal energy and sound. In stage (ii), once embedded, string tension acts perpendicular to motion and does zero work; neglecting air drag, mechanical energy is conserved as the block swings upward. Equating ½Mv² = Mgh yields h = v²/(2g) = 16.0 / (2 × 9.81) = 0.816 m.",
+            "Stage (i) is a brief isolated horizontal impact where net external horizontal impulse is negligible, so linear momentum is conserved: (0.020)(400) = (0.020 + 1.98)v, giving 8.00 = 2.00v and post-impact speed v = 4.00 m s⁻¹. Kinetic energy is NOT conserved during embedding because friction and plastic wood deformation convert 99% of initial kinetic energy (1600 J down to 16.0 J, losing 1584 J) into thermal energy and sound. In stage (ii), once embedded, string tension acts perpendicular to motion and does zero work; neglecting air drag, mechanical energy is conserved as the block swings upward. Equating ½Mv² = Mgh yields h = v²/(2g) = 16.0 / (2 × 9.81) = 0.815 m.",
           markScheme: [
             {
               point: "Stage (i): linear momentum is conserved during the rapid horizontal impact.",
@@ -1109,7 +1109,7 @@ export const practice: TopicPractice = {
               keywords: ["deformation", "thermal energy", "1584", "99%"],
             },
             {
-              point: "Stage (ii): mechanical energy is conserved during the swing (string tension perpendicular to motion does zero work).",
+              point: "Stage (ii): mechanical energy is conserved during the swing (the reason, that tension does no work, is not required).",
               keywords: ["mechanical energy is conserved", "tension acts perpendicular"],
             },
             {
@@ -1117,15 +1117,15 @@ export const practice: TopicPractice = {
               keywords: ["mgh", "v^2/(2g)", "v²/(2g)"],
             },
             {
-              point: "Calculates maximum vertical rise h = 16.0 / 19.62 = 0.816 m (accept 0.82 m).",
-              keywords: ["0.816", "0.82"],
+              point: "Calculates maximum vertical rise h = 16.0 / 19.62 = 0.815 m (accept 0.81 m to 0.82 m).",
+              keywords: ["0.815", "0.82"],
             },
           ],
           markbands: [
             { band: "0", marks: [0, 0], descriptor: "Attempts to equate initial bullet kinetic energy directly to Mgh without momentum conservation." },
             { band: "1–2", marks: [1, 2], descriptor: "Identifies momentum conservation in stage (i) and finds v = 4.0 m s⁻¹, but confuses energy laws or miscomputes height." },
-            { band: "3–4", marks: [3, 4], descriptor: "Correctly applies momentum conservation in stage (i) and mechanical energy conservation in stage (ii) to get h ≈ 0.816 m, with partial explanation of energy dissipation." },
-            { band: "5–6", marks: [5, 6], descriptor: "Complete two-stage analysis with exact values (v = 4.00 m s⁻¹, h = 0.816 m), clear physical justification of why KE is lost in stage (i) (1584 J to heat/deformation) and why tension does zero work in stage (ii)." },
+            { band: "3–4", marks: [3, 4], descriptor: "Correctly applies momentum conservation in stage (i) and mechanical energy conservation in stage (ii) to get h ≈ 0.815 m, with partial explanation of energy dissipation." },
+            { band: "5–6", marks: [5, 6], descriptor: "Complete two-stage analysis with exact values (v = 4.00 m s⁻¹, h = 0.815 m), clear physical justification of why KE is lost in stage (i) (energy goes to heat and deformation)." },
           ],
         },
       ],
@@ -1180,7 +1180,7 @@ export const practice: TopicPractice = {
         "Apply F = (m_A + m_B) a_max to the combined system.",
       ],
       solution: [
-        "Maximum static friction on A: {{F_s,max = μ_s m_A g = 0.40 * 3.0 * 9.81 = 11.77}} N.",
+        "Maximum static friction on A: {{F_(s,max) = μ_s m_A g = 0.40 * 3.0 * 9.81 = 11.77}} N.",
         "Maximum acceleration before slip: {{a_max = 11.77 / 3.0 = 3.924}} m s⁻².",
         "External force required to accelerate both blocks at {{a_max}}: {{F_max = (3.0 + 5.0) * 3.924 = 31.39}} N ≈ 31.4 N.",
       ],
@@ -1270,7 +1270,7 @@ export const practice: TopicPractice = {
         "A small frictionless block is released from rest at height {{h}} above the bottom of a vertical circular loop-the-loop of radius {{R = 2.00}} m. Calculate the minimum release height {{h}} in metres so the block stays in contact with the track all the way over the top of the loop.",
       answer: { type: "number", value: 5, tolerance: 0.05, display: "5.00 m" },
       traps: [
-        { spec: { type: "number", value: 4, tolerance: 0.05 }, feedback: "Releasing from h = 2R = 4.00 m gives ZERO speed at the top, so the bead falls off before reaching the summit!" },
+        { spec: { type: "number", value: 4, tolerance: 0.05 }, feedback: "Releasing from h = 2R = 4.00 m gives ZERO speed at the top, so the block falls off before reaching the summit!" },
       ],
       hints: [
         "At the top of the loop (height 2R), staying in contact requires v_top² ≥ gR (from mg = mv²/R when F_N = 0).",
@@ -1362,7 +1362,7 @@ export const practice: TopicPractice = {
           keywords: ["g - f_d/m", "(mg - f_d)/m"],
         },
         {
-          point: "Deduces smaller mass Q has a much larger drag deceleration term F_d/m and reaches a lower terminal velocity sooner.",
+          point: "Deduces that Q, with the smaller mass, has a much larger F_d/m and so a smaller acceleration (or: reaches a lower terminal velocity).",
           keywords: ["ten times larger", "lower speed", "terminal velocity", "much lower"],
         },
         {
@@ -1374,7 +1374,7 @@ export const practice: TopicPractice = {
         { band: "0", marks: [0, 0], descriptor: "Agrees with the student or claims heavier objects always have greater gravitational acceleration even in vacuum." },
         { band: "1–2", marks: [1, 2], descriptor: "States steel sphere lands first due to air resistance, without comparing F_d/m or terminal velocity." },
         { band: "3–4", marks: [3, 4], descriptor: "Distinguishes vacuum vs air, compares equal drag at equal speed and links mass difference to acceleration or terminal speed." },
-        { band: "5", marks: [5, 5], descriptor: "Complete evaluation: vacuum validity condition, equal F_d(v) from identical geometry, explicit a = g − F_d/m comparison, lower terminal velocity of Q, and clear conclusion that P arrives first." },
+        { band: "5", marks: [5, 5], descriptor: "Complete evaluation: vacuum validity condition, equal F_d(v) from identical geometry, explicit a = g − F_d/m comparison (or lower terminal velocity of Q), and clear conclusion that P arrives first." },
       ],
     },
   ],

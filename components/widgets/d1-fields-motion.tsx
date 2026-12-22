@@ -51,7 +51,7 @@ function OrbitalEscapeLab() {
   const gyBottom = 232;
   const vMinScale = -250; // MJ kg^-1 floor for graph scaling
 
-  const mapR = (rr: number) => gx0 + ((rr - 0.5) / 6.8) * (gxMax - gx0);
+  const mapR = (rr: number) => gx0 + (rr / 7.3) * (gxMax - gx0);
   const mapV = (vMJ: number) => {
     const clamped = Math.max(vMinScale, Math.min(0, vMJ));
     return gyZero + (clamped / vMinScale) * (gyBottom - gyZero);
@@ -66,6 +66,17 @@ function OrbitalEscapeLab() {
     }
   }
 
+  // Escape at exactly v_esc along the tangent: a parabola with the planet at its focus, r = 2q / (1 + cos φ)
+  const escapePts: string[] = [];
+  for (let i = 0; i <= 80; i++) {
+    const phi = (i / 80) * 2.6;
+    const rho = (2 * orbitPx) / (1 + Math.cos(phi));
+    const ex = cx + rho * Math.cos(satAngle + phi);
+    const ey = cy + rho * Math.sin(satAngle + phi);
+    if (ex < 8 || ex > 288 || ey > 260) break;
+    escapePts.push(`${ex.toFixed(1)},${ey.toFixed(1)}`);
+  }
+
   const curGX = mapR(radiusRatio);
   const curGY = mapV(vgMJ);
   const isNearGeo = Math.abs(massRatio - 1.0) < 0.05 && Math.abs(radiusRatio - 6.6) <= 0.15;
@@ -74,7 +85,7 @@ function OrbitalEscapeLab() {
     <WidgetFrame
       title="Orbital Mechanics & Escape Velocity Lab"
       tryThis={[
-        "Keep Earth mass at {{1.0 M_E}} and slide orbital radius to {{6.6 R_E}} — watch the period lock onto **24 hours** (geostationary orbit!).",
+        "Keep Earth mass at {{1.0 M_E}} and slide orbital radius to {{6.6 R_E}} — watch the period come out close to **24 hours** (geostationary orbit!).",
         "Double the orbital radius from {{1.5 R_E}} to {{3.0 R_E}}: verify that {{g}} quarters ({{1/r^2}}) while {{V_g}} only halves ({{1/r}}).",
         "Toggle **Escape Trajectory** and compare {{v_esc}} with {{v_orb}}: notice the ratio stays strictly {{sqrt(2) ≈ 1.414}}.",
       ]}
@@ -162,8 +173,8 @@ function OrbitalEscapeLab() {
           </text>
           <line x1="294" y1="14" x2="294" y2="256" stroke="#334155" strokeWidth="1.5" strokeDasharray="4 4" />
 
-          {/* Faint equipotential rings */}
-          {[40, 66, 98].map((rr) => (
+          {/* Equipotential rings for equal steps of V_g (−30, −20, −10 MJ kg⁻¹ for 1 M_E): they spread out as the field weakens */}
+          {[43.5, 58.5, 103.3].map((rr) => (
             <circle
               key={rr}
               cx={cx}
@@ -189,8 +200,8 @@ function OrbitalEscapeLab() {
 
           {/* Escape parabolic path if in escape mode */}
           {mode === "escape" ? (
-            <path
-              d={`M ${satX.toFixed(1)} ${satY.toFixed(1)} Q ${(satX + tx * 65).toFixed(1)} ${(satY + ty * 65).toFixed(1)}, ${(satX + tx * 120 - rx * 40).toFixed(1)} ${Math.max(24, satY + ty * 115 - ry * 35).toFixed(1)}`}
+            <polyline
+              points={escapePts.join(" ")}
               fill="none"
               stroke="#facc15"
               strokeWidth="2.5"
@@ -234,8 +245,8 @@ function OrbitalEscapeLab() {
             strokeWidth="2.6"
           />
           <text
-            x={satX + rx * (gArrowLen + 10)}
-            y={satY + ry * (gArrowLen + 10)}
+            x={satX + rx * gArrowLen * 0.5 - tx * 11}
+            y={satY + ry * gArrowLen * 0.5 - ty * 11 + 4}
             fill="#fca5a5"
             fontSize="11"
             fontWeight="700"
@@ -289,7 +300,7 @@ function OrbitalEscapeLab() {
             {vgMJ.toFixed(1)} MJ/kg
           </text>
           <text x="435" y="256" fill="#cbd5e1" fontSize="10.5" textAnchor="middle">
-            Gradient = ΔV_g/Δr gives field magnitude g = {gVal.toFixed(2)} N kg⁻¹
+            Gradient of curve = size of g = {gVal.toFixed(2)} N kg⁻¹
           </text>
         </svg>
 
@@ -588,7 +599,7 @@ function MassSpectrometerLab() {
         </svg>
 
         <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-4">
-          <Readout label="Selected v = E / B" value={`${vSel1e5.toFixed(2)} × 10⁵`} />
+          <Readout label="Selected v = E / B" value={`${vSel1e5.toFixed(2)} × 10⁵ m s⁻¹`} />
           <Readout
             label="Slit status"
             value={passesSlit ? "Passes ✓" : relErr > 0 ? "Deflected Up" : "Deflected Down"}

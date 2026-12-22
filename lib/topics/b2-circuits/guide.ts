@@ -9,7 +9,7 @@ export const guide: TopicGuide = {
   summary:
     "Master electric current, potential difference, Ohm's law, non-ohmic I–V curves, resistivity, Kirchhoff's conservation laws, real cells with internal resistance, and sensor-driven potential dividers for IB Physics FA2025.",
   intro:
-    "Why does a car's headlights dim for a split second when you turn the ignition key, and how does an automatic streetlight know the instant dusk falls? Both phenomena obey the same two bedrock principles of Theme B.5: **charge is conserved** at every junction, and **energy is conserved** around every closed loop. Once you see voltage as energy carried per coulomb of charge and internal resistance as an unavoidable toll inside every real battery, even complex resistor networks and sensor circuits unravel cleanly.",
+    "Why do a car's headlights dim for a split second when you turn the ignition key, and how does an automatic streetlight know the instant dusk falls? Both phenomena obey the same two bedrock principles of Theme B.5: **charge is conserved** at every junction, and **energy is conserved** around every closed loop. Once you see voltage as energy carried per coulomb of charge and internal resistance as an unavoidable toll inside every real battery, even complex resistor networks and sensor circuits unravel cleanly.",
   guide: [
     // =========================================================================
     // SECTION 1: CURRENT, DRIFT VELOCITY, POTENTIAL DIFFERENCE & RESISTANCE
@@ -29,7 +29,7 @@ export const guide: TopicGuide = {
         "**Electric current** ({{I}}) is the rate of flow of electric charge past a point in a circuit:\n" +
         "{{I = Δq / Δt}}\n" +
         "The SI unit is the **ampere (A)**, where {{1 \" A\" = 1 \" C s\"^(-1)}}. By historical convention, **conventional current** points in the direction positive charge would move (from `+` to `−` around the external circuit), whereas free conduction electrons in a metal drift in the opposite direction (`−` to `+`).\n\n" +
-        "At the microscopic level, if a conductor of cross-sectional area {{A}} contains {{n}} free charge carriers per unit volume, each carrying charge {{q}} (for electrons, {{e = 1.60 * 10^(-19)}} C) moving with mean **drift speed** {{v}}, then in time {{Δt}} the charge crossing a slice is {{Δq = n A (v Δt) q}}, giving the drift-velocity relation:\n" +
+        "At the microscopic level, if a conductor of cross-sectional area {{A}} contains {{n}} free charge carriers per unit volume, each carrying charge {{q}} (for electrons, {{e = 1.60 * 10^(-19)}} C) moving with mean **drift speed** {{v}}, then in time {{Δt}} the charge crossing a slice is {{Δq = n A (v Δt) q}}, giving the drift-velocity relation (enrichment: this equation is not in the 2025 Data Booklet):\n" +
         "{{I = n A v q}}\n\n" +
         "### Potential Difference, Resistance & Ohm's Law\n" +
         "**Potential difference** ({{V}}) between two points is the work done per unit positive test charge moved between them — equivalently, the electrical energy transferred to other forms (thermal, light, mechanical) per coulomb passing through a component:\n" +
@@ -92,7 +92,7 @@ export const guide: TopicGuide = {
         '<line x1="524" y1="154" x2="524" y2="162" stroke="#dc2626" stroke-width="1.5"/>' +
         '<text x="525" y="175" font-family="system-ui,sans-serif" font-size="9.5" fill="#dc2626" font-weight="700" text-anchor="middle">~0.7 V</text>' +
         '<text x="458" y="148" font-family="system-ui,sans-serif" font-size="9" fill="#64748b" text-anchor="middle">Reverse bias</text>' +
-        '<text x="497" y="208" font-family="system-ui,sans-serif" font-size="10.5" fill="#15803d" font-weight="600" text-anchor="middle">One-way conduction above threshold</text>' +
+        '<text x="497" y="208" font-family="system-ui,sans-serif" font-size="10.5" fill="#15803d" font-weight="600" text-anchor="middle">Conducts one way above ~0.7 V</text>' +
         "</svg>",
       diagramCaption:
         "I–V characteristics of an ohmic metallic resistor, a tungsten filament lamp (dashed red chord from origin gives I/V = 1/R at that point), and a silicon diode.",
@@ -130,7 +130,7 @@ export const guide: TopicGuide = {
       ],
       keyPoints: [
         "Current is rate of charge flow {{I = Δq/Δt}}; potential difference is energy transferred per unit charge {{V = W/q}}.",
-        "Resistance at ANY point on an I–V graph is ALWAYS the coordinate ratio {{R = V/I}}, never the inverse tangent gradient {{1/(dI/dV)}}.",
+        "Resistance at ANY point on an I–V graph is ALWAYS the coordinate ratio {{R = V/I}}, not the inverse of the tangent gradient, {{1/(dI/dV)}} (the two agree only when the graph is a straight line through the origin).",
         "Ohm's law requires {{I ∝ V}} at constant temperature (straight line passing through the origin).",
         "Resistivity {{R = ρL/A}} means resistance scales with {{L}} and inversely with diameter squared ({{R ∝ L / d^2}}).",
         "Choose the power form that uses the constant quantity: {{P = I^2 R}} for series (same {{I}}), {{P = V^2 / R}} for parallel (same {{V}}).",
@@ -228,7 +228,7 @@ export const guide: TopicGuide = {
         '<rect x="102" y="102" width="182" height="72" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" rx="6"/>' +
         '<text x="193" y="121" font-family="system-ui,sans-serif" font-size="10.5" font-weight="700" fill="#1e293b" text-anchor="middle">KCL at Node A: 3.0 = 2.0 + 1.0 A</text>' +
         '<text x="193" y="139" font-family="system-ui,sans-serif" font-size="10.5" font-weight="700" fill="#1e293b" text-anchor="middle">KVL outer loop: 12 = 6.0 + 6.0 V</text>' +
-        '<text x="193" y="157" font-family="system-ui,sans-serif" font-size="10.5" font-weight="600" fill="#475569" text-anchor="middle">R_p = (3×6)/(3+6) = 2 Ω → R_tot = 4 Ω</text>' +
+        '<text x="193" y="157" font-family="system-ui,sans-serif" font-size="10.5" font-weight="600" fill="#475569" text-anchor="middle">R_p = 18/9 = 2 Ω → R_tot = 4 Ω</text>' +
         "</svg>",
       diagramCaption:
         "Mixed network illustrating Kirchhoff's current law at Node A (charge conservation) and Kirchhoff's voltage law around both closed loops (energy conservation).",
@@ -236,7 +236,7 @@ export const guide: TopicGuide = {
         {
           title: "Solving a Mixed Series–Parallel Network",
           problem:
-            "A 18 V ideal battery feeds a 3.0 Ω resistor in series with a parallel pair of 4.0 Ω and 12.0 Ω resistors. Find the total current and the current through the 12.0 Ω resistor.",
+            "An 18 V ideal battery feeds a 3.0 Ω resistor in series with a parallel pair of 4.0 Ω and 12.0 Ω resistors. Find the total current and the current through the 12.0 Ω resistor.",
           steps: [
             "Collapse the parallel pair first: {{R_p = (4.0 * 12.0)/(4.0 + 12.0) = 48 / 16 = 3.0}} Ω.",
             "Add the series resistor: {{R_total = 3.0 + 3.0 = 6.0}} Ω.",
@@ -277,11 +277,11 @@ export const guide: TopicGuide = {
         "Why must voltages around a closed loop sum to zero? Because electric potential {{V}} is a single-valued function of position (potential energy per unit charge). Just as hiking around any mountain loop back to your starting tent guarantees your net elevation change is zero — every climb (EMF) must be matched by descents (potential drops across resistors) — every coulomb completing a circuit loop loses exactly as much electrical potential energy as the cells gave it.",
       strategies: [
         "Always collapse mixed networks **from the inside out**: simplify inner parallel blocks into single equivalent resistors, find total current, then unfold step-by-step back to individual branch p.d.s and currents.",
-        "Quick sanity check for parallel calculations: if your calculated {{R_p}} is larger than the smallest branch resistor, you forgot to invert {{1/R_p}}!",
+        "Quick sanity check for parallel calculations: {{R_p}} must be smaller than the smallest branch resistor, but for two branches never less than half of it. Too large means you added the resistors as if they were in series; far too small (e.g. 0.25 Ω for two 8.0 Ω resistors) means you forgot to invert {{1/R_p}}!",
         "For two-loop circuits with two cells, assign clear current arrows first, write KCL at one node to eliminate one unknown, then apply KVL around two independent loops keeping strict sign discipline.",
       ],
       thinkDeeper:
-        "In a symmetrical Wheatstone bridge where {{R_1 / R_2 = R_3 / R_4}}, the two mid-nodes sit at the exact same electric potential. Even if you connect a 1 Ω resistor or a sensitive galvanometer directly across the middle bridge, **zero current** flows through it — so you can erase that middle resistor completely when finding the equivalent resistance!",
+        "In a balanced Wheatstone bridge where {{R_1 / R_2 = R_3 / R_4}}, the two mid-nodes sit at the exact same electric potential. Even if you connect a 1 Ω resistor or a sensitive galvanometer directly across the middle bridge, **zero current** flows through it — so you can erase that middle resistor completely when finding the equivalent resistance!",
     },
 
     // =========================================================================
@@ -316,7 +316,7 @@ export const guide: TopicGuide = {
         "- **x-intercept** (when {{V = 0}}, short circuit) = **short-circuit current {{I_(\"sc\") = ε / r}}**.\n\n" +
         "### Power Transfer & Efficiency\n" +
         "The total chemical power supplied by the cell is {{P_(\"total\") = ε I}}, split between useful external load power {{P_(\"load\") = I^2 R = V I}} and wasted internal heating {{P_(\"int\") = I^2 r}}.\n" +
-        "- **Electrical efficiency** of power delivery to the load: {{η = P_(\"load\") / P_(\"total\") = (I^2 R) / (I^2(R + r)) = R / (R + r)}}. High efficiency requires {{R >> r}}.\n" +
+        "- **Electrical efficiency** of power delivery to the load: {{η = P_(\"load\") / P_(\"total\") = (I^2 R) / (I^2(R + r)) = R / (R + r)}}. High efficiency requires {{R ≫ r}}.\n" +
         "- **Maximum Power Transfer Theorem:** Expressing load power as {{P_(\"load\") = (ε^2 R) / (R + r)^2}}, {{P_(\"load\")}} is zero when {{R = 0}} (no external resistance) and approaches zero as {{R → ∞}} (tiny current), reaching its **maximum when the load resistance matches the internal resistance ({{R = r}})**, where {{P_(\"max\") = ε^2 / (4 r)}} and efficiency is exactly 50%.",
       diagram:
         '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 250" role="img" aria-label="Real cell circuit with internal resistance r and load R alongside its terminal voltage V versus current I graph">' +
@@ -369,8 +369,8 @@ export const guide: TopicGuide = {
         '<line x1="340" y1="200" x2="340" y2="48" stroke="#334155" stroke-width="1.8"/>' +
         '<polygon points="564,196 572,200 564,204" fill="#334155"/>' +
         '<polygon points="336,48 340,40 344,48" fill="#334155"/>' +
-        '<text x="562" y="216" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#334155">I / A</text>' +
-        '<text x="322" y="54" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#334155">V / V</text>' +
+        '<text x="562" y="190" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#334155">I / A</text>' +
+        '<text x="350" y="52" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#334155">V / V</text>' +
         // Horizontal dashed line at EMF epsilon
         '<line x1="340" y1="68" x2="538" y2="68" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4,4"/>' +
         // Linear V = eps - Ir line from (340, 68) to (538, 200)
@@ -380,13 +380,13 @@ export const guide: TopicGuide = {
         '<line x1="439" y1="134" x2="439" y2="200" stroke="#15803d" stroke-width="2.5"/>' +
         '<circle cx="439" cy="134" r="4" fill="#2563eb"/>' +
         '<text x="446" y="103" font-family="system-ui,sans-serif" font-size="10.5" font-weight="700" fill="#dc2626">Lost volts = Ir</text>' +
-        '<text x="446" y="170" font-family="system-ui,sans-serif" font-size="10.5" font-weight="700" fill="#15803d">Terminal V = IR</text>' +
+        '<text x="432" y="182" font-family="system-ui,sans-serif" font-size="10.5" font-weight="700" fill="#15803d" text-anchor="end">Terminal V = IR</text>' +
         // Intercept labels
         '<circle cx="340" cy="68" r="4" fill="#d97706"/>' +
         '<text x="331" y="72" font-family="system-ui,sans-serif" font-size="11.5" font-weight="700" fill="#b45309" text-anchor="end">ε</text>' +
         '<circle cx="538" cy="200" r="4" fill="#dc2626"/>' +
         '<text x="538" y="217" font-family="system-ui,sans-serif" font-size="10.5" font-weight="700" fill="#dc2626" text-anchor="middle">I_sc = ε/r</text>' +
-        '<text x="400" y="92" font-family="system-ui,sans-serif" font-size="10.5" font-weight="700" fill="#1d4ed8">gradient = −r</text>' +
+        '<text x="350" y="150" font-family="system-ui,sans-serif" font-size="10.5" font-weight="700" fill="#1d4ed8">gradient = −r</text>' +
         "</svg>",
       diagramCaption:
         "Measuring terminal p.d. V across a real cell as load R varies yields a straight line V = ε − Ir with y-intercept ε, gradient −r, and x-intercept ε/r.",
@@ -429,17 +429,17 @@ export const guide: TopicGuide = {
         "On a {{V}}–{{I}} graph, **y-intercept = {{ε}}**, **gradient = {{−r}}**, and **x-intercept = {{ε/r}}**.",
         "When a rechargeable cell is being **charged** (current forced into the `+` terminal), terminal p.d. *exceeds* EMF: {{V = ε + I r}}.",
         "Connecting {{N}} identical cells in **series** gives {{ε_(\"tot\") = N ε}} and {{r_(\"tot\") = N r}}; in **parallel**, {{ε_(\"tot\") = ε}} and {{r_(\"tot\") = r / N}}.",
-        "Maximum power is transferred to the load when {{R = r}} (50% efficiency), whereas high efficiency (e.g. mains power grid) demands {{R >> r}}.",
+        "Maximum power is transferred to the load when {{R = r}} (50% efficiency), whereas high efficiency (e.g. mains power grid) demands {{R ≫ r}}.",
       ],
       whyItWorks:
         "Why does terminal voltage equal EMF only on open circuit ({{I = 0}})? Because internal resistance only consumes energy when charge actually moves through the electrolyte. Even a tiny current through a non-ideal voltmeter creates a small {{I r}} drop, which is why laboratories use very high-resistance digital voltmeters (often 10 MΩ) to measure open-circuit EMF accurately — and why an aged battery with high {{r}} can still read 1.5 V unloaded yet collapse immediately inside a torch!",
       strategies: [
         "In IB Paper 1B/Paper 2 data questions, check whether the x-axis starts at {{I = 0}}! If the graph has a false origin, NEVER read the y-intercept visually — calculate {{r = -ΔV / ΔI}} from two widely spaced points on the line of best fit, then compute {{ε = V + I r}}.",
         "Watch out for cell orientation in series: if one cell is reversed, subtract its EMF ({{ε_1 - ε_2}}), **but ALWAYS ADD internal resistances** ({{r_1 + r_2}}) — resistance never subtracts!",
-        "When asked why a high-voltage lab supply (e.g. 5 kV) is safe to touch accidentally while a 12 V car battery can weld a wrench, compare their internal resistances ({{r}} in MΩ limits short-circuit current to mA, whereas {{r ≈ 0.01}} Ω allows hundreds of amps).",
+        "When asked why a 5 kV school EHT supply can deliver only about a milliamp while a 12 V car battery can weld a wrench, compare their internal resistances ({{r}} in MΩ limits the short-circuit current to about 1 mA, whereas {{r ≈ 0.01}} Ω allows hundreds of amps). 'Limited current' does not mean 'safe to touch': the EHT supply can still give a nasty shock, and high-voltage supplies without such a large resistance can kill.",
       ],
       thinkDeeper:
-        "If an engineering team wants maximum **power** (like an audio amplifier driving a speaker or a solar panel MPPT tracker), they match {{R = r}}. If an electrical utility wants maximum **efficiency** (like Singapore's power grid), they make {{R >> r}} so almost none of the generated energy is wasted inside the generator coils and cables!",
+        "If an engineering team wants maximum **power** (like a radio receiver drawing the strongest signal from its aerial, or a solar panel's maximum-power-point tracker), they match {{R = r}}. If an electrical utility wants maximum **efficiency** (like Singapore's power grid), they make {{R ≫ r}} so almost none of the generated energy is wasted inside the generator coils and cables!",
     },
 
     // =========================================================================
@@ -469,7 +469,7 @@ export const guide: TopicGuide = {
         "| **LDR** (Light-Dependent Resistor) | Resistance **decreases** steeply as **light intensity increases** | Absorbed photons free bound electrons in the semiconductor (photoconductivity), increasing {{n}} | Automatic street lighting, camera exposure meters |\n" +
         "| **Strain Gauge** | Resistance **increases** slightly when **stretched** (decreases when compressed) | Stretching increases length {{L}} and slightly shrinks cross-sectional area {{A}} in {{R = ρL/A}} | Structural bridge monitoring, electronic bathroom scales |\n\n" +
         "### Loading Effect & Circuit Fault Diagnostics\n" +
-        "If an external load resistor {{R_L}} (such as a lamp or low-resistance meter) is connected across the output {{R_2}}, the bottom section becomes the parallel combination {{R_(\"eff\") = (R_2 R_L)/(R_2 + R_L) < R_2}}. Consequently, {{V_(\"out\")}} **drops below** the unloaded divider prediction unless {{R_L >> R_2}}.\n\n" +
+        "If an external load resistor {{R_L}} (such as a lamp or low-resistance meter) is connected across the output {{R_2}}, the bottom section becomes the parallel combination {{R_(\"eff\") = (R_2 R_L)/(R_2 + R_L) < R_2}}. Consequently, {{V_(\"out\")}} **drops below** the unloaded divider prediction unless {{R_L ≫ R_2}}.\n\n" +
         "For **circuit diagnostics** with a voltmeter:\n" +
         "- **Open-circuit fault** (broken wire or blown filament in a series chain): current drops to **0 A** everywhere; the voltmeter reads **0 V** across all intact resistors (since {{I R = 0}}) and reads the **full supply EMF {{ε}}** across the open break!\n" +
         "- **Short-circuit fault** (zero-resistance bypass across one component): the p.d. across the shorted component collapses to **0 V**, total circuit resistance drops, current increases, and the remaining series components receive a larger share of {{V_(\"in\")}}.",
@@ -499,7 +499,7 @@ export const guide: TopicGuide = {
         '<rect x="131" y="146" width="28" height="54" fill="#f0fdf4" stroke="#15803d" stroke-width="2.2" rx="3"/>' +
         '<polyline points="122,193 128,193 166,153" fill="none" stroke="#15803d" stroke-width="2"/>' +
         '<text x="116" y="172" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#15803d" text-anchor="end">R₂</text>' +
-        '<text x="116" y="186" font-family="system-ui,sans-serif" font-size="9.5" fill="#475569" text-anchor="end">(NTC/LDR)</text>' +
+        '<text x="116" y="186" font-family="system-ui,sans-serif" font-size="9.5" fill="#475569" text-anchor="end">(NTC)</text>' +
         '<line x1="145" y1="200" x2="145" y2="216" stroke="#1e293b" stroke-width="2.2"/>' +
         // Output terminals V_out
         '<circle cx="215" cy="134" r="4" fill="#15803d"/>' +
@@ -521,14 +521,14 @@ export const guide: TopicGuide = {
         // Steep decreasing curve
         '<path d="M 354 66 C 368 128, 412 166, 552 180" fill="none" stroke="#15803d" stroke-width="3" stroke-linecap="round"/>' +
         // Callout labels
-        '<circle cx="372" cy="112" r="4" fill="#dc2626"/>' +
+        '<circle cx="372" cy="110" r="4" fill="#dc2626"/>' +
         '<text x="382" y="108" font-family="system-ui,sans-serif" font-size="10" font-weight="700" fill="#dc2626">Cold / Dark → High R₂ → High V_out</text>' +
-        '<circle cx="496" cy="175" r="4" fill="#2563eb"/>' +
-        '<text x="488" y="162" font-family="system-ui,sans-serif" font-size="10" font-weight="700" fill="#1d4ed8" text-anchor="middle">Hot / Bright → Low R₂ → Low V_out</text>' +
+        '<circle cx="496" cy="172" r="4" fill="#2563eb"/>' +
+        '<text x="494" y="134" font-family="system-ui,sans-serif" font-size="10" font-weight="700" fill="#1d4ed8" text-anchor="middle">Hot / Bright → Low R₂ → Low V_out</text>' +
         '<text x="442" y="232" font-family="system-ui,sans-serif" font-size="10" fill="#475569" font-weight="600" text-anchor="middle">Swap R₁ and R₂ to invert the output logic!</text>' +
         "</svg>",
       diagramCaption:
-        "A sensor potential divider converts temperature or light intensity changes into a measurable output voltage V_out. Placing the sensor on top inverts the output response.",
+        "A sensor potential divider converts temperature or light intensity changes into a measurable output voltage V_out. The symbol drawn for R₂ is a thermistor; an LDR in its place is drawn as a resistor with two arrows pointing towards it. Placing the sensor on top inverts the output response.",
       workedExamples: [
         {
           title: "Designing an Automatic Streetlight Trigger",
@@ -566,7 +566,7 @@ export const guide: TopicGuide = {
         "Both **NTC thermistors** (hotter → lower {{R}}) and **LDRs** (brighter → lower {{R}}) are semiconductors whose resistance falls as external energy frees more charge carriers.",
         "If {{V_(\"out\")}} is taken across a sensor whose resistance falls, {{V_(\"out\")}} **decreases**; if taken across the paired fixed resistor, {{V_(\"out\")}} **increases**.",
         "A **potentiometer** allows {{V_(\"out\")}} to be varied all the way down to **0 V**; a series rheostat cannot reach 0 V unless the circuit is opened.",
-        "Connecting a finite load {{R_L}} across {{R_2}} reduces the bottom resistance to {{R_2 || R_L}}, lowering {{V_(\"out\")}}.",
+        "Connecting a finite load {{R_L}} across {{R_2}} reduces the bottom resistance to {{R_2 ∥ R_L}}, lowering {{V_(\"out\")}}.",
       ],
       whyItWorks:
         "A potential divider works simply because series resistors carry identical current {{I}}. Since {{V_1 = I R_1}} and {{V_2 = I R_2}}, the fraction of energy per coulomb dropped across each resistor is strictly proportional to its fraction of the total resistance. That is why semiconductor sensors are almost always placed inside potential dividers: digital microcontrollers and comparators read *voltage*, not resistance directly!",
@@ -660,7 +660,7 @@ export const guide: TopicGuide = {
       "Adding a resistor in parallel ALWAYS reduces total resistance below the smallest branch resistor.",
       "For identical resistors, compare powers using {{P = I^2 R}} in series (same {{I}}) and {{P = V^2 / R}} in parallel (same {{V}}).",
       "Real cell equations: {{ε = I(R + r)}} and terminal p.d. {{V = ε - I r}} (discharging); lost volts = {{I r}}.",
-      "Maximum power transfer occurs at {{R = r}} (50% efficiency); high efficiency {{η = R/(R+r)}} requires {{R >> r}}.",
+      "Maximum power transfer occurs at {{R = r}} (50% efficiency); high efficiency {{η = R/(R+r)}} requires {{R ≫ r}}.",
       "Potential divider output across {{R_2}}: {{V_(\"out\") = V_(\"in\") * R_2 / (R_1 + R_2)}} (unloaded).",
       "Connecting a non-ideal voltmeter or load {{R_L}} across {{R_2}} lowers the effective resistance of that branch and reduces {{V_(\"out\")}}.",
     ],
@@ -792,7 +792,7 @@ export const guide: TopicGuide = {
       {
         name: "Drift velocity equation",
         formula: "{{I = n A v q}}",
-        note: "n = free carrier density (m⁻³), A = area, v = drift speed, q = carrier charge",
+        note: "n = free carrier density (m⁻³), A = area, v = drift speed, q = carrier charge (not in the 2025 Data Booklet: enrichment)",
         level: "SL",
       },
       {
@@ -810,13 +810,13 @@ export const guide: TopicGuide = {
       {
         name: "Resistivity equation",
         formula: "{{R = (ρ L) / A}}",
-        note: "ρ in Ω m; for circular wire {{A = π r^2 = π d^2 / 4}} (Data Booklet B.5)",
+        note: "Data Booklet B.5 prints it as {{ρ = R A / L}}; ρ in Ω m; for circular wire {{A = π r^2 = π d^2 / 4}}",
         level: "SL",
       },
       {
         name: "Electrical power",
         formula: "{{P = I V = I^2 R = V^2 / R}}",
-        note: "Energy dissipated {{E = P t = V I t}} (Data Booklet B.5)",
+        note: "Data Booklet B.5 prints the power forms; energy dissipated is {{E = P t = V I t}}",
         level: "SL",
       },
       {
@@ -828,31 +828,31 @@ export const guide: TopicGuide = {
       {
         name: "Resistors in parallel",
         formula: "{{1 / R_p = 1 / R_1 + 1 / R_2 + …}}",
-        note: "Same p.d. V; currents add; two-resistor shortcut {{R_p = (R_1 R_2)/(R_1 + R_2)}} (Data Booklet B.5)",
+        note: "Same p.d. V; currents add (Data Booklet B.5). Not printed there: two-resistor shortcut {{R_p = (R_1 R_2)/(R_1 + R_2)}}",
         level: "SL",
       },
       {
         name: "Kirchhoff's laws",
         formula: "{{ΣI = 0}}  and  {{ΣV = 0}}",
-        note: "Junction rule (charge conservation) and Loop rule (energy conservation)",
+        note: "Junction rule (charge conservation) and Loop rule (energy conservation); not in the Data Booklet",
         level: "SL",
       },
       {
         name: "EMF & internal resistance",
         formula: "{{ε = I(R + r)}}  and  {{V = ε - I r}}",
-        note: "V = terminal p.d., Ir = lost volts; V–I intercept = ε, gradient = −r (Data Booklet B.5)",
+        note: "Data Booklet B.5 prints only {{ε = I(R + r)}}; V = terminal p.d., Ir = lost volts; V–I intercept = ε, gradient = −r",
         level: "SL",
       },
       {
         name: "Maximum power transfer & efficiency",
         formula: "{{P_(\"max\") = ε^2 / (4 r)}} (at {{R = r}})  and  {{η = R / (R + r)}}",
-        note: "50% efficiency at maximum load power; high efficiency when R ≫ r",
+        note: "50% efficiency at maximum load power; high efficiency when R ≫ r; not in the Data Booklet",
         level: "SL",
       },
       {
         name: "Potential divider equation",
         formula: "{{V_(\"out\") = V_(\"in\") * R_2 / (R_1 + R_2)}}",
-        note: "Unloaded output p.d. across R₂; equivalent ratio {{V_1 / V_2 = R_1 / R_2}}",
+        note: "Unloaded output p.d. across R₂; equivalent ratio {{V_1 / V_2 = R_1 / R_2}}; not in the Data Booklet, so learn it",
         level: "SL",
       },
     ],

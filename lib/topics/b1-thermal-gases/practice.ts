@@ -279,7 +279,7 @@ export const practice: TopicPractice = {
           guideRef: "thermal-transfers-radiation",
           question:
             "Calculate the thermal energy, in kilojoules (kJ), required to completely melt {{1.5}} kg of ice at {{0}} °C without changing its temperature (specific latent heat of fusion {{L_f = 334}} kJ kg⁻¹).",
-          answer: { type: "number", value: 501, display: "501 kJ" },
+          answer: {"type":"number","value":501,"tolerance":1,"display":"501 kJ"},
           traps: [
             {
               spec: { type: "number", value: 223, tolerance: 1 },
@@ -301,7 +301,7 @@ export const practice: TopicPractice = {
           guideRef: "thermal-transfers-radiation",
           question:
             "Calculate the total thermal energy, in kilojoules (kJ), required to heat {{0.50}} kg of liquid water from {{20}} °C to {{100}} °C ({{c = 4.20}} kJ kg⁻¹ K⁻¹) and then completely vaporise it into steam at {{100}} °C ({{L_v = 2260}} kJ kg⁻¹).",
-          answer: { type: "number", value: 1298, display: "1298 kJ" },
+          answer: {"type":"number","value":1298,"tolerance":2,"display":"1298 kJ"},
           traps: [
             {
               spec: { type: "number", value: 168 },
@@ -334,7 +334,7 @@ export const practice: TopicPractice = {
           question:
             "Explain, in terms of molecular energies and forces: (a) why the temperature of boiling water stays fixed at 100 °C even while energy enters continuously, and (b) why vaporising 1 kg of water requires far more energy than melting 1 kg of ice.",
           modelAnswer:
-            "(a) Temperature depends only on the average random translational kinetic energy of the molecules. During boiling, the incoming thermal energy goes entirely into breaking intermolecular bonds, which increases intermolecular potential energy while leaving average kinetic energy unchanged.\n\n(b) Melting only weakens rigid crystal lattice bonds so neighbouring molecules can slide past one another while staying close together. Vaporisation must completely separate the molecules against intermolecular attractions and also perform mechanical expansion work against surrounding atmospheric pressure.",
+            "(a) Temperature depends only on the average random translational kinetic energy of the molecules. During boiling, the incoming thermal energy goes into breaking intermolecular bonds, which increases intermolecular potential energy while leaving average kinetic energy unchanged.\n\n(b) Melting only weakens rigid crystal lattice bonds so neighbouring molecules can slide past one another while staying close together. Vaporisation must completely separate the molecules against intermolecular attractions and also perform mechanical expansion work against surrounding atmospheric pressure.",
           markScheme: [
             {
               point: "Links temperature directly to average random kinetic energy of molecules (which stays constant during boiling).",
@@ -385,7 +385,7 @@ export const practice: TopicPractice = {
           guideRef: "thermal-transfers-radiation",
           question:
             "A well-insulated copper rod ({{k = 400}} W m⁻¹ K⁻¹) has length {{0.50}} m and cross-sectional area {{2.0 * 10^(-4)}} m². One end is held at {{100}} °C and the other at {{20}} °C. Calculate the steady-state rate of thermal energy conduction along the rod in watts.",
-          answer: { type: "number", value: 12.8, display: "12.8 W" },
+          answer: {"type":"number","value":12.8,"tolerance":0.2,"display":"12.8 W"},
           traps: [
             {
               spec: { type: "number", value: 6.4 },
@@ -411,7 +411,7 @@ export const practice: TopicPractice = {
           guideRef: "thermal-transfers-radiation",
           question:
             "A heated metal sphere of surface area {{0.020}} m² and emissivity {{e = 0.50}} is held at {{1000}} K. Using {{σ = 5.67 * 10^(-8)}} W m⁻² K⁻⁴, calculate the thermal radiation power emitted by the sphere in watts.",
-          answer: { type: "number", value: 567, display: "567 W" },
+          answer: {"type":"number","value":567,"tolerance":3,"display":"567 W"},
           traps: [
             {
               spec: { type: "number", value: 1134 },
@@ -436,8 +436,8 @@ export const practice: TopicPractice = {
           commandTerm: "Calculate",
           guideRef: "thermal-transfers-radiation",
           question:
-            "At Earth's orbital distance of {{1.0}} AU from the Sun, the solar constant is {{1360}} W m⁻². Using the inverse-square law for apparent brightness, calculate the solar intensity at Jupiter's orbit of {{5.0}} AU in W m⁻².",
-          answer: { type: "number", value: 54.4, display: "54.4 W m⁻²" },
+            "At Earth's orbital distance of {{1.0}} AU from the Sun, the solar constant is {{1360}} W m⁻². Using the inverse-square law for apparent brightness, calculate the solar intensity {{5.0}} AU from the Sun (close to Jupiter's orbit) in W m⁻².",
+          answer: {"type":"number","value":54.4,"tolerance":0.4,"display":"54.4 W m⁻²"},
           traps: [
             {
               spec: { type: "number", value: 272 },
@@ -476,8 +476,8 @@ export const practice: TopicPractice = {
               keywords: ["long-wave", "infrared", "emits"],
             },
             {
-              point: "Explains resonant absorption by matching natural vibrational modes / dipole moment changes of greenhouse molecules.",
-              keywords: ["resonance", "vibrational", "dipole"],
+              point: "Explains how greenhouse molecules absorb this infrared: EITHER by resonance (its frequency matches a natural vibration frequency of the molecule) OR by energy levels (its photon energy matches the gap between two molecular energy levels).",
+              keywords: ["resonance","vibrational","dipole","energy levels"],
             },
             {
               point: "Explains isotropic re-emission in all directions, returning radiation downward to warm the surface.",
@@ -493,17 +493,17 @@ export const practice: TopicPractice = {
             {
               band: "1–2",
               marks: [1, 2],
-              descriptor: "Distinguishes short-wave solar from long-wave infrared radiation, or mentions absorption/re-emission without molecular resonance.",
+              descriptor: "Distinguishes short-wave solar from long-wave infrared radiation, or mentions absorption/re-emission without a molecular mechanism.",
             },
             {
               band: "3–4",
               marks: [3, 4],
-              descriptor: "Complete four-step radiative and molecular mechanism: short-wave transmission, long-wave IR surface emission, resonant vibrational/dipole absorption, and isotropic re-emission back to Earth.",
+              descriptor: "Complete four-step radiative and molecular mechanism: short-wave transmission, long-wave IR surface emission, molecular absorption (resonance or energy levels), and isotropic re-emission back to Earth.",
             },
           ],
           hints: [
             "Compare the peak wavelengths of solar radiation vs terrestrial radiation.",
-            "Include BOTH the molecular absorption mechanism (vibrational resonance / dipole) AND isotropic re-emission back downward.",
+            "Include BOTH the molecular absorption mechanism (vibrational resonance or molecular energy levels) AND isotropic re-emission back downward.",
           ],
           strategy: "Four-point IB greenhouse explanation template",
         },
@@ -548,7 +548,7 @@ export const practice: TopicPractice = {
           question:
             "Describe how the shrinking of Arctic sea ice acts as a positive feedback loop on global surface temperature.",
           modelAnswer:
-            "Bright white sea ice has a very high albedo (~0.85), whereas open ocean water exposed beneath it is dark with a very low albedo (~0.06). As warming melts sea ice, the planet's average albedo decreases, increasing the absorbed fraction (1 − α) of incoming sunlight. The extra absorbed solar energy drives additional surface warming, which melts even more ice in a self-reinforcing cycle.",
+            "Bright, snow-covered sea ice has a very high albedo (~0.85), whereas open ocean water exposed beneath it is dark with a very low albedo (~0.06). As warming melts sea ice, the planet's average albedo decreases, increasing the absorbed fraction (1 − α) of incoming sunlight. The extra absorbed solar energy drives additional surface warming, which melts even more ice in a self-reinforcing cycle.",
           markScheme: [
             {
               point: "Contrasts high albedo of ice/snow with low albedo of dark open ocean water.",
@@ -607,20 +607,7 @@ export const practice: TopicPractice = {
             "A fixed mass of ideal gas inside a sealed rigid steel tank is warmed from 300 K to 400 K. Use the kinetic model of an ideal gas to explain why the pressure exerted on the tank walls rises.",
           modelAnswer:
             "Raising Kelvin temperature increases the average random translational kinetic energy and hence the average speed of the gas molecules. Faster molecules undergo a larger change in momentum during each elastic collision with the walls and also strike the walls more frequently (greater collision rate). By Newton's second law (F = Δp/Δt), the greater average normal force per unit wall area increases the gas pressure.",
-          markScheme: [
-            {
-              point: "Links higher temperature to greater average molecular kinetic energy and higher average speed.",
-              keywords: ["average speed", "kinetic energy", "molecules"],
-            },
-            {
-              point: "Identifies BOTH larger momentum change per collision AND higher frequency/rate of wall collisions.",
-              keywords: ["momentum", "frequently", "collision"],
-            },
-            {
-              point: "Applies Newton's second law (F = Δp/Δt) to link greater average force per unit area to higher pressure.",
-              keywords: ["newton", "force", "unit"],
-            },
-          ],
+          markScheme: [{"point":"Links higher temperature to greater average molecular kinetic energy and higher average speed.","keywords":["average speed","kinetic energy","molecules"]},{"point":"Explains that each collision with a wall gives a larger change in momentum, so a larger force ({{F = Δp / Δt}}).","keywords":["momentum","newton"]},{"point":"Explains that collisions with the walls are also more frequent, so the average force per unit area (the pressure) is greater.","keywords":["frequently","collision rate","per unit"]}],
           hints: [
             "State what happens to average molecular speed when Kelvin temperature rises.",
             "There are TWO microscopic reasons force per unit area increases at constant volume — mention both momentum change per hit and collision rate!",
@@ -688,7 +675,7 @@ export const practice: TopicPractice = {
           guideRef: "thermodynamics-hl",
           marks: 4,
           question:
-            "Distinguish between an isothermal expansion and an adiabatic expansion of an ideal monatomic gas starting from the same state (P₁, V₁) to the same final volume V₂, comparing heat flow, internal energy, temperature, and p–V curve slope.",
+            "Distinguish between an isothermal expansion and an adiabatic expansion of an ideal monatomic gas starting from the same state (P₁, V₁) to the same final volume V₂, comparing heat flow, internal energy, temperature, p–V curve slope and work done.",
           modelAnswer:
             "In an isothermal expansion, temperature remains constant, so internal energy change is zero (ΔU = 0) and thermal energy must enter from a reservoir equal to the work performed (Q = W > 0). In an adiabatic expansion, no thermal energy enters or leaves (Q = 0), so the gas pays for expansion work out of its own internal energy (ΔU = −W < 0), causing its temperature to drop. Because temperature falls alongside rising volume, pressure decreases faster along the adiabat (PV^(5/3) = const), making the adiabatic curve steeper and lower on a p–V graph than the hyperbolic isotherm (PV = const), enclosing less work area.",
           markScheme: [
@@ -750,7 +737,7 @@ export const practice: TopicPractice = {
               keywords: ["isolated", "universe", "local"],
             },
             {
-              point: "Identifies external electrical work supplied by the compressor releasing heat into the room.",
+              point: "Identifies that thermal energy (the water's latent heat, plus the compressor's work) is released to the surroundings, raising their entropy.",
               keywords: ["electrical", "compressor", "latent"],
             },
             {
@@ -784,7 +771,7 @@ export const practice: TopicPractice = {
           guideRef: "thermal-transfers-radiation",
           question:
             "A {{0.40}} kg iron block ({{c = 450}} J kg⁻¹ K⁻¹) heated to {{120}} °C is lowered into {{0.30}} kg of water ({{c = 4200}} J kg⁻¹ K⁻¹) at {{20}} °C inside a perfectly insulated vessel. Calculate the final equilibrium temperature in °C.",
-          answer: { type: "number", value: 32.5, display: "32.5 °C" },
+          answer: {"type":"number","value":32.5,"tolerance":0.5,"display":"32.5 °C"},
           traps: [
             {
               spec: { type: "number", value: 70 },
@@ -794,7 +781,7 @@ export const practice: TopicPractice = {
           solution: [
             "Heat lost by iron = heat gained by water: {{0.40 * 450 * (120 - T) = 0.30 * 4200 * (T - 20)}}.",
             "Simplify heat capacities: {{180(120 - T) = 1260(T - 20)}}. Divide both sides by 180: {{120 - T = 7(T - 20)}}.",
-            "{{120 - T = 7 T - 140}} → {{8 T = 260}} → {{T = 32.5}} °C.",
+            "{{120 - T = 7T - 140}} → {{8T = 260}} → {{T = 32.5}} °C.",
           ],
           hints: [
             "Set {{m_Fe c_Fe (120 - T) = m_w c_w (T - 20)}}.",
@@ -917,7 +904,7 @@ export const practice: TopicPractice = {
           guideRef: "greenhouse-effect",
           marks: 5,
           question:
-            "Discuss why a simple airless blackbody model predicts a frozen Earth (~255 K) whereas Earth's observed mean temperature is 288 K, and evaluate how anthropogenic emissions produce the enhanced greenhouse effect.",
+            "Discuss why a simple airless blackbody model predicts a frozen Earth (~255 K) whereas Earth's observed mean temperature is 288 K, and evaluate how anthropogenic emissions produce the enhanced greenhouse effect, including one feedback that amplifies the warming.",
           modelAnswer:
             "With solar constant S = 1360 W m⁻² and albedo α = 0.30, Earth absorbs on average (1 − α)S/4 = 238 W m⁻² over its sphere. Equating 238 W m⁻² to σT⁴ yields T = 255 K (−18 °C) because this bare-rock model ignores Earth's atmosphere. In reality, naturally occurring greenhouse gases (mainly water vapour and CO₂) transmit short-wave sunlight while absorbing Earth's long-wave infrared emission and radiating a large flux back down to the surface, creating a +33 K natural greenhouse warming to 288 K that sustains liquid oceans. Burning fossil fuels, deforestation, and agriculture elevate atmospheric CO₂ and CH₄ concentrations, increasing infrared optical thickness and temporarily reducing outgoing IR to space below 238 W m⁻². This positive radiative forcing shifts Earth toward a higher equilibrium temperature, amplified by positive feedbacks such as ice-albedo loss and rising water-vapour humidity.",
           markScheme: [
@@ -1010,11 +997,11 @@ export const practice: TopicPractice = {
             "Three assumptions of the ideal-gas kinetic model are: (1) the total volume of the molecules themselves is negligible compared with the container volume; (2) no intermolecular forces act between particles except during collisions; and (3) all collisions between molecules and with container walls are perfectly elastic (and of negligible duration). At very high pressure, molecules are packed tightly together so their finite molecular volume is no longer negligible relative to the container. At low temperature, molecules move slowly with small kinetic energy, so attractive intermolecular forces become significant and can even cause liquefaction.",
           markScheme: [
             {
-              point: "States negligible molecular volume compared to container volume.",
+              point: "States two correct assumptions of the kinetic model (any two of: very many identical particles in random motion; negligible molecular volume; no intermolecular forces except during collisions; perfectly elastic collisions; negligible collision time).",
               keywords: ["negligible", "container", "volume"],
             },
             {
-              point: "States zero intermolecular forces between collisions AND perfectly elastic collisions.",
+              point: "States a third correct assumption from the same list.",
               keywords: ["intermolecular", "elastic", "collisions"],
             },
             {
@@ -1084,7 +1071,7 @@ export const practice: TopicPractice = {
           guideRef: "thermodynamics-hl",
           question:
             "Exactly {{2.0}} mol of an ideal monatomic gas is warmed at constant pressure from {{300}} K to {{500}} K. Using {{R = 8.31}} J K⁻¹ mol⁻¹, calculate the total thermal energy {{Q}} supplied to the gas in joules.",
-          answer: { type: "number", value: 8310, display: "8310 J" },
+          answer: {"type":"number","value":8310,"tolerance":10,"display":"8310 J"},
           traps: [
             {
               spec: { type: "number", value: 4986 },
@@ -1363,7 +1350,7 @@ export const practice: TopicPractice = {
         "{{4620 T_f = 352000}} → {{T_f = 352000 / 4620 = 76.19}} °C ≈ **76.2 °C**.",
       ],
       hints: [
-        "Verify first whether {{m_s L_v}} is less than the energy needed to boil the 1.00 kg of water.",
+        "Verify first whether {{m_s L_v}} is less than the energy needed to warm the 1.00 kg of water to 100 °C.",
         "Remember the {{0.10}} kg of condensed steam becomes liquid water at 100 °C that cools down to {{T_f}}!",
         "Solve {{226000 + 0.10(4200)(100 - T_f) = 1.00(4200)(T_f - 20)}}.",
       ],
@@ -1469,27 +1456,9 @@ export const practice: TopicPractice = {
       commandTerm: "Calculate",
       guideRef: "thermodynamics-hl",
       diagram:
-        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 220" role="img" aria-label="Clockwise rectangular thermodynamic cycle ABCD on a pressure-volume graph between pressure P0 and 3 P0 and between volume V0 and 7 V0">' +
-        '<rect x="4" y="4" width="412" height="212" rx="10" fill="var(--surface-2)" stroke="var(--line)" stroke-width="1.2"/>' +
-        '<line x1="56" y1="184" x2="392" y2="184" stroke="var(--ink)" stroke-width="1.5"/>' +
-        '<line x1="56" y1="184" x2="56" y2="24" stroke="var(--ink)" stroke-width="1.5"/>' +
-        '<text x="224" y="208" text-anchor="middle" font-size="11" fill="var(--ink-2)">Volume V</text>' +
-        '<text x="20" y="106" text-anchor="middle" font-size="11" fill="var(--ink-2)" transform="rotate(-90 20 106)">Pressure P</text>' +
-        '<rect x="100" y="54" width="240" height="86" fill="#2563eb" fill-opacity="0.16" stroke="#2563eb" stroke-width="2.6"/>' +
-        '<text x="90" y="148" text-anchor="end" font-size="11" font-weight="700" fill="var(--ink)">A</text>' +
-        '<text x="90" y="52" text-anchor="end" font-size="11" font-weight="700" fill="var(--ink)">B</text>' +
-        '<text x="348" y="52" font-size="11" font-weight="700" fill="var(--ink)">C</text>' +
-        '<text x="348" y="148" font-size="11" font-weight="700" fill="var(--ink)">D</text>' +
-        '<text x="48" y="144" text-anchor="end" font-size="10" fill="var(--ink-2)">P₀</text>' +
-        '<text x="48" y="58" text-anchor="end" font-size="10" fill="var(--ink-2)">3P₀</text>' +
-        '<text x="100" y="198" text-anchor="middle" font-size="10" fill="var(--ink-2)">V₀</text>' +
-        '<text x="340" y="198" text-anchor="middle" font-size="10" fill="var(--ink-2)">7V₀</text>' +
-        '<text x="220" y="45" text-anchor="middle" font-size="10" font-weight="700" fill="#dc2626">B → C (isobaric expansion)</text>' +
-        '<text x="220" y="102" text-anchor="middle" font-size="11" font-weight="700" fill="#2563eb">Clockwise cycle · Wnet = 12 P₀V₀</text>' +
-        '<text x="220" y="156" text-anchor="middle" font-size="10" fill="var(--ink-2)">D → A (isobaric compression)</text>' +
-        '</svg>',
+        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 220" role="img" aria-label="Clockwise rectangular thermodynamic cycle ABCD on a pressure-volume graph between pressure P0 and 3 P0 and between volume V0 and 7 V0, with an arrow on each side"><rect x="4" y="4" width="412" height="212" rx="10" fill="var(--surface-2)" stroke="var(--line)" stroke-width="1.2"/><line x1="60" y1="184" x2="392" y2="184" stroke="var(--ink)" stroke-width="1.5"/><line x1="60" y1="184" x2="60" y2="24" stroke="var(--ink)" stroke-width="1.5"/><text x="220" y="210" text-anchor="middle" font-size="11" fill="var(--ink-2)">Volume V</text><text x="20" y="106" text-anchor="middle" font-size="11" fill="var(--ink-2)" transform="rotate(-90 20 106)">Pressure P</text><rect x="100" y="55" width="240" height="86" fill="#2563eb" fill-opacity="0.16" stroke="#2563eb" stroke-width="2.6"/><polygon points="100.0,90.0 106.8,103.5 93.2,103.5" fill="#2563eb"/><polygon points="230.0,55.0 216.5,61.8 216.5,48.2" fill="#2563eb"/><polygon points="340.0,106.0 333.2,92.5 346.8,92.5" fill="#2563eb"/><polygon points="210.0,141.0 223.5,134.2 223.5,147.8" fill="#2563eb"/><text x="92" y="155" text-anchor="end" font-size="11" font-weight="700" fill="var(--ink)">A</text><text x="92" y="51" text-anchor="end" font-size="11" font-weight="700" fill="var(--ink)">B</text><text x="348" y="51" font-size="11" font-weight="700" fill="var(--ink)">C</text><text x="348" y="155" font-size="11" font-weight="700" fill="var(--ink)">D</text><line x1="60" y1="141" x2="100" y2="141" stroke="var(--line)" stroke-width="1" stroke-dasharray="3 3"/><text x="54" y="145" text-anchor="end" font-size="10" fill="var(--ink-2)">P₀</text><line x1="60" y1="55" x2="100" y2="55" stroke="var(--line)" stroke-width="1" stroke-dasharray="3 3"/><text x="54" y="59" text-anchor="end" font-size="10" fill="var(--ink-2)">3P₀</text><line x1="100" y1="141" x2="100" y2="184" stroke="var(--line)" stroke-width="1" stroke-dasharray="3 3"/><text x="100" y="197" text-anchor="middle" font-size="10" fill="var(--ink-2)">V₀</text><line x1="340" y1="141" x2="340" y2="184" stroke="var(--line)" stroke-width="1" stroke-dasharray="3 3"/><text x="340" y="197" text-anchor="middle" font-size="10" fill="var(--ink-2)">7V₀</text><text x="220" y="45" text-anchor="middle" font-size="10" font-weight="700" fill="#dc2626">B → C (isobaric expansion)</text><text x="220" y="102" text-anchor="middle" font-size="11" font-weight="700" fill="#2563eb">Clockwise cycle</text><text x="220" y="158" text-anchor="middle" font-size="10" fill="var(--ink-2)">D → A (isobaric compression)</text></svg>',
       question:
-        "An ideal **monatomic** gas executes the clockwise rectangular cycle {{A -> B -> C -> D -> A}} shown above, with {{A(V_0, P_0)}}, {{B(V_0, 3 P_0)}}, {{C(7 V_0, 3 P_0)}}, and {{D(7 V_0, P_0)}}. Calculate the thermal efficiency of this heat engine as a percentage.",
+        "An ideal **monatomic** gas executes the clockwise rectangular cycle {{A -> B -> C -> D -> A}} shown below, with {{A(V_0, P_0)}}, {{B(V_0, 3 P_0)}}, {{C(7 V_0, 3 P_0)}}, and {{D(7 V_0, P_0)}}. Calculate the thermal efficiency of this heat engine as a percentage.",
       answer: { type: "number", value: 25, display: "25%" },
       traps: [
         {
@@ -1635,7 +1604,7 @@ export const practice: TopicPractice = {
           keywords: ["δs_total = 0", "useful", "converts"],
         },
         {
-          point: "Deduces that final temperature is lower than 300 K (specifically geometric mean √(400×200) ≈ 283 K).",
+          point: "Deduces that the final temperature is lower than 300 K (the exact value, the geometric mean √(400×200) ≈ 283 K, is not required).",
           keywords: ["geometric", "283", "lower"],
         },
         {
@@ -1662,7 +1631,7 @@ export const practice: TopicPractice = {
         {
           band: "5–6",
           marks: [5, 6],
-          descriptor: "Masterful synthesis integrating First Law (300 K), differential entropy inequality (irreversibility), and zero-entropy-generation Carnot work extraction down to the geometric mean (283 K).",
+          descriptor: "Masterful synthesis integrating First Law (300 K), entropy inequality (irreversibility), and zero-entropy-generation Carnot work extraction to a final temperature below 300 K.",
         },
       ],
       hints: [

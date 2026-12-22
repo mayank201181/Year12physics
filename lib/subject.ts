@@ -65,7 +65,7 @@ Safety and scope:
   vaultTitle: "IB Physics Data Booklet & Mark-Savers",
   vaultShort: "Data Booklet",
   vaultIcon: "📘",
-  vaultBlurb: "Official Themes A–E formulas (SL & HL), SI constants, uncertainty propagation rules, and IB examiner mark-savers.",
+  vaultBlurb: "Themes A–E formulas (SL & HL), SI constants, uncertainty propagation rules and mark-savers. Some of these formulas are not printed in the official Data Booklet, so check your own copy and learn the rest.",
   vaultSearchPlaceholder: "Filter e.g. SUVAT, Carnot, Faraday, Bohr, uncertainty…",
   examTitle: "IB Physics Mock Papers (Paper 1A, 1B & Paper 2)",
   examShort: "Mock Papers",
@@ -99,10 +99,10 @@ export const VAULT_QUICK_CARDS: readonly VaultQuickCard[] = [
     badge: "Data Booklet",
     level: "SL",
     lines: [
-      "`g = 9.81 m s⁻²` · `c = 3.00 × 10⁸ m s⁻¹` · `G = 6.67 × 10⁻¹¹ N m² kg⁻²`",
+      "`g = 9.8 m s⁻²` (if a question gives `9.81`, use that) · `c = 3.00 × 10⁸ m s⁻¹` · `G = 6.67 × 10⁻¹¹ N m² kg⁻²`",
       "`k_B = 1.38 × 10⁻²³ J K⁻¹` · `R = 8.31 J mol⁻¹ K⁻¹` · `N_A = 6.02 × 10²³ mol⁻¹`",
       "`e = 1.60 × 10⁻¹⁹ C` · `h = 6.63 × 10⁻³⁴ J s` · `σ = 5.67 × 10⁻⁸ W m⁻² K⁻⁴`",
-      "7 SI base units: `kg, m, s, A, K, mol, cd`. Always convert `°C → K` (`+ 273.15`) and `eV → J` (`× 1.60 × 10⁻¹⁹`) before plugging into formulas!",
+      "7 SI base units: `kg, m, s, A, K, mol, cd`. Always convert `°C → K` (`+ 273`) and `eV → J` (`× 1.60 × 10⁻¹⁹`) before plugging into formulas!",
     ],
   },
   {
@@ -133,7 +133,7 @@ export const VAULT_QUICK_CARDS: readonly VaultQuickCard[] = [
     lines: [
       "**Potentials (D.1–D.2):** `V_g = −GM/r` · `v_esc = √(2GM/r)` · `V_e = kq/r` · `g = −ΔV_g/Δr`, `E = −ΔV_e/Δr`.",
       "**Induction (D.4):** `Φ = BA cos θ` · `ε = −N ΔΦ/Δt` · motional EMF `ε = BvL`.",
-      "**Quantum & Nuclear (E.2–E.3):** `hf = Φ + E_k,max` · `λ = h/p` · `R = R₀ A^(1/3)` · `N = N₀ e^(−λt)` · `T_½ = ln 2 / λ`.",
+      "**Atomic, Quantum & Nuclear (E.1–E.3):** `hf = Φ + E_k,max` · `λ = h/p` · `R = R₀ A^(1/3)` · `N = N₀ e^(−λt)` · `T_½ = ln 2 / λ`.",
     ],
   },
 ];

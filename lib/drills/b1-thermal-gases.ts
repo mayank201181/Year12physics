@@ -37,13 +37,13 @@ export const drills: Drill[] = [
           const sub = rng.pick(SUBSTANCES);
           const m = rng.pick([0.2, 0.25, 0.4, 0.5, 0.8, 1.0, 1.5, 2.0, 2.5]);
           const t1 = rng.int(10, 35);
-          const dT = rng.int(15, 60);
+          const dT = rng.int(15, sub.name === "ethanol" ? 40 : 60); // ethanol boils at 78 °C
           const t2 = t1 + dT;
           const ans = clean(m * sub.c * dT);
           const trapT2 = clean(m * sub.c * t2);
           return {
             prompt: `A **${num(m)} kg** sample of ${sub.name} ({{c = ${sub.c}}} J kg⁻¹ K⁻¹) is heated from **${t1} °C** to **${t2} °C**. Calculate the thermal energy absorbed in joules.`,
-            answer: { type: "number", value: ans, display: `${num(ans)} J` },
+            answer: { type: "number", value: ans, tolerance: roundTo(ans * 0.005, 3), display: `${num(ans)} J` },
             traps: [
               {
                 spec: { type: "number", value: trapT2 },
@@ -64,7 +64,7 @@ export const drills: Drill[] = [
           const ans = roundTo(m * item.L, 1);
           return {
             prompt: `Calculate the thermal energy, in kilojoules (kJ), required to completely ${item.verb} **${num(m)} kg** of ${item.substance} ({{${item.symbol} = ${item.L}}} kJ kg⁻¹).`,
-            answer: { type: "number", value: ans, display: `${num(ans)} kJ` },
+            answer: { type: "number", value: ans, tolerance: roundTo(ans * 0.005, 3), display: `${num(ans)} kJ` },
             hint: `During a phase change at constant temperature, use {{Q = m ${item.symbol}}}.`,
             solution: [
               `Apply {{Q = m ${item.symbol} = ${num(m)} * ${item.L} = ${num(ans)}}} kJ.`,
@@ -162,7 +162,7 @@ export const drills: Drill[] = [
         const ans = roundTo(q1 + q2, 2);
         return {
           prompt: `Calculate the total thermal energy, in kilojoules (kJ), required to warm **${num(m)} kg** of liquid water from **${t1} °C** to **100 °C** ({{c = 4.20}} kJ kg⁻¹ K⁻¹) and then completely boil it into steam ({{L_v = 2260}} kJ kg⁻¹).`,
-          answer: { type: "number", value: ans, tolerance: 0.5, display: `${num(ans)} kJ` },
+          answer: { type: "number", value: ans, tolerance: Math.max(0.5, roundTo(ans * 0.005, 2)), display: `${num(ans)} kJ` },
           traps: [
             {
               spec: { type: "number", value: q1, tolerance: 0.5 },
@@ -228,7 +228,7 @@ export const drills: Drill[] = [
         const trapNo4 = clean(LY * rFac * rFac * tFac);
         return {
           prompt: `Blackbody Star Y has luminosity **${LY} × 10²⁶ W**. Blackbody Star X has **${rFac}×** the radius of Star Y and **${num(tFac)}×** the Kelvin surface temperature of Star Y. Calculate the luminosity of Star X in units of **10²⁶ W** (enter just the numerical coefficient).`,
-          answer: { type: "number", value: ans, display: `${num(ans)}` },
+          answer: { type: "number", value: ans, tolerance: roundTo(ans * 0.005, 3), display: `${num(ans)}` },
           traps:
             trapNo4 !== ans
               ? [
@@ -328,7 +328,7 @@ export const drills: Drill[] = [
         const V2 = clean(V1 * mult);
         return {
           prompt: `A flexible balloon contains **${num(V1)} L** of ideal gas at **${T1} K** and constant atmospheric pressure. Its temperature changes to **${T2} K**. Calculate the new volume in litres (L).`,
-          answer: { type: "number", value: V2, display: `${num(V2)} L` },
+          answer: { type: "number", value: V2, tolerance: roundTo(V2 * 0.005, 3), display: `${num(V2)} L` },
           hint: "At constant pressure, Charles's law gives {{V_1 / T_1 = V_2 / T_2}}.",
           solution: [
             `{{V_2 = V_1 (T_2 / T_1) = ${num(V1)} * (${T2} / ${T1}) = ${num(V2)}}} L.`,
@@ -362,7 +362,7 @@ export const drills: Drill[] = [
           }
           return {
             prompt: `A fixed mass of ideal gas occupies **${num(V1)} L** at **${P1} kPa** and **${num(t1C)} °C**. Its volume becomes **${V2} L** at **${num(t2C)} °C**. Taking {{T / "K" = t / "°C" + 273}}, calculate the new pressure in kPa.`,
-            answer: { type: "number", value: P2, display: `${num(P2)} kPa` },
+            answer: { type: "number", value: P2, tolerance: roundTo(P2 * 0.005, 3), display: `${num(P2)} kPa` },
             traps: traps.length ? traps : undefined,
             hint: "Convert both temperatures to Kelvin first, then apply {{(P_1 V_1) / T_1 = (P_2 V_2) / T_2}}.",
             solution: [
@@ -541,7 +541,7 @@ export const drills: Drill[] = [
           const W = clean(P_kPa * dv_L); // kPa * L = J!
           return {
             prompt: `An ideal gas at constant pressure **${P_kPa} kPa** expands isobarically from **${num(clean(v1_L / 1000))} m³** to **${num(clean(v2_L / 1000))} m³**. Calculate the mechanical work {{W}} done by the gas in joules.`,
-            answer: { type: "number", value: W, display: `${W} J` },
+            answer: { type: "number", value: W, tolerance: roundTo(W * 0.005, 3), display: `${W} J` },
             traps: [
               {
                 spec: { type: "number", value: clean(P_kPa * v2_L) },
@@ -598,7 +598,7 @@ export const drills: Drill[] = [
           const Q = clean(2.5 * W);
           return {
             prompt: `An ideal **monatomic** gas expands isobarically at constant pressure **${P_kPa} kPa** from **${num(clean(v1_L / 1000))} m³** to **${num(clean(v2_L / 1000))} m³**. Calculate the total thermal energy {{Q}} supplied to the gas in joules.`,
-            answer: { type: "number", value: Q, display: `${Q} J` },
+            answer: { type: "number", value: Q, tolerance: roundTo(Q * 0.005, 3), display: `${Q} J` },
             traps: [
               {
                 spec: { type: "number", value: W },
@@ -697,7 +697,7 @@ export const drills: Drill[] = [
           const action = expand ? `expands adiabatically to **${vFactor} times** its initial volume` : `is compressed adiabatically to **1/${vFactor}** of its initial volume`;
           return {
             prompt: `An ideal monatomic gas initially at **${T1} K** ${action}. Using {{P V^(5/3) = "const"}} and the ideal gas law, calculate its final Kelvin temperature.`,
-            answer: { type: "number", value: T2, display: `${T2} K` },
+            answer: { type: "number", value: T2, tolerance: roundTo(T2 * 0.005, 3), display: `${T2} K` },
             hint: "Eliminate {{P}} using {{P V = n R T}} to obtain {{T V^(2/3) = \"const\"}}.",
             solution: [
               `Combining {{P V^(5/3) = "const"}} with {{P = n R T / V}} gives {{T V^(2/3) = "const"}}.`,
@@ -743,7 +743,7 @@ export const drills: Drill[] = [
           : `a clockwise rectangular cycle between pressures **${p1} kPa** and **${p2} kPa** and between volumes **${num(clean(v1L / 1000))} m³** and **${num(clean(v2L / 1000))} m³**`;
         return {
           prompt: `An ideal gas completes ${shapeDesc} on a {{P}}–{{V}} diagram. Calculate the net work done BY the gas in one cycle in kilojoules (kJ).`,
-          answer: { type: "number", value: ans, display: `${num(ans)} kJ` },
+          answer: { type: "number", value: ans, tolerance: roundTo(ans * 0.005, 3), display: `${num(ans)} kJ` },
           traps: isTriangle
             ? [
                 {

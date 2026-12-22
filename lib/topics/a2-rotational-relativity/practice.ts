@@ -421,7 +421,7 @@ export const practice: TopicPractice = {
             "Relate the tuck to moment of inertia {{I = Σmr^2}}, then trace {{L = Iω}} and {{E_k = L^2/(2I)}}.",
           ],
           modelAnswer:
-            "During flight, gravity acts through the diver's centre of mass so the net external torque is zero and total angular momentum L = Iω remains constant. Pulling limbs closer to the rotation axis reduces r for body segments, decreasing the moment of inertia I = Σmr². Because L = Iω is constant and I decreases, the diver's angular velocity ω increases proportionally. Since rotational kinetic energy is E_k = L²/(2I), decreasing I at constant L causes rotational kinetic energy to increase; this additional mechanical energy comes from internal chemical work performed by the diver's muscles pulling limbs inward.",
+            "During flight, gravity acts through the diver's centre of mass so the net external torque is zero and total angular momentum L = Iω remains constant. Pulling limbs closer to the rotation axis reduces r for body segments, decreasing the moment of inertia I = Σmr². Because L = Iω is constant and I decreases, the diver's angular velocity ω increases proportionally. Since rotational kinetic energy is E_k = L²/(2I), decreasing I at constant L causes rotational kinetic energy to increase; this additional mechanical energy comes from chemical energy in the diver's muscles, which do internal work pulling the limbs inward.",
           markScheme: [
             {
               point: "States zero net external torque (gravity acts through CM) so angular momentum L stays constant.",
@@ -639,7 +639,7 @@ export const practice: TopicPractice = {
           strategy: "Coupled rolling dynamics and no-slip threshold",
           marks: 6,
           question:
-            "A uniform solid sphere ({{I = (2/5)mR^2}}) rolls without slipping down a rough incline at angle {{θ}} to the horizontal. (a) Derive expressions for its centre-of-mass acceleration {{a}} and the static friction force {{f_s}} in terms of {{m}}, {{g}}, and {{θ}}. (b) Deduce the minimum coefficient of static friction {{μ_s}} required to prevent slipping, and explain what happens to {{a}} and rotation if the incline becomes completely frictionless.",
+            "A uniform solid sphere ({{I = (2/5)mR^2}}) rolls without slipping down a rough incline at angle {{θ}} to the horizontal. (a) Derive expressions for its centre-of-mass acceleration {{a}} and the static friction force {{f_s}} in terms of {{m}}, {{g}}, and {{θ}}. (b) Deduce the minimum coefficient of static friction {{μ_s}} required to prevent slipping, and explain what happens to {{a}} and to the rotation if the sphere is instead released from rest on a completely frictionless incline.",
           hints: [
             "Write {{mg sin θ - f_s = ma}} and {{f_s R = I α}} together with the no-slip link {{a = R α}}.",
             "For part (b), compare {{f_s}} with the maximum available static friction {{μ_s mg cos θ}}.",
@@ -811,20 +811,20 @@ export const practice: TopicPractice = {
             "Classically, muons would travel only vτ₀ ≈ 0.995 × 3.00 × 10⁸ × 2.2 × 10⁻⁶ ≈ 660 m before decaying, far less than 10 km, so almost none would survive. (a) In Earth's frame, the moving muon's clock undergoes time dilation to τ = γτ₀ ≈ 10 × 2.2 = 22 μs, extending its mean range to vτ ≈ 6.6 km, comparable to the 10 km altitude so many reach the surface. (b) In the muon's rest frame, its lifetime stays 2.2 μs, but the 10 km atmosphere rushing past undergoes length contraction to L = L₀/γ ≈ 10 / 10 = 1.0 km, which passes the muon in about 3.3 μs—yielding the exact same survival fraction.",
           markScheme: [
             {
-              point: "Notes classical range (~660 m) is far smaller than 10 km.",
-              keywords: ["660", "657", "classically", "far less"],
+              point: "(a) Earth frame: the moving muon's lifetime is time-dilated to τ = γτ₀ ≈ 22 μs.",
+              keywords: ["time dilation","22"],
             },
             {
-              point: "Earth frame: invokes time dilation τ = γτ₀ ≈ 22 μs (range ~6.6 km).",
-              keywords: ["time dilation", "22", "6.6"],
+              point: "(a) Uses this to explain survival: mean range vτ ≈ 6.6 km, comparable with 10 km (or the trip of ≈ 34 μs is only about 1.5 dilated lifetimes), instead of only ≈ 660 m without dilation.",
+              keywords: ["6.6 km","660","1.5"],
             },
             {
-              point: "Muon frame: lifetime stays 2.2 μs while atmosphere undergoes length contraction to L = L₀/γ ≈ 1.0 km.",
+              point: "(b) Muon frame: lifetime stays 2.2 μs but the atmosphere is length-contracted to L₀/γ ≈ 1.0 km.",
               keywords: ["length contraction", "1.0 km", "1 km", "remains 2.2", "stays 2.2"],
             },
             {
-              point: "Concludes both inertial frames predict the same physical survival fraction.",
-              keywords: ["same survival", "same fraction", "3.3"],
+              point: "(b) Uses this to explain survival: the contracted atmosphere passes in ≈ 3.3 μs (about 1.5 lifetimes), so a large fraction survives, the same as in Earth's frame.",
+              keywords: ["3.3","same survival","same fraction"],
             },
           ],
           markbands: [
@@ -1382,7 +1382,7 @@ export const practice: TopicPractice = {
           keywords: ["lines of simultaneity", "slope", "flip"],
         },
         {
-          point: "Explains the pivot jumps across missing Earth years (1.8 yr to 8.2 yr, i.e. 6.4 yr), keeping both frames consistent.",
+          point: "Explains that this flip skips over several years of Earth time (1.8 yr to 8.2 yr, about 6.4 yr; the figures are not required), so both twins agree that B is younger.",
           keywords: ["6.4", "pivot", "self-consistent"],
         },
       ],

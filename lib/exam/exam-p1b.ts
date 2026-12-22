@@ -44,7 +44,7 @@ const SVG_PENDULUM_GRAPH =
   '<circle cx="390" cy="124.2" r="3.5"/><circle cx="470" cy="89.1" r="3.5"/>' +
   "</g>" +
   '<g font-family="system-ui, sans-serif" font-size="11">' +
-  '<rect x="82" y="52" width="176" height="62" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>' +
+  '<rect x="82" y="52" width="190" height="62" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>' +
   '<line x1="92" y1="68" x2="118" y2="68" stroke="#2563eb" stroke-width="2.4"/><text x="125" y="72" fill="#0f172a">Best fit (m = 4.02 s² m⁻¹)</text>' +
   '<line x1="92" y1="86" x2="118" y2="86" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="5,3"/><text x="125" y="90" fill="#0f172a">Max grad (4.53 s² m⁻¹)</text>' +
   '<line x1="92" y1="104" x2="118" y2="104" stroke="#059669" stroke-width="1.6" stroke-dasharray="5,3"/><text x="125" y="108" fill="#0f172a">Min grad (3.53 s² m⁻¹)</text>' +
@@ -88,7 +88,7 @@ const SVG_EMF_GRAPH =
   '<circle cx="390" cy="139.5" r="3.4"/><circle cx="470" cy="157.5" r="3.4"/>' +
   "</g>" +
   '<g font-family="system-ui, sans-serif" font-size="11">' +
-  '<rect x="86" y="190" width="208" height="64" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>' +
+  '<rect x="86" y="190" width="228" height="64" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>' +
   '<line x1="96" y1="206" x2="122" y2="206" stroke="#2563eb" stroke-width="2.4"/><text x="129" y="210" fill="#0f172a">Best fit: (0.00, 9.0) to (2.00, 5.0)</text>' +
   '<line x1="96" y1="224" x2="122" y2="224" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="5,3"/><text x="129" y="228" fill="#0f172a">Steepest line (m = −2.25 Ω)</text>' +
   '<line x1="96" y1="242" x2="122" y2="242" stroke="#059669" stroke-width="1.5" stroke-dasharray="5,3"/><text x="129" y="246" fill="#0f172a">Shallowest line (m = −1.75 Ω)</text>' +
@@ -121,18 +121,18 @@ const SVG_INVERSE_SQUARE_GRAPH =
   '<line x1="70" y1="257.4" x2="470" y2="67.5" stroke="#059669" stroke-width="1.5" stroke-dasharray="6,4"/>' +
   '<line x1="70" y1="261.0" x2="470" y2="58.5" stroke="#2563eb" stroke-width="2.4"/>' +
   '<g stroke="#0f172a" stroke-width="1.5">' +
-  '<line x1="150" y1="211.5" x2="150" y2="229.5"/><line x1="145" y1="211.5" x2="155" y2="211.5"/><line x1="145" y1="229.5" x2="155" y2="229.5"/>' +
-  '<line x1="230" y1="171.0" x2="230" y2="189.0"/><line x1="225" y1="171.0" x2="235" y2="171.0"/><line x1="225" y1="189.0" x2="235" y2="189.0"/>' +
-  '<line x1="310" y1="130.5" x2="310" y2="148.5"/><line x1="305" y1="130.5" x2="315" y2="130.5"/><line x1="305" y1="148.5" x2="315" y2="148.5"/>' +
-  '<line x1="390" y1="90.0" x2="390" y2="108.0"/><line x1="385" y1="90.0" x2="395" y2="90.0"/><line x1="385" y1="108.0" x2="395" y2="108.0"/>' +
+  '<line x1="90" y1="247.9" x2="90" y2="253.8"/><line x1="85" y1="247.9" x2="95" y2="247.9"/><line x1="85" y1="253.8" x2="95" y2="253.8"/><line x1="150" y1="216.9" x2="150" y2="224.1"/><line x1="145" y1="216.9" x2="155" y2="216.9"/><line x1="145" y1="224.1" x2="155" y2="224.1"/>' +
+  '<line x1="230" y1="175.5" x2="230" y2="184.5"/><line x1="225" y1="175.5" x2="235" y2="175.5"/><line x1="225" y1="184.5" x2="235" y2="184.5"/>' +
+  '<line x1="310" y1="133.2" x2="310" y2="145.8"/><line x1="305" y1="133.2" x2="315" y2="133.2"/><line x1="305" y1="145.8" x2="315" y2="145.8"/>' +
+  '<line x1="390" y1="91.3" x2="390" y2="106.7"/><line x1="385" y1="91.3" x2="395" y2="91.3"/><line x1="385" y1="106.7" x2="395" y2="106.7"/>' +
   '<line x1="470" y1="49.5" x2="470" y2="67.5"/><line x1="465" y1="49.5" x2="475" y2="49.5"/><line x1="465" y1="67.5" x2="475" y2="67.5"/>' +
   "</g>" +
   '<g fill="#1e293b">' +
-  '<circle cx="150" cy="220.5" r="3.5"/><circle cx="230" cy="180.0" r="3.5"/><circle cx="310" cy="139.5" r="3.5"/>' +
-  '<circle cx="390" cy="99.0" r="3.5"/><circle cx="470" cy="58.5" r="3.5"/>' +
+  '<circle cx="90" cy="250.9" r="2.3"/><circle cx="150" cy="220.5" r="2.3"/><circle cx="230" cy="180.0" r="2.3"/><circle cx="310" cy="139.5" r="2.3"/>' +
+  '<circle cx="390" cy="99.0" r="2.3"/><circle cx="470" cy="58.5" r="2.3"/>' +
   "</g>" +
   '<g font-family="system-ui, sans-serif" font-size="11">' +
-  '<rect x="82" y="52" width="198" height="64" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>' +
+  '<rect x="82" y="52" width="216" height="64" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>' +
   '<line x1="92" y1="68" x2="118" y2="68" stroke="#2563eb" stroke-width="2.4"/><text x="125" y="72" fill="#0f172a">Best fit: (0.0, 1.0) to (4.0, 19.0)</text>' +
   '<line x1="92" y1="86" x2="118" y2="86" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="5,3"/><text x="125" y="90" fill="#0f172a">Max grad (4.78 W)</text>' +
   '<line x1="92" y1="104" x2="118" y2="104" stroke="#059669" stroke-width="1.5" stroke-dasharray="5,3"/><text x="125" y="108" fill="#0f172a">Min grad (4.22 W)</text>' +
@@ -145,7 +145,7 @@ export const paper: ExamPaper = {
   paperType: "Paper 1B · Data-Based & Experimental",
   level: "SL",
   calculator: true,
-  minutes: 45,
+  minutes: 50,
   questions: [
     // ================= INVESTIGATION 1: PENDULUM (Q01–Q05) =================
     {
@@ -215,7 +215,7 @@ export const paper: ExamPaper = {
       strategy: "Linearize T = 2π√(l/g) to T² = (4π²/g) l and equate gradient to 4π²/g",
       diagram: SVG_PENDULUM_GRAPH,
       question:
-        "**Investigation 1 (continued):** The student plots `T²` against pendulum length `l` as shown above. The blue line of best fit passes through `(0.00, 0.00)` and `(1.00, 4.02)` with gradient `m = 4.02 s² m⁻¹`. Using `T = 2π {{sqrt(l/g)}}`, determine the experimental value of gravitational field strength `g`, to 3 significant figures (in `m s⁻²`).",
+        "**Investigation 1 (continued):** The student plots `T²` against pendulum length `l` as shown below. The blue line of best fit passes through `(0.00, 0.00)` and `(1.00, 4.02)` with gradient `m = 4.02 s² m⁻¹`. Using {{T = 2π sqrt(l/g)}}, determine the experimental value of gravitational field strength `g`, to 3 significant figures (in `m s⁻²`).",
       answer: { type: "number", value: 9.82, tolerance: 0.05, display: "9.82 m s⁻²" },
       traps: [
         {
@@ -228,13 +228,13 @@ export const paper: ExamPaper = {
         },
       ],
       hints: [
-        "Square both sides of `T = 2π {{sqrt(l/g)}}` to express `T²` linearly in terms of `l`.",
-        "Identify the gradient of `T²` vs `l` as `m = {{4 pi^2 / g}}`.",
-        "Solve `g = {{4 pi^2 / 4.02}}`.",
+        "Square both sides of {{T = 2π sqrt(l/g)}} to express `T²` linearly in terms of `l`.",
+        "Identify the gradient of `T²` vs `l` as {{m = (4 pi^2)/g}}.",
+        "Solve {{g = (4 pi^2)/4.02}}.",
       ],
       solution: [
-        "Squaring `T = 2π {{sqrt(l/g)}}` yields `T² = ({{4 pi^2 / g}}) l`, so gradient `m = {{4 pi^2 / g}}`.",
-        "Rearranging: `g = {{4 pi^2 / m}} = 39.478 / 4.02 = 9.8205 m s⁻² ≈ 9.82 m s⁻²`.",
+        "Squaring {{T = 2π sqrt(l/g)}} yields {{T^2 = ((4 pi^2)/g) l}}, so gradient {{m = (4 pi^2)/g}}.",
+        "Rearranging: {{g = (4 pi^2)/m = 39.478/4.02}} {{= 9.8205 m s^(-2) ≈ 9.82 m s^(-2)}}.",
       ],
       commonError: "Using `2π / m` instead of `4π² / m` by forgetting to square the `2π` factor.",
     },
@@ -247,6 +247,7 @@ export const paper: ExamPaper = {
       difficulty: "core",
       commandTerm: "Calculate",
       strategy: "Gradient uncertainty Δm = (m_max − m_min) / 2 rounded to 1 s.f.",
+      diagram: SVG_PENDULUM_GRAPH,
       question:
         "**Investigation 1 (continued):** From the dashed extreme lines passing through all error bars on the `T²` against `l` graph, the maximum acceptable gradient is `m_max = 4.53 s² m⁻¹` and the minimum acceptable gradient is `m_min = 3.53 s² m⁻¹`. Calculate the absolute uncertainty `Δm` in the gradient, rounded to 1 significant figure (in `s² m⁻¹`).",
       answer: { type: "number", value: 0.5, tolerance: 0.02, display: "0.5" },
@@ -314,7 +315,7 @@ export const paper: ExamPaper = {
       strategy: "Compare V = ε − Ir with y = c + mx so r = −gradient",
       diagram: SVG_EMF_GRAPH,
       question:
-        "**Investigation 2 (Cell EMF & Internal Resistance):** A student measures the terminal potential difference `V` of a DC power cell as a function of load current `I`, producing the graph above. The blue line of best fit passes through `(0.00 A, 9.0 V)` and `(2.00 A, 5.0 V)`. Determine the internal resistance `r` of the cell (in `Ω`, to 2 significant figures).",
+        "**Investigation 2 (Cell EMF & Internal Resistance):** A student measures the terminal potential difference `V` of a DC power cell as a function of load current `I`, producing the graph below. The blue line of best fit passes through `(0.00 A, 9.0 V)` and `(2.00 A, 5.0 V)`. Determine the internal resistance `r` of the cell (in `Ω`, to 2 significant figures).",
       answer: { type: "number", value: 2.0, tolerance: 0.05, display: "2.0 Ω" },
       traps: [
         {
@@ -411,6 +412,7 @@ export const paper: ExamPaper = {
       commandTerm: "Explain",
       marks: 3,
       strategy: "Use error-bar criterion for linearity and analyse non-ideal meter loading",
+      diagram: SVG_EMF_GRAPH,
       question:
         "**Investigation 2 (continued):** Explain why the plotted `V` against `I` graph supports a linear relationship `V = ε − Ir`, and explain how the measured `y`-intercept would change if the voltmeter had a relatively low internal resistance (non-ideal voltmeter) connected directly across the cell terminals.",
       hints: [
@@ -445,26 +447,26 @@ export const paper: ExamPaper = {
       difficulty: "core",
       commandTerm: "Suggest",
       marks: 2,
-      strategy: "Link continuous high current to Joule heating and cell depletion",
+      strategy: "Link a large, continuous current to the cell running down",
       question:
-        "**Investigation 2 (continued):** When the student extended the experiment to higher currents (`I > 2.0 A`) while leaving the switch closed continuously for several minutes, the plotted points curved slightly downward below the straight line. Suggest one physical cause for this downward curvature and one practical procedural improvement.",
+        "**Investigation 2 (continued):** When the student extended the experiment to higher currents (`I > 2.0 A`) while leaving the switch closed continuously for several minutes, the plotted points on the `V` against `I` graph for the cell curved slightly downward, below the straight line. Suggest one physical cause for this downward curvature and one practical procedural improvement.",
       hints: [
         "Consider what happens to the temperature and chemical state of a cell carrying large currents for several minutes.",
         "How can you prevent the cell from heating up or discharging between consecutive readings?",
       ],
       modelAnswer:
-        "Sustained large current causes Joule heating (`I²r`) and chemical depletion inside the cell, which increases its internal resistance `r` (or drops its EMF `ε`) so terminal voltage falls faster than predicted. To minimise this effect, the student should open the switch immediately between readings to let the cell cool and avoid draining it.",
+        "A large current drawn for several minutes runs the cell down: its reactants are used up and reaction products build up around the electrodes. Its internal resistance `r` rises and its EMF `ε` falls, so the terminal p.d. drops below the value that `V = ε − Ir` predicts. (The cell also warms up, which is another reason why `r` does not stay constant.) To reduce this, the student should close the switch only long enough to take each reading and open it between readings, so that the cell can recover and is not drained.",
       markScheme: [
         {
-          point: "Identifies Joule heating / temperature rise or chemical depletion raising internal resistance `r` (or lowering `ε`).",
-          keywords: ["heating", "temperature", "depletion", "increases"],
+          point: "Identifies that the large current, drawn for several minutes, changes the cell: it runs down (its reactants are used up), so `r` rises or `ε` falls. Also accept: the cell heats up, so `r` does not stay constant.",
+          keywords: ["runs down","run down","running down","used up","polaris","deplet","discharg","heats","heating","temperature"],
         },
         {
           point: "Proposes opening the switch between measurements / taking readings rapidly / allowing cooling time.",
           keywords: ["open the switch", "cool", "between readings", "switch off"],
         },
       ],
-      commonError: "Suggesting 'repeat and average' — repeating does not remove a systematic heating drift unless the circuit is disconnected between readings.",
+      commonError: "Suggesting 'repeat and average' — repeating does not remove a systematic drift unless the circuit is disconnected between readings.",
     },
 
     // ================= INVESTIGATION 3: INVERSE SQUARE & UNCERTAINTIES (Q11–Q15) =====
@@ -479,7 +481,7 @@ export const paper: ExamPaper = {
       strategy: "Extract gradient m = P/(4π) from linearized I vs 1/d² graph",
       diagram: SVG_INVERSE_SQUARE_GRAPH,
       question:
-        "**Investigation 3 (Inverse-Square Law & Data Analysis):** A student tests `I = P / (4π d²)` for a small isotropic lamp by plotting measured light intensity `I` against `1/d²` as shown above. The blue line of best fit passes through `(0.0 m⁻², 1.0 W m⁻²)` and `(4.0 m⁻², 19.0 W m⁻²)`. Determine the optical power output `P` of the lamp, to 3 significant figures (in `W`).",
+        "**Investigation 3 (Inverse-Square Law & Data Analysis):** A student tests `I = P / (4π d²)` for a small isotropic lamp by plotting measured light intensity `I` against `1/d²` as shown below. The blue line of best fit passes through `(0.0 m⁻², 1.0 W m⁻²)` and `(4.0 m⁻², 19.0 W m⁻²)`. Determine the optical power output `P` of the lamp, to 3 significant figures (in `W`).",
       answer: { type: "number", value: 56.5, tolerance: 0.3, display: "56.5 W" },
       traps: [
         {
@@ -498,7 +500,7 @@ export const paper: ExamPaper = {
       ],
       solution: [
         "Best-fit gradient: `m = (19.0 − 1.0) / (4.0 − 0.0) = 18.0 / 4.0 = 4.50 W`.",
-        "Since `I = (P / 4π)(1/d²) + I_bg`, we have `P = 4π m = 4π × 4.50 = 56.55 W ≈ 56.5 W`.",
+        "Since `I = (P / 4π)(1/d²) + I_bg`, we have `P = 4π m = 4π × 4.50 = 56.549 W ≈ 56.5 W`.",
       ],
       commonError: "Computing gradient as `y/x = 19.0/4.0 = 4.75` and ignoring the non-zero vertical intercept `1.0 W m⁻²`.",
     },
@@ -509,9 +511,10 @@ export const paper: ExamPaper = {
       guideRef: "em-spectrum-intensity",
       level: "SL",
       difficulty: "core",
-      commandTerm: "Explain",
+      commandTerm: "Identify",
       marks: 3,
       strategy: "Check whether 0 lies within the intercept uncertainty range",
+      diagram: SVG_INVERSE_SQUARE_GRAPH,
       question:
         "**Investigation 3 (continued):** The line of best fit on the `I` against `1/d²` graph has a vertical intercept of `1.0 ± 0.4 W m⁻²`. Identify the type of error indicated by this intercept, suggest a likely physical cause in this laboratory setup, and state whether the raw data supports direct proportionality between `I` and `1/d²`.",
       hints: [
@@ -520,7 +523,7 @@ export const paper: ExamPaper = {
         "Check whether the origin `(0, 0)` falls within `1.0 ± 0.4` (`0.6` to `1.4 W m⁻²`).",
       ],
       modelAnswer:
-        "A non-zero intercept whose uncertainty range (`0.6` to `1.4 W m⁻²`) excludes zero indicates a systematic zero-offset error. A likely physical cause is stray ambient background light in the room reaching the sensor (or an uncalibrated dark-current offset in the lux meter). Because the best-fit line does not pass through the origin within experimental uncertainty, the raw measurements do not strictly confirm direct proportionality without first subtracting the background reading.",
+        "A non-zero intercept whose uncertainty range (`0.6` to `1.4 W m⁻²`) excludes zero indicates a systematic zero-offset error. A likely physical cause is stray ambient background light in the room reaching the sensor (or an uncalibrated dark-current offset in the light sensor). Because the best-fit line does not pass through the origin within experimental uncertainty, the raw measurements do not strictly confirm direct proportionality without first subtracting the background reading.",
       markScheme: [
         {
           point: "Identifies a systematic error (or zero-offset error).",
@@ -531,7 +534,7 @@ export const paper: ExamPaper = {
           keywords: ["ambient", "background", "stray", "dark-current", "uncalibrated"],
         },
         {
-          point: "States raw data does *not* support direct proportionality because the line misses the origin even within its uncertainty range.",
+          point: "States that the raw data do *not* support direct proportionality. (Reason, not required: the line misses the origin, even within its uncertainty range.)",
           keywords: ["not", "origin"],
         },
       ],
@@ -547,7 +550,7 @@ export const paper: ExamPaper = {
       commandTerm: "Calculate",
       strategy: "Combine percentage uncertainties for PV = constant",
       question:
-        "**Investigation 3 (Data Skills — Boyle's Law):** In a trapped-gas syringe experiment, the pressure reading `P = 1.04 × 10⁵ Pa` carries a percentage uncertainty of `2.0%`, while the volume reading is `V = 25.0 ± 0.5 cm³`. Calculate the percentage uncertainty in the product `PV`, to 2 significant figures (in `%`).",
+        "**Investigation 4 (Data Skills — Boyle's Law):** In a trapped-gas syringe experiment, the pressure reading `P = 1.04 × 10⁵ Pa` carries a percentage uncertainty of `2.0%`, while the volume reading is `V = 25.0 ± 0.5 cm³`. Calculate the percentage uncertainty in the product `PV`, to 2 significant figures (in `%`).",
       answer: { type: "number", value: 4.0, tolerance: 0.1, display: "4.0%" },
       traps: [
         {
@@ -575,7 +578,7 @@ export const paper: ExamPaper = {
       commandTerm: "Calculate",
       strategy: "Add fractional uncertainties for k = mg/x, convert to Δk, round to 1 s.f.",
       question:
-        "**Investigation 3 (Data Skills — Hooke's Law):** A student determines a spring constant `k = mg/x` by hanging a mass `m = 0.400 ± 0.004 kg` and measuring an extension `x = 0.080 ± 0.002 m` (take `g = 9.81 m s⁻²` with negligible uncertainty). Calculate the absolute uncertainty `Δk` in `k`, rounded to 1 significant figure (in `N m⁻¹`).",
+        "**Investigation 5 (Data Skills — Hooke's Law):** A student determines a spring constant `k = mg/x` by hanging a mass `m = 0.400 ± 0.004 kg` and measuring an extension `x = 0.080 ± 0.002 m` (take `g = 9.81 m s⁻²` with negligible uncertainty). Calculate the absolute uncertainty `Δk` in `k`, rounded to 1 significant figure (in `N m⁻¹`).",
       answer: { type: "number", value: 2, tolerance: 0.05, display: "2 N m⁻¹" },
       traps: [
         {
@@ -606,11 +609,11 @@ export const paper: ExamPaper = {
       guideRef: "binding-energy-decay",
       level: "SL",
       difficulty: "challenge",
-      commandTerm: "Design",
+      commandTerm: "Outline",
       marks: 4,
       strategy: "Background subtraction + logarithmic linearization + random vs systematic distinction",
       question:
-        "**Investigation 3 (Experimental Design — Gamma Attenuation):** A student investigates how the gamma-ray count rate `C` from a cobalt-60 source decreases with the thickness `x` of lead sheets placed between the source and a Geiger–Müller detector, following `C = C₀ e^(−μx)`. Outline the background correction required before plotting, explain how to linearize the equation to obtain the attenuation coefficient `μ` graphically, and distinguish between one random uncertainty and one systematic uncertainty in this experiment.",
+        "**Investigation 6 (Experimental Design — Gamma Attenuation):** A student investigates how the gamma-ray count rate `C` from a cobalt-60 source decreases with the thickness `x` of lead sheets placed between the source and a Geiger–Müller detector, following `C = C₀ e^(−μx)`. Outline the background correction required before plotting, explain how to linearize the equation to obtain the attenuation coefficient `μ` graphically, and distinguish between one random uncertainty and one systematic uncertainty in this experiment.",
       hints: [
         "What must be measured with the radioactive source removed before analysing any count rates?",
         "Take the natural logarithm (`ln`) of both sides of `C = C₀ e^(−μx)` to identify the straight-line axes and slope.",
@@ -628,7 +631,7 @@ export const paper: ExamPaper = {
           keywords: ["ln c", "gradient", "−μ", "-μ"],
         },
         {
-          point: "Identifies random uncertainty as the statistical / unpredictable nature of radioactive decay causing scatter around the line.",
+          point: "Identifies a valid random uncertainty (e.g. the statistical, unpredictable nature of radioactive decay) that scatters readings above and below the line.",
           keywords: ["statistical", "unpredictable", "scatter"],
         },
         {

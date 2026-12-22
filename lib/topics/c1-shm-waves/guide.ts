@@ -23,7 +23,7 @@ export const guide: TopicGuide = {
         problem:
           "Compare two periodic motions: (1) a superball bouncing elastically up and down on a hard concrete floor, and (2) a mass hanging on a helical spring bobbing up and down. Both repeat with a fixed period. Yet **only one** is Simple Harmonic Motion (SHM). Also, if you pull the spring mass **twice as far** down before releasing it, does its period double, halve, or stay the same?",
         idea:
-          "The bouncing ball is **not** SHM: while in mid-air its acceleration is constant (−g) regardless of height, and at the floor it receives a sudden upward impulse. By contrast, a spring's restoring force grows linearly with stretch ({{F = -k x}}), so acceleration is proportional to displacement and directed back toward equilibrium ({{a = -ω^2 x}}). Pulling twice as far doubles the distance to travel **and** doubles the restoring force and acceleration at every point—those two effects cancel out exactly, so the period stays **unchanged** (isochronous)!",
+          "The bouncing ball is **not** SHM: while in mid-air its acceleration is constant (−g) regardless of height, and at the floor it receives a sudden upward impulse. By contrast, a spring's restoring force grows linearly with stretch ({{F = -k x}}), so acceleration is proportional to displacement and directed back toward equilibrium ({{a = -ω^2 x}}). Pulling twice as far doubles the distance to travel **and** doubles the restoring force and acceleration at every matching stage of the cycle—those two effects cancel out exactly, so the period stays **unchanged** (isochronous)!",
       },
       body: `An **oscillation** is a repetitive back-and-forth motion about a stable **equilibrium position** ({{x = 0}}). Every periodic oscillation has:
 
@@ -110,7 +110,7 @@ In an undamped SHM oscillator, total mechanical energy {{E_T = E_k + E_p}} stays
   <line x1="420" y1="72" x2="394" y2="72" stroke="#c2410c" stroke-width="2.4"/>
   <polygon points="390,72 398,68 398,76" fill="#c2410c"/>
   <text x="478" y="66" font-size="10.5" font-weight="700" fill="#c2410c">F = −kx</text>
-  <text x="478" y="82" font-size="10" fill="#555b78">T = 2π√(m/k)</text>
+  <text x="478" y="118" font-size="10.5" font-weight="700" text-anchor="middle" fill="#1d4ed8">T = 2π√(m/k)</text>
 
   <!-- Right Bottom: Simple Pendulum -->
   <line x1="340" y1="142" x2="444" y2="142" stroke="#555b78" stroke-width="2.5"/>
@@ -125,11 +125,11 @@ In an undamped SHM oscillator, total mechanical energy {{E_T = E_k + E_p}} stays
   <circle cx="438" cy="220" r="11" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/>
   <text x="438" y="224" font-size="10" font-weight="700" text-anchor="middle" fill="#a16207">m</text>
   <!-- Restoring force tangent arrow -->
-  <line x1="428" y1="226" x2="404" y2="236" stroke="#c2410c" stroke-width="2.2"/>
-  <polygon points="400,238 408,238 405,231" fill="#c2410c"/>
-  <text x="330" y="196" font-size="10.5" font-weight="700" fill="#c2410c">F = −mg sin θ</text>
-  <text x="330" y="212" font-size="10.5" fill="#555b78">≈ −(mg/l)x</text>
-  <text x="330" y="232" font-size="10.5" font-weight="700" fill="#1d4ed8">T = 2π√(l/g)</text>
+  <line x1="427.7" y1="226.1" x2="406" y2="238.9" stroke="#c2410c" stroke-width="2.2"/>
+  <polygon points="399.2,242.9 408.3,242.4 404,235.2" fill="#c2410c"/>
+  <text x="312" y="196" font-size="10.5" font-weight="700" fill="#c2410c">F = −mg sin θ</text>
+  <text x="312" y="212" font-size="10.5" fill="#555b78">≈ −(mg/l)x</text>
+  <text x="312" y="232" font-size="10.5" font-weight="700" fill="#1d4ed8">T = 2π√(l/g)</text>
 </svg>`,
       diagramCaption:
         "Left: The signature straight-line a–x graph of SHM through the origin with slope −ω². Right: Restoring forces for a horizontal mass–spring system and a small-angle simple pendulum.",
@@ -187,7 +187,7 @@ In an undamped SHM oscillator, total mechanical energy {{E_T = E_k + E_p}} stays
         "For ratio questions (e.g. 'mass is quadrupled and spring constant is doubled'), use proportionality {{T ∝ sqrt(m/k)}} rather than inventing fake numbers.",
       ],
       thinkDeeper:
-        "What happens if you attach two identical springs (each with constant {{k}}) to a mass {{m}}? In **parallel** (side by side), stretching by {{x}} pulls both springs, so {{F = -2kx}} and {{k_eff = 2k}} (period drops by {{1/sqrt(2)}}). In **series** (end to end), each spring stretches by {{x/2}} for the same tension, so {{k_eff = k/2}} (period increases by {{sqrt(2)}}). Remarkably, a mass placed **between** two fixed walls with one spring on each side acts like **parallel** springs because moving right stretches one spring and compresses the other—both push left!",
+        "What happens if you attach two identical springs (each with constant {{k}}) to a mass {{m}}? In **parallel** (side by side), stretching by {{x}} pulls both springs, so {{F = -2kx}} and {{k_eff = 2k}} (period falls to {{1/sqrt(2)}} of its one-spring value). In **series** (end to end), each spring stretches by {{x/2}} for the same tension, so {{k_eff = k/2}} (period increases by a factor of {{sqrt(2)}}). Remarkably, a mass placed **between** two fixed walls with one spring on each side acts like **parallel** springs because moving right stretches one spring (which pulls left) and compresses the other (which pushes left)—both forces act to the left!",
     },
 
     // =========================================================================
@@ -199,7 +199,7 @@ In an undamped SHM oscillator, total mechanical energy {{E_T = E_k + E_p}} stays
       level: "HL",
       discovery: {
         problem:
-          "Imagine a peg rotating at constant angular speed {{ω}} around a circle of radius {{x_0}}, illuminated from above so its shadow slides along a horizontal wall. Its horizontal coordinate is {{x = x_0 sin(ωt)}} and its horizontal velocity is the horizontal component of its tangential speed {{ω x_0}}. Without using calculus, use **Pythagoras' theorem** on the circle to predict the shadow's speed {{v}} at any displacement {{x}}!",
+          "Imagine a peg rotating at constant angular speed {{ω}} around a circle of radius {{x_0}}, illuminated from above so its shadow slides along the horizontal floor. Its horizontal coordinate is {{x = x_0 sin(ωt)}} and its horizontal velocity is the horizontal component of its tangential speed {{ω x_0}}. Without using calculus, use **Pythagoras' theorem** on the circle to predict the shadow's speed {{v}} at any displacement {{x}}!",
         idea:
           "On the circle, the radius vector has horizontal coordinate {{x}} and vertical coordinate {{y = ±sqrt(x_0^2 - x^2)}}. The velocity vector (magnitude {{ω x_0}}) is perpendicular to the radius, so by similar right triangles its horizontal component is {{v = ±ω y = ±ω sqrt(x_0^2 - x^2)}}! That's why the speed–displacement formula looks like a circle equation.",
       },
@@ -254,22 +254,22 @@ Notice three classic IB exam favourites:
   <line x1="36" y1="68" x2="234" y2="68" stroke="#64748b" stroke-width="1.2"/>
   <line x1="36" y1="36" x2="36" y2="100" stroke="#64748b" stroke-width="1.2"/>
   <text x="26" y="46" font-size="11" font-weight="700" text-anchor="end" fill="#2563eb">x</text>
-  <text x="32" y="45" font-size="9" text-anchor="end" fill="#64748b">+x₀</text>
-  <path d="M 36 68 C 52 38, 66 38, 82 38 C 98 38, 112 38, 128 68 C 144 98, 158 98, 174 98 C 190 98, 204 98, 220 68" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="40" y="40" font-size="9" fill="#64748b">+x₀</text>
+  <path d="M 36 68 C 51.3 52.3, 66.7 38, 82 38 C 97.3 38, 112.7 52.3, 128 68 C 143.3 83.7, 158.7 98, 174 98 C 189.3 98, 204.7 83.7, 220 68" fill="none" stroke="#2563eb" stroke-width="2.5"/>
   <text x="236" y="64" font-size="9.5" fill="#2563eb">sin</text>
 
   <!-- v(t) = wx0 cos(wt) centered at y=148 -->
   <line x1="36" y1="148" x2="234" y2="148" stroke="#64748b" stroke-width="1.2"/>
   <line x1="36" y1="116" x2="36" y2="180" stroke="#64748b" stroke-width="1.2"/>
   <text x="26" y="126" font-size="11" font-weight="700" text-anchor="end" fill="#15803d">v</text>
-  <path d="M 36 118 C 52 118, 66 118, 82 148 C 98 178, 112 178, 128 178 C 144 178, 158 178, 174 148 C 190 118, 204 118, 220 118" fill="none" stroke="#15803d" stroke-width="2.5"/>
+  <path d="M 36 118 C 51.3 118, 66.7 132.3, 82 148 C 97.3 163.7, 112.7 178, 128 178 C 143.3 178, 158.7 163.7, 174 148 C 189.3 132.3, 204.7 118, 220 118" fill="none" stroke="#15803d" stroke-width="2.5"/>
   <text x="236" y="144" font-size="9.5" fill="#15803d">cos</text>
 
   <!-- a(t) = -w^2 x0 sin(wt) centered at y=228 -->
   <line x1="36" y1="228" x2="234" y2="228" stroke="#64748b" stroke-width="1.2"/>
   <line x1="36" y1="196" x2="36" y2="260" stroke="#64748b" stroke-width="1.2"/>
   <text x="26" y="206" font-size="11" font-weight="700" text-anchor="end" fill="#c2410c">a</text>
-  <path d="M 36 228 C 52 258, 66 258, 82 258 C 98 258, 112 258, 128 228 C 144 198, 158 198, 174 198 C 190 198, 204 198, 220 228" fill="none" stroke="#c2410c" stroke-width="2.5"/>
+  <path d="M 36 228 C 51.3 243.7, 66.7 258, 82 258 C 97.3 258, 112.7 243.7, 128 228 C 143.3 212.3, 158.7 198, 174 198 C 189.3 198, 204.7 212.3, 220 228" fill="none" stroke="#c2410c" stroke-width="2.5"/>
   <text x="236" y="224" font-size="9.5" fill="#c2410c">−sin</text>
 
   <!-- Time ticks -->
@@ -290,7 +290,7 @@ Notice three classic IB exam favourites:
   <polygon points="507,232 499,228 499,236" fill="#555b78"/>
   <polygon points="392,44 388,52 396,52" fill="#555b78"/>
   <text x="506" y="246" font-size="11" font-weight="700" fill="#171a2f">x</text>
-  <text x="398" y="54" font-size="11" font-weight="700" fill="#171a2f">Energy</text>
+  <text x="384" y="54" font-size="11" font-weight="700" text-anchor="end" fill="#171a2f">Energy</text>
 
   <!-- E_T horizontal line -->
   <line x1="296" y1="72" x2="488" y2="72" stroke="#171a2f" stroke-width="2.2" stroke-dasharray="6 3"/>
@@ -310,10 +310,10 @@ Notice three classic IB exam favourites:
   <!-- Axis ticks and curve labels -->
   <text x="296" y="247" font-size="10.5" text-anchor="middle" fill="#171a2f">−x₀</text>
   <text x="488" y="247" font-size="10.5" text-anchor="middle" fill="#171a2f">+x₀</text>
-  <text x="392" y="247" font-size="10.5" text-anchor="middle" fill="#171a2f">0</text>
+  <text x="387" y="247" font-size="10.5" text-anchor="end" fill="#171a2f">0</text>
   <text x="460" y="261" font-size="9.5" text-anchor="middle" fill="#7c3aed">+x₀/√2</text>
   <text x="324" y="261" font-size="9.5" text-anchor="middle" fill="#7c3aed">−x₀/√2</text>
-  <text x="392" y="96" font-size="11" font-weight="700" text-anchor="middle" fill="#15803d">E_k</text>
+  <text x="398" y="96" font-size="11" font-weight="700" fill="#15803d">E_k</text>
   <text x="315" y="106" font-size="11" font-weight="700" fill="#c2410c">E_p</text>
   <text x="468" y="106" font-size="11" font-weight="700" text-anchor="end" fill="#c2410c">E_p</text>
   <text x="392" y="279" font-size="10" text-anchor="middle" fill="#555b78">E_k = E_p = ½E_T at x = ±x₀/√2 ≈ ±0.71x₀</text>
@@ -352,7 +352,7 @@ Notice three classic IB exam favourites:
           yourTurn: {
             question:
               "A {{0.20}} kg mass oscillates in SHM with {{ω = 10}} rad s⁻¹ and amplitude {{x_0 = 0.15}} m. Calculate its kinetic energy {{E_k}} (in joules) at displacement {{x = 0.090}} m.",
-            answer: { type: "number", value: 0.144, tolerance: 0.002, display: "0.144 J" },
+            answer: { type: "number", value: 0.144, tolerance: 0.005, display: "0.144 J" },
             solution:
               "{{E_k = 1/2 m ω^2 (x_0^2 - x^2) = 0.5 * 0.20 * 10^2 * (0.15^2 - 0.090^2) = 10 * (0.0225 - 0.0081) = 10 * 0.0144 = 0.144}} J.",
           },
@@ -373,7 +373,7 @@ Notice three classic IB exam favourites:
         "To find phase constant {{φ}} from an initial condition, plug {{t = 0}} into **both** {{x(0)}} and the sign of {{v(0)}} so you pick the right quadrant.",
       ],
       thinkDeeper:
-        "What is the **time-averaged** kinetic energy of an SHM oscillator over one complete cycle? Since {{cos^2(ωt)}} is symmetric with {{sin^2(ωt)}} and their sum is always 1, the time average of each is exactly {{1/2}}. Thus {{E_k,avg = E_p,avg = 1/2 E_T = 1/4 m ω^2 x_0^2}}. Remarkably, because the oscillator moves slower near the turning points and spends **more time** near {{±x_0}} than near {{0}}, the **space-averaged** potential energy is only {{1/3 E_T}}, whereas the **time-averaged** potential energy is {{1/2 E_T}}!",
+        "What is the **time-averaged** kinetic energy of an SHM oscillator over one complete cycle? Since {{cos^2(ωt)}} is symmetric with {{sin^2(ωt)}} and their sum is always 1, the time average of each is exactly {{1/2}}. Thus {{E_(k,avg) = E_(p,avg) = 1/2 E_T = 1/4 m ω^2 x_0^2}}. Remarkably, because the oscillator moves slower near the turning points and spends **more time** near {{±x_0}} than near {{0}}, the **space-averaged** potential energy is only {{1/3 E_T}}, whereas the **time-averaged** potential energy is {{1/2 E_T}}!",
     },
 
     // =========================================================================
@@ -387,19 +387,19 @@ Notice three classic IB exam favourites:
         problem:
           "During a stadium 'Mexican wave', the ripple races around the stands at {{15}} m s⁻¹. How far sideways does any single fan move? And if you take a **photograph** of the stadium at one instant vs filming **one fan** over 10 seconds, both graphs look like sine waves—how can you tell which graph gives wavelength {{λ}} and which gives period {{T}}?",
         idea:
-          "Each fan only moves **up and down** about their seat (zero net sideways motion), yet energy and the wave profile travel sideways! The **photograph** freezes time and plots displacement against **distance** ({{x}}), so peak-to-peak distance is **wavelength {{λ}}**. Filming **one fan** fixes position and plots displacement against **time** ({{t}}), so peak-to-peak separation is **period {{T}}**.",
+          "Each fan only moves **up and down** about their seat (zero net sideways motion), yet the wave profile travels sideways! (In a real mechanical wave, energy travels along with it.) The **photograph** freezes time and plots displacement against **distance** ({{x}}), so peak-to-peak distance is **wavelength {{λ}}**. Filming **one fan** fixes position and plots displacement against **time** ({{t}}), so peak-to-peak separation is **period {{T}}**.",
       },
       body: `A **travelling (progressive) wave** transfers **energy** (and momentum) from one place to another **without any net transfer of matter**. Individual particles of the medium oscillate about fixed equilibrium positions.
 
 ### Classifying Waves
 | Feature | Transverse Waves | Longitudinal Waves |
 |---|---|---|
-| Particle oscillation vs energy transfer | **Perpendicular** ({{90°}}) | **Parallel** ({{0° / 180°}}) |
+| Particle oscillation vs energy transfer | **Perpendicular** ({{90°}}) | **Parallel** ({{0°}} or {{180°}}) |
 | Key features | **Crests** and **troughs** | **Compressions** (high density/pressure) and **rarefactions** (low density/pressure) |
 | Can be polarised? | **Yes** | **No** (oscillation is already along one line) |
-| Examples | All EM waves, waves on strings, water surface ripples, seismic S-waves | Sound waves, ultrasound, slinky pulses, seismic P-waves |
+| Examples | All EM waves, waves on strings, water surface ripples, seismic S-waves | Sound waves, ultrasound, push–pull slinky pulses, seismic P-waves |
 
-- **Mechanical waves** (sound, water, strings, seismic) require a material medium and travel via elastic restoring forces between particles.
+- **Mechanical waves** (sound, water, strings, seismic) require a material medium: each disturbed particle passes the disturbance on to its neighbours.
 - **Electromagnetic waves** consist of oscillating electric and magnetic fields and can travel through a **vacuum**.
 
 ### The Wave Equation & Wave Speed on a String
@@ -409,10 +409,10 @@ In one period {{T}}, a wave profile advances by exactly one wavelength {{λ}}, g
 
 **Golden rule of wave propagation:**
 - **Frequency {{f}}** is set solely by the vibrating **source** (and stays constant when a wave crosses into a new medium).
-- **Wave speed {{v}}** is determined solely by the **medium** (stiffness/tension and inertia/density).
+- **Wave speed {{v}}** is determined by the **medium** (stiffness/tension and inertia/density).
 - **Wavelength {{λ = v/f}}** adjusts automatically whenever {{v}} changes.
 
-For a transverse wave on a stretched string of tension {{F_T}} (often written {{T}} in tables) and linear mass density {{μ = m/L}} (mass per unit length in kg m⁻¹):
+For a transverse wave on a stretched string of tension {{F_T}} (often written {{T}} in tables) and linear mass density {{μ = m/L}} (mass per unit length in kg m⁻¹) the speed is as follows. This formula is **not in the IB data booklet**, so an exam question that needs it should give it to you:
 
 {{v = sqrt(F_T / μ)}}
 
@@ -519,11 +519,12 @@ Always inspect the **horizontal axis label** first!
   <text x="180" y="249" font-size="10" text-anchor="middle" fill="#64748b">Rarefaction</text>
   <text x="270" y="249" font-size="10" font-weight="700" text-anchor="middle" fill="#1d4ed8">Compression</text>
   <text x="360" y="249" font-size="10" text-anchor="middle" fill="#64748b">Rarefaction</text>
-  <line x1="91" y1="204" x2="270" y2="204" stroke="#c2410c" stroke-width="1.5"/>
-  <text x="180" y="200" font-size="10.5" font-weight="700" text-anchor="middle" fill="#c2410c">← λ (C to C) →</text>
+  <text x="446" y="249" font-size="10" font-weight="700" text-anchor="middle" fill="#1d4ed8">Compression</text>
+  <line x1="270" y1="205" x2="446" y2="205" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="358" y="201" font-size="10.5" font-weight="700" text-anchor="middle" fill="#c2410c">← λ (C to C) →</text>
 </svg>`,
       diagramCaption:
-        "Top left: Displacement–distance snapshot gives wavelength λ (nudging the wave forward reveals particle P moves up). Top right: Displacement–time graph for one particle gives period T. Bottom: Longitudinal compressions and rarefactions separated by λ.",
+        "Top left: Displacement–distance snapshot gives wavelength λ (nudging the wave forward reveals particle P moves up). Top right: Displacement–time graph for one particle gives period T. Bottom: neighbouring compressions are λ apart (a compression and the next rarefaction are only λ/2 apart).",
       workedExamples: [
         {
           title: "Combining Displacement–Distance and Displacement–Time Graphs",
@@ -608,11 +609,11 @@ Although the EM spectrum is completely continuous, IB Physics expects you to kno
 ### Wave Intensity & The Inverse-Square Law
 **Intensity ({{I}})** is the wave power transmitted per unit cross-sectional area perpendicular to the direction of propagation:
 
-{{I = P/A}} (unit: W m⁻²)
+{{I = P/A}} (unit: W m⁻²; here {{A}} is **area**, not amplitude)
 
 If a point source emits power {{P}} **isotropically** (equally in all directions) into a non-absorbing medium, at distance {{r}} the energy spreads uniformly over a spherical surface of area {{4πr^2}}:
 
-{{I = P / (4π r^2)}} ⇒ {{I ∝ 1 / r^2}}
+{{I = P / (4π r^2)}} ⇒ {{I ∝ 1 / r^2}} (the data booklet has this law in topic B.1, as apparent brightness {{b = L / (4π d^2)}})
 
 Therefore, comparing two distances {{r_1}} and {{r_2}} from the same point source:
 
@@ -624,7 +625,7 @@ Every particle oscillating in a wave behaves like an SHM oscillator whose energy
 {{I ∝ A^2}} ⇒ {{I_2 / I_1 = (A_2 / A_1)^2}}
 
 Combining {{I ∝ 1/r^2}} with {{I ∝ A^2}} for an unabsorbed spherical wave yields a crisp bonus law: **{{A ∝ 1/r}}** (doubling the distance quarters the intensity and **halves** the amplitude).`,
-      diagram: `<svg viewBox="0 0 520 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Electromagnetic spectrum logarithmic wavelength scale from radio to gamma rays above an inverse-square law spherical shell diagram at distances r, 2r, and 3r">
+      diagram: `<svg viewBox="0 0 520 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Electromagnetic spectrum regions in order of wavelength (not to scale) from radio to gamma rays above an inverse-square law spherical shell diagram at distances r, 2r, and 3r">
   <rect x="0" y="0" width="520" height="280" fill="#ffffff" rx="8"/>
   <!-- TOP: EM Spectrum log scale -->
   <text x="260" y="19" font-size="12.5" font-weight="700" text-anchor="middle" fill="#171a2f">Electromagnetic Spectrum (all travel at c = 3.00 × 10⁸ m s⁻¹ in vacuum)</text>
@@ -679,12 +680,12 @@ Combining {{I ∝ 1/r^2}} with {{I ∝ A^2}} for an unabsorbed spherical wave yi
   <text x="68" y="232" font-size="9.5" text-anchor="middle" fill="#555b78">Power P</text>
 
   <!-- Diverging cone rays -->
-  <line x1="76" y1="195" x2="438" y2="138" stroke="#f59e0b" stroke-width="1.4" stroke-dasharray="4 3"/>
-  <line x1="76" y1="201" x2="438" y2="258" stroke="#f59e0b" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <line x1="76" y1="195" x2="394" y2="145" stroke="#f59e0b" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <line x1="76" y1="201" x2="394" y2="251" stroke="#f59e0b" stroke-width="1.4" stroke-dasharray="4 3"/>
 
   <!-- Patch at r (x=180): 1x1 -->
   <rect x="172" y="180" width="22" height="36" fill="#dbeafe" stroke="#2563eb" stroke-width="2" rx="2"/>
-  <text x="183" y="202" font-size="10.5" font-weight="700" text-anchor="middle" fill="#1d4ed8">A</text>
+  <text x="183" y="170" font-size="10" font-weight="700" text-anchor="middle" fill="#1d4ed8">area × 1</text>
   <text x="183" y="246" font-size="10.5" font-weight="700" text-anchor="middle" fill="#171a2f">r</text>
   <text x="183" y="261" font-size="10" font-weight="700" text-anchor="middle" fill="#15803d">I, A₀</text>
 
@@ -692,7 +693,7 @@ Combining {{I ∝ 1/r^2}} with {{I ∝ A^2}} for an unabsorbed spherical wave yi
   <rect x="282" y="162" width="44" height="72" fill="#dbeafe" stroke="#2563eb" stroke-width="2" rx="2"/>
   <line x1="304" y1="162" x2="304" y2="234" stroke="#60a5fa" stroke-width="1"/>
   <line x1="282" y1="198" x2="326" y2="198" stroke="#60a5fa" stroke-width="1"/>
-  <text x="304" y="155" font-size="10.5" font-weight="700" text-anchor="middle" fill="#1d4ed8">4A</text>
+  <text x="304" y="151" font-size="10" font-weight="700" text-anchor="middle" fill="#1d4ed8">area × 4</text>
   <text x="304" y="250" font-size="10.5" font-weight="700" text-anchor="middle" fill="#171a2f">2r</text>
   <text x="304" y="264" font-size="10" font-weight="700" text-anchor="middle" fill="#15803d">I/4, A₀/2</text>
 
@@ -702,11 +703,11 @@ Combining {{I ∝ 1/r^2}} with {{I ∝ A^2}} for an unabsorbed spherical wave yi
   <line x1="438" y1="144" x2="438" y2="252" stroke="#60a5fa" stroke-width="1"/>
   <line x1="394" y1="180" x2="460" y2="180" stroke="#60a5fa" stroke-width="1"/>
   <line x1="394" y1="216" x2="460" y2="216" stroke="#60a5fa" stroke-width="1"/>
-  <text x="427" y="139" font-size="10.5" font-weight="700" text-anchor="middle" fill="#1d4ed8">9A</text>
+  <text x="427" y="138" font-size="10" font-weight="700" text-anchor="middle" fill="#1d4ed8">area × 9</text>
   <text x="427" y="266" font-size="10.5" font-weight="700" text-anchor="middle" fill="#171a2f">3r → I/9, A₀/3</text>
 </svg>`,
       diagramCaption:
-        "Top: Continuous EM spectrum across 15+ orders of magnitude of wavelength. Bottom: As distance r doubles or triples, spherical area expands by r², diluting intensity as 1/r² and amplitude as 1/r.",
+        "Top: Continuous EM spectrum across 15+ orders of magnitude of wavelength (band widths not to scale). Bottom: As distance r doubles or triples, spherical area expands by r², diluting intensity as 1/r² and amplitude as 1/r.",
       workedExamples: [
         {
           title: "Identifying an EM Region from Frequency",
@@ -850,7 +851,7 @@ Combining {{I ∝ 1/r^2}} with {{I ∝ A^2}} for an unabsorbed spherical wave yi
     misconceptions: [
       {
         wrong: "Pulling a mass on a spring or a pendulum twice as far increases its period because it has further to travel.",
-        right: "SHM is **isochronous**: doubling amplitude doubles the restoring force and acceleration everywhere, so the oscillator moves twice as fast on average and finishes each cycle in the exact same period {{T}}.",
+        right: "SHM is **isochronous**: doubling amplitude doubles the restoring force and acceleration at every matching stage of the cycle, so the oscillator moves twice as fast on average and finishes each cycle in the exact same period {{T}}.",
       },
       {
         wrong: "A vertical mass–spring system oscillates slower on the Moon because gravity is weaker.",
@@ -913,13 +914,13 @@ Combining {{I ∝ 1/r^2}} with {{I ∝ A^2}} for an unabsorbed spherical wave yi
         title: "Taipei 101 Tuned Mass Damper",
         emoji: "🏙️",
         detail:
-          "A 660-tonne steel sphere hangs as a giant simple pendulum inside Taipei 101's 87th–92nd floors. Its length is tuned via {{T = 2π sqrt(l/g)}} so it oscillates out of phase with typhoon winds and earthquakes, slashing tower sway by up to 40%.",
+          "A 660-tonne steel sphere hangs as a giant simple pendulum inside Taipei 101's 87th–92nd floors. Its length is tuned via {{T = 2π sqrt(l/g)}} to match the tower's own natural period, so it swings out of phase with the tower itself (not with the wind or the earthquake), slashing tower sway by up to 40%.",
       },
       {
         title: "Quartz Crystal Clocks",
         emoji: "⌚",
         detail:
-          "Every smartphone and wristwatch keeps time using a tiny tuning-fork quartz crystal vibrating in SHM at exactly {{32768 = 2^15}} Hz. Because SHM is isochronous, its period stays ultra-stable even as battery voltage drifts.",
+          "Smartphones and quartz watches keep time using a tiny tuning-fork quartz crystal vibrating in SHM at exactly {{32768 = 2^15}} Hz. Because SHM is isochronous, its period stays ultra-stable even as battery voltage drifts.",
       },
       {
         title: "Seismic P-Waves & S-Waves Reveal Earth's Liquid Core",
@@ -931,7 +932,7 @@ Combining {{I ∝ 1/r^2}} with {{I ∝ A^2}} for an unabsorbed spherical wave yi
         title: "James Webb Space Telescope (Infrared EM Band)",
         emoji: "🔭",
         detail:
-          "Because cosmic expansion stretches ancient starlight from visible wavelengths into the **infrared** ({{0.6}} μm to {{28}} μm), JWST's gold-coated mirror is optimised to reflect IR photons while a tennis-court sunshield keeps it cold.",
+          "Because cosmic expansion stretches ancient starlight from visible wavelengths into the **infrared**, JWST observes from {{0.6}} μm (orange visible light) to {{28}} μm: its gold-coated mirror is optimised to reflect IR photons while a tennis-court-sized sunshield keeps it cold.",
       },
       {
         title: "Deep-Space Telemetry & The Inverse-Square Law",
@@ -998,13 +999,13 @@ Combining {{I ∝ 1/r^2}} with {{I ∝ A^2}} for an unabsorbed spherical wave yi
       {
         name: "SHM Total, Potential & Kinetic Energy",
         formula: "{{E_T = 1/2 m ω^2 x_0^2}}, {{E_p = 1/2 m ω^2 x^2}}, {{E_k = 1/2 m ω^2 (x_0^2 - x^2)}}",
-        note: "E_k = E_p = ½E_T at x = ±x₀/√2.",
+        note: "E_k = E_p = ½E_T at x = ±x₀/√2. The data booklet prints E_T and E_p only: get E_k from E_T − E_p.",
         level: "HL",
       },
       {
         name: "Phase Difference from Time Delay",
         formula: "{{Δφ = 2π (Δt / T)}}",
-        note: "In radians; Δφ = π for antiphase, π/2 for quarter-cycle lead/lag.",
+        note: "In radians; Δφ = π for antiphase, π/2 for quarter-cycle lead/lag. Not in the data booklet.",
         level: "HL",
       },
       {
@@ -1015,17 +1016,17 @@ Combining {{I ∝ 1/r^2}} with {{I ∝ A^2}} for an unabsorbed spherical wave yi
       {
         name: "Transverse Wave Speed on a String",
         formula: "{{v = sqrt(F_T / μ)}}",
-        note: "F_T = tension (N); μ = m/L = linear mass density (kg m⁻¹).",
+        note: "F_T = tension (N); μ = m/L = linear mass density (kg m⁻¹). Not in the IB data booklet: a question that needs it should give it.",
       },
       {
         name: "Wave Intensity (Isotropic Point Source)",
         formula: "{{I = P / (4π r^2)}}",
-        note: "Units: W m⁻². Inverse-square law: I ∝ 1/r².",
+        note: "Units: W m⁻². Inverse-square law: I ∝ 1/r². The data booklet prints it in topic B.1, as apparent brightness b = L/(4πd²).",
       },
       {
         name: "Intensity–Amplitude Proportionality",
         formula: "{{I ∝ A^2}}",
-        note: "Combined with I ∝ 1/r², spherical waves obey A ∝ 1/r.",
+        note: "Combined with I ∝ 1/r², spherical waves obey A ∝ 1/r. Not in the data booklet.",
       },
     ],
   },

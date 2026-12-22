@@ -2,14 +2,14 @@ import type { TopicExtras } from "../types";
 
 export const extras: TopicExtras = {
   hook:
-    "Right now, invisible nitrogen and oxygen molecules are slamming into every square centimetre of your skin at nearly 500 m s⁻¹ — faster than a commercial airliner — while your own body glows brightly in 9.4 μm infrared light like a 100 W human lamp. Theme B explains how those microscopic collisions power steam turbines, keep Earth's oceans liquid instead of frozen solid, and enforce the universe's one-way arrow of time.",
+    "Right now, invisible nitrogen and oxygen molecules are slamming into every square centimetre of your skin at nearly 500 m s⁻¹ — faster than a commercial airliner — while your own body glows in 9.4 μm infrared light, losing about 100 W more than it absorbs from a cool room. Theme B explains how those microscopic collisions power steam turbines, keep Earth's oceans liquid instead of frozen solid, and enforce the universe's one-way arrow of time.",
 
   didYouKnow: [
-    "At room temperature (300 K), air molecules move at about 500 m s⁻¹, yet a puff of perfume takes seconds to cross a room because each molecule collides roughly 7 billion times per second and zigzags in a random walk.",
+    "At room temperature (300 K), air molecules move at about 500 m s⁻¹, yet a puff of perfume takes minutes, not milliseconds, to cross a room because each molecule collides roughly 7 billion times per second and zigzags in a random walk.",
     "The Stefan–Boltzmann {{T^4}} law is extraordinarily sensitive: increasing a star's surface temperature by just 19% (a factor of {{2^(1/4)}}) doubles its total radiated power per square metre!",
-    "Without Earth's natural greenhouse effect (+33 K warming), Earth's mean surface temperature would sit near −18 °C (255 K) — colder than a domestic freezer — and the oceans would freeze over, triggering a runaway ice-albedo snowball Earth.",
+    "Without Earth's natural greenhouse effect (+33 K warming), Earth's mean surface temperature would sit near −18 °C (255 K) — as cold as a domestic freezer — and the oceans would freeze over, triggering a runaway ice-albedo snowball Earth.",
     "Ludwig Boltzmann's tomb in Vienna's Zentralfriedhof has his immortal statistical entropy formula {{S = k log W}} (written {{S = k_B ln Ω}} in IB notation) carved straight into the marble above his bust.",
-    "Even the cleanest nuclear or natural-gas power plant must dump roughly 40%–65% of its thermal energy as waste heat — not because of poor engineering, but because the Second Law of Thermodynamics forbids converting heat 100% into cyclic work.",
+    "Even the cleanest nuclear or natural-gas power plant dumps roughly 40%–65% of its thermal energy as waste heat — and however good the engineering, some waste is unavoidable, because the Second Law of Thermodynamics forbids converting heat 100% into cyclic work.",
     "A single gram of steam condensing at 100 °C releases 2260 J of latent heat — more than eight times as much energy as cooling that same gram of boiling water all the way down to body temperature — which is why steam burns are far worse than boiling-water scalds.",
   ],
 
@@ -25,10 +25,10 @@ export const extras: TopicExtras = {
       steps: [
         "Block the outlet of the bicycle pump tightly and pump down 10–15 vigorous strokes in quick succession.",
         "Carefully touch the metal barrel near the base of the pump — notice how noticeably hot it has become even though no external heater touched it.",
-        "Now spray a short 3-second burst from an aerosol can and feel the metal canister cool rapidly in your hand.",
+        "Now go outdoors or to an open window, well away from flames, hot surfaces and faces. Hold an aerosol can upright, spray a short 3-second burst and feel the metal canister cool in your hand.",
       ],
       maths:
-        "Fast compression happens too quickly for heat to escape ({{Q ≈ 0}}), so external work done ON the air ({{W < 0}}) raises its internal energy ({{ΔU = -W > 0}}) via {{T V^(2/3) = \"const\"}} (the monatomic ideal-gas relation used in IB; for air, which is diatomic, the exponent is about 0.4). Conversely, rapid expansion of propellant does positive work pushing against air ({{W > 0}}), draining internal energy ({{ΔU < 0}}) and chilling the canister!",
+        "Fast compression happens too quickly for heat to escape ({{Q ≈ 0}}), so external work done ON the air ({{W < 0}}) raises its internal energy ({{ΔU = -W > 0}}) via {{T V^(2/3) = \"const\"}} (the monatomic ideal-gas relation used in IB; for air, which is diatomic, the exponent is about 0.4). The canister chills mainly for a different reason: liquid propellant boils inside it to replace the gas that escapes, taking latent heat {{m L_v}} from the metal. The escaping gas also cools, because it does work on the air as it expands ({{W > 0}}, so {{ΔU < 0}}).",
     },
     {
       title: "Foam-Cup Ice Calorimetry (Measure L_f at Home)",
@@ -68,8 +68,8 @@ export const extras: TopicExtras = {
   history: {
     title: "From Steam Engines to Climate Science: Carnot, Boltzmann & Arrhenius",
     story:
-      "In 1824, a 28-year-old French military engineer named **Sadi Carnot** asked a deceptively practical question: *how much mechanical work can ever be squeezed out of a kilogram of coal in a steam engine?* Remarkably, Carnot still believed heat was an invisible weightless fluid ('caloric') flowing downhill like water over a millwheel — yet his idealized reversible cycle proved a timeless truth that outlived caloric theory: maximum engine efficiency depends ONLY on the temperature drop between the boiler and condenser ({{η_Carnot = 1 - T_C / T_H}}). Tragically, Carnot died of cholera at 36, and his notes were rescued by Lord Kelvin and Rudolf Clausius, who unified them into the **Second Law of Thermodynamics** and named **entropy**.\n\n" +
+      "In 1824, a 28-year-old French military engineer named **Sadi Carnot** asked a deceptively practical question: *how much mechanical work can ever be squeezed out of a kilogram of coal in a steam engine?* Remarkably, Carnot still believed heat was an invisible weightless fluid ('caloric') flowing downhill like water over a millwheel — yet his idealized reversible cycle proved a timeless truth that outlived caloric theory: maximum engine efficiency depends ONLY on the temperatures of the boiler and the condenser ({{η_Carnot = 1 - T_C / T_H}}). Tragically, Carnot died of cholera at 36, and his little-read book was revived by Émile Clapeyron, then by Lord Kelvin and Rudolf Clausius, who built the **Second Law of Thermodynamics** on it. Clausius named **entropy** in 1865.\n\n" +
       "Half a century later, Austrian physicist **Ludwig Boltzmann** revolutionized physics by insisting that temperature and entropy were not mysterious fluids at all, but pure statistics of invisibly small colliding atoms. Faced with fierce skepticism from colleagues who doubted atoms even existed, Boltzmann derived {{S = k_B ln Ω}} — explaining that the arrow of time points forward simply because disordered arrangements vastly outnumber ordered ones.\n\n" +
-      "Meanwhile in Stockholm in 1896, Swedish physicist and Nobel laureate **Svante Arrhenius** applied Stefan–Boltzmann radiation and infrared absorption measurements (originally pioneered by Eunice Foote in 1856 and John Tyndall in 1859) to perform the world's first hand-calculated climate model — spending a full year filling sheets of paper with tens of thousands of arithmetic steps! Arrhenius concluded that halving atmospheric CO₂ would trigger an Ice Age, while doubling CO₂ would warm Earth by roughly 4–5 °C — astonishingly close to modern supercomputer climate projections over a century later.",
+      "Meanwhile in Stockholm in 1896, Swedish physicist and Nobel laureate **Svante Arrhenius** applied Stefan–Boltzmann radiation and infrared absorption measurements (a field opened by Eunice Foote's gas-warming experiments in 1856 and John Tyndall's infrared measurements in 1859) to perform the world's first hand-calculated climate model — spending a full year filling sheets of paper with tens of thousands of arithmetic steps! Arrhenius concluded that halving atmospheric CO₂ would trigger an Ice Age, while doubling CO₂ would warm Earth by roughly 5–6 °C — about twice today's best estimate of 3 °C, but a remarkable result for pen-and-paper arithmetic.",
   },
 };

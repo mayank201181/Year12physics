@@ -334,7 +334,7 @@ export const practice: TopicPractice = {
             "A uniform copper cable of length 12.0 m and cross-sectional area {{4.0 * 10^(-7)}} m² has resistivity {{1.7 * 10^(-8)}} Ω m. Calculate the resistance of the cable in Ω.",
           answer: { type: "number", value: 0.51, tolerance: 0.01, display: "0.51 Ω" },
           hints: [
-            "Recall {{R = (ρ L) / A}} from the IB Physics Data Booklet.",
+            "The IB Physics Data Booklet gives {{ρ = R A / L}}; rearrange it to {{R = (ρ L) / A}}.",
             "Substitute {{ρ = 1.7 * 10^(-8)}}, {{L = 12.0}}, and {{A = 4.0 * 10^(-7)}} carefully watching powers of ten.",
           ],
           solution: [
@@ -379,7 +379,7 @@ export const practice: TopicPractice = {
           strategy: "Drift speed from I = nAvq",
           question:
             "A metallic wire of cross-sectional area {{2.0 * 10^(-6)}} m² has free electron number density {{8.0 * 10^28}} m⁻³ and carries a steady current of 6.4 A. Calculate the mean drift speed of the electrons in m s⁻¹ (use {{e = 1.6 * 10^(-19)}} C).",
-          answer: { type: "number", value: 0.00025, tolerance: 0.00001, display: "{{2.5 * 10^(-4)}} m s^-1" },
+          answer: { type: "number", value: 0.00025, tolerance: 0.00001, display: "{{2.5 * 10^(-4)}} m s⁻¹" },
           hints: [
             "Rearrange {{I = n A v e}} to get {{v = I / (n A e)}}.",
             "Compute the denominator {{8.0 * 10^28 * 2.0 * 10^(-6) * 1.6 * 10^(-19) = 2.56 * 10^4}}, then divide 6.4 by it.",
@@ -417,11 +417,11 @@ export const practice: TopicPractice = {
               keywords: ["lattice", "ions vibrate", "greater amplitude", "oscillate"],
             },
             {
-              point: "More frequent collisions with drifting electrons increase resistance, flattening the curve.",
+              point: "More frequent collisions with drifting electrons increase the resistance, so the current is no longer proportional to the p.d.",
               keywords: ["collisions", "flattens", "more frequent"],
             },
             {
-              point: "Resistance at a point is determined by the ratio V/I directly, not 1/(tangent gradient).",
+              point: "Resistance at that voltage = V ÷ I, using the coordinates of that point on the graph (the tangent need not be mentioned).",
               keywords: ["ratio v/i", "v/i", "not the reciprocal", "tangent"],
             },
           ],
@@ -456,7 +456,7 @@ export const practice: TopicPractice = {
           strategy: "Resistance from rated power and voltage",
           question:
             "An electric water heater is rated at 3.0 kW when operated at 240 V. Calculate the operating resistance of its heating element in Ω.",
-          answer: { type: "number", value: 19.2, tolerance: 0.1, display: "19.2 Ω" },
+          answer: { type: "number", value: 19.2, tolerance: 0.25, display: "19.2 Ω" },
           traps: [
             {
               spec: { type: "number", value: 12.5 },
@@ -530,7 +530,7 @@ export const practice: TopicPractice = {
             '<line x1="29" y1="82" x2="61" y2="82" stroke="#1e293b" stroke-width="2.2"/>' +
             '<line x1="37" y1="94" x2="53" y2="94" stroke="#1e293b" stroke-width="4.5"/>' +
             '<line x1="45" y1="94" x2="45" y2="148" stroke="#1e293b" stroke-width="2.2"/>' +
-            '<text x="19" y="92" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#1e293b" text-anchor="middle">24 V</text>' +
+            '<text x="14" y="92" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#1e293b" text-anchor="middle">24 V</text>' +
             "</svg>",
           question:
             "In the circuit shown, an ideal 24 V battery is connected to a 4.0 Ω series resistor followed by a parallel pair of 6.0 Ω and 12.0 Ω resistors. Calculate the power dissipated in the 12.0 Ω resistor in W.",
@@ -658,7 +658,7 @@ export const practice: TopicPractice = {
               keywords: ["50 kω", "50k", "halves", "50"],
             },
             {
-              point: "Calculates loaded reading as 3.33 V (or 3.3 V) compared to true 5.0 V.",
+              point: "Calculates the loaded reading as 3.3 V (3.33 V).",
               keywords: ["3.33", "3.3 v", "3.33 v"],
             },
             {
@@ -724,12 +724,12 @@ export const practice: TopicPractice = {
             "At 1.0 kV, line current is I = 100 000 / 1000 = 100 A, so thermal dissipation in the 2.0 Ω cable is I²R = 100² × 2.0 = 20 000 W (20 kW, a 20% loss). At 20 kV, line current drops twenty-fold to I = 100 000 / 20 000 = 5.0 A, cutting cable waste to 5.0² × 2.0 = 50 W (0.05% loss). Because cable heating scales as I²R = (P/V)²R ∝ 1/V², multiplying transmission voltage by 20 slashes resistive losses by a factor of 400, enabling far higher grid efficiency and thinner conductors.",
           markScheme: [
             {
-              point: "Calculates current at 1.0 kV as 100 A and cable loss as 20 kW (20 000 W).",
-              keywords: ["100 a", "20 kw", "20 000", "20000"],
+              point: "Finds the line current from I = P / V: 100 A at 1.0 kV and 5.0 A at 20 kV.",
+              keywords: ["100 a","5.0 a","5 a"],
             },
             {
-              point: "Calculates current at 20 kV as 5.0 A.",
-              keywords: ["5.0 a", "5 a"],
+              point: "Calculates the cable loss at 1.0 kV as 100² × 2.0 = 20 kW (20 000 W).",
+              keywords: ["20 kw","20 000","20000"],
             },
             {
               point: "Calculates cable loss at 20 kV as 50 W.",
@@ -778,7 +778,7 @@ export const practice: TopicPractice = {
           guideRef: "emf-internal-resistance",
           strategy: "Short-circuit current limit",
           question:
-            "A dry cell has an EMF of 4.5 V and an internal resistance of 0.50 Ω. Calculate the maximum (short-circuit) current it can supply in A.",
+            "A battery of three dry cells has an EMF of 4.5 V and a total internal resistance of 0.50 Ω. Calculate the maximum (short-circuit) current it can supply in A.",
           answer: { type: "number", value: 9, tolerance: 0.05, display: "9.0 A" },
           hints: [
             "During a short circuit, external resistance {{R = 0}} Ω.",
@@ -811,7 +811,7 @@ export const practice: TopicPractice = {
               keywords: ["non-electrical", "chemical", "per unit charge"],
             },
             {
-              point: "Terminal p.d. = energy transferred across the external load per unit charge, lower than EMF by lost volts Ir.",
+              point: "Terminal p.d. = electrical energy transferred to the external circuit per unit charge (also accept: EMF minus the lost volts Ir, so it is less than the EMF while there is a current).",
               keywords: ["external", "lost volts", "internal resistance", "smaller than emf"],
             },
           ],
@@ -872,7 +872,7 @@ export const practice: TopicPractice = {
             '<circle cx="75" cy="49" r="4.5" fill="#dc2626"/>' +
             '<circle cx="375" cy="145" r="4.5" fill="#dc2626"/>' +
             '<text x="86" y="45" font-family="system-ui,sans-serif" font-size="10.5" font-weight="700" fill="#dc2626">(0.50 A, 5.60 V)</text>' +
-            '<text x="366" y="135" font-family="system-ui,sans-serif" font-size="10.5" font-weight="700" fill="#dc2626" text-anchor="end">(2.50 A, 4.00 V)</text>' +
+            '<text x="366" y="163" font-family="system-ui,sans-serif" font-size="10.5" font-weight="700" fill="#dc2626" text-anchor="end">(2.50 A, 4.00 V)</text>' +
             // Tick labels
             '<text x="75" y="191" font-family="system-ui,sans-serif" font-size="10" fill="#475569" text-anchor="middle">0.5</text>' +
             '<text x="150" y="191" font-family="system-ui,sans-serif" font-size="10" fill="#475569" text-anchor="middle">1.0</text>' +
@@ -970,15 +970,15 @@ export const practice: TopicPractice = {
             "Wire the cell in series with a switch, ammeter, and variable resistor, and connect a high-resistance voltmeter in parallel directly across the cell terminals. Vary the rheostat across at least six settings, recording pairs of current I and terminal p.d. V. Plot V on the vertical axis against I on the horizontal axis; from V = ε − Ir, the y-intercept equals ε and the negative gradient gives internal resistance r. Opening the switch between measurements prevents battery heating and chemical depletion from drifting ε and r.",
           markScheme: [
             {
-              point: "Correct circuit: ammeter and variable resistor in series with cell; voltmeter in parallel across cell terminals.",
+              point: "Correct circuit: ammeter and variable resistor in series with cell; voltmeter in parallel across cell terminals (or ammeter and a resistance box of known R in series, no voltmeter needed).",
               keywords: ["ammeter", "variable resistor", "voltmeter in parallel", "rheostat"],
             },
             {
-              point: "Plots terminal p.d. V against current I across multiple settings.",
+              point: "Plots terminal p.d. V against current I across multiple settings (or 1/I against R).",
               keywords: ["plot v", "against i", "v against i", "multiple"],
             },
             {
-              point: "Identifies y-intercept as EMF ε and magnitude of negative gradient as internal resistance r.",
+              point: "Identifies y-intercept as EMF ε and magnitude of negative gradient as internal resistance r (for 1/I against R: gradient = 1/ε and intercept = r/ε).",
               keywords: ["y-intercept", "intercept", "gradient"],
             },
             {
@@ -1180,7 +1180,7 @@ export const practice: TopicPractice = {
             "Apply {{V_A = I R_A}} for intact bulb A, then Kirchhoff's loop rule for broken bulb B.",
           ],
           modelAnswer:
-            "With the broken filament stopping all charge flow, circuit current drops to zero everywhere. Across intact bulb A, Ohm's law V = IR gives 0 × R = 0 V. By Kirchhoff's loop rule (V_A + V_B = 6.0 V), the entire supply potential of 6.0 V therefore appears across the open break at bulb B.",
+            "With the broken filament stopping all charge flow, circuit current drops to zero everywhere. Across intact bulb A, V = IR gives 0 × R = 0 V. By Kirchhoff's loop rule (V_A + V_B = 6.0 V), the entire supply potential of 6.0 V therefore appears across the open break at bulb B.",
           markScheme: [
             {
               point: "Current everywhere in the series loop drops to 0 A due to the break.",
@@ -1213,7 +1213,7 @@ export const practice: TopicPractice = {
             "Discuss internal heating vs rapid energy delivery for the two engineering contexts.",
           ],
           modelAnswer:
-            "Maximum load power occurs when external resistance matches internal resistance, R = r = 0.60 Ω. At this matched load, current is I = 24 / (0.60 + 0.60) = 20 A, giving P_max = I²R = 20² × 0.60 = 240 W (equivalently ε²/4r = 576 / 2.4 = 240 W). Efficiency η = R / (R + r) equals 50%, meaning an equal 240 W is wasted as internal battery heat. Achieving high efficiency (approaching 100%) requires R ≫ r so internal heating I²r becomes negligible, though total delivered power drops well below 240 W. Engineers therefore choose R ≈ r for short bursts needing peak power (e.g. actuators or audio matching), whereas steady backup lighting and national grids require R ≫ r to conserve battery energy and prevent overheating.",
+            "Maximum load power occurs when external resistance matches internal resistance, R = r = 0.60 Ω. At this matched load, current is I = 24 / (0.60 + 0.60) = 20 A, giving P_max = I²R = 20² × 0.60 = 240 W (equivalently ε²/4r = 576 / 2.4 = 240 W). Efficiency η = R / (R + r) equals 50%, meaning an equal 240 W is wasted as internal battery heat. Achieving high efficiency (approaching 100%) requires R ≫ r so internal heating I²r becomes negligible, though total delivered power drops well below 240 W. Engineers therefore choose R ≈ r for short bursts needing peak power (e.g. the medical actuator), whereas steady backup lighting and national grids require R ≫ r to conserve battery energy and prevent overheating.",
           markScheme: [
             {
               point: "States maximum power transfer condition R = r = 0.60 Ω.",
@@ -1280,12 +1280,12 @@ export const practice: TopicPractice = {
       hints: [
         "Halving diameter reduces cross-sectional area {{A = π d^2 / 4}} by a factor of 4.",
         "Because metal volume {{V = A L}} is unchanged, dividing {{A}} by 4 multiplies length {{L}} by 4.",
-        "Substitute {{4 L}} and {{A / 4}} into {{R = ρ L / A}}.",
+        "Substitute {{4L}} and {{A / 4}} into {{R = ρ L / A}}.",
       ],
       solution: [
         "Halving diameter scales area to {{A' = A / 4}}.",
-        "Constant volume {{A' L' = A L}} forces {{L' = 4 L}}.",
-        "{{R' = ρ(4 L) / (A / 4) = 16 (ρ L / A) = 16 * 4.0 = 64}} Ω.",
+        "Constant volume {{A' L' = A L}} forces {{L' = 4L}}.",
+        "{{R' = ρ(4L) / (A / 4) = 16 (ρ L / A) = 16 * 4.0 = 64}} Ω.",
       ],
     },
     {
@@ -1339,7 +1339,7 @@ export const practice: TopicPractice = {
         "</svg>",
       question:
         "An ideal 36 V battery is connected across terminals A and B of the 5-resistor bridge network shown. Calculate the total electrical power dissipated in the entire network in W.",
-      answer: { type: "number", value: 216, tolerance: 1, display: "216 W" },
+      answer: { type: "number", value: 216, tolerance: 4, display: "216 W" },
       hints: [
         "Check the resistance ratio of the top branch ({{3.0 / 6.0}}) against the bottom branch ({{6.0 / 12.0}}).",
         "Because the bridge is balanced, {{V_X = V_Y}} and zero current passes through the central 7.0 Ω resistor!",
@@ -1407,7 +1407,7 @@ export const practice: TopicPractice = {
       strategy: "Parallel unequal real batteries under load",
       question:
         "A weak car battery ({{ε_1 = 12.6}} V, {{r_1 = 0.050}} Ω) is jump-started by connecting a booster battery ({{ε_2 = 14.4}} V, {{r_2 = 0.050}} Ω) directly in parallel across its terminals (`+` to `+`, `−` to `−`). While both batteries simultaneously power a 0.10 Ω starter motor across their shared terminals, calculate the terminal voltage {{V}} across the starter motor in V.",
-      answer: { type: "number", value: 10.8, tolerance: 0.05, display: "10.8 V" },
+      answer: { type: "number", value: 10.8, tolerance: 0.2, display: "10.8 V" },
       hints: [
         "Let {{V}} be the shared terminal voltage across both batteries and the 0.10 Ω starter motor.",
         "Write currents supplied by each battery: {{I_1 = (12.6 - V)/0.050}} and {{I_2 = (14.4 - V)/0.050}}.",
@@ -1415,8 +1415,8 @@ export const practice: TopicPractice = {
       ],
       solution: [
         "By KCL at the positive bus: {{(12.6 - V)/0.050 + (14.4 - V)/0.050 = V / 0.10}}.",
-        "Multiply by 0.10: {{2(12.6 - V) + 2(14.4 - V) = V}} → {{25.2 + 28.8 = 5 V}}.",
-        "{{5 V = 54.0}} → {{V = 10.8}} V (booster delivers 72 A, car battery 36 A, total 108 A into the starter).",
+        "Multiply by 0.10: {{2(12.6 - V) + 2(14.4 - V) = V}} → {{25.2 + 28.8 = 5V}}.",
+        "{{5V = 54.0}} → {{V = 10.8}} V (booster delivers 72 A, car battery 36 A, total 108 A into the starter).",
       ],
     },
     {

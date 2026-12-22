@@ -374,7 +374,7 @@ export const practice: TopicPractice = {
           id: "e2-nuclear-stars-p1-q06",
           kind: "written",
           difficulty: "core",
-          level: "SL",
+          level: "HL",
           commandTerm: "Explain",
           guideRef: "binding-energy-decay",
           strategy: "Contrast force ranges of electrostatic vs strong nuclear interaction",
@@ -613,15 +613,15 @@ export const practice: TopicPractice = {
             "Evaluate nuclear fission as a large-scale electricity source by outlining two distinct advantages and two distinct environmental or safety challenges.",
           marks: 4,
           hints: [
-            "Advantages: think of energy density per kg of fuel, operational greenhouse gas emissions, and reliable baseload output.",
+            "Advantages: think of the energy released per kg of fuel, operational greenhouse gas emissions, and reliable baseload output.",
             "Challenges: think of long-lived high-level radioactive waste disposal, core meltdown/accident risk, and weapons proliferation.",
           ],
           modelAnswer:
-            "Advantages: (1) Fission fuel has an extraordinarily high energy density (~8 × 10¹³ J kg⁻¹ for U-235, millions of times higher than coal), requiring minimal fuel transport; (2) Reactors supply continuous, weather-independent baseload power with near-zero operational CO₂ emissions. Challenges: (1) Spent fuel contains intensely radioactive fission fragments and plutonium requiring secure cooling ponds and deep geological storage for thousands of years; (2) Loss of cooling risks core meltdown and widespread radionuclide release (as at Chernobyl or Fukushima), alongside proliferation risks from enriched fuel or plutonium.",
+            "Advantages: (1) Fission fuel has an extraordinarily high specific energy (~8 × 10¹³ J kg⁻¹ for U-235, millions of times higher than coal), requiring minimal fuel transport; (2) Reactors supply continuous, weather-independent baseload power with near-zero operational CO₂ emissions. Challenges: (1) Spent fuel contains intensely radioactive fission fragments and plutonium requiring secure cooling ponds and deep geological storage for thousands of years; (2) Loss of control or of cooling risks core meltdown and widespread radionuclide release (as at Chernobyl and Fukushima), alongside proliferation risks from enriched fuel or plutonium.",
           markScheme: [
             {
-              point: "Advantage 1: extremely high energy density / tiny fuel mass required.",
-              keywords: ["energy density", "high density", "minimal fuel", "baseload"],
+              point: "Advantage 1: extremely high specific energy (or energy density) of the fuel / tiny fuel mass required.",
+              keywords: ["energy density","specific energy","high density","minimal fuel","baseload"],
             },
             {
               point: "Advantage 2: virtually zero operational CO₂ / greenhouse gas emissions.",
@@ -1072,7 +1072,7 @@ export const practice: TopicPractice = {
             "Both stars leave the main sequence toward the upper-right of the HR diagram once core hydrogen is exhausted, as their cores contract and their outer envelopes expand and cool. However, their subsequent evolution diverges sharply due to mass. The 1 M_☉ star ascends into a Red Giant, fuses helium into carbon and oxygen, and gently ejects its outer layers as a planetary nebula; its exposed hot core moves to the bottom-left as a cooling White Dwarf stabilized against gravity by electron degeneracy pressure (possible because its remnant core stays below the 1.4 M_☉ Chandrasekhar limit). By contrast, the 20 M_☉ star evolves horizontally near the top into a luminous Red Supergiant, fusing successively heavier shells all the way to iron-56. Because iron fusion is endothermic, its core collapses catastrophically in a Type II Supernova explosion, leaving an ultra-dense Neutron Star stabilized by neutron degeneracy pressure (up to ~2–3 M_☉, the Oppenheimer–Volkoff limit) or collapsing further into a Black Hole.",
           markScheme: [
             {
-              point: "Similarity: both move up-right on the HR diagram (expanding and cooling) after core H exhaustion.",
+              point: "Similarity: both move to the right on the HR diagram (cooler surface), into the upper-right region, as their envelopes expand after core H exhaustion.",
               keywords: ["upper-right", "up-right", "expand", "cool", "both"],
             },
             {
@@ -1080,7 +1080,7 @@ export const practice: TopicPractice = {
               keywords: ["red giant", "planetary nebula", "carbon"],
             },
             {
-              point: "1 M_☉ remnant becomes a White Dwarf (bottom-left) stabilized by electron degeneracy pressure below the 1.4 M_☉ Chandrasekhar limit.",
+              point: "1 M_☉ remnant becomes a White Dwarf (bottom-left) stabilized by electron degeneracy pressure. (Quoting the 1.4 M_☉ Chandrasekhar limit is not required.)",
               keywords: ["white dwarf", "electron degeneracy", "chandrasekhar", "1.4"],
             },
             {
@@ -1181,11 +1181,11 @@ export const practice: TopicPractice = {
       ],
       hints: [
         "First compare their *initial* activities: {{A_(X,0) / A_(Y,0) = (λ_X N_(X,0)) / (λ_Y N_(Y,0)) = (T_Y / T_X)(N_(X,0) / N_(Y,0))}}.",
-        "Notice {{3 * (4.00 * 10^14 / 1.20 * 10^15) = 1.00}} — both isotopes start with identical initial activity!",
+        "Notice {{3 * ((4.00 * 10^14) / (1.20 * 10^15)) = 1.00}} — both isotopes start with identical initial activity!",
         "After 6.00 hours, X undergoes 3 half-lives (factor 1/8) while Y undergoes 1 half-life (factor 1/2).",
       ],
       solution: [
-        "Initial activity ratio: {{A_(X,0) / A_(Y,0) = (6.00 / 2.00) * (4.00 * 10^14 / 1.20 * 10^15) = 3 * (1/3) = 1}}.",
+        "Initial activity ratio: {{A_(X,0) / A_(Y,0) = (6.00 / 2.00) * ((4.00 * 10^14) / (1.20 * 10^15)) = 3 * (1/3) = 1}}.",
         "After 6.00 h: X has undergone {{6 / 2 = 3}} half-lives ({{A_X = A_(X,0) / 8}}); Y has undergone {{6 / 6 = 1}} half-life ({{A_Y = A_(Y,0) / 2}}).",
         "Therefore {{A_X / A_Y = (1/8) / (1/2) = 1/4 = 0.25}}.",
       ],

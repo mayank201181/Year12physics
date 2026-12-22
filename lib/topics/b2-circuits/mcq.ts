@@ -728,7 +728,7 @@ export const mcqPapers: Paper[] = [
         answerIndex: 2,
         hints: [
           "For a uniform wire, resistance is directly proportional to length ({{R ∝ L}}).",
-          "Multiply 5.0 V by the length fraction {{30 \" cm\" / 100 \" cm\"}}.",
+          "Multiply 5.0 V by the length fraction {{(30 \" cm\") / (100 \" cm\")}}.",
         ],
         explanation:
           "Because the wire is uniform, {{V_(\"out\") = V_(\"in\") * (x / L) = 5.0 * (0.30 / 1.00) = 1.5}} V. Getting 3.5 V measures the p.d. from the slider to the +5.0 V end instead of the 0 V end.",
@@ -1139,7 +1139,7 @@ export const mcqPapers: Paper[] = [
           "Find the parallel resistance of {{R_2}} and the 400 Ω load ({{200}} Ω), compute the new {{V_(\"out\")}}, and subtract from 6.0 V.",
         ],
         explanation:
-          "Unloaded, {{V_(\"out\") = 6.0}} V. Connecting the 400 Ω load across {{R_2}} reduces the bottom section to {{400 || 400 = 200}} Ω, giving {{V_(\"loaded\") = 12.0 * 200 / (400 + 200) = 4.0}} V. The p.d. therefore drops by {{6.0 - 4.0 = 2.0}} V (4.0 V is the final reading, not the drop).",
+          "Unloaded, {{V_(\"out\") = 6.0}} V. Connecting the 400 Ω load across {{R_2}} reduces the bottom section to {{400 ∥ 400 = 200}} Ω, giving {{V_(\"loaded\") = 12.0 * 200 / (400 + 200) = 4.0}} V. The p.d. therefore drops by {{6.0 - 4.0 = 2.0}} V (4.0 V is the final reading, not the drop).",
       },
       {
         id: "b2-circuits-m3-q14",
@@ -1297,7 +1297,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "b2-circuits-m4",
-    title: "MCQ Paper 4",
+    title: "Paper 1A · Set 4: Mixed Practice",
     level: "SL",
     questions: [
       {
@@ -1719,7 +1719,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "b2-circuits-m5",
-    title: "MCQ Paper 5",
+    title: "Paper 1A · Set 5: Mixed Practice",
     level: "SL",
     questions: [
       {
@@ -2166,7 +2166,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "b2-circuits-m6",
-    title: "MCQ Paper 6",
+    title: "Paper 1A · Set 6: Mixed Practice",
     level: "SL",
     questions: [
       {
@@ -2267,11 +2267,11 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 1,
         hints: [
-          "Write total series resistance as {{R_(\"tot\") = ρ_1 L / A + ρ_2 L / A}}.",
-          "Equate {{R_(\"tot\")}} to {{ρ_(\"eq\") (2 L) / A}} and cancel {{L / A}}.",
+          "Write total series resistance as {{R_(\"tot\") = ρ_1L/A + ρ_2L/A}}.",
+          "Equate {{R_(\"tot\")}} to {{ρ_(\"eq\") (2L) / A}} and cancel {{L / A}}.",
         ],
         explanation:
-          "Equating {{(ρ_1 + ρ_2) L / A = ρ_(\"eq\") (2 L) / A}} yields {{ρ_(\"eq\") = (ρ_1 + ρ_2) / 2 = (2.0 + 6.0) * 10^(-7) / 2 = 4.0 * 10^(-7)}} Ω m. Choosing {{8.0 * 10^(-7)}} Ω m forgets that the combined rod has total length {{2L}} rather than {{L}}.",
+          "Equating {{(ρ_1 + ρ_2) L / A = ρ_(\"eq\") (2L) / A}} yields {{ρ_(\"eq\") = (ρ_1 + ρ_2) / 2 = (2.0 + 6.0) * 10^(-7) / 2 = 4.0 * 10^(-7)}} Ω m. Choosing {{8.0 * 10^(-7)}} Ω m forgets that the combined rod has total length {{2L}} rather than {{L}}.",
       },
       {
         id: "b2-circuits-m6-q06",
@@ -2522,7 +2522,7 @@ export const mcqPapers: Paper[] = [
         answerIndex: 0,
         hints: [
           "First find the potential difference dropped across the entire 1.00 m wire (15 Ω out of 20 Ω total).",
-          "Multiply that wire voltage by the length fraction {{60 \" cm\" / 100 \" cm\" = 0.60}}.",
+          "Multiply that wire voltage by the length fraction {{(60 \" cm\") / (100 \" cm\") = 0.60}}.",
         ],
         explanation:
           "Total series resistance is {{15 + 5.0 = 20}} Ω, so the entire 15 Ω wire receives {{8.0 * 15 / 20 = 6.0}} V. At 60 cm from the 0 V end, the unloaded p.d. is {{0.60 * 6.0 = 3.6}} V. Selecting 4.8 V ignores the 5.0 Ω series resistor and takes {{0.60 * 8.0}} V.",

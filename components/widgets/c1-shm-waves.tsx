@@ -72,8 +72,8 @@ function ShmPhaseEnergyWidget() {
   const pBaseY = 218;
   const pTopY = 58;
   const pH = pBaseY - pTopY; // 160
-  const maxRefE = 0.5 * m * 8.0 * 8.0 * 0.25 * 0.25; // 2.0 J full scale
-  const eScaleH = Math.max(28, Math.min(pH, (eT / maxRefE) * pH));
+  const maxRefE = 0.5 * m * omega * omega * 0.25 * 0.25; // full scale: E_T at the largest amplitude (0.25 m) for this ω
+  const eScaleH = Math.min(pH, (eT / maxRefE) * pH); // to scale, so doubling x₀ makes the curves 4 times as tall
   const eTopY = pBaseY - eScaleH;
 
   // Build smooth polyline paths for E_p and E_k parabolas
@@ -115,7 +115,7 @@ function ShmPhaseEnergyWidget() {
       "At a turning point (x ≈ ±x₀): the mass momentarily stops (v ≈ 0, E_k ≈ 0) while restoring acceleration |a| = ω²x₀ and E_p reach their maxima.";
   } else if (Math.abs(Math.abs(xNorm) - Math.SQRT1_2) < 0.06) {
     stateNote =
-      "Right at the crossover x ≈ ±x₀/√2 (±0.71x₀): kinetic energy and potential energy split E_T exactly 50–50!";
+      "Close to the crossover x = ±x₀/√2 (≈ ±0.71x₀), the point where kinetic and potential energy are each exactly ½E_T.";
   }
 
   return (
@@ -254,7 +254,10 @@ function ShmPhaseEnergyWidget() {
                   strokeWidth="2.6"
                   strokeLinecap="round"
                 />
-                <circle cx={blockX + vNorm * 44} cy="35" r="3" fill="#15803d" />
+                <polygon
+                  points={`${blockX + vNorm * 44 + Math.sign(vNorm) * 8},35 ${blockX + vNorm * 44},30.5 ${blockX + vNorm * 44},39.5`}
+                  fill="#15803d"
+                />
                 <text
                   x={blockX + vNorm * 22}
                   y="30"
@@ -280,7 +283,23 @@ function ShmPhaseEnergyWidget() {
                   strokeWidth="2.4"
                   strokeLinecap="round"
                 />
-                <circle cx={blockX + aNorm * 44} cy="85" r="3" fill="#c2410c" />
+                <polygon
+                  points={`${blockX + aNorm * 44 + Math.sign(aNorm) * 8},85 ${blockX + aNorm * 44},80.5 ${blockX + aNorm * 44},89.5`}
+                  fill="#c2410c"
+                />
+                <text
+                  x={blockX + aNorm * 44 + Math.sign(aNorm) * 13}
+                  y="88"
+                  fontSize="9.5"
+                  fontWeight="700"
+                  textAnchor="middle"
+                  fill="#c2410c"
+                  stroke="#ffffff"
+                  strokeWidth="2.5"
+                  paintOrder="stroke"
+                >
+                  a
+                </text>
               </g>
             ) : null}
 
@@ -325,11 +344,25 @@ function ShmPhaseEnergyWidget() {
             <text x="524" y={pBaseY + 4} fontSize="10.5" fontWeight="700" fill="#171a2f">
               x
             </text>
-            <text x={pCx + 6} y="46" fontSize="10" fontWeight="700" fill="#171a2f">
+            <text x={pCx - 6} y="46" fontSize="10" fontWeight="700" textAnchor="end" fill="#171a2f">
               Energy (J)
             </text>
 
-            {/* E_T horizontal roof */}
+            {/* Top of the energy scale */}
+            <line
+              x1={pCx - pHalfW}
+              y1={pTopY}
+              x2={pCx + pHalfW}
+              y2={pTopY}
+              stroke="#cbd5e1"
+              strokeWidth="1"
+              strokeDasharray="2 3"
+            />
+            <text x={pCx - pHalfW - 4} y={pTopY + 3} fontSize="8.5" textAnchor="end" fill="#64748b">
+              {maxRefE.toFixed(maxRefE < 0.1 ? 3 : 2)} J
+            </text>
+
+            {/* Total-energy line E_T */}
             <line
               x1={pCx - pHalfW}
               y1={eTopY}
@@ -366,13 +399,13 @@ function ShmPhaseEnergyWidget() {
             <text x={pCx} y={pBaseY + 14} fontSize="9.5" textAnchor="middle" fill="#171a2f">
               0
             </text>
-            <text x="310" y="253" fontSize="10" fontWeight="700" fill="#15803d">
+            <text x="284" y="253" fontSize="10" fontWeight="700" fill="#15803d">
               ● E_k (kinetic)
             </text>
-            <text x="405" y="253" fontSize="10" fontWeight="700" fill="#c2410c">
+            <text x="370" y="253" fontSize="10" fontWeight="700" fill="#c2410c">
               ● E_p (potential)
             </text>
-            <text x="515" y="253" fontSize="9.5" fontWeight="700" textAnchor="end" fill="#7c3aed">
+            <text x="532" y="253" fontSize="9.5" fontWeight="700" textAnchor="end" fill="#7c3aed">
               ● ±x₀/√2
             </text>
           </svg>
@@ -420,7 +453,7 @@ function WaveIntensityLabWidget() {
 
   const wavePts: string[] = [];
   const nextPts: string[] = [];
-  const samples = 120;
+  const samples = 480;
   for (let i = 0; i <= samples; i++) {
     const u = (i / samples) * domainMax;
     const px = wLeft + (i / samples) * wSpan;
@@ -549,7 +582,7 @@ function WaveIntensityLabWidget() {
             <text x="28" y="46" fontSize="11" fontWeight="700" textAnchor="end" fill="#171a2f">
               y
             </text>
-            <text x={wRight} y={wMidY + 16} fontSize="10.5" fontWeight="700" textAnchor="end" fill="#171a2f">
+            <text x={wRight} y="213" fontSize="10.5" fontWeight="700" textAnchor="end" fill="#171a2f">
               {viewMode === "space" ? "distance x (m)" : "time t (s)"}
             </text>
 
@@ -650,8 +683,13 @@ function WaveIntensityLabWidget() {
                     stroke={active ? "#2563eb" : "#cbd5e1"}
                     strokeWidth={active ? 2.4 : 1.3}
                   />
-                  <text x={srcX + rad} y={srcY + rad * 0.72 + 10} fontSize="8.5" textAnchor="middle" fill="#64748b">
-                    {rm}m
+                  <text
+                    x={srcX + rad * Math.cos(0.68) + 4}
+                    y={srcY + rad * Math.sin(0.68) + 2}
+                    fontSize="8.5"
+                    fill={active ? "#2563eb" : "#64748b"}
+                  >
+                    {rm} m
                   </text>
                 </g>
               );
@@ -667,18 +705,28 @@ function WaveIntensityLabWidget() {
             <line x1={srcX + 7} y1={srcY} x2={detX} y2={srcY} stroke="#f59e0b" strokeWidth="1.5" strokeDasharray="3 2" />
             {/* Detector icon */}
             <rect x={detX - 5} y={srcY - 12} width="10" height="24" rx="2" fill="#2563eb" stroke="#1e3a8a" strokeWidth="1.5" />
-            <text x={detX} y={srcY - 17} fontSize="9.5" fontWeight="700" textAnchor="middle" fill="#1d4ed8">
-              r={dist.toFixed(1)}m
+            <text
+              x={detX}
+              y={srcY - 17}
+              fontSize="9.5"
+              fontWeight="700"
+              textAnchor="middle"
+              fill="#1d4ed8"
+              stroke="#ffffff"
+              strokeWidth="3"
+              paintOrder="stroke"
+            >
+              r = {dist.toFixed(2)} m
             </text>
 
             {/* Relative Intensity Meter Bar */}
-            <text x="362" y="206" fontSize="10" fontWeight="700" fill="#171a2f">
+            <text x="362" y="221" fontSize="10" fontWeight="700" fill="#171a2f">
               Relative Intensity I = {relIntensity.toFixed(2)}
             </text>
-            <rect x="362" y="213" width="160" height="16" rx="4" fill="#f1f5f9" stroke="#cbd5e1" />
+            <rect x="362" y="226" width="160" height="16" rx="4" fill="#f1f5f9" stroke="#cbd5e1" />
             <rect
               x="363"
-              y="214"
+              y="227"
               width={Math.max(4, barFrac * 158)}
               height="14"
               rx="3"

@@ -34,11 +34,11 @@ function ProjectileSimulator() {
 
   // Dynamic coordinate bounds (keep aspect clean & readable with margin)
   const W = 480;
-  const H = 260;
+  const H = 290;
   const padL = 42;
   const padR = 24;
   const padT = 26;
-  const padB = 34;
+  const padB = 64; // room under the axis for the whole landing-velocity arrow
 
   const xMax = Math.max(20, Math.ceil((Math.max(range, 10) * 1.15) / 10) * 10);
   const yMax = Math.max(15, Math.ceil((Math.max(maxHeight, height + 5) * 1.25) / 5) * 5);
@@ -85,7 +85,8 @@ function ProjectileSimulator() {
   }
 
   // Velocity vector pixel scaling at scrubbed point
-  const vecScale = 44 / Math.max(speed, 15);
+  // Scale by the fastest speed of the flight (at landing), so no arrow is cut and v stays along the path.
+  const vecScale = 44 / Math.max(Math.sqrt(speed * speed + 2 * G * height), 15);
   const bx = px(xNow);
   const by = py(yNow);
   const vxEnd = Math.min(W - 8, Math.max(8, bx + vxNow * vecScale));
@@ -163,7 +164,7 @@ function ProjectileSimulator() {
             {/* Axes */}
             <line x1={padL} x2={W - padR} y1={H - padB} y2={H - padB} className="stroke-ink-2" strokeWidth={1.8} />
             <line x1={padL} x2={padL} y1={padT} y2={H - padB} className="stroke-ink-2" strokeWidth={1.8} />
-            <text x={W - padR} y={H - 5} fontSize={10} fontWeight={700} textAnchor="end" className="fill-ink-2">
+            <text x={W - padR} y={H - padB + 29} fontSize={10} fontWeight={700} textAnchor="end" className="fill-ink-2">
               x / m
             </text>
             <text x={padL + 4} y={16} fontSize={10} fontWeight={700} className="fill-ink-2">
@@ -334,7 +335,7 @@ function InclinedPlaneLab() {
 
   // Dynamic SVG geometry for ramp at exact angle θ
   const W = 480;
-  const H = 265;
+  const H = 300; // tall enough for the whole mg arrow on a flat or gentle slope
   const xBaseLeft = 72;
   const yBase = 226;
   const rampLen = 290;
@@ -589,7 +590,7 @@ function InclinedPlaneLab() {
             <circle cx={cmX} cy={cmY} r={3.2} className="fill-ink" />
 
             {/* Legend */}
-            <g transform="translate(12, 14)">
+            <g transform="translate(352, 14)">
               <text x={0} y={0} fontSize={10} fontWeight={700} fill="#dc2626">
                 ● mg (weight)
               </text>

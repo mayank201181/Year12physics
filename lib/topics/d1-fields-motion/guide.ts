@@ -9,7 +9,7 @@ export const guide: TopicGuide = {
   summary:
     "How invisible gravitational, electric and magnetic fields transmit forces across empty space, bind planets into Keplerian orbits, define scalar potentials and escape velocities (HL), and steer charged particles through mass spectrometers and particle accelerators.",
   intro:
-    "Every push or pull you have ever felt — from the weight keeping your feet on the floor to the magnetic levitation of a high-speed train — acts through a **field**: a region of space where a mass, charge or moving current experiences a non-contact force. In IB Physics Theme D, you will see how Newton's gravitation and Coulomb's electrostatics share the exact same inverse-square geometry, why potential energy turns vector force problems into clean scalar conservation laws (HL), and how crossed electric and magnetic fields let physicists weigh individual atoms.",
+    "Every push or pull you have ever felt — from the weight keeping your feet on the floor to the magnetic levitation of a high-speed train — acts through a **field**: a region of space where a mass, a charge or an electric current experiences a non-contact force. In IB Physics Theme D, you will see how Newton's gravitation and Coulomb's electrostatics share the exact same inverse-square geometry, why potential energy turns vector force problems into clean scalar conservation laws (HL), and how crossed electric and magnetic fields let physicists weigh individual atoms.",
   guide: [
     // =========================================================================
     // SECTION 1 — SL
@@ -95,7 +95,7 @@ Thus {{T^2 ∝ r^3}} for all satellites orbiting the same central mass {{M}}. Al
   <text x="475" y="151" fill="#ffffff" font-size="14" font-weight="700" text-anchor="middle" font-family="system-ui, sans-serif">M</text>
   <!-- Radius r -->
   <line x1="475" y1="146" x2="534" y2="87" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="3 3"/>
-  <text x="515" y="125" fill="#e2e8f0" font-size="12" font-weight="700" font-family="system-ui, sans-serif">r = R + h</text>
+  <text x="507" y="133" fill="#e2e8f0" font-size="11" font-weight="700" font-family="system-ui, sans-serif">r = R + h</text>
   <!-- Satellite at top-right (45 deg) -->
   <circle cx="534" cy="87" r="9" fill="#facc15" stroke="#fef08a" stroke-width="1.5"/>
   <text x="553" y="84" fill="#fef08a" font-size="12" font-weight="700" font-family="system-ui, sans-serif">m</text>
@@ -248,15 +248,16 @@ The minus sign means field lines always point in the direction of **decreasing p
   <line x1="92" y1="62" x2="92" y2="236" stroke="#475569" stroke-width="1.5" stroke-dasharray="4 4"/>
   <text x="92" y="54" fill="#facc15" font-size="11" font-weight="700" text-anchor="middle" font-family="system-ui, sans-serif">R</text>
   <!-- Potential well curve V_g = -GM/r for r >= R -->
-  <path d="M 92 226 C 110 155, 145 104, 200 84 C 242 71, 278 68, 308 66" fill="none" stroke="#38bdf8" stroke-width="3"/>
+  <path d="M 92 226 C 97.3 201.7, 102.7 187.2, 108 175.5 C 116 158.1, 124 147.9, 132 139.7 C 144.7 126.7, 157.3 119.5, 170 113.8 C 189.3 105, 208.7 100.2, 228 96.3 C 254.7 91, 281.3 87.9, 308 85.4" fill="none" stroke="#38bdf8" stroke-width="3"/>
   <!-- Tangent gradient triangle -->
-  <line x1="115" y1="176" x2="185" y2="96" stroke="#f87171" stroke-width="2" stroke-dasharray="4 3"/>
-  <line x1="130" y1="159" x2="170" y2="159" stroke="#facc15" stroke-width="1.5"/>
-  <line x1="170" y1="159" x2="170" y2="113" stroke="#facc15" stroke-width="1.5"/>
-  <text x="150" y="173" fill="#facc15" font-size="10.5" text-anchor="middle" font-family="system-ui, sans-serif">Δr</text>
-  <text x="175" y="152" fill="#facc15" font-size="10.5" font-family="system-ui, sans-serif">ΔV_g</text>
-  <text x="246" y="122" fill="#fca5a5" font-size="11" font-weight="700" text-anchor="middle" font-family="system-ui, sans-serif">gradient = ΔV_g/Δr</text>
-  <text x="246" y="137" fill="#fca5a5" font-size="11" font-weight="700" text-anchor="middle" font-family="system-ui, sans-serif">g = −ΔV_g/Δr</text>
+  <line x1="102" y1="164.1" x2="184" y2="95.5" stroke="#f87171" stroke-width="2" stroke-dasharray="4 3"/>
+  <circle cx="140" cy="132.3" r="3" fill="#f87171"/>
+  <line x1="120" y1="149" x2="170" y2="149" stroke="#facc15" stroke-width="1.5"/>
+  <line x1="170" y1="149" x2="170" y2="107.2" stroke="#facc15" stroke-width="1.5"/>
+  <text x="147" y="162" fill="#facc15" font-size="10.5" text-anchor="middle" font-family="system-ui, sans-serif">Δr</text>
+  <text x="175" y="133" fill="#facc15" font-size="10.5" font-family="system-ui, sans-serif">ΔV_g</text>
+  <text x="250" y="151" fill="#fca5a5" font-size="11" font-weight="700" text-anchor="middle" font-family="system-ui, sans-serif">gradient = ΔV_g/Δr</text>
+  <text x="250" y="166" fill="#fca5a5" font-size="11" font-weight="700" text-anchor="middle" font-family="system-ui, sans-serif">g = −ΔV_g/Δr</text>
   <!-- Orbital energy note -->
   <rect x="108" y="202" width="206" height="48" rx="8" fill="#1e293b" stroke="#334155"/>
   <text x="211" y="220" fill="#86efac" font-size="11" font-weight="700" text-anchor="middle" font-family="system-ui, sans-serif">Bound orbit: E_T = −GMm/(2r) &lt; 0</text>
@@ -285,9 +286,12 @@ The minus sign means field lines always point in the direction of **decreasing p
   <circle cx="485" cy="146" r="22" fill="#1d4ed8" stroke="#93c5fd" stroke-width="2"/>
   <text x="485" y="151" fill="#ffffff" font-size="13" font-weight="700" text-anchor="middle" font-family="system-ui, sans-serif">M</text>
   <!-- Potential labels -->
-  <text x="520" y="165" fill="#fde047" font-size="10" font-weight="700" font-family="system-ui, sans-serif">−30</text>
-  <text x="541" y="134" fill="#fde047" font-size="10" font-weight="700" font-family="system-ui, sans-serif">−20</text>
-  <text x="596" y="134" fill="#fde047" font-size="10" font-weight="700" font-family="system-ui, sans-serif">−10</text>
+  <rect x="509" y="127" width="18" height="10" fill="#0f172a"/>
+  <rect x="526" y="162" width="18" height="10" fill="#0f172a"/>
+  <rect x="576" y="99" width="18" height="10" fill="#0f172a"/>
+  <text x="518" y="135.5" fill="#fde047" font-size="9.5" font-weight="700" text-anchor="middle" font-family="system-ui, sans-serif">−30</text>
+  <text x="535" y="170.5" fill="#fde047" font-size="9.5" font-weight="700" text-anchor="middle" font-family="system-ui, sans-serif">−20</text>
+  <text x="585" y="107.5" fill="#fde047" font-size="9.5" font-weight="700" text-anchor="middle" font-family="system-ui, sans-serif">−10</text>
   <text x="598" y="160" fill="#fde047" font-size="10" font-weight="700" font-family="system-ui, sans-serif">MJ/kg</text>
   <text x="485" y="268" fill="#cbd5e1" font-size="11" text-anchor="middle" font-family="system-ui, sans-serif">Equal ΔV steps space farther apart as g weakens</text>
 </svg>`,
@@ -467,11 +471,11 @@ Key magnetic field patterns to recognise and sketch:
   <!-- Upward electric force -->
   <line x1="480" y1="129" x2="480" y2="85" stroke="#4ade80" stroke-width="3"/>
   <polygon points="480,78 474,90 486,90" fill="#4ade80"/>
-  <text x="490" y="96" fill="#4ade80" font-size="11.5" font-weight="700" font-family="system-ui, sans-serif">F_e = qE</text>
+  <rect x="488" y="86" width="52" height="13" fill="#0f172a"/><text x="490" y="96" fill="#4ade80" font-size="11.5" font-weight="700" font-family="system-ui, sans-serif">F_e = qE</text>
   <!-- Downward weight -->
   <line x1="480" y1="153" x2="480" y2="197" stroke="#f87171" stroke-width="3"/>
   <polygon points="480,204 474,192 486,192" fill="#f87171"/>
-  <text x="490" y="196" fill="#fca5a5" font-size="11.5" font-weight="700" font-family="system-ui, sans-serif">W = mg</text>
+  <rect x="488" y="186" width="46" height="13" fill="#0f172a"/><text x="490" y="196" fill="#fca5a5" font-size="11.5" font-weight="700" font-family="system-ui, sans-serif">W = mg</text>
   <text x="480" y="256" fill="#cbd5e1" font-size="11" text-anchor="middle" font-family="system-ui, sans-serif">Equilibrium: qV/d = mg → q = ne</text>
 </svg>`,
       diagramCaption:
@@ -613,7 +617,7 @@ where {{μ_0 = 4 pi * 10^(-7)}} T m A⁻¹ (so {{μ_0 / (2 pi) = 2.00 * 10^(-7)}
     <circle cx="145" cy="176" r="6"/><line x1="141" y1="172" x2="149" y2="180"/><line x1="149" y1="172" x2="141" y2="180"/>
     <circle cx="200" cy="176" r="6"/><line x1="196" y1="172" x2="204" y2="180"/><line x1="204" y1="172" x2="196" y2="180"/>
   </g>
-  <text x="202" y="114" fill="#38bdf8" font-size="10.5" font-weight="700" font-family="system-ui, sans-serif">B (into page)</text>
+  <rect x="201" y="115" width="68" height="13" fill="#0f172a"/><text x="202" y="125" fill="#38bdf8" font-size="10.5" font-weight="700" font-family="system-ui, sans-serif">B (into page)</text>
   <!-- Ion beam straight through selector -->
   <line x1="24" y1="135" x2="310" y2="135" stroke="#facc15" stroke-width="2.6"/>
   <polygon points="96,135 85,130 85,140" fill="#facc15"/>
@@ -884,7 +888,7 @@ where {{μ_0 = 4 pi * 10^(-7)}} T m A⁻¹ (so {{μ_0 / (2 pi) = 2.00 * 10^(-7)}
       {
         title: "CERN Large Hadron Collider Superconducting Magnets",
         emoji: "⚛️",
-        detail: "1232 niobium-titanium dipole magnets cooled to {{1.9}} K generate {{8.3}} T fields to bend {{6.8}} TeV protons around a {{27}} km ring using {{r = p / (q B)}}.",
+        detail: "1232 niobium-titanium dipole magnets cooled to {{1.9}} K are designed to generate {{8.3}} T fields, enough to bend {{7}} TeV protons around a {{27}} km ring ({{r = p / (q B)}}).",
       },
       {
         title: "Mass Spectrometry in Radiocarbon Dating & Forensics",
@@ -940,13 +944,13 @@ where {{μ_0 = 4 pi * 10^(-7)}} T m A⁻¹ (so {{μ_0 / (2 pi) = 2.00 * 10^(-7)}
       {
         name: "Circular orbital speed",
         formula: "{{v = sqrt((G M) / r)}}",
-        note: "Independent of satellite mass {{m}}",
+        note: "Independent of satellite mass {{m}}. The data booklet prints it only in the HL part: at SL, get it from {{(G M m)/r^2 = (m v^2)/r}}",
         level: "SL",
       },
       {
         name: "Kepler's Third Law (circular orbit)",
         formula: "{{T^2 = ((4 pi^2) / (G M)) r^3}}",
-        note: "{{T^2 ∝ r^3}} around the same central mass {{M}}",
+        note: "{{T^2 ∝ r^3}} around the same central mass {{M}}. Not in the data booklet: get it from {{(G M m)/r^2 = (4 pi^2 m r)/T^2}}",
         level: "SL",
       },
       {
@@ -958,7 +962,7 @@ where {{μ_0 = 4 pi * 10^(-7)}} T m A⁻¹ (so {{μ_0 / (2 pi) = 2.00 * 10^(-7)}
       {
         name: "Circular orbital energies",
         formula: "{{E_k = (G M m) / (2 r)}},  {{E_T = -(G M m) / (2 r)}}",
-        note: "{{E_T = -E_k = (1/2) E_p}} (bound orbit has {{E_T < 0}})",
+        note: "{{E_T = -E_k = (1/2) E_p}} (bound orbit has {{E_T < 0}}). Not in the data booklet",
         level: "HL",
       },
       {
@@ -988,19 +992,19 @@ where {{μ_0 = 4 pi * 10^(-7)}} T m A⁻¹ (so {{μ_0 / (2 pi) = 2.00 * 10^(-7)}
       {
         name: "Electric field strength",
         formula: "{{E = F / q}},  {{E = (k Q) / r^2}},  {{E = V / d}}",
-        note: "Uniform parallel plates: {{E = V / d}} (N C⁻¹ = V m⁻¹)",
+        note: "Uniform parallel plates: {{E = V / d}} (N C⁻¹ = V m⁻¹). {{E = (k Q)/r^2}} is not in the data booklet: get it from Coulomb's law and {{E = F/q}}",
         level: "SL",
       },
       {
         name: "Magnetic force on a moving charge & cyclotron radius",
         formula: "{{F = q v B sin θ}},  {{r = (m v) / (q B)}}",
-        note: "Cyclotron period {{T = (2 pi m) / (q B)}}; zero work done by {{B}}",
+        note: "Cyclotron period {{T = (2 pi m) / (q B)}}; zero work done by {{B}}. The booklet gives only the force: get {{r}} and {{T}} from {{q v B = (m v^2)/r}}",
         level: "SL",
       },
       {
         name: "Crossed-field velocity selector",
         formula: "{{v = E / B}}",
-        note: "Undeflected speed when {{q E = q v B}}",
+        note: "Undeflected speed when {{q E = q v B}} (not in the data booklet)",
         level: "SL",
       },
       {

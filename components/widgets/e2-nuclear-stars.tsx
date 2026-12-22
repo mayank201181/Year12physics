@@ -37,7 +37,7 @@ function classifyStar(tempK: number, rSolar: number, lSolar: number): { label: s
   }
   if (lSolar >= 3000 && rSolar >= 15) {
     return {
-      label: tempK < 5500 ? "Red Supergiant" : "Blue Supergiant",
+      label: tempK < 5200 ? "Red Supergiant" : tempK < 7500 ? "Yellow Supergiant" : "Blue Supergiant",
       note: "Extreme luminosity near the top of the HR diagram — an enormous bloated envelope in the late stages of a massive star.",
     };
   }
@@ -48,21 +48,21 @@ function classifyStar(tempK: number, rSolar: number, lSolar: number): { label: s
     };
   }
   const logL = Math.log10(lSolar);
-  const expectedMsLogL = 4.6 * Math.log10(tempK / T_SUN);
-  if (Math.abs(logL - expectedMsLogL) <= 1.25 && rSolar >= 0.08 && rSolar <= 22) {
+  const expectedMsLogL = (tempK >= T_SUN ? 6.5 : 9.6) * Math.log10(tempK / T_SUN);
+  if (Math.abs(logL - expectedMsLogL) <= 0.9 && rSolar >= 0.08 && rSolar <= 22) {
     return {
       label: "Main Sequence",
       note: "Stable core hydrogen fusion in hydrostatic equilibrium, obeying the mass–luminosity relation L ∝ M³·⁵.",
     };
   }
-  if (lSolar > 100 && tempK > 5600) {
+  if (lSolar > 100 && tempK > 5600 && logL > expectedMsLogL) {
     return {
       label: "Luminous Giant",
       note: "Hot and expanded star lying above the Main Sequence band.",
     };
   }
   return {
-    label: lSolar < 0.05 ? "Compact Subdwarf" : "Subgiant",
+    label: logL < expectedMsLogL ? "Compact Subdwarf" : "Subgiant",
     note: "Transitional region between major stellar groups on the HR diagram.",
   };
 }
@@ -71,7 +71,7 @@ function fmtSolar(val: number): string {
   if (val >= 10000 || val < 0.001) {
     const exp = Math.floor(Math.log10(val));
     const mant = val / 10 ** exp;
-    return `${mant.toFixed(2)} × 10^${exp}`;
+    return `${mant.toFixed(2)} × 10${String(exp).replace("-", "⁻").replace(/\d/g, (d) => "⁰¹²³⁴⁵⁶⁷⁸⁹".charAt(Number(d)))}`;
   }
   if (val >= 100) return val.toFixed(0);
   if (val >= 10) return val.toFixed(1);
@@ -223,8 +223,8 @@ function HRStarExplorer() {
             ))}
 
             {/* Reference stellar groups */}
-            <ellipse cx={xOfT(5200)} cy={yOfLogL(4.8)} rx={138} ry={18} fill="var(--bad-soft)" opacity={0.75} />
-            <text x={xOfT(5200)} y={yOfLogL(4.8) + 4} fontSize={10.5} fontWeight={800} fill="var(--bad)" textAnchor="middle">
+            <ellipse cx={xOfT(5900)} cy={yOfLogL(4.8)} rx={138} ry={18} fill="var(--bad-soft)" opacity={0.75} />
+            <text x={xOfT(5900)} y={yOfLogL(4.8) + 4} fontSize={10.5} fontWeight={800} fill="var(--bad)" textAnchor="middle">
               Supergiants
             </text>
 
@@ -281,7 +281,7 @@ function HRStarExplorer() {
               <g key={e}>
                 <line x1={left - 4} y1={yOfLogL(e)} x2={left} y2={yOfLogL(e)} stroke="var(--ink)" strokeWidth={1.2} />
                 <text x={left - 8} y={yOfLogL(e) + 3.5} fontSize={10} fill="var(--ink-2)" textAnchor="end">
-                  {e === 0 ? "1" : `10^${e}`}
+                  {["10⁻⁴", "10⁻²", "1", "10²", "10⁴", "10⁶"][(e + 4) / 2]}
                 </text>
               </g>
             ))}
@@ -449,7 +449,7 @@ function RadioactiveDecaySimulator() {
         <div className={`grid gap-3 ${view === "both" ? "md:grid-cols-2" : "grid-cols-1"}`}>
           {view !== "lin" ? (
             <div className="w-full overflow-hidden rounded-xl border border-line bg-surface-2 p-2">
-              <div className="mb-1 text-center text-xs font-extrabold text-ink">Exponential Decay: N(t) = N₀ e⁻λᵗ</div>
+              <div className="mb-1 text-center text-xs font-extrabold text-ink">Exponential Decay: N(t) = N₀ e<sup>−λt</sup></div>
               <svg
                 viewBox={`0 0 ${W} ${H}`}
                 xmlns="http://www.w3.org/2000/svg"

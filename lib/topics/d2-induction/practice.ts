@@ -677,7 +677,7 @@ export const practice: TopicPractice = {
           guideRef: "motional-emf",
           marks: 4,
           question:
-            "High-speed trains often use non-contact eddy-current brakes in which copper fins pass between strong electromagnets. Explain how these brakes decelerate the train, why a separate mechanical brake is still needed to hold the train stationary, and what happens to the train's kinetic energy.",
+            "A high-speed train is fitted with non-contact eddy-current brakes in which copper fins on the train pass between strong electromagnets. Explain how these brakes decelerate the train, why a separate mechanical brake is still needed to hold the train stationary, and what happens to the train's kinetic energy.",
           hints: [
             "Trace changing flux → circulating eddy currents → opposing magnetic force (Lenz's law).",
             "Remember {{F_B ∝ v}} — what happens to the braking force when {{v → 0}}?",
@@ -694,7 +694,7 @@ export const practice: TopicPractice = {
               keywords: ["lenz", "opposing motion", "braking force"],
             },
             {
-              point: "Braking force is proportional to velocity (F ∝ v) and vanishes at v = 0, so mechanical/friction brakes are needed to hold stationary.",
+              point: "The braking force falls as the speed falls and is zero at v = 0 (no changing flux, so no eddy currents), so mechanical/friction brakes are needed to hold the train stationary.",
               keywords: ["proportional to speed", "falls smoothly to zero", "v = 0", "friction"],
             },
             {
@@ -1193,7 +1193,7 @@ export const practice: TopicPractice = {
       commandTerm: "Calculate",
       guideRef: "faraday-lenz-laws",
       question:
-        "A 500-turn solenoid of cross-sectional area {{2.0 * 10^(-3) m^2}} lies perpendicular to a time-varying uniform magnetic field {{B(t) = 0.80 - 2.5 t^2}} (where {{B}} is in tesla and {{t}} is in seconds). Calculate the magnitude of the instantaneous induced EMF at {{t = 0.40 s}} in volts.",
+        "A 500-turn flat coil of cross-sectional area {{2.0 * 10^(-3) m^2}} lies with its plane perpendicular to a time-varying uniform magnetic field {{B(t) = 0.80 - 2.5 t^2}} (where {{B}} is in tesla and {{t}} is in seconds). Calculate the magnitude of the instantaneous induced EMF at {{t = 0.40 s}} in volts.",
       answer: { type: "number", value: 2, tolerance: 0.04, display: "2.0 V" },
       hints: [
         "Differentiate {{B(t)}} with respect to time to find the instantaneous rate {{dB/dt}}.",

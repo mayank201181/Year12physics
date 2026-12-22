@@ -146,7 +146,7 @@ export const drills: Drill[] = [
         // Angle given to the SURFACE instead of the normal!
         const surfAngle = rng.pick([20, 24, 28, 30, 32, 35, 38, 40, 50, 52, 55, 58, 60, 65]);
         const theta1 = 90 - surfAngle;
-        const n2 = rng.pick([1.33, 1.45, 1.5, 1.54, 1.6, 1.66]);
+        const n2 = rng.pick([1.47, 1.45, 1.5, 1.54, 1.6, 1.66]);
         const sin2 = Math.sin(theta1 * RAD) / n2;
         const ans = roundTo(Math.asin(sin2) * DEG, 1);
         const traps: Trap[] = [];
@@ -230,7 +230,7 @@ export const drills: Drill[] = [
             answer: { type: "number", value: ans, tolerance: 0.02, display: `${num(ans)} m` },
             solution: [
               `${nodes} nodes enclose ${loops} half-wavelength loops ({{n = ${loops}}}).`,
-              `{{λ = (2 L) / ${loops} = (2 * ${num(L)}) / ${loops} = ${num(ans)}}} m.`,
+              `{{λ = (2L) / ${loops} = (2 * ${num(L)}) / ${loops} = ${num(ans)}}} m.`,
             ],
             hint: "Count the number of loops between the nodes: {{n = (" + nodes + " - 1)}}; each loop is {{λ / 2}}.",
             traps,
@@ -249,10 +249,10 @@ export const drills: Drill[] = [
           prompt: `An air pipe of length ${num(L)} m is **${isClosed ? "closed at one end and open at the other" : "open at both ends"}**. Taking the speed of sound as ${v} m s⁻¹, calculate its fundamental frequency in Hz (to 1 decimal place).`,
           answer: { type: "number", value: ans, tolerance: 0.4, display: `${num(ans)} Hz` },
           solution: [
-            isClosed ? `For an open–closed pipe, {{λ_1 = 4 L = ${num(roundTo(4 * L, 3))}}} m.` : `For an open–open pipe, {{λ_1 = 2 L = ${num(roundTo(2 * L, 3))}}} m.`,
+            isClosed ? `For an open–closed pipe, {{λ_1 = 4L = ${num(roundTo(4 * L, 3))}}} m.` : `For an open–open pipe, {{λ_1 = 2L = ${num(roundTo(2 * L, 3))}}} m.`,
             `{{f_1 = v / λ_1 = ${v} / ${num(roundTo(isClosed ? 4 * L : 2 * L, 3))} = ${num(ans)}}} Hz.`,
           ],
-          hint: isClosed ? "Use {{f_1 = v / (4 L)}} for an open–closed pipe." : "Use {{f_1 = v / (2 L)}} for an open–open pipe.",
+          hint: isClosed ? "Use {{f_1 = v / (4L)}} for an open–closed pipe." : "Use {{f_1 = v / (2L)}} for an open–open pipe.",
           traps,
         };
       }
@@ -271,10 +271,10 @@ export const drills: Drill[] = [
             prompt: `A cylindrical pipe of length ${num(L)} m is closed at one end and open at the other. Taking the speed of sound as ${v} m s⁻¹, calculate the frequency of its **${ordinal(h)} harmonic** in Hz (to 1 decimal place).`,
             answer: { type: "number", value: ans, tolerance: 0.6, display: `${num(ans)} Hz` },
             solution: [
-              `Fundamental frequency: {{f_1 = v / (4 L) = ${v} / (4 * ${num(L)}) = ${num(roundTo(v / (4 * L), 2))}}} Hz.`,
+              `Fundamental frequency: {{f_1 = v / (4L) = ${v} / (4 * ${num(L)}) = ${num(roundTo(v / (4 * L), 2))}}} Hz.`,
               `${ordinal(h)} harmonic: {{f_${h} = ${h} f_1 = ${num(ans)}}} Hz.`,
             ],
-            hint: `Compute {{f_1 = v / (4 L)}}, then multiply by ${h}.`,
+            hint: `Compute {{f_1 = v / (4L)}}, then multiply by ${h}.`,
             traps,
           };
         }
@@ -291,10 +291,10 @@ export const drills: Drill[] = [
             prompt: `A stretched string of length ${num(L)} m fixed at both ends vibrates in its **${ordinal(n)} harmonic** at ${f} Hz. Calculate the speed of transverse waves along the string in m s⁻¹ (to 1 decimal place).`,
             answer: { type: "number", value: ans, tolerance: 0.6, display: `${num(ans)} m s^-1` },
             solution: [
-              `Wavelength in the ${ordinal(n)} harmonic: {{λ = (2 L) / ${n} = ${num(roundTo(lam, 4))}}} m.`,
+              `Wavelength in the ${ordinal(n)} harmonic: {{λ = (2L) / ${n} = ${num(roundTo(lam, 4))}}} m.`,
               `Wave speed: {{v = f λ = ${f} * ${num(roundTo(lam, 4))} = ${num(ans)}}} m s⁻¹.`,
             ],
-            hint: "First find {{λ_n = (2 L) / n}}, then use {{v = f λ}}.",
+            hint: "First find {{λ_n = (2L) / n}}, then use {{v = f λ}}.",
             traps,
           };
         }
@@ -307,13 +307,13 @@ export const drills: Drill[] = [
         const traps: Trap[] = [];
         safeTrap(roundTo(v / L, 1), ans, 1, "Remember λ₁ = 2L, so divide wave speed by 2L rather than L.", traps);
         return {
-          prompt: `A guitar string of length ${num(L)} m and mass per unit length {{μ = ${num(muMg)} * 10^(-3)}} kg m⁻¹ is held at tension ${T} N. Calculate its fundamental frequency in Hz (to 1 decimal place).`,
+          prompt: `A guitar string of length ${num(L)} m and mass per unit length {{μ = ${num(muMg)} * 10^(-3)}} kg m⁻¹ is held at tension ${T} N. The wave speed on a string is {{v = sqrt(T / μ)}}. Calculate its fundamental frequency in Hz (to 1 decimal place).`,
           answer: { type: "number", value: ans, tolerance: 0.8, display: `${num(ans)} Hz` },
           solution: [
             `Wave speed: {{v = sqrt(T / μ) = sqrt(${T} / (${num(muMg)} * 10^(-3))) = ${num(roundTo(v, 2))}}} m s⁻¹.`,
-            `Fundamental frequency: {{f_1 = v / (2 L) = ${num(roundTo(v, 2))} / ${num(roundTo(2 * L, 2))} = ${num(ans)}}} Hz.`,
+            `Fundamental frequency: {{f_1 = v / (2L) = ${num(roundTo(v, 2))} / ${num(roundTo(2 * L, 2))} = ${num(ans)}}} Hz.`,
           ],
-          hint: "Compute {{v = sqrt(T / μ)}} first, then divide by {{2 L}}.",
+          hint: "Compute {{v = sqrt(T / μ)}} first, then divide by {{2L}}.",
           traps,
         };
       }
@@ -376,10 +376,10 @@ export const drills: Drill[] = [
       const traps: Trap[] = [];
       safeTrap(roundTo(fOld * factor, 1), ans, 1, "Frequency scales with √T, not directly with T!", traps);
       return {
-        prompt: `A stretched wire fixed at both ends has fundamental frequency ${fOld} Hz at tension ${num(tOld)} N. If the tension is increased to ${num(tNew)} N (same length and wire), calculate the new fundamental frequency in Hz (to 1 decimal place).`,
+        prompt: `A stretched wire fixed at both ends has fundamental frequency ${fOld} Hz at tension ${num(tOld)} N. The wave speed on a stretched wire is {{v = sqrt(T / μ)}}. If the tension is increased to ${num(tNew)} N (same length and wire), calculate the new fundamental frequency in Hz (to 1 decimal place).`,
         answer: { type: "number", value: ans, tolerance: 0.5, display: `${num(ans)} Hz` },
         solution: [
-          "Since {{f_1 = (1 / (2 L)) sqrt(T / μ)}}, we have {{f_new / f_old = sqrt(T_new / T_old)}}.",
+          "Since {{f_1 = (1 / (2L)) sqrt(T / μ)}}, we have {{f_new / f_old = sqrt(T_new / T_old)}}.",
           `{{f_new = ${fOld} * sqrt(${num(tNew)} / ${num(tOld)}) = ${fOld} * ${num(roundTo(Math.sqrt(factor), 3))} = ${num(ans)}}} Hz.`,
         ],
         hint: "Use the ratio {{f_new = f_old * sqrt(T_new / T_old)}}.",
@@ -479,7 +479,7 @@ export const drills: Drill[] = [
           const ans = roundTo(Math.asin(sinT) * DEG, 1);
           const traps: Trap[] = [];
           if (n > 1) {
-            safeTrap(roundTo(Math.asin(lamNm / dNm) * DEG, 1), ans, 0.2, `You calculated the 1st-order angle — multiply by order n = ${n}!`, traps);
+            safeTrap(roundTo(Math.asin(lamNm / dNm) * DEG, 1), ans, 0.2, `You calculated the 1st-order angle. Put n = ${n} into nλ = d sin θ: it is sin θ that is multiplied by ${n}, not the angle.`, traps);
           }
           return {
             prompt: `[HL] Light of wavelength ${lamNm} nm hits a diffraction grating ruled with ${linesPerMm} lines mm⁻¹ at normal incidence. Calculate the diffraction angle of the **${n === 1 ? "1st" : n === 2 ? "2nd" : "3rd"}-order** maximum in degrees (to 1 decimal place).`,

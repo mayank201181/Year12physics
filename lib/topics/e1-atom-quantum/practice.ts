@@ -428,7 +428,7 @@ export const practice: TopicPractice = {
           commandTerm: "Explain",
           marks: 3,
           question:
-            "Explain why a distance-of-closest-approach calculation at 6.40 MeV provides only an upper limit for the silver nuclear radius, and state what happens to the scattering pattern if the α-particle energy is increased enough to touch the nucleus.",
+            "Explain why a distance-of-closest-approach calculation at 6.40 MeV provides only an upper limit for the silver nuclear radius, and explain what happens to the scattering pattern if the α-particle energy is increased enough to touch the nucleus.",
           modelAnswer:
             "At 6.40 MeV, electrostatic Coulomb repulsion halts and reverses the α-particle well outside the nuclear boundary (21.1 fm is several times larger than silver's ~5.7 fm radius), so the actual nucleus must be smaller than this turning distance. Additionally, ignoring recoil of the silver nucleus slightly alters the value. Once α-energy is raised high enough to approach within ~10⁻¹⁵ m of the nuclear surface, the attractive short-range strong nuclear force acts alongside Coulomb repulsion, causing measured large-angle scattering intensities to deviate below Rutherford's purely electrostatic prediction.",
           markScheme: [
@@ -495,7 +495,7 @@ export const practice: TopicPractice = {
               keywords: ["cancels", "3u", "au"],
             },
             {
-              point: "Concludes that nucleons are tightly/closely packed (incompressible) due to the short-range strong force.",
+              point: "Concludes that nucleons are closely packed, each taking up about the same volume in every nucleus (like incompressible spheres).",
               keywords: ["incompressible", "closely packed", "short-range"],
             },
           ],
@@ -569,7 +569,7 @@ export const practice: TopicPractice = {
               keywords: ["spiral", "lose energy"],
             },
             {
-              point: "Bohr postulated discrete non-radiating stationary states with quantized angular momentum mvr = nh/(2π), radiating only during transitions.",
+              point: "Bohr postulated discrete stationary orbits with quantized angular momentum mvr = nh/(2π), in which the electron does not radiate (photons are emitted only in jumps between orbits).",
               keywords: ["stationary", "angular momentum", "transitions", "nh/2π"],
             },
           ],
@@ -604,7 +604,7 @@ export const practice: TopicPractice = {
           level: "HL",
           difficulty: "core",
           guideRef: "nuclear-radius-bohr-hl",
-          commandTerm: "Compare",
+          commandTerm: "Evaluate",
           marks: 4,
           question:
             "Evaluate high-energy electron diffraction and α-particle closest-approach scattering as experimental methods for measuring nuclear radius.",
@@ -612,11 +612,11 @@ export const practice: TopicPractice = {
             "Distance-of-closest-approach scattering using moderate-energy α-particles is conceptually simple (equating E_k to Coulomb PE), but it provides only an upper bound on nuclear radius because Coulomb repulsion halts the α-particle outside the nucleus, and at higher energies the short-range strong nuclear force distorts pure-Coulomb trajectories. High-energy electron diffraction gives a far more accurate, direct measure of nuclear diameter via sin θ ≈ λ/D because electrons are leptons unaffected by the strong nuclear force and can be accelerated to de Broglie wavelengths of a few femtometres, comparable to nuclear diameters. However, electron diffraction requires costly high-energy particle accelerators (hundreds of MeV) and produces weak diffraction minima that are challenging to resolve cleanly.",
           markScheme: [
             {
-              point: "α-scattering closest approach yields only an upper bound at low energy and suffers strong-force distortion at high energy.",
+              point: "Closest approach of α-particles gives only an upper bound, because they are turned back outside the nucleus (or: at high energy the strong force distorts the scattering).",
               keywords: ["upper bound", "strong nuclear force", "distorts"],
             },
             {
-              point: "Electrons are leptons unaffected by the strong nuclear force, interacting strictly electromagnetically for cleaner sizing.",
+              point: "Electrons are leptons, so they are unaffected by the strong nuclear force and give a cleaner measurement (they probe the nucleus through the electromagnetic force).",
               keywords: ["leptons", "unaffected", "electromagnetically"],
             },
             {
@@ -665,7 +665,7 @@ export const practice: TopicPractice = {
               keywords: ["nh/2π", "stationary", "quantizing"],
             },
             {
-              point: "Links Bohr's model quantitatively to hydrogen's discrete line spectra via E_n = −13.6/n² eV.",
+              point: "Links Bohr's energy levels to hydrogen's discrete line spectrum (photon energy = difference between two levels, for example from E_n = −13.6/n² eV).",
               keywords: ["−13.6/n²", "-13.6/n²", "spectral wavelengths"],
             },
             {
@@ -821,7 +821,7 @@ export const practice: TopicPractice = {
               keywords: ["zero current", "fastest", "microammeter"],
             },
             {
-              point: "Current drops gradually because electrons leave with a spread/range of kinetic energies (0 to E_k,max) as deeper electrons lose energy in collisions.",
+              point: "Current drops gradually because electrons leave with a range of kinetic energies from 0 to E_k,max, so slower ones are stopped first (some lose energy in collisions on the way out).",
               keywords: ["range of kinetic energies", "deeper", "collisions"],
             },
           ],
@@ -964,7 +964,7 @@ export const practice: TopicPractice = {
               keywords: ["concentric", "rings", "central"],
             },
             {
-              point: "Diffraction/interference occurs because the electron de Broglie wavelength is comparable to graphite's interatomic plane spacing (with randomly oriented microcrystals forming rings).",
+              point: "The rings are a diffraction/interference pattern, which is a wave property (it appears because the electrons' de Broglie wavelength is comparable with the spacing of the atomic planes in graphite).",
               keywords: ["interatomic", "interference", "randomly oriented", "crystal planes"],
             },
             {
@@ -1092,7 +1092,7 @@ export const practice: TopicPractice = {
               keywords: ["threshold frequency", "instantaneous", "discrete quanta"],
             },
             {
-              point: "Compton equation Δλ = (h/m_e c)(1 − cos θ) and photon momentum p = h/λ accurately stated.",
+              point: "Compton equation Δλ = (h/m_e c)(1 − cos θ) accurately stated (photon momentum p = h/λ may be given as well).",
               keywords: ["cos θ", "p = h/λ"],
             },
             {
@@ -1100,7 +1100,7 @@ export const practice: TopicPractice = {
               keywords: ["longer wavelengths", "billiard", "angle"],
             },
             {
-              point: "Electron diffraction relation λ = h/p = h/√(2meV) linked to concentric rings shrinking as accelerating voltage rises.",
+              point: "Electron diffraction: λ = h/p (or h/√(2meV)) linked to the observed interference rings (for example, the rings shrink as the accelerating voltage rises).",
               keywords: ["√(2mev)", "concentric", "shrink"],
             },
             {
@@ -1207,7 +1207,7 @@ export const practice: TopicPractice = {
         "Convert {{E_f / E_i}} into a wavelength ratio {{λ_i / λ_f = 0.90}}.",
         "Substitute {{λ_f = λ_i + 2.43}} pm and solve for {{λ_i}}.",
       ],
-      commonError: "Setting Δλ/λ_i = 0.10 (which gives λ_f = 24.3 pm instead of λ_i = 21.9 pm).",
+      commonError: "Setting Δλ/λ_i = 0.10, which gives λ_i = 24.3 pm (really the value of λ_f) instead of 21.9 pm.",
     },
     {
       id: "e1-atom-quantum-ch-q04",
@@ -1307,7 +1307,7 @@ export const practice: TopicPractice = {
       commandTerm: "Explain",
       marks: 4,
       question:
-        "Explain, with reference to conservation laws, why a completely isolated free electron in empty space can scatter a photon (Compton scattering) but CANNOT completely absorb a photon (as happens in the photoelectric effect).",
+        "Explain, with reference to conservation laws, why a completely isolated free electron in empty space can scatter a photon (Compton scattering) but CANNOT completely absorb a photon (as happens in the photoelectric effect). State also what makes complete absorption possible in the photoelectric effect.",
       modelAnswer:
         "In any isolated interaction, both total energy and total linear momentum must be conserved simultaneously. Suppose a stationary free electron completely absorbed a photon of energy E = pc and momentum p = h/λ, leaving only the moving electron afterward. Conserving momentum requires the electron to gain momentum p, which gives it kinetic energy E_k = p²/(2m_e) (or relativistically √(p²c² + m_e²c⁴) − m_e c²), which is strictly less than pc for any non-zero mass m_e — violating energy conservation! In Compton scattering, a second outgoing photon carries away part of the energy and momentum so both laws can be satisfied; in the photoelectric effect, the massive metal lattice absorbs the leftover recoil momentum while taking negligible kinetic energy.",
       markScheme: [

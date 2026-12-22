@@ -101,7 +101,7 @@ function PhotoelectricLab() {
             format={(v) => `${v} nm (${(3000 / v).toFixed(1)} × 10¹⁴ Hz)`}
           />
           <Slider
-            label="Light intensity (brightness)"
+            label="Light intensity (photon arrival rate)"
             value={intensity}
             min={20}
             max={100}
@@ -214,7 +214,7 @@ function PhotoelectricLab() {
               aria-label={`Millikan stopping potential versus frequency graph showing parallel lines of gradient h over e and current operating point at f = ${f14.toFixed(1)} times 10 to the 14 Hz and Vs = ${vs.toFixed(2)} V`}
             >
               <text x="155" y="18" textAnchor="middle" fontSize="11.5" fontWeight="700" className="fill-ink">
-                Millikan Graph (V_s vs f, slope = h/e)
+                Millikan Graph (V<tspan dy="2.5" fontSize="8.5">s</tspan><tspan dy="-2.5"> vs f, slope = h/e)</tspan>
               </text>
 
               {/* Grid lines */}
@@ -238,8 +238,8 @@ function PhotoelectricLab() {
               {/* Axes */}
               <line x1={46} y1={22} x2={46} y2={208} className="stroke-ink-2" strokeWidth="1.6" />
               <line x1={42} y1={gy(0)} x2={288} y2={gy(0)} className="stroke-ink-2" strokeWidth="1.6" />
-              <text x={32} y={32} textAnchor="end" fontSize="10" fontWeight="700" className="fill-ink">
-                V_s (V)
+              <text x={51} y={43} fontSize="10" fontWeight="700" className="fill-ink">
+                V<tspan dy="2.5" fontSize="7.5">s</tspan><tspan dy="-2.5"> (V)</tspan>
               </text>
               <text x={286} y={gy(0) - 5} textAnchor="end" fontSize="9.5" fontWeight="700" className="fill-ink">
                 f (×10¹⁴ Hz)
@@ -337,8 +337,8 @@ function PhotoelectricLab() {
 
         <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
           <Readout label="Photon hf" value={`${photonEv.toFixed(2)} eV`} tone="brand" />
-          <Readout label="E_k,max" value={`${ekMax.toFixed(2)} eV`} tone={emits ? "good" : "bad"} />
-          <Readout label="Stopping V_s" value={`${vs.toFixed(2)} V`} tone={emits ? "good" : "bad"} />
+          <Readout label={<M>{"E_(k,max)"}</M>} value={`${ekMax.toFixed(2)} eV`} tone={emits ? "good" : "bad"} />
+          <Readout label={<>Stopping <M>{"V_s"}</M></>} value={`${vs.toFixed(2)} V`} tone={emits ? "good" : "bad"} />
           <Readout label="Photocurrent" value={emits ? `${currentPct}%` : "0%"} tone={emits ? "ink" : "bad"} />
         </div>
       </div>
@@ -393,7 +393,7 @@ function HydrogenSpectrometer() {
     <WidgetFrame
       title="Hydrogen Energy-Level Transition Spectrometer"
       tryThis={[
-        "Compare **Balmer** visible lines (**3→2** red 656 nm, **4→2** cyan 486 nm, **5→2** blue 434 nm, **6→2** violet 410 nm).",
+        "Compare **Balmer** visible lines (**3→2** red 656 nm, **4→2** cyan 486 nm, **5→2** violet 434 nm, **6→2** deep violet 410 nm).",
         "Drop into **n = 1** (**2→1** Lyman-α): notice Δ*E* jumps to 10.2 eV, pushing λ deep into the **ultraviolet** (122 nm)!",
         "Swap {{n_i}} and {{n_f}} (e.g. **2→3** instead of **3→2**) to flip from **emission** to **absorption** at the exact same wavelength.",
       ]}
@@ -440,10 +440,10 @@ function HydrogenSpectrometer() {
 
         <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
           <div className="rounded-xl border border-line bg-surface-2 px-3 py-2">
-            <Stepper label="Initial level n_i" value={ni} min={1} max={6} onChange={setNi} />
+            <Stepper label={<>Initial level <M>{"n_i"}</M></>} value={ni} min={1} max={6} onChange={setNi} />
           </div>
           <div className="rounded-xl border border-line bg-surface-2 px-3 py-2">
-            <Stepper label="Final level n_f" value={nf} min={1} max={6} onChange={setNf} />
+            <Stepper label={<>Final level <M>{"n_f"}</M></>} value={nf} min={1} max={6} onChange={setNf} />
           </div>
         </div>
 
@@ -457,13 +457,15 @@ function HydrogenSpectrometer() {
           >
             <defs>
               <linearGradient id="visRainbow" x1="0" y1="0" x2="1" y2="0">
+                {/* Stops sit at real wavelengths on the 380–750 nm scale: blue 460, cyan 490, green 530, yellow 580, orange 605, red 640 nm */}
                 <stop offset="0%" stopColor="#6d28d9" />
                 <stop offset="22%" stopColor="#2563eb" />
-                <stop offset="38%" stopColor="#06b6d4" />
-                <stop offset="54%" stopColor="#16a34a" />
-                <stop offset="68%" stopColor="#eab308" />
-                <stop offset="82%" stopColor="#f97316" />
-                <stop offset="100%" stopColor="#dc2626" />
+                <stop offset="30%" stopColor="#06b6d4" />
+                <stop offset="41%" stopColor="#16a34a" />
+                <stop offset="54%" stopColor="#eab308" />
+                <stop offset="61%" stopColor="#f97316" />
+                <stop offset="70%" stopColor="#dc2626" />
+                <stop offset="100%" stopColor="#991b1b" />
               </linearGradient>
               <marker id="specArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
                 <path d="M 0 1 L 10 5 L 0 9 z" fill={lineColor} />
@@ -648,7 +650,7 @@ function HydrogenSpectrometer() {
 
             {/* Bottom note */}
             <text x="280" y="252" textAnchor="middle" fontSize="10" className="fill-ink-2">
-              Hydrogen energy levels converge as n → ∞: E_n = −13.6 / n² eV (vertical scale expanded for clarity)
+              Hydrogen energy levels converge as n → ∞: E<tspan dy="2.5" fontSize="7.5">n</tspan><tspan dy="-2.5"> = −13.6 / n² eV (levels not drawn to scale)</tspan>
             </text>
           </svg>
         </div>
@@ -672,7 +674,7 @@ export const widgets: WidgetDef[] = [
   {
     id: "photoelectric-millikan-lab",
     title: "Photoelectric Effect & Millikan Graph Lab (HL)",
-    blurb: "Switch metals and sweep wavelength & intensity to separate frequency (V_s) from intensity (photocurrent) live.",
+    blurb: "Switch metals and sweep wavelength & intensity to separate frequency ({{V_s}}) from intensity (photocurrent) live.",
     Component: PhotoelectricLab,
   },
   {

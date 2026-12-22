@@ -61,7 +61,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "refraction-diffraction-double-slit",
         strategy: "Critical angle for TIR",
         question:
-          "Light travels inside diamond ({{n_1 = 2.40}}) toward a boundary with water ({{n_2 = 1.33}}). Under which condition does total internal reflection occur?",
+          "Light travels inside diamond ({{n_1 = 2.40}}) toward a boundary with water ({{n_2 = 1.33}}). Which option gives **all** the angles of incidence at which total internal reflection occurs?",
         options: [
           "Angle of incidence in diamond exceeds 33.7°.",
           "Angle of incidence in diamond is less than 33.7°.",
@@ -70,7 +70,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         explanation:
-          "Total internal reflection occurs from higher to lower refractive index when {{θ_1 > θ_c}}. Here {{sin θ_c = n_2 / n_1 = 1.33 / 2.40 = 0.554}}, so {{θ_c = 33.7°}}. Measuring to the boundary instead of the normal gives the complementary distractor 56.3°.",
+          "Total internal reflection occurs from higher to lower refractive index when {{θ_1 > θ_c}}. Here {{sin θ_c = n_2 / n_1 = 1.33 / 2.40 = 0.554}}, so {{θ_c = 33.7°}}. Saying 'exceeds 56.3°' (90° − 33.7°, the angle to the boundary) leaves out angles such as 40°, which are also totally reflected.",
         hints: [
           "Use {{sin θ_c = n_2 / n_1}} with {{n_1 > n_2}}.",
           "TIR happens when the incidence angle to the normal is *greater* than {{θ_c}}.",
@@ -209,7 +209,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "standing-waves-resonance",
         strategy: "String speed and fundamental frequency",
         question:
-          "A stretched wire fixed at both ends has a fundamental frequency of 110 Hz. If the tension in the wire is multiplied by 4 while its length and mass per unit length stay constant, what is the new fundamental frequency?",
+          "A stretched wire fixed at both ends has a fundamental frequency of 110 Hz. If the tension in the wire is multiplied by 4 while its length and mass per unit length stay constant, what is the new fundamental frequency? (Wave speed on a stretched string: {{v = sqrt(T / μ)}}.)",
         options: ["156 Hz", "220 Hz", "440 Hz", "55 Hz"],
         answerIndex: 1,
         explanation:
@@ -1502,10 +1502,10 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         explanation:
-          "Four antinode loops correspond to the 4th harmonic ({{n = 4}}). Its frequency is {{f_4 = 4 f_1 = 4 * 220 = 880}} Hz and its wavelength is {{λ_4 = (2 L) / 4 = 1.30 / 4 = 0.325}} m. Confusing 4 antinodes with 4 nodes (which would be {{n = 3}}) gives 660 Hz, while setting {{λ = L}} yields 0.650 m.",
+          "Four antinode loops correspond to the 4th harmonic ({{n = 4}}). Its frequency is {{f_4 = 4 f_1 = 4 * 220 = 880}} Hz and its wavelength is {{λ_4 = (2L) / 4 = 1.30 / 4 = 0.325}} m. Confusing 4 antinodes with 4 nodes (which would be {{n = 3}}) gives 660 Hz, while setting {{λ = L}} yields 0.650 m.",
         hints: [
           "Each half-wavelength loop contains one antinode, so 4 antinodes means harmonic number {{n = 4}}.",
-          "Apply {{f_n = n f_1}} and {{λ_n = (2 L) / n}}.",
+          "Apply {{f_n = n f_1}} and {{λ_n = (2L) / n}}.",
         ],
       },
       {
@@ -1541,7 +1541,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "standing-waves-resonance",
         strategy: "Inverse square-root scaling with mass per unit length",
         question:
-          "Two stretched strings P and Q have identical length {{L}} and identical tension {{T}}, but string Q has 4 times the mass per unit length {{μ}} of string P. How does the fundamental frequency {{f_Q}} of string Q compare with {{f_P}}?",
+          "Two stretched strings P and Q have identical length {{L}} and identical tension {{T}}, but string Q has 4 times the mass per unit length {{μ}} of string P. How does the fundamental frequency {{f_Q}} of string Q compare with {{f_P}}? (Wave speed on a stretched string: {{v = sqrt(T / μ)}}.)",
         options: [
           "{{f_Q = 2 f_P}}",
           "{{f_Q = (1 / 4) f_P}}",
@@ -1550,9 +1550,9 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         explanation:
-          "Because {{v = sqrt(T / μ)}} and {{f_1 = v / (2 L)}}, fundamental frequency scales as {{1 / sqrt(μ)}}. Multiplying {{μ}} by 4 divides wave speed and fundamental frequency by {{sqrt(4) = 2}}, giving {{f_Q = (1 / 2) f_P}}. Forgetting the square root gives the trap answer {{(1 / 4) f_P}}.",
+          "Because {{v = sqrt(T / μ)}} and {{f_1 = v / (2L)}}, fundamental frequency scales as {{1 / sqrt(μ)}}. Multiplying {{μ}} by 4 divides wave speed and fundamental frequency by {{sqrt(4) = 2}}, giving {{f_Q = (1 / 2) f_P}}. Forgetting the square root gives the trap answer {{(1 / 4) f_P}}.",
         hints: [
-          "Combine {{f_1 = v / (2 L)}} with {{v = sqrt(T / μ)}}.",
+          "Combine {{f_1 = v / (2L)}} with {{v = sqrt(T / μ)}}.",
           "Does a heavier string vibrate faster or slower, and how does {{sqrt(4)}} enter?",
         ],
       },
@@ -1569,9 +1569,9 @@ export const mcqPapers: Paper[] = [
         options: ["0.50 m", "1.00 m", "0.33 m", "2.00 m"],
         answerIndex: 1,
         explanation:
-          "For an open–open pipe, {{f_n = (n v) / (2 L)}}. Substituting {{n = 3}}, {{f_3 = 510}} Hz, and {{v = 340}} m s⁻¹ gives {{L = (3 * 340) / (2 * 510) = 1.00}} m. Mistakenly using the open–closed formula {{(3 v) / (4 f)}} yields 0.50 m, while treating 510 Hz as the fundamental gives 0.33 m.",
+          "For an open–open pipe, {{f_n = (n v) / (2L)}}. Substituting {{n = 3}}, {{f_3 = 510}} Hz, and {{v = 340}} m s⁻¹ gives {{L = (3 * 340) / (2 * 510) = 1.00}} m. Mistakenly using the open–closed formula {{(3 v) / (4 f)}} yields 0.50 m, while treating 510 Hz as the fundamental gives 0.33 m.",
         hints: [
-          "Write the open–open harmonic equation {{f_n = (n v) / (2 L)}} with {{n = 3}}.",
+          "Write the open–open harmonic equation {{f_n = (n v) / (2L)}} with {{n = 3}}.",
           "Rearrange to solve for {{L = (3 v) / (2 f_3)}}.",
         ],
       },
@@ -1689,7 +1689,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         explanation:
-          "For a one-way electromagnetic transmission with {{v << c}}, {{Δf = (f v) / c = (2.00 * 10^9) * (4.50 * 10^4) / (3.00 * 10^8) = 3.00 * 10^5}} Hz = 300 kHz. Because the probe is receding, the received frequency is lower (decreased by 300 kHz). Multiplying by 2 wrongly applies the reflected-radar formula to a one-way signal, giving 600 kHz.",
+          "For a one-way electromagnetic transmission with {{v ≪ c}}, {{Δf = (f v) / c = (2.00 * 10^9) * (4.50 * 10^4) / (3.00 * 10^8) = 3.00 * 10^5}} Hz = 300 kHz. Because the probe is receding, the received frequency is lower (decreased by 300 kHz). Multiplying by 2 wrongly applies the reflected-radar formula to a one-way signal, giving 600 kHz.",
         hints: [
           "Notice this is a one-way radio transmission, not a reflected radar echo, so use {{Δf / f ≈ v / c}}.",
           "Does moving away from Earth increase or decrease the received frequency?",
@@ -1723,7 +1723,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "doppler-effect-sl-hl",
         strategy: "Zero radial velocity at closest approach",
         question:
-          "A racing car sounding a constant 400 Hz horn drives at steady speed along a straight track past a stationary spectator standing beside the road. At the exact instant the car passes directly opposite the spectator (velocity perpendicular to the line of sight), what frequency does the spectator hear?",
+          "A racing car sounding a constant 400 Hz horn drives at steady speed along a straight track past a stationary spectator standing beside the road. Consider the sound the car emits at the instant it is directly opposite the spectator (velocity perpendicular to the line of sight). What frequency does the spectator hear when this sound arrives?",
         options: [
           "The highest frequency of the entire pass, because the car is closest.",
           "Exactly 400 Hz, because the radial velocity component is momentarily zero.",
@@ -1732,7 +1732,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 1,
         explanation:
-          "The Doppler shift depends solely on the velocity component along the line joining source and observer. At closest approach, the car's velocity is strictly perpendicular to the line of sight (zero radial speed), so the observed frequency passes instantaneously through the true emitted frequency of 400 Hz. Confusing loudness (distance) with pitch (frequency) leads to picking the highest frequency.",
+          "The Doppler shift depends solely on the velocity component along the line joining source and observer. At closest approach, the car's velocity is strictly perpendicular to the line of sight (zero radial speed), so the sound emitted at that instant is heard, a moment later, at the true frequency of 400 Hz. Confusing loudness (distance) with pitch (frequency) leads to picking the highest frequency.",
         hints: [
           "What is the component of the car's velocity *toward or away from* the spectator at the instant it is right beside them?",
           "Do not confuse maximum sound intensity (loudness) with maximum Doppler frequency (pitch)!",
@@ -1910,7 +1910,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         explanation:
-          "From {{n λ = d sin θ}}, the slit spacing is {{d = (2 * 520 * 10^(-9)) / 0.416 = 2.50 * 10^(-6)}} m. Taking the reciprocal gives {{N = 1 / (2.50 * 10^(-6)) = 4.00 * 10^5}} lines m⁻¹ = 400 lines mm⁻¹. Omitting {{n = 2}} gives 800 lines mm⁻¹, while dividing by 2 instead of multiplying yields 200 lines mm⁻¹.",
+          "From {{n λ = d sin θ}}, the slit spacing is {{d = (2 * 520 * 10^(-9)) / 0.416 = 2.50 * 10^(-6)}} m. Taking the reciprocal gives {{N = 1 / (2.50 * 10^(-6)) = 4.00 * 10^5}} lines m⁻¹ = 400 lines mm⁻¹. Omitting {{n = 2}} gives 800 lines mm⁻¹, while counting the factor of 2 twice (using {{n = 4}}) yields 200 lines mm⁻¹.",
         hints: [
           "Use {{d = (n λ) / (sin θ)}} with {{n = 2}} to find the slit spacing in metres.",
           "Take {{1 / d}} to get lines per metre, then divide by 1000 for lines per mm.",
@@ -2049,13 +2049,13 @@ export const mcqPapers: Paper[] = [
         guideRef: "standing-waves-resonance",
         strategy: "Simultaneous length and tension scaling on a string",
         question:
-          "A guitar string of vibrating length {{L}} under tension {{T}} has a fundamental frequency of 200 Hz. Its vibrating length is halved to {{L / 2}} while its tension is reduced to {{T / 4}} (mass per unit length unchanged). What is the new fundamental frequency?",
+          "A guitar string of vibrating length {{L}} under tension {{T}} has a fundamental frequency of 200 Hz. Its vibrating length is halved to {{L / 2}} while its tension is reduced to {{T / 4}} (mass per unit length unchanged). What is the new fundamental frequency? (Wave speed on a stretched string: {{v = sqrt(T / μ)}}.)",
         options: ["50 Hz", "100 Hz", "200 Hz", "400 Hz"],
         answerIndex: 2,
         explanation:
-          "Combining {{f_1 = v / (2 L)}} and {{v = sqrt(T / μ)}} gives {{f_1 = (1 / (2 L)) sqrt(T / μ)}}. Halving {{L}} multiplies {{f_1}} by 2, while reducing {{T}} to {{T / 4}} multiplies {{sqrt(T)}} by {{1 / 2}}. The two factors cancel ({{2 * 1/2 = 1}}), leaving {{f_1 = 200}} Hz. Forgetting the square root on {{T}} gives the trap value 100 Hz.",
+          "Combining {{f_1 = v / (2L)}} and {{v = sqrt(T / μ)}} gives {{f_1 = (1 / (2L)) sqrt(T / μ)}}. Halving {{L}} multiplies {{f_1}} by 2, while reducing {{T}} to {{T / 4}} multiplies {{sqrt(T)}} by {{1 / 2}}. The two factors cancel ({{2 * 1/2 = 1}}), leaving {{f_1 = 200}} Hz. Forgetting the square root on {{T}} gives the trap value 100 Hz.",
         hints: [
-          "Write {{f_1 = (1 / (2 L)) sqrt(T / μ)}}.",
+          "Write {{f_1 = (1 / (2L)) sqrt(T / μ)}}.",
           "Evaluate the scaling factor from {{L -> L / 2}} and from {{T -> T / 4}} separately, then multiply them.",
         ],
       },
@@ -2274,9 +2274,9 @@ export const mcqPapers: Paper[] = [
         options: ["7.2 mm", "5.4 mm", "9.0 mm", "1.8 mm"],
         answerIndex: 1,
         explanation:
-          "Dark fringes sit halfway between bright fringes: the 1st dark fringe lies at {{0.5 s = 1.8}} mm and the 2nd dark fringe lies at {{1.5 s = 1.5 * 3.6 = 5.4}} mm. Multiplying {{2 * 3.6 = 7.2}} mm locates the 2nd bright fringe instead, while {{2.5 s = 9.0}} mm is an off-by-one error giving the 3rd dark fringe.",
+          "Dark fringes sit halfway between bright fringes: the 1st dark fringe lies at {{0.5s = 1.8}} mm and the 2nd dark fringe lies at {{1.5s = 1.5 * 3.6 = 5.4}} mm. Multiplying {{2 * 3.6 = 7.2}} mm locates the 2nd bright fringe instead, while {{2.5s = 9.0}} mm is an off-by-one error giving the 3rd dark fringe.",
         hints: [
-          "Sketch the central bright fringe (0), 1st dark ({{0.5 s}}), 1st bright ({{1.0 s}}), and 2nd dark ({{1.5 s}}).",
+          "Sketch the central bright fringe (0), 1st dark ({{0.5s}}), 1st bright ({{1.0s}}), and 2nd dark ({{1.5s}}).",
           "Multiply {{1.5}} by {{3.6}} mm.",
         ],
       },
@@ -2298,7 +2298,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         explanation:
-          "At constructive maxima, the resultant amplitude drops from {{2 A}} to {{A + A / 2 = 1.5 A}}, making bright fringes dimmer. At destructive minima, the two waves no longer cancel completely: residual amplitude is {{A - A / 2 = A / 2}}, so dark fringes become partially illuminated (lower contrast). Fringe spacing depends only on {{λ, D, d}} and stays unchanged.",
+          "At constructive maxima, the resultant amplitude drops from {{2A}} to {{A + A / 2 = 1.5 A}}, making bright fringes dimmer. At destructive minima, the two waves no longer cancel completely: residual amplitude is {{A - A / 2 = A / 2}}, so dark fringes become partially illuminated (lower contrast). Fringe spacing depends only on {{λ, D, d}} and stays unchanged.",
         hints: [
           "Compute the resultant amplitude at a bright fringe ({{A_1 + A_2}}) and at a dark fringe ({{A_1 - A_2}}).",
           "Does {{A - A / 2}} equal zero?",
@@ -2446,10 +2446,10 @@ export const mcqPapers: Paper[] = [
         options: ["250 Hz", "83 Hz", "750 Hz", "1500 Hz"],
         answerIndex: 2,
         explanation:
-          "Pipe length fixes {{λ_1 = 4 L}}, so {{f_1 = v / (4 L)}} is directly proportional to sound speed {{v}}. Replacing air with helium triples {{v}} ({{1020 / 340 = 3}}), tripling the fundamental frequency to {{3 * 250 = 750}} Hz. Thinking frequency is locked by the pipe gives 250 Hz, while inverting the ratio gives 83 Hz.",
+          "Pipe length fixes {{λ_1 = 4L}}, so {{f_1 = v / (4L)}} is directly proportional to sound speed {{v}}. Replacing air with helium triples {{v}} ({{1020 / 340 = 3}}), tripling the fundamental frequency to {{3 * 250 = 750}} Hz. Thinking frequency is locked by the pipe gives 250 Hz, while inverting the ratio gives 83 Hz.",
         hints: [
-          "Does filling the pipe with helium alter its physical length {{L}} or its fundamental wavelength {{λ_1 = 4 L}}?",
-          "Find the factor {{v_helium / v_air}} and scale {{f_1 = v / (4 L)}} accordingly.",
+          "Does filling the pipe with helium alter its physical length {{L}} or its fundamental wavelength {{λ_1 = 4L}}?",
+          "Find the factor {{v_helium / v_air}} and scale {{f_1 = v / (4L)}} accordingly.",
         ],
       },
       {
@@ -2465,9 +2465,9 @@ export const mcqPapers: Paper[] = [
         options: ["0.50 m", "1.00 m", "0.125 m", "0.25 m"],
         answerIndex: 3,
         explanation:
-          "The string's 2nd harmonic is {{f_2 = (2 v) / (2 L) = v / L = 136 / 0.40 = 340}} Hz. Setting the open–closed pipe fundamental {{f_1 = v_air / (4 L_p) = 340}} Hz gives {{L_p = 340 / (4 * 340) = 0.25}} m. Using the string's 1st harmonic (170 Hz) or an open–open pipe formula ({{v_air / (2 L_p)}}) yields the trap answer 0.50 m.",
+          "The string's 2nd harmonic is {{f_2 = (2 v) / (2L) = v / L = 136 / 0.40 = 340}} Hz. Setting the open–closed pipe fundamental {{f_1 = v_air / (4 L_p) = 340}} Hz gives {{L_p = 340 / (4 * 340) = 0.25}} m. Using the string's 1st harmonic (170 Hz) or an open–open pipe formula ({{v_air / (2 L_p)}}) yields the trap answer 0.50 m.",
         hints: [
-          "First calculate the 2nd-harmonic frequency of the string using {{f_2 = (2 v) / (2 L)}}.",
+          "First calculate the 2nd-harmonic frequency of the string using {{f_2 = (2 v) / (2L)}}.",
           "Equate that frequency to {{v_air / (4 L_p)}} and solve for {{L_p}}.",
         ],
       },
@@ -2480,16 +2480,16 @@ export const mcqPapers: Paper[] = [
         guideRef: "standing-waves-resonance",
         strategy: "Effect of open-end correction on acoustic length",
         question:
-          "In a real open–open flute of physical length {{L}}, the displacement antinodes form a small distance {{e}} (the end correction) outside each open rim. Compared with the ideal formula {{f_1 = v / (2 L)}}, how does the flute's true fundamental frequency behave?",
+          "In a real open–open flute of physical length {{L}}, the displacement antinodes form a small distance {{e}} (the end correction) outside each open rim. Compared with the ideal formula {{f_1 = v / (2L)}}, how does the flute's true fundamental frequency behave?",
         options: [
           "Slightly lower, because the effective acoustic length is {{L + 2 e}}.",
           "Slightly higher, because air outside the rim lowers the vibrating mass.",
           "Slightly lower, because both open ends act as displacement nodes.",
-          "Exactly equal to {{v / (2 L)}}, because the two end corrections cancel.",
+          "Exactly equal to {{v / (2L)}}, because the two end corrections cancel.",
         ],
         answerIndex: 0,
         explanation:
-          "Because air just outside both open ends also oscillates, the distance between the two displacement antinodes increases to {{L_eff = L + 2 e}}. That lengthens the fundamental wavelength to {{2 (L + 2 e)}} and lowers the true fundamental frequency slightly below {{v / (2 L)}}. The two end extensions add rather than cancel.",
+          "Because air just outside both open ends also oscillates, the distance between the two displacement antinodes increases to {{L_eff = L + 2 e}}. That lengthens the fundamental wavelength to {{2 (L + 2 e)}} and lowers the true fundamental frequency slightly below {{v / (2L)}}. The two end extensions add rather than cancel.",
         hints: [
           "Does having an antinode just *outside* each open rim make the effective acoustic length longer or shorter than {{L}}?",
           "Check how a slightly longer {{L_eff}} affects {{f_1 = v / (2 L_eff)}}.",

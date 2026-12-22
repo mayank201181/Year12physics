@@ -488,9 +488,9 @@ export const practice: TopicPractice = {
           level: "SL",
           commandTerm: "Calculate",
           guideRef: "standing-waves-resonance",
-          strategy: "Combining v = sqrt(T/μ) with f₁ = v/(2L)",
+          strategy: "Combining v = √(T/μ) with f₁ = v/(2L)",
           question:
-            "A stretched guitar string of length 0.80 m has linear mass density {{μ = 1.0 * 10^(-3)}} kg m⁻¹ and is held under a tension of 160 N. Calculate its fundamental frequency in Hz.",
+            "A stretched guitar string of length 0.80 m has linear mass density {{μ = 1.0 * 10^(-3)}} kg m⁻¹ and is held under a tension of 160 N. The wave speed on a string is {{v = sqrt(T / μ)}}. Calculate its fundamental frequency in Hz.",
           answer: { type: "number", value: 250, tolerance: 1, display: "250 Hz" },
           traps: [
             {
@@ -544,12 +544,12 @@ export const practice: TopicPractice = {
           strategy: "Structured comparison of wave types",
           marks: 4,
           question:
-            "Compare and contrast a standing wave on a stretched string with a progressive transverse wave travelling along an identical string, referring to energy transfer, amplitude, phase, and wavelength.",
+            "Compare and contrast a standing wave on a stretched string with a progressive transverse wave travelling along an identical string. Give at least one similarity, and refer to energy transfer, amplitude, and phase.",
           modelAnswer:
             "Both waves share the same wave speed determined by string tension and mass density, and obey v = fλ. However, a progressive wave transfers energy along the string, whereas a standing wave stores vibrational energy locally with zero net energy transfer. In an undamped progressive wave every point oscillates with the same amplitude and phase varies continuously with position; in a standing wave amplitude varies spatially from zero at nodes to maximum at antinodes, points between adjacent nodes oscillate in phase, and points across a node oscillate in antiphase (π rad). Finally, adjacent standing-wave nodes are separated by half a wavelength rather than a full wavelength.",
           markScheme: [
             {
-              point: "Similarity: both travel with the same speed √(T/μ) and obey v = fλ (or both involve transverse oscillation of string particles).",
+              point: "Similarity (any one), e.g. both obey v = fλ with the same wave speed on identical strings; both are transverse oscillations of the string; both can have the same frequency and wavelength.",
               keywords: ["same wave speed", "obey v = fλ", "transverse"],
             },
             {
@@ -628,12 +628,12 @@ export const practice: TopicPractice = {
               keywords: ["natural frequency", "maximum rate of energy", "maximum steady-state amplitude"],
             },
             {
-              point: "Increased damping lowers the peak amplitude and broadens the resonance curve.",
-              keywords: ["significantly smaller", "broader", "flatter"],
+              point: "One correct change, for example: the peak amplitude is lower, OR the curve is broader (flatter), OR the peak moves to a slightly lower frequency.",
+              keywords: ["significantly smaller","smaller peak","lower peak","peak is lower","peak amplitude falls","peak amplitude decreases","amplitude is lower"],
             },
             {
-              point: "Peak frequency shifts slightly downward below the undamped natural frequency.",
-              keywords: ["shifts slightly below", "below the undamped"],
+              point: "A second, different correct change from the same list.",
+              keywords: ["broader","flatter","wider","shifts slightly below","below the undamped","lower frequency"],
             },
           ],
           hints: [
@@ -705,7 +705,7 @@ export const practice: TopicPractice = {
           kind: "written",
           difficulty: "core",
           level: "SL",
-          commandTerm: "Discuss",
+          commandTerm: "Deduce",
           guideRef: "standing-waves-resonance",
           strategy: "Full quantitative and conceptual comparison of pipes",
           marks: 5,
@@ -901,7 +901,7 @@ export const practice: TopicPractice = {
           traps: [
             {
               spec: { type: "number", value: 17.5, tolerance: 0.2 },
-              feedback: "17.5° is the 1st-order angle — multiply by n = 2 for the 2nd order.",
+              feedback: "17.5° is the 1st-order angle. Put n = 2 into nλ = d sin θ: it is sin θ that doubles, not the angle.",
             },
           ],
           solution: [
@@ -1287,7 +1287,7 @@ export const practice: TopicPractice = {
           hints: [
             "Break reflection into two roles for the blood cells: receiver first, transmitter second.",
             "Notice that {{2 * 0.77 / 1540 = 0.00100}} cleanly!",
-            "Compare the exact fraction {{1540.77 / 1539.23}} with {{1.001}} and cite {{u / v << 1}}.",
+            "Compare the exact fraction {{1540.77 / 1539.23}} with {{1.001}} and cite {{u / v ≪ 1}}.",
           ],
         },
       ],
@@ -1360,7 +1360,7 @@ export const practice: TopicPractice = {
       guideRef: "standing-waves-resonance",
       strategy: "Quadratic tension scaling T ∝ f²",
       question:
-        "A stretched piano wire of fixed length and mass per unit length vibrates at a fundamental frequency of 220 Hz. By what **percentage** must the tension in the wire be increased to raise its fundamental frequency by 10% to 242 Hz?",
+        "A stretched piano wire of fixed length and mass per unit length vibrates at a fundamental frequency of 220 Hz. The wave speed on a wire is {{v = sqrt(T / μ)}}. By what **percentage** must the tension in the wire be increased to raise its fundamental frequency by 10% to 242 Hz?",
       answer: { type: "number", value: 21, tolerance: 0.2, display: "21%" },
       traps: [
         {
@@ -1437,7 +1437,7 @@ export const practice: TopicPractice = {
       question:
         "Derive the missing-order condition for a double slit of separation {{d}} and individual slit width {{b}}. Then deduce what happens to (i) the fine interference fringe spacing, (ii) the width of the central single-slit envelope, and (iii) the number of bright fringes inside the central envelope when {{b}} is doubled while {{d}}, {{λ}}, and {{D}} stay constant.",
       modelAnswer:
-        "Double-slit bright maxima satisfy d sin θ = nλ (n = 0, 1, 2…), whereas single-slit diffraction zeros satisfy b sin θ = mλ (m = 1, 2, 3…). Dividing the two equations eliminates sin θ and λ, yielding the missing-order condition n/m = d/b whenever a double-slit peak aligns with a diffraction zero. If individual slit width b is doubled at fixed d, λ, and D: (i) the fine fringe spacing s = λD/d remains completely unchanged because it depends only on d; (ii) the central diffraction envelope width 2λD/b halves; and (iii) the ratio d/b halves, so roughly half as many interference fringes fit inside the narrowed central diffraction envelope (with the first missing order dropping to half its previous order number).",
+        "Double-slit bright maxima satisfy d sin θ = nλ (n = 0, 1, 2…), whereas single-slit diffraction zeros satisfy b sin θ = mλ (m = 1, 2, 3…). Dividing the two equations eliminates sin θ and λ, yielding the missing-order condition n/m = d/b whenever a double-slit peak aligns with a diffraction zero. If individual slit width b is doubled at fixed d, λ, and D: (i) the fine fringe spacing s = λD/d remains completely unchanged because it depends only on d; (ii) the central diffraction envelope width 2λD/b halves; and (iii) the ratio d/b halves, so roughly half as many interference fringes fit inside the narrowed central diffraction envelope (for example, when d/b falls from 6 to 3, the first missing order falls from 6 to 3).",
       markScheme: [
         {
           point: "States double-slit maxima d sin θ = nλ and single-slit minima b sin θ = mλ.",

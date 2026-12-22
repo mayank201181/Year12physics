@@ -52,10 +52,10 @@ export const morePapers: Paper[] = [
           "A compact disc speeds up uniformly from rest on a motor spindle. Explain why a dust speck near the outer rim experiences two perpendicular linear accelerations simultaneously, stating the formula and physical role of each component.",
         hints: [
           "Separate what changes the **magnitude** (speed) of the speck's velocity from what changes its **direction**.",
-          "Combine the two orthogonal acceleration components using Pythagoras' theorem.",
+          "The tangent to a circle meets the radius at 90°. What does that tell you about the directions of the two accelerations?",
         ],
         modelAnswer:
-          "Because the disc has non-zero angular acceleration α, the speck experiences a tangential acceleration a_t = rα directed along the rim tangent that increases its linear speed. Simultaneously, moving along a circular path at angular speed ω requires a radially inward centripetal acceleration a_c = v²/r = ω²r that continually turns the velocity vector inward. Since these two vectors are orthogonal, the total linear acceleration magnitude equals √(a_t² + a_c²) rather than their direct sum.",
+          "Because the disc has non-zero angular acceleration α, the speck experiences a tangential acceleration a_t = rα directed along the rim tangent that increases its linear speed. Simultaneously, moving along a circular path at angular speed ω requires a radially inward centripetal acceleration a_c = v²/r = ω²r that continually turns the velocity vector inward. The tangent is at right angles to the radius, so these two vectors are orthogonal (their total is √(a_t² + a_c²), not their direct sum).",
         markScheme: [
           {
             point: "States tangential acceleration a_t = rα directed tangentially, responsible for changing linear speed.",
@@ -66,7 +66,7 @@ export const morePapers: Paper[] = [
             keywords: ["centripetal acceleration", "radially inward", "velocity vector"],
           },
           {
-            point: "Notes the two components are orthogonal, combining via Pythagoras √(a_t² + a_c²).",
+            point: "Explains why both act at once and at right angles: the speck speeds up while it is also turning, and the tangent is perpendicular to the radius (accept: the two components are orthogonal, so they combine by Pythagoras).",
             keywords: ["orthogonal", "direct sum"],
           },
         ],
@@ -564,13 +564,13 @@ export const morePapers: Paper[] = [
         strategy: "Relativistic vs Newtonian radioactive survival in a beamline",
         marks: 4,
         question:
-          "A beam of {{3200}} unstable kaons with proper half-life {{1.20 * 10^(-8) s}} travels down a {{14.4 m}} laboratory decay tunnel at {{v = 0.80c}} ({{γ = 5/3}}). Taking {{c = 3.00 * 10^8 m s^(-1)}}, calculate how many kaons survive to the end of the tunnel, and compare this with the classical Newtonian prediction that ignores time dilation.",
+          "A beam of {{3200}} unstable particles with proper half-life {{1.20 * 10^(-8) s}} travels down a {{14.4 m}} laboratory decay tunnel at {{v = 0.80c}} ({{γ = 5/3}}). Taking {{c = 3.00 * 10^8 m s^(-1)}}, calculate how many particles survive to the end of the tunnel, and compare this with the classical Newtonian prediction that ignores time dilation.",
         hints: [
           "Find the laboratory transit time using {{t = L_0 / v}} with {{v = 0.80 * 3.00 * 10^8 = 2.40 * 10^8 m s^(-1)}}.",
           "Compare the number of **dilated** half-lives ({{T_(1/2) = γ T_(1/2,0)}}) against the number of un-dilated classical half-lives.",
         ],
         modelAnswer:
-          "At v = 0.80 × 3.00 × 10⁸ = 2.40 × 10⁸ m s⁻¹, the laboratory transit time is t = 14.4 / (2.40 × 10⁸) = 6.00 × 10⁻⁸ s. Because the kaons move relative to the laboratory, their half-life dilates to T_1/2 = γ T_1/2,0 = (5/3)(1.20 × 10⁻⁸) = 2.00 × 10⁻⁸ s. Thus exactly 6.00 / 2.00 = 3 dilated half-lives elapse (confirmed in the kaon frame where the tunnel contracts to 8.64 m, taking 3.60 × 10⁻⁸ s = 3 proper half-lives), leaving N = 3200 × (½)³ = 400 surviving kaons. Classically without time dilation, 6.00 / 1.20 = 5 half-lives would pass, leaving only 3200 × (½)⁵ = 100 kaons—so special relativity predicts four times as many survivors.",
+          "At v = 0.80 × 3.00 × 10⁸ = 2.40 × 10⁸ m s⁻¹, the laboratory transit time is t = 14.4 / (2.40 × 10⁸) = 6.00 × 10⁻⁸ s. Because the particles move relative to the laboratory, their half-life dilates to T_1/2 = γ T_1/2,0 = (5/3)(1.20 × 10⁻⁸) = 2.00 × 10⁻⁸ s. Thus exactly 6.00 / 2.00 = 3 dilated half-lives elapse (confirmed in the particles' own frame where the tunnel contracts to 8.64 m, taking 3.60 × 10⁻⁸ s = 3 proper half-lives), leaving N = 3200 × (½)³ = 400 surviving particles. Classically without time dilation, 6.00 / 1.20 = 5 half-lives would pass, leaving only 3200 × (½)⁵ = 100 particles—so special relativity predicts four times as many survivors.",
         markScheme: [
           {
             point: "Calculates laboratory transit time t = 14.4 / (2.40 × 10⁸) = 6.00 × 10⁻⁸ s.",
@@ -581,18 +581,18 @@ export const morePapers: Paper[] = [
             keywords: ["2.00", "8.64 m", "3.60"],
           },
           {
-            point: "Determines 3 relativistic half-lives and calculates 400 surviving kaons.",
+            point: "Determines 3 relativistic half-lives and calculates 400 surviving particles.",
             keywords: ["3 dilated", "400"],
           },
           {
-            point: "Calculates classical prediction of 5 half-lives leaving 100 kaons (four times fewer).",
-            keywords: ["5 half-lives", "100 kaons", "four times"],
+            point: "Calculates classical prediction of 5 half-lives leaving 100 particles (four times fewer).",
+            keywords: ["5 half-lives", "100 particles", "four times"],
           },
         ],
         markbands: [
           { band: "0", marks: [0, 0], descriptor: "No valid transit-time or decay calculation." },
           { band: "1–2", marks: [1, 2], descriptor: "Finds transit time or classical count correctly without accurate relativistic half-life scaling." },
-          { band: "3–4", marks: [3, 4], descriptor: "Accurately contrasts relativistic survival (400 kaons, 3 half-lives) against classical survival (100 kaons, 5 half-lives)." },
+          { band: "3–4", marks: [3, 4], descriptor: "Accurately contrasts relativistic survival (400 particles, 3 half-lives) against classical survival (100 particles, 5 half-lives)." },
         ],
         commonError:
           "Using speed c instead of v = 0.80c to find transit time, or applying both dilated half-life AND contracted tunnel length simultaneously in the same frame (double-counting γ).",

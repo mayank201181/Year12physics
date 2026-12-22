@@ -276,7 +276,7 @@ export const practice: TopicPractice = {
             "Define gravitational field strength at a point, and show using SI base units why N kg⁻¹ is identical to m s⁻².",
           hints: [
             "State the definition in words using a small test mass.",
-            "Substitute the SI base units of the newton ({{kg m s^(-2)}}) into N kg⁻¹.",
+            "Substitute the SI base units of the newton (kg m s⁻²) into N kg⁻¹.",
           ],
           modelAnswer:
             "Gravitational field strength is the force per unit mass acting on a small test mass placed at that point (g = F/m). Since 1 N = 1 kg m s⁻², dividing by kg gives N kg⁻¹ = (kg m s⁻²) kg⁻¹ = m s⁻², which is the acceleration of free fall.",
@@ -914,7 +914,7 @@ export const practice: TopicPractice = {
           ],
           hints: [
             "Use total orbital energy {{E_T = -G M m / (2 r)}} for both orbits.",
-            "Compute {{ΔE_T = E_T2 - E_T1 = (G M m / 2)(1 / r_1 - 1 / r_2)}} and convert to GJ ({{10^9}} J).",
+            "Compute {{ΔE_T = E_(T2) - E_(T1) = ((G M m) / 2)(1 / r_1 - 1 / r_2)}} and convert to GJ ({{10^9}} J).",
           ],
           solution: [
             "{{ΔE_T = -(G M m) / (2 r_2) - (-(G M m) / (2 r_1)) = ((G M m) / 2) (1 / r_1 - 1 / r_2)}}.",
@@ -1123,7 +1123,7 @@ export const practice: TopicPractice = {
               keywords: ["gm m/(2r)", "gmm/(2r)", "faster", "v = √(gm/r)"],
             },
             {
-              point: "Quantitatively notes that lost gravitational potential energy (ΔE_p = −2ΔE_k) splits equally between thermal dissipation and kinetic energy gain.",
+              point: "Explains that the loss of gravitational potential energy is greater than the energy dissipated, and the rest becomes kinetic energy (in full: ΔE_p = −2ΔE_k, so half goes to each).",
               keywords: ["potential energy", "half", "twice"],
             },
           ],
@@ -1368,7 +1368,7 @@ export const practice: TopicPractice = {
       question:
         "A spacecraft of mass {{m}} orbits a planet of mass {{M}} in a circular orbit of radius {{R_1}} and uses its engines to move into a higher circular orbit of radius {{R_2 = 3 R_1}}. Derive an expression in terms of {{G}}, {{M}}, {{m}} and {{R_1}} for the minimum work done by the engines, and explain why the spacecraft finishes moving **slower** even though positive work was supplied.",
       hints: [
-        "Write total orbital energy {{E_T = -G M m / (2 r)}} at {{R_1}} and {{3 R_1}}, then compute {{W = E_T2 - E_T1}}.",
+        "Write total orbital energy {{E_T = -G M m / (2 r)}} at {{R_1}} and {{3 R_1}}, then compute {{W = E_(T2) - E_(T1)}}.",
         "Also compute {{ΔE_p}} and {{ΔE_k}} separately to show where the engine work goes!",
       ],
       modelAnswer:
@@ -1458,7 +1458,7 @@ export const practice: TopicPractice = {
         "Compare the potential barrier height {{V_P - V_Moon}} against {{0 - V_Moon}} (reaching infinity).",
       ],
       modelAnswer:
-        "Starting at Earth's surface, the net gravitational field g is strongly directed towards Earth and decreases with distance as Earth's pull weakens and the Moon's opposing pull grows. At a neutral point P much closer to the less massive Moon (where GM/x² = Gm_M/(D − x)²), the two opposing vectors cancel so g = 0; beyond P, g reverses direction and points towards the Moon, rising sharply near the lunar surface. Meanwhile, the total gravitational potential V_g = −GM/x − Gm_M/(D − x) is a scalar sum of two negative terms and remains negative everywhere between the two surfaces. Because g = −ΔV_g/Δr, the zero-field point P corresponds to a negative local maximum (zero-gradient peak or saddle ridge) on the V_g graph, with V_P < 0. A spacecraft launched from the Moon towards Earth only needs enough kinetic energy to climb over the barrier to P, requiring m(V_P − V_Moon) per unit launch, after which Earth's gravity pulls it in for free. Because V_P is negative (below zero at infinity), this barrier ΔV = V_P − V_Moon is strictly smaller than the energy m(0 − V_Moon) required to escape completely to infinity.",
+        "Starting at Earth's surface, the net gravitational field g is strongly directed towards Earth and decreases with distance as Earth's pull weakens and the Moon's opposing pull grows. At a neutral point P much closer to the less massive Moon (where GM/x² = Gm_M/(D − x)²), the two opposing vectors cancel so g = 0; beyond P, g reverses direction and points towards the Moon, rising sharply near the lunar surface. Meanwhile, the total gravitational potential V_g = −GM/x − Gm_M/(D − x) is a scalar sum of two negative terms and remains negative everywhere between the two surfaces. Because g = −ΔV_g/Δr, the zero-field point P corresponds to a negative local maximum (zero-gradient peak or saddle ridge) on the V_g graph, with V_P < 0. A spacecraft launched from the Moon towards Earth only needs enough kinetic energy to climb over the barrier to P, requiring energy m(V_P − V_Moon), after which Earth's gravity pulls it in for free. Because V_P is negative (below zero at infinity), this energy m(V_P − V_Moon) is strictly smaller than the energy m(0 − V_Moon) required to escape completely to infinity.",
       markScheme: [
         {
           point: "Describes g decreasing from Earth, passing through zero at neutral point P closer to the Moon, then reversing towards the Moon.",

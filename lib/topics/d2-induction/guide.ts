@@ -46,7 +46,7 @@ Practical coils contain {{N}} tightly wound identical turns stacked together. Ev
 
 {{NΦ = N B A cos theta}}
 
-Its SI unit is also the **weber (Wb)** (sometimes written Wb-turns for clarity, though IB Data Booklet treats {{N}} as a dimensionless count so {{NΦ}} has unit Wb).
+Its SI unit is also the **weber (Wb)** (sometimes written Wb-turns for clarity, but {{N}} is just a number with no unit, so {{NΦ}} is measured in Wb).
 
 ### Three Ways to Change Flux Linkage
 Because {{NΦ = NBA cos theta}}, there are **three** independent physical ways to change flux linkage and hence induce an EMF:
@@ -82,11 +82,12 @@ Because {{NΦ = NBA cos theta}}, there are **three** independent physical ways t
     <!-- Plane reference dashed line along coil -->
     <line x1="-42" y1="-60" x2="42" y2="60" stroke="#92400e" stroke-width="1.4" stroke-dasharray="4,3"/>
     <!-- Area label -->
-    <text x="-48" y="-30" font-size="12" font-weight="700" fill="#92400e">Area A</text>
-    <text x="-52" y="-15" font-size="11" fill="#92400e">(N turns)</text>
+    <text x="-118" y="-26" font-size="12" font-weight="700" fill="#92400e">Area A</text>
+    <text x="-118" y="-12" font-size="11" fill="#92400e">(N turns)</text>
+    <line x1="-66" y1="-19" x2="-43" y2="-19" stroke="#92400e" stroke-width="1.2"/>
     <!-- Horizontal B direction from centre -->
     <line x1="0" y1="0" x2="105" y2="0" stroke="#2563eb" stroke-width="2.2" marker-end="url(#arrB1)"/>
-    <text x="110" y="4" font-size="13" font-weight="700" fill="#2563eb">B</text>
+    <text x="110" y="-6" font-size="13" font-weight="700" fill="#2563eb">B</text>
     <!-- Area normal vector n (35 deg above horizontal) -->
     <line x1="0" y1="0" x2="86" y2="-60" stroke="#dc2626" stroke-width="2.6" marker-end="url(#arrN1)"/>
     <text x="90" y="-62" font-size="12" font-weight="700" fill="#dc2626">Normal n</text>
@@ -97,7 +98,7 @@ Because {{NΦ = NBA cos theta}}, there are **three** independent physical ways t
     <text x="51" y="-10" font-size="14" font-weight="700" fill="#dc2626">θ</text>
     <!-- Angle alpha between coil plane and B (warning) -->
     <path d="M 32 0 A 32 32 0 0 1 18.4 26.2" fill="none" stroke="#64748b" stroke-width="1.5" stroke-dasharray="3,2"/>
-    <text x="31" y="24" font-size="11" fill="#64748b">α = 90°−θ</text>
+    <text x="48" y="27" font-size="11" fill="#64748b">α = 90°−θ</text>
   </g>
 
   <!-- Right-hand comparison panel -->
@@ -302,7 +303,7 @@ When a bar magnet drops vertically through a coil connected to a data-logger:
   <text x="367" y="153" font-size="9.5" text-anchor="middle" fill="#475569">ΔΦ/Δt = 0</text>
 
   <!-- Negative pulse (exit: taller peak, narrower) -->
-  <path d="M 386 138 C 400 138, 405 232, 420 232 C 435 232, 440 138, 454 138 Z" fill="#ffedd5" stroke="#ea580c" stroke-width="2.4"/>
+  <path d="M 386 138 C 400.8 138, 406.1 232, 422 232 C 437.9 232, 443.2 138, 458 138 Z" fill="#ffedd5" stroke="#ea580c" stroke-width="2.4"/>
   <text x="420" y="248" font-size="10.5" font-weight="700" text-anchor="middle" fill="#c2410c">Exit (faster: taller &amp; narrower)</text>
   <text x="420" y="182" font-size="11" font-weight="700" text-anchor="middle" fill="#9a3412">−A₂</text>
 
@@ -360,10 +361,10 @@ When a bar magnet drops vertically through a coil connected to a data-logger:
       strategies: [
         "For any Lenz's law direction question, follow the 3-step chain: (1) Is flux **increasing** or **decreasing** in which direction? (2) Induced B-field must **oppose** that change (anti-parallel if increasing, parallel if decreasing). (3) Use the **right-hand grip rule** (thumb = induced B, curled fingers = induced current).",
         "In IB extended-response questions on a falling magnet or copper tube, always name all three pillars: **changing flux → Faraday's law**, **opposing field/force → Lenz's law**, and **GPE → thermal/electrical energy → conservation of energy**.",
-        "Check if the loop is **open** or **closed**: if a copper tube has a full-length vertical slit cut down its side, big circumferential eddy currents cannot flow, so braking vanishes dramatically!",
+        "Check if the loop is **open** or **closed**: if a copper tube has a full-length vertical slit cut down its side, the large eddy currents that run right round the tube cannot flow, so the braking is weaker. (It does not vanish: smaller loops still flow inside the wall.)",
       ],
       thinkDeeper:
-        "If you cut a narrow **vertical** slit all the way down the copper tube, the magnet drops almost as fast as in free fall. What if you instead cut horizontal rings (slicing the tube into a stack of separate washers)? Surprisingly, the magnet STILL falls slowly! Why? Because the eddy currents circulate horizontally around each ring, so horizontal cuts do not break their paths, whereas a vertical slit cuts right across every horizontal current loop.",
+        "If you cut a narrow **vertical** slit all the way down the copper tube, the magnet falls faster than in the uncut tube, though still more slowly than in free fall, because smaller loops of current can still flow inside the wall. What if you instead cut horizontal rings (slicing the tube into a stack of separate washers)? Surprisingly, the magnet STILL falls slowly! Why? Because the eddy currents circulate horizontally around each ring, so horizontal cuts do not break their paths, whereas a vertical slit cuts across every loop that runs right round the tube.",
     },
 
     // =========================================================================
@@ -383,7 +384,7 @@ When a bar magnet drops vertically through a coil connected to a data-logger:
 
 {{ε = B v L}}
 
-IB HL expects you to be able to derive {{ε = BvL}} in **two completely independent ways** — and both give the exact same formula!
+The data booklet gives you {{ε = BvL}}. There are **two completely independent ways** to derive it, and both give the same formula!
 
 ### Derivation 1: From Faraday's Law (Swept-Area Method)
 Suppose the rod slides along conducting U-shaped rails connected to a resistor {{R}}:
@@ -486,11 +487,11 @@ What if a **closed rectangular loop** moves entirely *inside* a uniform magnetic
   <rect x="294" y="66" width="12" height="112" rx="4" fill="#f59e0b" stroke="#92400e" stroke-width="2"/>
   <text x="285" y="72" font-size="12" font-weight="700" fill="#dc2626">+</text>
   <text x="285" y="182" font-size="14" font-weight="700" fill="#2563eb">−</text>
-  <text x="300" y="60" font-size="11.5" font-weight="700" text-anchor="middle" fill="#92400e">Rod (L)</text>
+  <text x="300" y="50" font-size="11.5" font-weight="700" text-anchor="middle" fill="#92400e">Rod (L)</text>
 
   <!-- Current arrows (anticlockwise: up in rod, left on top rail, down through R, right on bottom rail) -->
   <line x1="300" y1="146" x2="300" y2="96" stroke="#7c3aed" stroke-width="2.2" marker-end="url(#arrI3)"/>
-  <text x="278" y="125" font-size="11.5" font-weight="700" fill="#7c3aed">I</text>
+  <text x="283" y="98" font-size="11.5" font-weight="700" fill="#7c3aed">I</text>
   <line x1="185" y1="76" x2="155" y2="76" stroke="#7c3aed" stroke-width="2.4" marker-end="url(#arrI3)"/>
   <text x="170" y="69" font-size="10.5" font-weight="700" text-anchor="middle" fill="#7c3aed">I</text>
   <line x1="155" y1="168" x2="185" y2="168" stroke="#7c3aed" stroke-width="2.4" marker-end="url(#arrI3)"/>
@@ -501,12 +502,12 @@ What if a **closed rectangular loop** moves entirely *inside* a uniform magnetic
 
   <!-- Applied force F_app to the right -->
   <line x1="312" y1="126" x2="378" y2="126" stroke="#0369a1" stroke-width="2.2" marker-end="url(#arrApp3)"/>
-  <text x="383" y="130" font-size="11" font-weight="700" fill="#0369a1">F_app</text>
+  <text x="318" y="120" font-size="11" font-weight="700" fill="#0369a1">F_app</text>
 
   <!-- Braking force F_B to the left -->
   <line x1="292" y1="122" x2="226" y2="122" stroke="#dc2626" stroke-width="2.4" marker-end="url(#arrF3)"/>
-  <text x="218" y="114" font-size="11" font-weight="700" text-anchor="end" fill="#dc2626">F_B = BIL</text>
-  <text x="218" y="136" font-size="10" text-anchor="end" fill="#dc2626">(braking)</text>
+  <text x="256" y="115" font-size="11" font-weight="700" text-anchor="middle" fill="#dc2626">F_B = BIL</text>
+  <text x="256" y="136" font-size="10" text-anchor="middle" fill="#dc2626">(braking)</text>
 
   <!-- Formula summary footer -->
   <rect x="16" y="220" width="488" height="34" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.3"/>
@@ -555,7 +556,7 @@ What if a **closed rectangular loop** moves entirely *inside* a uniform magnetic
         "A closed loop translating entirely inside a uniform magnetic field has **zero net induced EMF** and zero current, because opposite sides induce equal and opposing EMFs.",
       ],
       whyItWorks:
-        "Motional EMF unifies two halves of electromagnetism: in the laboratory frame, charges inside the rod feel a magnetic force {{qvB}}; in the rod's rest frame, Einstein's special relativity (Theme A.5!) shows that a moving magnetic field transforms partly into an **electric field** {{E' = vB}}. Both frames predict the exact same voltage {{ε = BvL}}!",
+        "Motional EMF unifies two halves of electromagnetism: in the laboratory frame, charges inside the rod feel a magnetic force {{qvB}}; in the rod's rest frame, Einstein's special relativity (Theme A.5!) shows that a moving magnetic field transforms partly into an **electric field** ({{E' = vB}} for speeds far below {{c}}). At such speeds both frames predict the same voltage {{ε = BvL}}!",
       strategies: [
         "For an aircraft flying horizontally, use ONLY the **vertical** component of Earth's magnetic field ({{B_V = B sin(dip)}}) — the horizontal component is parallel to the velocity/wingspan plane and contributes zero EMF.",
         "To find which end of a moving rod is **positive**, apply Fleming's Right-Hand (Generator) Rule — or simply pretend positive charges move with velocity {{v}} and find {{q v × B}} using your right hand (palm/middle finger points toward the **positive** end!).",
@@ -576,7 +577,7 @@ What if a **closed rectangular loop** moves entirely *inside* a uniform magnetic
         problem:
           "A hand-cranked AC generator spins a coil in a uniform magnetic field and lights a bulb. Suppose you crank it **twice as fast** (doubling the rotation frequency {{f}}). Two things change on the oscilloscope trace of voltage vs time: the waves get twice as squished horizontally (double the frequency), AND do the peaks stay the same height or grow twice as tall? Why?",
         idea:
-          "The peaks grow **twice as tall** too! Every half-turn still sweeps the same flux change {{2NBA}}, so doubling the spin rate completes that flux change in **half the time**. By Faraday's law {{ε = -Δ(NΦ)/Δt}}, halving {{Δt}} **doubles the peak EMF** ({{ε_0 = NBAω = 2πfNBA}}). This is the #1 AC-generator graph question on IB Paper 1 and Paper 2!",
+          "The peaks grow **twice as tall** too! Every half-turn still sweeps the same flux change {{2NBA}}, so doubling the spin rate completes that flux change in **half the time**. By Faraday's law {{ε = -Δ(NΦ)/Δt}}, halving {{Δt}} **doubles the peak EMF** ({{ε_0 = NBAω = 2πfNBA}}). The D.4 syllabus names the effect of changing the rotation frequency, so expect to be asked about it.",
       },
       body: `An **alternating current (AC) generator** converts rotational mechanical energy into electrical energy by spinning a coil of {{N}} turns and area {{A}} at constant angular speed {{ω = 2πf = 2π/T}} inside a uniform magnetic field {{B}}.
 
@@ -630,7 +631,7 @@ Compare the {{NΦ(t)}} and {{ε(t)}} graphs carefully — this is a favourite IB
   </g>
 
   <!-- Top row: Coil orientations relative to horizontal B-field -->
-  <text x="14" y="54" font-size="10.5" font-weight="700" fill="#475569">Coil vs B→</text>
+  <text x="14" y="42" font-size="10.5" font-weight="700" fill="#475569">Coil vs B→</text>
   <!-- t=0: vertical coil (perp to B, max +flux) -->
   <g transform="translate(76,50)">
     <line x1="-18" y1="0" x2="18" y2="0" stroke="#93c5fd" stroke-width="1.4"/>
@@ -677,7 +678,8 @@ Compare the {{NΦ(t)}} and {{ε(t)}} graphs carefully — this is a favourite IB
 
   <!-- Smooth cosine wave: 4 cubic beziers (k = 0.5523 * 96 / (pi/2) approx 35 px tangent) -->
   <path d="M 76 96 C 111 96, 138 110, 172 134 C 206 158, 233 172, 268 172 C 303 172, 330 158, 364 134 C 398 110, 425 96, 460 96" fill="none" stroke="#2563eb" stroke-width="2.8"/>
-  <text x="466" y="102" font-size="10.5" font-weight="700" fill="#2563eb">NBA cos(ωt)</text>
+  <text x="467" y="100" font-size="10.5" font-weight="700" fill="#2563eb">NBA</text>
+  <text x="467" y="112" font-size="10.5" font-weight="700" fill="#2563eb">cos(ωt)</text>
   <!-- Key dots on cosine -->
   <circle cx="76" cy="96" r="3.5" fill="#2563eb"/>
   <circle cx="172" cy="134" r="3.5" fill="#2563eb"/>
@@ -686,9 +688,9 @@ Compare the {{NΦ(t)}} and {{ε(t)}} graphs carefully — this is a favourite IB
   <circle cx="460" cy="96" r="3.5" fill="#2563eb"/>
 
   <!-- Steepest negative gradient annotation -->
-  <line x1="156" y1="120" x2="188" y2="148" stroke="#ea580c" stroke-width="1.6" stroke-dasharray="3,2"/>
-  <text x="220" y="114" font-size="9.5" font-weight="700" fill="#c2410c">Steepest slope</text>
-  <text x="220" y="125" font-size="9.5" fill="#c2410c">→ Max +ε below!</text>
+  <line x1="128" y1="102.9" x2="216" y2="165.1" stroke="#ea580c" stroke-width="1.6" stroke-dasharray="3,2"/>
+  <text x="184" y="114" font-size="9.5" font-weight="700" fill="#c2410c">Steepest slope</text>
+  <text x="184" y="125" font-size="9.5" fill="#c2410c">→ Max +ε below!</text>
 
   <!-- BOTTOM GRAPH: Induced EMF e(t) = NBAw sin(wt), center y = 246, amp = 38 -->
   <line x1="76" y1="292" x2="76" y2="198" stroke="#1e293b" stroke-width="1.6" marker-end="url(#arrAx4)"/>
@@ -700,8 +702,8 @@ Compare the {{NΦ(t)}} and {{ε(t)}} graphs carefully — this is a favourite IB
 
   <!-- Smooth sine wave -->
   <path d="M 76 246 C 110 222, 137 208, 172 208 C 207 208, 234 222, 268 246 C 302 270, 329 284, 364 284 C 399 284, 426 270, 460 246" fill="none" stroke="#ea580c" stroke-width="2.8"/>
-  <text x="464" y="232" font-size="10.5" font-weight="700" fill="#ea580c">ε₀ sin(ωt)</text>
-  <text x="464" y="244" font-size="9.5" fill="#c2410c">ε₀ = NBAω</text>
+  <text x="464" y="218" font-size="10.5" font-weight="700" fill="#ea580c">ε₀ sin(ωt)</text>
+  <text x="464" y="230" font-size="9.5" fill="#c2410c">ε₀ = NBAω</text>
 
   <!-- Key dots on sine -->
   <circle cx="76" cy="246" r="3.5" fill="#ea580c"/>
@@ -925,13 +927,13 @@ Compare the {{NΦ(t)}} and {{ε(t)}} graphs carefully — this is a favourite IB
         title: "Eddy-Current Brakes on High-Speed Trains & Roller Coasters",
         emoji: "🎢",
         detail:
-          "Drop-tower rides and Shinkansen trains pass thick copper or aluminium fins through strong magnets. Changing flux induces eddy currents that produce smooth, wear-free braking force {{F ∝ v}} — requiring zero electrical power to fail-safe!",
+          "Drop towers and many roller coasters pass copper or aluminium fins between strong **permanent** magnets. The changing flux induces eddy currents that give a smooth, wear-free braking force ({{F ∝ v}} at low speeds) with no power supply, so the brake still works in a power cut. Some high-speed trains, such as Germany's ICE 3, use **electromagnets** just above the steel rail instead, and those do need a supply.",
       },
       {
         title: "Induction Cooktops",
         emoji: "🍳",
         detail:
-          "A coil under the glass surface carries high-frequency alternating current (20–50 kHz), creating a rapidly oscillating magnetic field. This induces intense eddy currents directly inside ferromagnetic pan bases, heating the pan via {{I^2 R}} while the glass stays cool.",
+          "A coil under the glass surface carries high-frequency alternating current (20–50 kHz), creating a rapidly oscillating magnetic field. This induces intense eddy currents directly inside ferromagnetic pan bases, heating the pan via {{I^2 R}}. The glass is not heated directly, but the hot pan warms it, so it can still burn you.",
       },
       {
         title: "EV Regenerative Braking",
@@ -943,13 +945,13 @@ Compare the {{NΦ(t)}} and {{ε(t)}} graphs carefully — this is a favourite IB
         title: "Electric Guitar Pickups & Dynamic Microphones",
         emoji: "🎸",
         detail:
-          "Vibrating steel guitar strings (or a magnet-linked microphone diaphragm) continuously alter the magnetic flux through a tiny multi-thousand-turn coil, translating sound vibrations directly into an alternating voltage signal via Faraday's law.",
+          "In a guitar pickup, vibrating steel strings continuously alter the magnetic flux through a coil of several thousand turns. In a dynamic microphone, sound shakes a small coil that is fixed to the diaphragm and sits in the field of a magnet. Either way, Faraday's law turns the vibration into an alternating voltage.",
       },
       {
         title: "Power-Station AC Alternators",
         emoji: "🏭",
         detail:
-          "Hydroelectric, wind, and steam turbines spin giant electromagnets inside stator coils at exact synchronous speeds (e.g. 50 Hz in Singapore & Europe, 60 Hz in North America) to generate sinusoidal AC electricity for the grid.",
+          "Steam, gas and hydroelectric turbines spin giant electromagnets inside stator coils, in step with the grid frequency (50 Hz in Singapore & Europe, 60 Hz in North America), to generate sinusoidal AC electricity. Most modern wind turbines turn at a changing speed, so electronics convert their output to the grid frequency.",
       },
     ],
     videos: [
@@ -984,7 +986,7 @@ Compare the {{NΦ(t)}} and {{ε(t)}} graphs carefully — this is a favourite IB
       {
         name: "Magnetic Flux Linkage",
         formula: "{{NΦ = N B A cos theta}}",
-        note: "Total flux linked by an N-turn coil; unit: Wb.",
+        note: "Total flux linked by an N-turn coil; unit: Wb. The booklet prints Φ = BA cos θ, for one turn.",
         level: "HL",
       },
       {
@@ -996,7 +998,7 @@ Compare the {{NΦ(t)}} and {{ε(t)}} graphs carefully — this is a favourite IB
       {
         name: "Area Under EMF–Time Graph",
         formula: "{{\"Area\" = |Δ(NΦ)| = N |ΔΦ|}}",
-        note: "Integrating |ε| over time gives total flux-linkage change.",
+        note: "For a pulse of one sign, the area gives the size of the flux-linkage change. Not in the data booklet.",
         level: "HL",
       },
       {
@@ -1008,37 +1010,37 @@ Compare the {{NΦ(t)}} and {{ε(t)}} graphs carefully — this is a favourite IB
       {
         name: "Induced Current in Sliding-Rod Loop",
         formula: "{{I = (B v L) / R}}",
-        note: "R = total resistance of closed rail–rod–resistor loop.",
+        note: "R = total resistance of closed rail–rod–resistor loop. Not in the data booklet: use ε = BvL, then I = ε/R.",
         level: "HL",
       },
       {
         name: "Magnetic Braking Force on Sliding Rod",
         formula: "{{F_B = B I L = (B^2 L^2 v) / R}}",
-        note: "Always opposes velocity v (Lenz's law).",
+        note: "Always opposes velocity v (Lenz's law). Not in the data booklet: use F = BIL with the induced current.",
         level: "HL",
       },
       {
         name: "Mechanical–Electrical Power Balance",
         formula: "{{P = F_B v = I^2 R = (B^2 L^2 v^2) / R}}",
-        note: "Work per second done pulling rod equals thermal power dissipated in R.",
+        note: "Work per second done pulling rod equals thermal power dissipated in R. Not in the data booklet.",
         level: "HL",
       },
       {
         name: "AC Generator Flux Linkage",
         formula: "{{NΦ(t) = N B A cos(ωt)}}",
-        note: "Starting at t = 0 with coil plane perpendicular to B (θ = 0); ω = 2πf.",
+        note: "Starting at t = 0 with coil plane perpendicular to B (θ = 0); ω = 2πf. Not in the data booklet.",
         level: "HL",
       },
       {
         name: "AC Generator Sinusoidal EMF",
         formula: "{{ε(t) = N B A ω sin(ωt) = ε_0 sin(ωt)}}",
-        note: "90° (π/2 rad) out of phase with NΦ(t).",
+        note: "90° (π/2 rad) out of phase with NΦ(t). Not in the data booklet.",
         level: "HL",
       },
       {
         name: "Peak Induced EMF of AC Generator",
         formula: "{{ε_0 = N B A ω = 2 pi f N B A}}",
-        note: "Doubling f doubles both ε₀ and output frequency.",
+        note: "Doubling f doubles both ε₀ and output frequency. Not in the data booklet.",
         level: "HL",
       },
     ],

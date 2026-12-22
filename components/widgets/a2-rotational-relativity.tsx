@@ -30,7 +30,8 @@ function MinkowskiLorentzExplorer() {
   const classSurvivalPct = beta > 0.001 ? Math.exp(-travelUs / tau0Us) * 100 : 0;
 
   // Minkowski SVG coordinate plane: x in [-1, 4], ct in [-1, 4]
-  const plane = makePlane({ width: 360, height: 320, xMin: -1, xMax: 4, yMin: -1, yMax: 4, pad: 28 });
+  // Square viewBox so x and ct have the SAME scale: only then is light at 45° and are both axis tilts equal to θ
+  const plane = makePlane({ width: 360, height: 360, xMin: -1, xMax: 4, yMin: -1, yMax: 4, pad: 28 });
   const { px, py } = plane;
 
   // Endpoints for ct' axis (x = beta * ct) and x' axis (ct = beta * x)
@@ -60,6 +61,11 @@ function MinkowskiLorentzExplorer() {
   const hitA_x = beta * hitA_ct;
   const hitB_ct = (evB.ct - beta * evB.x) / (1 - beta * beta);
   const hitB_x = beta * hitB_ct;
+  // End of each S' simultaneity line: where it meets ct', or the edge of the plot if ct' is met outside it
+  const endA_ct = Math.max(-1, Math.min(4, hitA_ct));
+  const endA_x = endA_ct === hitA_ct ? hitA_x : evA.x + (endA_ct - evA.ct) / beta;
+  const endB_ct = Math.max(-1, Math.min(4, hitB_ct));
+  const endB_x = endB_ct === hitB_ct ? hitB_x : evB.x + (endB_ct - evB.ct) / beta;
   const ctPrimeA = gamma * (evA.ct - beta * evA.x);
   const ctPrimeB = gamma * (evB.ct - beta * evB.x);
 
@@ -117,7 +123,7 @@ function MinkowskiLorentzExplorer() {
           {/* Live SVG Minkowski Diagram */}
           <div className="rounded-xl border border-line bg-surface-2/60 p-2">
             <svg
-              viewBox="0 0 360 320"
+              viewBox="0 0 360 360"
               className="mx-auto block w-full max-w-[360px]"
               role="img"
               aria-label={`Minkowski spacetime diagram for v = ${beta.toFixed(2)}c showing tilted ct' and x' axes at ${thetaDeg.toFixed(1)} degrees`}
@@ -143,8 +149,8 @@ function MinkowskiLorentzExplorer() {
                 strokeWidth={1.6}
                 strokeDasharray="6 4"
               />
-              <text x={px(3.55)} y={py(3.82)} fontSize={10} fontWeight={700} fill="var(--accent)" textAnchor="end">
-                Light (45°)
+              <text x={px(4)} y={py(4) - 9} fontSize={10} fontWeight={700} fill="var(--accent)" textAnchor="end">
+                - - Light (45°)
               </text>
 
               {/* Invariant calibration hyperbola (ct)^2 - x^2 = 1 */}
@@ -161,7 +167,7 @@ function MinkowskiLorentzExplorer() {
               <text x={px(3.92)} y={py(0) - 6} fontSize={11} fontWeight={800} className="fill-ink" textAnchor="end">
                 x
               </text>
-              <text x={px(0) - 8} y={py(3.85)} fontSize={11} fontWeight={800} className="fill-ink" textAnchor="end">
+              <text x={px(0)} y={py(4) - 8} fontSize={11} fontWeight={800} className="fill-ink" textAnchor="middle">
                 ct
               </text>
 
@@ -175,11 +181,12 @@ function MinkowskiLorentzExplorer() {
                 strokeWidth={2.5}
               />
               <text
-                x={Math.min(px(ctPrimeEndX) + 6, 336)}
-                y={py(3.8)}
+                x={px(beta * 3.7) + (beta < 0.35 ? 7 : -8)}
+                y={py(3.7) + 4}
                 fontSize={12}
                 fontWeight={800}
                 fill="var(--brand)"
+                textAnchor={beta < 0.35 ? "start" : "end"}
               >
                 ct′
               </text>
@@ -194,8 +201,8 @@ function MinkowskiLorentzExplorer() {
                 strokeWidth={2.5}
               />
               <text
-                x={px(3.92)}
-                y={Math.max(py(xPrimeEndY) - 6, 20)}
+                x={px(3.75)}
+                y={py(beta * 3.75) + 17}
                 fontSize={12}
                 fontWeight={800}
                 fill="var(--brand)"
@@ -232,28 +239,24 @@ function MinkowskiLorentzExplorer() {
               />
 
               {/* S' lines of simultaneity from A and B to ct' */}
-              {hitA_ct >= -0.9 && hitA_ct <= 3.9 ? (
-                <line
-                  x1={px(hitA_x)}
-                  y1={py(hitA_ct)}
-                  x2={px(evA.x)}
-                  y2={py(evA.ct)}
-                  stroke="var(--good)"
-                  strokeWidth={1.6}
-                  strokeDasharray="4 2"
-                />
-              ) : null}
-              {hitB_ct >= -0.9 && hitB_ct <= 3.9 ? (
-                <line
-                  x1={px(hitB_x)}
-                  y1={py(hitB_ct)}
-                  x2={px(evB.x)}
-                  y2={py(evB.ct)}
-                  stroke="var(--good)"
-                  strokeWidth={1.6}
-                  strokeDasharray="4 2"
-                />
-              ) : null}
+              <line
+                x1={px(endA_x)}
+                y1={py(endA_ct)}
+                x2={px(evA.x)}
+                y2={py(evA.ct)}
+                stroke="var(--good)"
+                strokeWidth={1.6}
+                strokeDasharray="4 2"
+              />
+              <line
+                x1={px(endB_x)}
+                y1={py(endB_ct)}
+                x2={px(evB.x)}
+                y2={py(evB.ct)}
+                stroke="var(--good)"
+                strokeWidth={1.6}
+                strokeDasharray="4 2"
+              />
 
               {/* Events A and B */}
               <circle cx={px(evA.x)} cy={py(evA.ct)} r={4.5} fill="var(--bad)" />
@@ -485,8 +488,11 @@ function RollingRaceLab() {
               {height.toFixed(1)}m
             </text>
             {/* Angle label */}
-            <text x={botX - 44} y={botY - 6} fontSize={10} fontWeight={700} className="fill-ink-2">
+            <text x={botX - 82} y={botY - 6} fontSize={10} fontWeight={700} className="fill-ink-2">
               {angleDeg}°
+            </text>
+            <text x={topX + 8} y={botY + 15} fontSize={9} className="fill-ink-2">
+              Ramp not drawn to scale
             </text>
 
             {/* Three rolling bodies slightly staggered perpendicular to surface for visibility */}
@@ -495,7 +501,7 @@ function RollingRaceLab() {
               const laneOffset = (idx - 1) * 5; // subtle visual layering
               const cx = topX + frac * dx + nx * (radiusPx + 2 + laneOffset * 0.5);
               const cy = topY + frac * dy + ny * (radiusPx + 2 + laneOffset * 0.5);
-              const spinAngle = frac * 14; // radians turned visually
+              const spinAngle = (frac * Math.hypot(dx, dy)) / radiusPx; // no slipping: angle turned = distance rolled / radius
               const spokeX = cx + Math.cos(spinAngle) * (radiusPx - 2);
               const spokeY = cy + Math.sin(spinAngle) * (radiusPx - 2);
               const isFocus = b.key === focus;

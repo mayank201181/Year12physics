@@ -50,7 +50,7 @@ export const drills: Drill[] = [
           return {
             prompt: `A resistor of resistance ${R} Ω carries a steady current of ${num(I)} A. Calculate the potential difference across it in V.`,
             answer: { type: "number", value: V, tolerance: 0.05, display: `${num(V)} V` },
-            hint: "Use Ohm's law: {{V = I R}}.",
+            hint: "Rearrange {{R = V / I}} to {{V = I R}}.",
             solution: [`{{V = I R = ${num(I)} * ${R} = ${num(V)}}} V.`],
           };
         }
@@ -341,7 +341,8 @@ export const drills: Drill[] = [
         const I1 = Vp / R1;
         const I2 = Vp / R2;
         const Itot = I1 + I2;
-        const Rs = rng.int(1, 8);
+        // Never the same value as the resistor asked about, or "the 6 Ω resistor" would name two resistors.
+        const Rs = rng.pick([1, 2, 3, 4, 5, 6, 7, 8].filter((r) => r !== R1));
         const Vsupply = Vp + Itot * Rs;
         const askPower = rng.bool();
         if (askPower) {

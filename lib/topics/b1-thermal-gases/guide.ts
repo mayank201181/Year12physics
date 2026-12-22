@@ -49,51 +49,7 @@ export const guide: TopicGuide = {
         "- At distance {{d}} from a spherical isotropic source of luminosity {{L}}, the radiation spreads over a sphere of area {{4π d^2}}, giving **apparent brightness** (intensity):\n" +
         "{{b = L / (4 pi d^2)}} (units: W m⁻²).",
       diagram:
-        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 270" role="img" aria-label="Dual physics diagram: heating curve with solid, liquid, gas slopes and melting and boiling plateaus on the left, and blackbody spectral intensity curves shifting to shorter wavelengths at higher Kelvin temperatures on the right">' +
-        '<rect x="4" y="4" width="328" height="262" rx="12" fill="var(--surface-2)" stroke="var(--line)" stroke-width="1.2"/>' +
-        '<rect x="344" y="4" width="332" height="262" rx="12" fill="var(--surface-2)" stroke="var(--line)" stroke-width="1.2"/>' +
-        '<text x="168" y="24" text-anchor="middle" font-size="12" font-weight="700" fill="var(--ink)">Heating Curve (Phase Plateaus)</text>' +
-        '<line x1="46" y1="226" x2="314" y2="226" stroke="var(--ink)" stroke-width="1.5"/>' +
-        '<line x1="46" y1="226" x2="46" y2="40" stroke="var(--ink)" stroke-width="1.5"/>' +
-        '<text x="180" y="248" text-anchor="middle" font-size="11" fill="var(--ink-2)">Thermal energy supplied Q</text>' +
-        '<text x="18" y="135" text-anchor="middle" font-size="11" fill="var(--ink-2)" transform="rotate(-90 18 135)">Temperature T (°C)</text>' +
-        '<line x1="46" y1="184" x2="305" y2="184" stroke="var(--line)" stroke-dasharray="4 3" stroke-width="1"/>' +
-        '<line x1="46" y1="104" x2="305" y2="104" stroke="var(--line)" stroke-dasharray="4 3" stroke-width="1"/>' +
-        '<text x="41" y="188" text-anchor="end" font-size="10" fill="var(--ink-2)">0</text>' +
-        '<text x="41" y="108" text-anchor="end" font-size="10" fill="var(--ink-2)">100</text>' +
-        '<polyline points="54,214 78,184 120,184 176,104 274,104 304,58" fill="none" stroke="#2563eb" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>' +
-        '<line x1="78" y1="184" x2="120" y2="184" stroke="#ea580c" stroke-width="3.5"/>' +
-        '<line x1="176" y1="104" x2="274" y2="104" stroke="#dc2626" stroke-width="3.5"/>' +
-        '<text x="64" y="206" font-size="9.5" fill="var(--ink)">Solid</text>' +
-        '<text x="99" y="176" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ea580c">Melt (mLf)</text>' +
-        '<text x="99" y="198" text-anchor="middle" font-size="8.5" fill="var(--ink-2)">ΔEp ↑, Ek const</text>' +
-        '<text x="136" y="146" font-size="9.5" fill="#2563eb" font-weight="700">Liquid (mcΔT)</text>' +
-        '<text x="225" y="96" text-anchor="middle" font-size="9.5" font-weight="700" fill="#dc2626">Boil (mLv &gt;&gt; mLf)</text>' +
-        '<text x="225" y="118" text-anchor="middle" font-size="8.5" fill="var(--ink-2)">ΔEp ↑, Ek const</text>' +
-        '<text x="278" y="64" font-size="9.5" fill="#2563eb" font-weight="700">Gas</text>' +
-        '<text x="510" y="24" text-anchor="middle" font-size="12" font-weight="700" fill="var(--ink)">Blackbody Spectrum (Wien Shift)</text>' +
-        '<rect x="424" y="42" width="44" height="184" fill="#fde68a" opacity="0.35"/>' +
-        '<text x="446" y="54" text-anchor="middle" font-size="8.5" font-weight="700" fill="#b45309">Visible</text>' +
-        '<line x1="384" y1="226" x2="660" y2="226" stroke="var(--ink)" stroke-width="1.5"/>' +
-        '<line x1="384" y1="226" x2="384" y2="40" stroke="var(--ink)" stroke-width="1.5"/>' +
-        '<text x="522" y="248" text-anchor="middle" font-size="11" fill="var(--ink-2)">Wavelength λ (μm)</text>' +
-        '<text x="360" y="135" text-anchor="middle" font-size="11" fill="var(--ink-2)" transform="rotate(-90 360 135)">Spectral intensity</text>' +
-        '<text x="426" y="238" text-anchor="middle" font-size="9" fill="var(--ink-2)">0.4</text>' +
-        '<text x="468" y="238" text-anchor="middle" font-size="9" fill="var(--ink-2)">0.7</text>' +
-        '<text x="540" y="238" text-anchor="middle" font-size="9" fill="var(--ink-2)">1.5</text>' +
-        '<text x="630" y="238" text-anchor="middle" font-size="9" fill="var(--ink-2)">2.5</text>' +
-        '<path d="M 392 225 C 406 220, 424 62, 444 62 C 464 62, 495 162, 540 198 C 580 216, 622 222, 654 224" fill="none" stroke="#2563eb" stroke-width="2.6"/>' +
-        '<path d="M 396 225 C 420 220, 448 134, 474 134 C 504 134, 540 192, 592 214 C 620 221, 642 223, 654 224" fill="none" stroke="#ea580c" stroke-width="2.4"/>' +
-        '<path d="M 412 225 C 448 222, 486 184, 522 184 C 562 184, 602 212, 654 223" fill="none" stroke="#dc2626" stroke-width="2.2"/>' +
-        '<line x1="444" y1="62" x2="444" y2="226" stroke="#2563eb" stroke-dasharray="3 3" stroke-width="1.2"/>' +
-        '<line x1="474" y1="134" x2="474" y2="226" stroke="#ea580c" stroke-dasharray="3 3" stroke-width="1.2"/>' +
-        '<line x1="522" y1="184" x2="522" y2="226" stroke="#dc2626" stroke-dasharray="3 3" stroke-width="1.2"/>' +
-        '<text x="494" y="76" font-size="9.5" font-weight="700" fill="#2563eb">6000 K (Sun)</text>' +
-        '<text x="512" y="132" font-size="9.5" font-weight="700" fill="#ea580c">4500 K</text>' +
-        '<text x="546" y="176" font-size="9.5" font-weight="700" fill="#dc2626">3000 K</text>' +
-        '<text x="582" y="98" font-size="9" fill="var(--ink-2)">Area ∝ T⁴</text>' +
-        '<text x="582" y="112" font-size="9" fill="var(--ink-2)">λmax ∝ 1/T</text>' +
-        '</svg>',
+        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 270" role="img" aria-label="Heating curve of water drawn to scale, with a short melting plateau at 0 °C and a much longer boiling plateau at 100 °C, on the left; blackbody spectral intensity curves at 4000 K, 5000 K and 6000 K on the right, the hotter curve lying above the cooler ones at every wavelength and peaking at a shorter wavelength"><rect x="4" y="4" width="328" height="262" rx="12" fill="var(--surface-2)" stroke="var(--line)" stroke-width="1.2"/><rect x="344" y="4" width="332" height="262" rx="12" fill="var(--surface-2)" stroke="var(--line)" stroke-width="1.2"/><text x="168" y="24" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--ink)">Heating Curve of 1 kg of Water (to scale)</text><line x1="46" y1="226" x2="316" y2="226" stroke="var(--ink)" stroke-width="1.5"/><line x1="46" y1="226" x2="46" y2="40" stroke="var(--ink)" stroke-width="1.5"/><text x="181" y="248" text-anchor="middle" font-size="11" fill="var(--ink-2)">Thermal energy supplied Q</text><text x="17" y="133" text-anchor="middle" font-size="11" fill="var(--ink-2)" transform="rotate(-90 17 133)">Temperature T (°C)</text><line x1="46" y1="178" x2="312" y2="178" stroke="var(--line)" stroke-width="1" stroke-dasharray="4 3"/><line x1="46" y1="98" x2="312" y2="98" stroke="var(--line)" stroke-width="1" stroke-dasharray="4 3"/><text x="41" y="182" text-anchor="end" font-size="10" fill="var(--ink-2)">0</text><text x="41" y="102" text-anchor="end" font-size="10" fill="var(--ink-2)">100</text><path d="M 50.0 210.0 L 56.8 178.0 L 83.9 178.0 L 118.0 98.0 L 301.5 98.0 L 308.0 66.0" fill="none" stroke="#2563eb" stroke-width="3" stroke-linejoin="round"/><line x1="56.8194" y1="178" x2="83.9346" y2="178" stroke="#ea580c" stroke-width="3.8"/><line x1="118.031" y1="98" x2="301.505" y2="98" stroke="#dc2626" stroke-width="3.8"/><text x="60.8194" y="215" font-size="10.5" font-weight="700" fill="#2563eb">Solid: Q = mcΔT</text><text x="89.9346" y="195" font-size="10.5" font-weight="700" fill="#ea580c">Melting: Q = mL<tspan font-size="7" dy="2.5">f</tspan><tspan dy="-2.5"> (E</tspan><tspan font-size="7" dy="2.5">p</tspan><tspan dy="-2.5"> rises, E</tspan><tspan font-size="7" dy="2.5">k</tspan><tspan dy="-2.5"> constant)</tspan></text><text x="110.983" y="144" font-size="10.5" font-weight="700" fill="#2563eb">Liquid: Q = mcΔT</text><text x="209.768" y="88" text-anchor="middle" font-size="10.5" font-weight="700" fill="#dc2626">Boiling: Q = mL<tspan font-size="7" dy="2.5">v</tspan></text><text x="209.768" y="115" text-anchor="middle" font-size="10.5" font-weight="700" fill="#dc2626">(E<tspan font-size="7" dy="2.5">p</tspan><tspan dy="-2.5"> rises, E</tspan><tspan font-size="7" dy="2.5">k</tspan><tspan dy="-2.5"> constant)</tspan></text><text x="302" y="62" text-anchor="end" font-size="10.5" font-weight="700" fill="#2563eb">Gas: Q = mcΔT</text><text x="510" y="24" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--ink)">Blackbody Spectrum (Wien Shift)</text><rect x="428.2" y="42" width="33.1" height="184" fill="#fde68a" opacity="0.45"/><text x="444.72" y="51" text-anchor="middle" font-size="8.5" font-weight="700" fill="#b45309">Visible</text><path d="M 395.0 226.0 L 397.2 225.9 L 400.6 225.1 L 403.9 220.6 L 407.2 209.3 L 410.5 190.3 L 413.8 165.9 L 417.1 139.7 L 420.4 115.1 L 423.7 94.4 L 427.1 78.7 L 430.4 68.0 L 433.7 62.0 L 437.0 60.0 L 440.3 61.2 L 443.6 64.7 L 446.9 70.0 L 450.2 76.5 L 453.6 83.8 L 456.9 91.4 L 460.2 99.2 L 463.5 107.0 L 466.8 114.5 L 470.1 121.8 L 473.4 128.7 L 476.7 135.3 L 480.0 141.5 L 483.4 147.3 L 486.7 152.7 L 490.0 157.8 L 493.3 162.4 L 494.4 163.9 L 501.0 172.1 L 507.6 179.1 L 514.3 185.1 L 520.9 190.2 L 527.5 194.6 L 534.1 198.4 L 540.8 201.6 L 547.4 204.4 L 554.0 206.9 L 560.6 209.0 L 567.3 210.8 L 573.9 212.4 L 580.5 213.8 L 587.1 215.0 L 593.8 216.1 L 600.4 217.1 L 607.0 217.9 L 613.6 218.6 L 620.3 219.3 L 626.9 219.9 L 633.5 220.4 L 640.1 220.9 L 646.8 221.3 L 653.4 221.7 L 660.0 222.1" fill="none" stroke="#2563eb" stroke-width="2.6" stroke-linejoin="round"/><line x1="437.36" y1="60.0002" x2="437.36" y2="226" stroke="#2563eb" stroke-width="1.2" stroke-dasharray="3 3"/><path d="M 395.0 226.0 L 397.2 226.0 L 400.6 226.0 L 403.9 225.6 L 407.2 224.3 L 410.5 221.2 L 413.8 215.8 L 417.1 208.6 L 420.4 200.1 L 423.7 191.3 L 427.1 183.0 L 430.4 175.7 L 433.7 169.7 L 437.0 165.1 L 440.3 162.0 L 443.6 160.1 L 446.9 159.3 L 450.2 159.5 L 453.6 160.4 L 456.9 161.8 L 460.2 163.7 L 463.5 165.9 L 466.8 168.3 L 470.1 170.9 L 473.4 173.5 L 476.7 176.1 L 480.0 178.7 L 483.4 181.2 L 486.7 183.6 L 490.0 186.0 L 493.3 188.3 L 494.4 189.0 L 501.0 193.1 L 507.6 196.8 L 514.3 200.0 L 520.9 202.9 L 527.5 205.5 L 534.1 207.7 L 540.8 209.7 L 547.4 211.4 L 554.0 212.9 L 560.6 214.3 L 567.3 215.4 L 573.9 216.5 L 580.5 217.4 L 587.1 218.2 L 593.8 218.9 L 600.4 219.6 L 607.0 220.2 L 613.6 220.7 L 620.3 221.1 L 626.9 221.5 L 633.5 221.9 L 640.1 222.2 L 646.8 222.5 L 653.4 222.8 L 660.0 223.1" fill="none" stroke="#ea580c" stroke-width="2.4" stroke-linejoin="round"/><line x1="448.032" y1="159.288" x2="448.032" y2="226" stroke="#ea580c" stroke-width="1.2" stroke-dasharray="3 3"/><path d="M 395.0 226.0 L 397.2 226.0 L 400.6 226.0 L 403.9 226.0 L 407.2 225.9 L 410.5 225.8 L 413.8 225.3 L 417.1 224.4 L 420.4 223.1 L 423.7 221.3 L 427.1 219.2 L 430.4 216.9 L 433.7 214.6 L 437.0 212.4 L 440.3 210.4 L 443.6 208.7 L 446.9 207.2 L 450.2 206.1 L 453.6 205.2 L 456.9 204.6 L 460.2 204.3 L 463.5 204.1 L 466.8 204.2 L 470.1 204.4 L 473.4 204.8 L 476.7 205.2 L 480.0 205.7 L 483.4 206.3 L 486.7 206.9 L 490.0 207.6 L 493.3 208.3 L 494.4 208.5 L 501.0 209.9 L 507.6 211.2 L 514.3 212.5 L 520.9 213.7 L 527.5 214.8 L 534.1 215.8 L 540.8 216.7 L 547.4 217.6 L 554.0 218.3 L 560.6 219.0 L 567.3 219.6 L 573.9 220.2 L 580.5 220.7 L 587.1 221.1 L 593.8 221.6 L 600.4 221.9 L 607.0 222.3 L 613.6 222.6 L 620.3 222.8 L 626.9 223.1 L 633.5 223.3 L 640.1 223.5 L 646.8 223.7 L 653.4 223.9 L 660.0 224.0" fill="none" stroke="#dc2626" stroke-width="2.4" stroke-linejoin="round"/><line x1="464.04" y1="204.14" x2="464.04" y2="226" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="3 3"/><line x1="384" y1="226" x2="662" y2="226" stroke="var(--ink)" stroke-width="1.5"/><line x1="384" y1="226" x2="384" y2="40" stroke="var(--ink)" stroke-width="1.5"/><text x="522" y="254" text-anchor="middle" font-size="11" fill="var(--ink-2)">Wavelength λ (μm)</text><text x="362" y="133" text-anchor="middle" font-size="11" fill="var(--ink-2)" transform="rotate(-90 362 133)">Spectral intensity</text><line x1="428.16" y1="226" x2="428.16" y2="230" stroke="var(--ink)" stroke-width="1"/><text x="428.16" y="240" text-anchor="middle" font-size="9.5" fill="var(--ink-2)">0.4</text><line x1="461.28" y1="226" x2="461.28" y2="230" stroke="var(--ink)" stroke-width="1"/><text x="461.28" y="240" text-anchor="middle" font-size="9.5" fill="var(--ink-2)">0.7</text><line x1="494.4" y1="226" x2="494.4" y2="230" stroke="var(--ink)" stroke-width="1"/><text x="494.4" y="240" text-anchor="middle" font-size="9.5" fill="var(--ink-2)">1</text><line x1="549.6" y1="226" x2="549.6" y2="230" stroke="var(--ink)" stroke-width="1"/><text x="549.6" y="240" text-anchor="middle" font-size="9.5" fill="var(--ink-2)">1.5</text><line x1="604.8" y1="226" x2="604.8" y2="230" stroke="var(--ink)" stroke-width="1"/><text x="604.8" y="240" text-anchor="middle" font-size="9.5" fill="var(--ink-2)">2</text><line x1="660" y1="226" x2="660" y2="230" stroke="var(--ink)" stroke-width="1"/><text x="660" y="240" text-anchor="middle" font-size="9.5" fill="var(--ink-2)">2.5</text><text x="484" y="72" font-size="10.5" font-weight="700" fill="#2563eb">6000 K (≈ Sun): λ<tspan font-size="7" dy="2.5">max</tspan><tspan dy="-2.5"> = 0.48 μm</tspan></text><text x="484" y="88" font-size="10.5" font-weight="700" fill="#ea580c">5000 K: λ<tspan font-size="7" dy="2.5">max</tspan><tspan dy="-2.5"> = 0.58 μm</tspan></text><text x="484" y="104" font-size="10.5" font-weight="700" fill="#dc2626">4000 K: λ<tspan font-size="7" dy="2.5">max</tspan><tspan dy="-2.5"> = 0.73 μm</tspan></text><text x="484" y="126" font-size="10" fill="var(--ink-2)">Total area ∝ T⁴</text><text x="484" y="141" font-size="10" fill="var(--ink-2)">Hotter curve is higher at every λ</text></svg>',
       diagramCaption:
         "Left: On a heating curve, sloping segments correspond to kinetic-energy increases (Q = mcΔT), while flat plateaus correspond to potential-energy increases during melting and boiling (Q = mL). Right: Higher Kelvin temperatures both shift the blackbody peak to shorter wavelengths (Wien's law) and dramatically enlarge the total area under the curve (Stefan–Boltzmann L ∝ T⁴).",
       workedExamples: [
@@ -112,7 +68,7 @@ export const guide: TopicGuide = {
           yourTurn: {
             question:
               "A 1500 W electric kettle heats 0.50 kg of water from 20 °C to 100 °C ({{c = 4200}} J kg⁻¹ K⁻¹). Assuming no thermal losses, calculate the time taken in seconds.",
-            answer: { type: "number", value: 112, display: "112 s" },
+            answer: {"type":"number","value":112,"tolerance":2,"display":"112 s"},
             solution:
               "{{Q = m c ΔT = 0.50 * 4200 * (100 - 20) = 168000}} J. Since {{P = Q / t}}, {{t = 168000 / 1500 = 112}} s.",
           },
@@ -152,7 +108,7 @@ export const guide: TopicGuide = {
         "**Unit vigilance:** Convert nm to m ({{10^(-9)}}), μm to m ({{10^(-6)}}), grams to kg ({{10^(-3)}}), and °C to K (+273.15) on line 1 of every solution.",
       ],
       thinkDeeper:
-        "If two rooms are both at 22 °C, why does a ceramic tile floor feel much colder to your bare feet than a wool rug? Both are at the exact same temperature, so neither is 'colder' — the tile has a much larger thermal conductivity {{k}}, conducting heat away from your 37 °C skin at a far greater rate {{ΔQ/Δt}}.",
+        "If two rooms are both at 22 °C, why does a ceramic tile floor feel much colder to your bare feet than a wool rug? Both are at the exact same temperature, so neither is 'colder' — the tile has a much larger thermal conductivity {{k}}, conducting heat away from your warmer skin at a far greater rate {{ΔQ/Δt}}.",
     },
 
     // =========================================================================
@@ -174,7 +130,7 @@ export const guide: TopicGuide = {
         "- **The factor of {{1/4}}:** Earth intercepts sunlight over its circular cross-sectional disc of area {{pi R^2}}, yet distributes and radiates thermal energy over its entire spherical surface of area {{4 pi R^2}}. Hence the global average incident solar intensity is {{S / 4 = 340}} W m⁻².\n" +
         "- **Albedo ({{α}}):** The dimensionless fraction of incident radiation scattered/reflected back to space:\n" +
         "{{α = P_scattered / P_incident}} ({{0 <= α <= 1}}).\n" +
-        "Fresh snow and ice have high albedo (~0.8–0.9), clouds ~0.5, forests ~0.15, and deep ocean water ~0.06. Earth's global average albedo is {{α ≈ 0.30}}.\n" +
+        "Fresh snow has a very high albedo (~0.8–0.9), bare sea ice ~0.5–0.7, clouds ~0.5, forests ~0.15, and deep ocean water ~0.06. Earth's global average albedo is {{α ≈ 0.30}}.\n" +
         "- **Average absorbed solar intensity:** {{I_abs = ((1 - α) S) / 4}}. For Earth, {{I_abs = (0.70 * 1360) / 4 = 238}} W m⁻².\n\n" +
         "### Emissivity & Radiative Equilibrium\n" +
         "Real surfaces radiate less power than an ideal black body at the same temperature. **Emissivity** {{e}} is the ratio of power radiated per unit area by a surface to that of a black body at the same temperature {{T}}:\n" +
@@ -190,39 +146,9 @@ export const guide: TopicGuide = {
         "### Enhanced Greenhouse Effect & Feedback Loops\n" +
         "Human burning of fossil fuels and land-use change raise atmospheric CO₂ and CH₄ concentrations, increasing the atmosphere's effective IR opacity and producing a positive radiative imbalance until Earth warms to a higher equilibrium temperature. Crucially, warming triggers **positive feedback loops**, such as **ice-albedo feedback**: melting polar ice exposes darker ocean water, lowering global albedo {{α}}, increasing absorbed solar intensity {{(1 - α)S/4}}, and amplifying warming further.",
       diagram:
-        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 280" role="img" aria-label="Earth radiative energy balance Sankey diagram showing 340 watts per square metre incoming shortwave solar radiation, 102 reflected by albedo 0.30, 238 absorbed by the surface, 390 longwave infrared emitted by the 288 K surface, greenhouse gas absorption and re-emission of 152 back to the surface and 198 to space plus 40 escaping through the atmospheric window">' +
-        '<rect x="6" y="6" width="668" height="268" rx="12" fill="var(--surface-2)" stroke="var(--line)" stroke-width="1.2"/>' +
-        '<text x="340" y="25" text-anchor="middle" font-size="13" font-weight="700" fill="var(--ink)">Earth Radiative Energy Balance &amp; Greenhouse Effect (W m⁻²)</text>' +
-        '<rect x="20" y="96" width="640" height="58" rx="8" fill="#0ea5e9" opacity="0.16" stroke="#0284c7" stroke-dasharray="5 3" stroke-width="1.3"/>' +
-        '<text x="34" y="114" font-size="10.5" font-weight="700" fill="#0369a1">Atmosphere (Greenhouse Gases: H₂O, CO₂, CH₄, N₂O)</text>' +
-        '<text x="34" y="129" font-size="9.5" fill="var(--ink-2)">Transparent to shortwave visible (~0.5 μm) · Resonant absorber of longwave IR (~10 μm)</text>' +
-        '<rect x="20" y="220" width="640" height="44" rx="8" fill="#15803d" opacity="0.20" stroke="#15803d" stroke-width="1.4"/>' +
-        '<text x="340" y="240" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--ink)">Earth Surface (Mean T ≈ 288 K / +15 °C · Balanced: 238 + 152 = 390 W m⁻²)</text>' +
-        '<text x="340" y="255" text-anchor="middle" font-size="9.5" fill="var(--ink-2)">Without greenhouse back-radiation: T = 255 K (−18 °C)</text>' +
-        '<defs>' +
-        '<marker id="arrY" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/></marker>' +
-        '<marker id="arrR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/></marker>' +
-        '<marker id="arrO" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#ea580c"/></marker>' +
-        '</defs>' +
-        '<line x1="120" y1="42" x2="120" y2="215" stroke="#d97706" stroke-width="9" opacity="0.85" marker-end="url(#arrY)"/>' +
-        '<text x="120" y="38" text-anchor="middle" font-size="10" font-weight="700" fill="#b45309">Incoming Solar S/4 = 340</text>' +
-        '<path d="M 124 88 Q 168 78 202 48" fill="none" stroke="#d97706" stroke-width="4.5" stroke-dasharray="5 3" marker-end="url(#arrY)"/>' +
-        '<text x="210" y="49" font-size="10" font-weight="700" fill="#b45309">Reflected (α = 0.30): 102</text>' +
-        '<text x="164" y="192" text-anchor="middle" font-size="10" font-weight="700" fill="#b45309">Absorbed: 238</text>' +
-        '<line x1="370" y1="220" x2="370" y2="158" stroke="#dc2626" stroke-width="10" opacity="0.85" marker-end="url(#arrR)"/>' +
-        '<text x="305" y="193" text-anchor="middle" font-size="10" font-weight="700" fill="#dc2626">Surface IR: 390</text>' +
-        '<line x1="468" y1="154" x2="468" y2="215" stroke="#ea580c" stroke-width="6.5" opacity="0.9" marker-end="url(#arrO)"/>' +
-        '<text x="548" y="185" text-anchor="middle" font-size="10" font-weight="700" fill="#ea580c">IR Back-Radiation: 152</text>' +
-        '<text x="548" y="199" text-anchor="middle" font-size="9" fill="var(--ink-2)">(warms surface by +33 K)</text>' +
-        '<line x1="450" y1="96" x2="450" y2="48" stroke="#dc2626" stroke-width="7.5" opacity="0.85" marker-end="url(#arrR)"/>' +
-        '<text x="450" y="42" text-anchor="middle" font-size="10" font-weight="700" fill="#dc2626">Atmosphere IR to Space: 198</text>' +
-        '<line x1="594" y1="220" x2="594" y2="48" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="4 3" marker-end="url(#arrR)"/>' +
-        '<text x="604" y="64" font-size="9.5" font-weight="700" fill="#dc2626">Window</text>' +
-        '<text x="604" y="76" font-size="9.5" font-weight="700" fill="#dc2626">IR: 40</text>' +
-        '<text x="540" y="25" text-anchor="start" font-size="9.5" fill="var(--ink-2)">Total Out = 102 + 198 + 40 = 340 ✓</text>' +
-        '</svg>',
+        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 290" role="img" aria-label="Simplified radiation-only energy balance for Earth in watts per square metre: 340 incoming solar, 102 reflected by albedo 0.30, 238 absorbed by the surface; the 288 K surface emits 390 of long-wave infrared, of which 350 is absorbed by greenhouse gases and 40 escapes through the atmospheric window; the atmosphere sends 152 back to the surface and 198 to space"><rect x="6" y="6" width="668" height="278" rx="12" fill="var(--surface-2)" stroke="var(--line)" stroke-width="1.2"/><text x="340" y="25" text-anchor="middle" font-size="13" font-weight="700" fill="var(--ink)">Earth Radiative Energy Balance &amp; Greenhouse Effect (W m⁻²)</text><text x="340" y="40" text-anchor="middle" font-size="9.5" fill="var(--ink-2)">Simplified model, radiation only · Out to space: 102 + 198 + 40 = 340 = incoming ✓</text><rect x="20" y="110" width="640" height="50" rx="8" fill="#0ea5e9" opacity="0.16" stroke="#0284c7" stroke-dasharray="5 3" stroke-width="1.3"/><rect x="20" y="230" width="640" height="44" rx="8" fill="#15803d" opacity="0.20" stroke="#15803d" stroke-width="1.4"/><text x="128" y="131" font-size="11" font-weight="700" fill="#0369a1">Atmosphere (greenhouse gases H₂O, CO₂, CH₄, N₂O)</text><text x="128" y="146" font-size="10" fill="var(--ink-2)">Lets short-wave visible light (~0.5 μm) through · absorbs long-wave IR (~10 μm)</text><text x="340" y="249" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--ink)">Earth’s surface (mean T ≈ 288 K, +15 °C) · in balance: 238 + 152 = 390 W m⁻²</text><text x="340" y="265" text-anchor="middle" font-size="9.5" fill="var(--ink-2)">Without greenhouse back-radiation: T = 255 K (−18 °C)</text><line x1="80" y1="62" x2="80" y2="104" stroke="#d97706" stroke-width="17"/><line x1="77.4" y1="104" x2="77.4" y2="213.173" stroke="#d97706" stroke-width="11.9"/><polygon points="77.4,229.0 68.9,212.0 85.9,212.0" fill="#d97706"/><text x="84" y="56" text-anchor="middle" font-size="10.5" font-weight="700" fill="#b45309">Incoming solar S/4 = 340</text><path d="M 85.9 103 Q 130 98 162 75" fill="none" stroke="#d97706" stroke-width="5"/><polygon points="170.0,69.0 164.0,81.0 156.8,71.4" fill="#d97706"/><text x="176" y="72" font-size="10.5" font-weight="700" fill="#b45309">Reflected (α = 0.30): 102</text><text x="98" y="180" font-size="10.5" font-weight="700" fill="#b45309">Absorbed by surface: 238</text><line x1="330" y1="229" x2="330" y2="187.935" stroke="#dc2626" stroke-width="19.5"/><polygon points="330.0,162.0 343.9,189.8 316.1,189.8" fill="#dc2626"/><text x="310" y="200" text-anchor="end" font-size="10.5" font-weight="700" fill="#dc2626">Surface IR: 390</text><text x="310" y="213" text-anchor="end" font-size="9.5" fill="var(--ink-2)">(350 absorbed + 40 through window)</text><line x1="470" y1="161" x2="470" y2="218.892" stroke="#ea580c" stroke-width="7.6"/><polygon points="470.0,229.0 464.6,218.2 475.4,218.2" fill="#ea580c"/><text x="486" y="192" font-size="10.5" font-weight="700" fill="#ea580c">IR back-radiation: 152</text><text x="486" y="205" font-size="9.5" fill="var(--ink-2)">(warms surface by 33 K)</text><line x1="430" y1="109" x2="430" y2="71.167" stroke="#dc2626" stroke-width="9.9"/><polygon points="430.0,58.0 437.1,72.1 422.9,72.1" fill="#dc2626"/><text x="446" y="80" font-size="10.5" font-weight="700" fill="#dc2626">Atmosphere IR to space: 198</text><line x1="620" y1="229" x2="620" y2="67.8" stroke="#dc2626" stroke-width="2" stroke-dasharray="5 3"/><polygon points="620.0,58.0 625.2,68.5 614.8,68.5" fill="#dc2626"/><text x="628" y="78" font-size="9.5" font-weight="700" fill="#dc2626">Window</text><text x="628" y="90" font-size="9.5" font-weight="700" fill="#dc2626">IR: 40</text></svg>',
       diagramCaption:
-        "Radiative equilibrium holds at every boundary: top of atmosphere (340 in = 102 reflected + 198 atmosphere IR + 40 window IR), atmosphere (350 absorbed = 198 up + 152 down), and surface (238 solar + 152 back-radiation = 390 emitted IR at 288 K).",
+        "In this simplified radiation-only model, energy balances at every boundary: top of atmosphere (340 in = 102 reflected + 198 atmosphere IR + 40 window IR), atmosphere (350 absorbed = 198 up + 152 down), and surface (238 solar + 152 back-radiation = 390 emitted IR at 288 K).",
       workedExamples: [
         {
           title: "Planetary Equilibrium Temperature Without an Atmosphere",
@@ -274,7 +200,7 @@ export const guide: TopicGuide = {
       strategies: [
         "**IB Paper 2 greenhouse explanations (3–4 marks):** Always include four exact phrases: (1) short-wave solar radiation passes through atmosphere and warms surface; (2) surface emits long-wave infrared radiation; (3) greenhouse gases absorb IR via molecular resonance; (4) they re-emit IR in all directions, including back to the surface.",
         "**Watch {{(1 - α)}} vs {{α}}:** Albedo {{α}} is the *reflected* fraction, so the *absorbed* fraction is always {{1 - α}}.",
-        "**Solar constant at another planet:** If distance from the Sun doubles, {{S}} falls to {{S/4}} (inverse-square law), so equilibrium {{T ∝ S^(1/4) ∝ d^(-1/2)}} falls by {{1/sqrt(2)}}.",
+        "**Solar constant at another planet:** If distance from the Sun doubles, {{S}} falls to {{S/4}} (inverse-square law), so equilibrium {{T ∝ S^(1/4) ∝ d^(-1/2)}} falls to {{1/sqrt(2)}} (about 71%) of its original value.",
       ],
       thinkDeeper:
         "Venus orbits closer to the Sun than Earth, yet its thick bright clouds give Venus an albedo of {{α ≈ 0.77}} — meaning Venus actually absorbs *less* solar intensity per square metre than Earth! Why is Venus's surface temperature an astonishing 735 K (+462 °C)? Because its 96% CO₂ atmosphere creates a runaway greenhouse effect with optical thickness dozens of times greater than Earth's.",
@@ -320,45 +246,14 @@ export const guide: TopicGuide = {
         "### Real Gases vs Ideal Gases\n" +
         "Real gases approach ideal behaviour at **low pressure** (large spacing between molecules so molecular volume and intermolecular forces are negligible) and **high temperature** (high kinetic energy far above liquefaction). At very high pressure or low temperature, real gases deviate because finite molecular volume and attractive intermolecular forces become significant — and real gases can liquefy, whereas an ideal gas never does.",
       diagram:
-        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 270" role="img" aria-label="Dual diagram showing Boyle law pressure-volume hyperbolae at three Kelvin temperatures on the left, and Maxwell-Boltzmann molecular speed distributions at cold and hot temperatures on the right">' +
-        '<rect x="4" y="4" width="328" height="262" rx="12" fill="var(--surface-2)" stroke="var(--line)" stroke-width="1.2"/>' +
-        '<rect x="344" y="4" width="332" height="262" rx="12" fill="var(--surface-2)" stroke="var(--line)" stroke-width="1.2"/>' +
-        '<text x="168" y="24" text-anchor="middle" font-size="12" font-weight="700" fill="var(--ink)">p–V Isotherms (PV = nRT)</text>' +
-        '<line x1="46" y1="226" x2="314" y2="226" stroke="var(--ink)" stroke-width="1.5"/>' +
-        '<line x1="46" y1="226" x2="46" y2="40" stroke="var(--ink)" stroke-width="1.5"/>' +
-        '<text x="180" y="248" text-anchor="middle" font-size="11" fill="var(--ink-2)">Volume V (m³)</text>' +
-        '<text x="20" y="135" text-anchor="middle" font-size="11" fill="var(--ink-2)" transform="rotate(-90 20 135)">Pressure P (Pa)</text>' +
-        '<path d="M 62 110 Q 92 184 294 212" fill="none" stroke="#2563eb" stroke-width="2.3"/>' +
-        '<path d="M 76 68 Q 118 164 294 196" fill="none" stroke="#0d9488" stroke-width="2.5"/>' +
-        '<path d="M 104 46 Q 152 138 294 176" fill="none" stroke="#dc2626" stroke-width="2.6"/>' +
-        '<text x="260" y="206" font-size="9.5" font-weight="700" fill="#2563eb">T₁ (low)</text>' +
-        '<text x="260" y="188" font-size="9.5" font-weight="700" fill="#0d9488">T₂</text>' +
-        '<text x="260" y="166" font-size="9.5" font-weight="700" fill="#dc2626">T₃ (high)</text>' +
-        '<line x1="128" y1="166" x2="188" y2="108" stroke="var(--ink-2)" stroke-width="1.3" stroke-dasharray="3 2"/>' +
-        '<text x="192" y="102" font-size="9.5" font-weight="700" fill="var(--ink)">Higher T ↗</text>' +
-        '<text x="192" y="115" font-size="8.5" fill="var(--ink-2)">PV = const on curve</text>' +
-        '<text x="510" y="24" text-anchor="middle" font-size="12" font-weight="700" fill="var(--ink)">Molecular Speed Distribution</text>' +
-        '<line x1="384" y1="226" x2="660" y2="226" stroke="var(--ink)" stroke-width="1.5"/>' +
-        '<line x1="384" y1="226" x2="384" y2="40" stroke="var(--ink)" stroke-width="1.5"/>' +
-        '<text x="522" y="248" text-anchor="middle" font-size="11" fill="var(--ink-2)">Molecular speed v (m s⁻¹)</text>' +
-        '<text x="360" y="135" text-anchor="middle" font-size="11" fill="var(--ink-2)" transform="rotate(-90 360 135)">Number of molecules</text>' +
-        '<path d="M 384 226 C 414 224, 434 64, 464 64 C 494 64, 514 210, 568 224 L 646 226" fill="#2563eb" fill-opacity="0.14" stroke="#2563eb" stroke-width="2.5"/>' +
-        '<path d="M 384 226 C 424 224, 474 134, 524 134 C 574 134, 608 202, 656 223" fill="#dc2626" fill-opacity="0.14" stroke="#dc2626" stroke-width="2.5"/>' +
-        '<line x1="472" y1="68" x2="472" y2="226" stroke="#2563eb" stroke-dasharray="3 3" stroke-width="1.2"/>' +
-        '<line x1="538" y1="138" x2="538" y2="226" stroke="#dc2626" stroke-dasharray="3 3" stroke-width="1.2"/>' +
-        '<text x="480" y="78" font-size="9.5" font-weight="700" fill="#2563eb">Cold T₁ (narrow, tall)</text>' +
-        '<text x="546" y="128" font-size="9.5" font-weight="700" fill="#dc2626">Hot T₂ (broad, lower)</text>' +
-        '<text x="472" y="238" text-anchor="middle" font-size="8.5" fill="#2563eb">v_rms(T₁)</text>' +
-        '<text x="538" y="238" text-anchor="middle" font-size="8.5" fill="#dc2626">v_rms(T₂)</text>' +
-        '<text x="520" y="210" text-anchor="middle" font-size="9" fill="var(--ink-2)">Same area = total N</text>' +
-        '</svg>',
+        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 270" role="img" aria-label="Dual diagram showing Boyle law pressure-volume hyperbolae at three Kelvin temperatures on the left, and Maxwell-Boltzmann molecular speed distributions of equal area at cold and hot temperatures on the right, each with its rms speed marked just to the right of the peak"><rect x="4" y="4" width="328" height="262" rx="12" fill="var(--surface-2)" stroke="var(--line)" stroke-width="1.2"/><rect x="344" y="4" width="332" height="262" rx="12" fill="var(--surface-2)" stroke="var(--line)" stroke-width="1.2"/><text x="168" y="24" text-anchor="middle" font-size="12" font-weight="700" fill="var(--ink)">p–V Isotherms (PV = nRT)</text><line x1="46" y1="226" x2="318" y2="226" stroke="var(--ink)" stroke-width="1.5"/><line x1="46" y1="226" x2="46" y2="40" stroke="var(--ink)" stroke-width="1.5"/><text x="181" y="248" text-anchor="middle" font-size="11" fill="var(--ink-2)">Volume V (m³)</text><text x="20" y="133" text-anchor="middle" font-size="11" fill="var(--ink-2)" transform="rotate(-90 20 133)">Pressure P (Pa)</text><path d="M 71.6 50.0 L 73.4 61.5 L 75.3 72.3 L 77.3 82.3 L 79.5 91.7 L 81.9 100.5 L 84.4 108.7 L 87.1 116.4 L 89.9 123.6 L 93.0 130.3 L 96.3 136.5 L 99.8 142.4 L 103.6 147.9 L 107.6 153.0 L 111.9 157.7 L 116.5 162.2 L 121.5 166.4 L 126.8 170.3 L 132.4 173.9 L 138.5 177.3 L 144.9 180.5 L 151.9 183.5 L 159.3 186.3 L 167.2 188.9 L 175.7 191.3 L 184.8 193.6 L 194.5 195.7 L 204.9 197.7 L 216.0 199.5 L 227.9 201.3 L 240.6 202.9 L 254.3 204.4 L 260.0 205.0" fill="none" stroke="#2563eb" stroke-width="2.5" stroke-linejoin="round"/><text x="264" y="207.972" font-size="10.5" font-weight="700" fill="#2563eb">T₁ (low)</text><path d="M 97.1 50.0 L 100.7 61.5 L 104.5 72.3 L 108.6 82.3 L 113.0 91.7 L 117.7 100.5 L 122.7 108.7 L 128.1 116.4 L 133.9 123.6 L 140.0 130.3 L 146.6 136.5 L 153.6 142.4 L 161.2 147.9 L 169.2 153.0 L 177.9 157.7 L 187.1 162.2 L 197.0 166.4 L 207.5 170.3 L 218.8 173.9 L 230.9 177.3 L 243.9 180.5 L 257.7 183.5 L 260.0 183.9" fill="none" stroke="#0d9488" stroke-width="2.5" stroke-linejoin="round"/><text x="264" y="186.944" font-size="10.5" font-weight="700" fill="#0d9488">T₂</text><path d="M 122.7 50.0 L 128.1 61.5 L 133.8 72.3 L 140.0 82.3 L 146.5 91.7 L 153.6 100.5 L 161.1 108.7 L 169.2 116.4 L 177.8 123.6 L 187.0 130.3 L 196.9 136.5 L 207.5 142.4 L 218.8 147.9 L 230.8 153.0 L 243.8 157.7 L 257.6 162.2 L 260.0 162.9" fill="none" stroke="#dc2626" stroke-width="2.5" stroke-linejoin="round"/><text x="264" y="165.916" font-size="10.5" font-weight="700" fill="#dc2626">T₃ (high)</text><line x1="113" y1="159" x2="172" y2="100" stroke="var(--ink-2)" stroke-width="1.3" stroke-dasharray="3 2"/><polygon points="176.0,96.0 172.8,105.5 166.5,99.2" fill="var(--ink-2)"/><text x="180" y="88" font-size="10.5" font-weight="700" fill="var(--ink)">Higher T</text><text x="180" y="101" font-size="9" fill="var(--ink-2)">PV = constant along each curve</text><text x="510" y="24" text-anchor="middle" font-size="12" font-weight="700" fill="var(--ink)">Molecular Speed Distribution</text><path d="M 384.0 226.0 L 389.0 223.2 L 394.0 215.1 L 399.0 202.3 L 404.0 185.7 L 409.0 166.6 L 414.0 146.4 L 419.0 126.5 L 424.0 108.1 L 429.0 92.4 L 434.0 80.2 L 439.0 72.1 L 444.0 68.3 L 449.0 68.7 L 454.0 73.0 L 459.0 80.5 L 464.0 90.7 L 469.0 102.8 L 474.0 116.0 L 479.0 129.6 L 484.0 143.1 L 489.0 156.0 L 494.0 167.9 L 499.0 178.6 L 504.0 188.0 L 509.0 196.0 L 514.0 202.7 L 519.0 208.2 L 524.0 212.6 L 529.0 216.1 L 534.0 218.8 L 539.0 220.8 L 544.0 222.3 L 549.0 223.4 L 554.0 224.2 L 559.0 224.8 L 564.0 225.2 L 569.0 225.5 L 574.0 225.7 L 579.0 225.8 L 584.0 225.9 L 589.0 225.9 L 594.0 225.9 L 599.0 226.0 L 604.0 226.0 L 609.0 226.0 L 614.0 226.0 L 619.0 226.0 L 624.0 226.0 L 629.0 226.0 L 634.0 226.0 L 639.0 226.0 L 644.0 226.0 L 649.0 226.0 L 654.0 226.0 L 657.0 226.0 Z" fill="#2563eb" fill-opacity="0.13"/><path d="M 384.0 226.0 L 389.0 223.2 L 394.0 215.1 L 399.0 202.3 L 404.0 185.7 L 409.0 166.6 L 414.0 146.4 L 419.0 126.5 L 424.0 108.1 L 429.0 92.4 L 434.0 80.2 L 439.0 72.1 L 444.0 68.3 L 449.0 68.7 L 454.0 73.0 L 459.0 80.5 L 464.0 90.7 L 469.0 102.8 L 474.0 116.0 L 479.0 129.6 L 484.0 143.1 L 489.0 156.0 L 494.0 167.9 L 499.0 178.6 L 504.0 188.0 L 509.0 196.0 L 514.0 202.7 L 519.0 208.2 L 524.0 212.6 L 529.0 216.1 L 534.0 218.8 L 539.0 220.8 L 544.0 222.3 L 549.0 223.4 L 554.0 224.2 L 559.0 224.8 L 564.0 225.2 L 569.0 225.5 L 574.0 225.7 L 579.0 225.8 L 584.0 225.9 L 589.0 225.9 L 594.0 225.9 L 599.0 226.0 L 604.0 226.0 L 609.0 226.0 L 614.0 226.0 L 619.0 226.0 L 624.0 226.0 L 629.0 226.0 L 634.0 226.0 L 639.0 226.0 L 644.0 226.0 L 649.0 226.0 L 654.0 226.0" fill="none" stroke="#2563eb" stroke-width="2.5" stroke-linejoin="round"/><line x1="459.934" y1="82.2522" x2="459.934" y2="226" stroke="#2563eb" stroke-width="1.2" stroke-dasharray="3 3"/><text x="459.934" y="238" text-anchor="middle" font-size="9" font-weight="700" fill="#2563eb">v<tspan font-size="6.5" dy="2">rms</tspan><tspan dy="-2">(T₁)</tspan></text><path d="M 384.0 226.0 L 389.0 225.5 L 394.0 223.9 L 399.0 221.3 L 404.0 217.7 L 409.0 213.3 L 414.0 208.1 L 419.0 202.3 L 424.0 196.1 L 429.0 189.5 L 434.0 182.7 L 439.0 176.0 L 444.0 169.3 L 449.0 163.0 L 454.0 157.1 L 459.0 151.7 L 464.0 147.0 L 469.0 143.0 L 474.0 139.7 L 479.0 137.3 L 484.0 135.7 L 489.0 134.9 L 494.0 134.9 L 499.0 135.7 L 504.0 137.2 L 509.0 139.3 L 514.0 142.1 L 519.0 145.3 L 524.0 149.0 L 529.0 153.0 L 534.0 157.2 L 539.0 161.7 L 544.0 166.2 L 549.0 170.8 L 554.0 175.3 L 559.0 179.7 L 564.0 184.0 L 569.0 188.2 L 574.0 192.1 L 579.0 195.8 L 584.0 199.2 L 589.0 202.4 L 594.0 205.3 L 599.0 207.9 L 604.0 210.3 L 609.0 212.5 L 614.0 214.4 L 619.0 216.1 L 624.0 217.6 L 629.0 218.9 L 634.0 220.0 L 639.0 221.0 L 644.0 221.9 L 649.0 222.6 L 654.0 223.2 L 657.0 226.0 Z" fill="#dc2626" fill-opacity="0.13"/><path d="M 384.0 226.0 L 389.0 225.5 L 394.0 223.9 L 399.0 221.3 L 404.0 217.7 L 409.0 213.3 L 414.0 208.1 L 419.0 202.3 L 424.0 196.1 L 429.0 189.5 L 434.0 182.7 L 439.0 176.0 L 444.0 169.3 L 449.0 163.0 L 454.0 157.1 L 459.0 151.7 L 464.0 147.0 L 469.0 143.0 L 474.0 139.7 L 479.0 137.3 L 484.0 135.7 L 489.0 134.9 L 494.0 134.9 L 499.0 135.7 L 504.0 137.2 L 509.0 139.3 L 514.0 142.1 L 519.0 145.3 L 524.0 149.0 L 529.0 153.0 L 534.0 157.2 L 539.0 161.7 L 544.0 166.2 L 549.0 170.8 L 554.0 175.3 L 559.0 179.7 L 564.0 184.0 L 569.0 188.2 L 574.0 192.1 L 579.0 195.8 L 584.0 199.2 L 589.0 202.4 L 594.0 205.3 L 599.0 207.9 L 604.0 210.3 L 609.0 212.5 L 614.0 214.4 L 619.0 216.1 L 624.0 217.6 L 629.0 218.9 L 634.0 220.0 L 639.0 221.0 L 644.0 221.9 L 649.0 222.6 L 654.0 223.2" fill="none" stroke="#dc2626" stroke-width="2.5" stroke-linejoin="round"/><line x1="515.522" y1="143.007" x2="515.522" y2="226" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="3 3"/><text x="515.522" y="238" text-anchor="middle" font-size="9" font-weight="700" fill="#dc2626">v<tspan font-size="6.5" dy="2">rms</tspan><tspan dy="-2">(T₂)</tspan></text><line x1="384" y1="226" x2="662" y2="226" stroke="var(--ink)" stroke-width="1.5"/><line x1="384" y1="226" x2="384" y2="40" stroke="var(--ink)" stroke-width="1.5"/><text x="522" y="255" text-anchor="middle" font-size="11" fill="var(--ink-2)">Molecular speed v (m s⁻¹)</text><text x="362" y="133" text-anchor="middle" font-size="11" fill="var(--ink-2)" transform="rotate(-90 362 133)">Molecules per unit speed</text><text x="478" y="82" font-size="10.5" font-weight="700" fill="#2563eb">Cold T₁ (narrow, tall)</text><text x="520" y="128" font-size="10.5" font-weight="700" fill="#dc2626">Hot T₂ (broad, lower)</text><text x="656" y="56" text-anchor="end" font-size="9.5" fill="var(--ink-2)">Equal areas: same total N</text></svg>',
       diagramCaption:
         "Left: At constant temperature, P ∝ 1/V produces hyperbolic isotherms; higher Kelvin temperatures sit further from the origin. Right: Raising temperature broadens and flattens the molecular speed distribution while shifting v_rms higher, keeping the total area (total molecules N) unchanged.",
       workedExamples: [
         {
           title: "Ideal Gas Equation & Combined Gas Law",
           problem:
-            "A rigid-to-adjustable cylinder of initial volume {{0.020}} m³ holds {{4.0}} mol of helium gas at {{27}} °C. (a) Calculate its initial pressure ({{R = 8.31}} J K⁻¹ mol⁻¹). (b) The piston compresses the gas to {{0.012}} m³ while heating it to {{87}} °C. Find the new pressure.",
+            "A cylinder with a movable piston and an initial volume of {{0.020}} m³ holds {{4.0}} mol of helium gas at {{27}} °C. (a) Calculate its initial pressure ({{R = 8.31}} J K⁻¹ mol⁻¹). (b) The piston compresses the gas to {{0.012}} m³ while heating it to {{87}} °C. Find the new pressure.",
           steps: [
             "(a) Convert temperature to kelvin: {{T_1 = 27 + 273 = 300}} K.",
             "Apply {{P_1 V_1 = n R T_1}}: {{P_1 = (4.0 * 8.31 * 300) / 0.020 = 4.986 * 10^5}} Pa ≈ **5.0 × 10⁵ Pa**.",
@@ -430,7 +325,7 @@ export const guide: TopicGuide = {
         "- {{Q = ΔU + W}}\n" +
         "where:\n" +
         "- {{Q}} > 0 means thermal energy is supplied **to** the gas ({{Q < 0}}: heat leaves the gas).\n" +
-        "- {{ΔU = (3/2) n R ΔT}} (for an ideal monatomic gas) is a **state function** depending ONLY on initial and final temperatures — independent of the path on a {{P}}–{{V}} diagram.\n" +
+        "- {{ΔU = (3/2) n R ΔT}} (for an ideal monatomic gas) depends ONLY on the initial and final temperatures, because {{U}} is a **state function** — the path on a {{P}}–{{V}} diagram makes no difference.\n" +
         "- {{W}} > 0 means work is done **by** the gas during expansion ({{W < 0}}: work done **on** the gas during compression). Graphically, {{W}} equals the **signed area under the {{P}}–{{V}} curve**; at constant pressure, {{W = P ΔV}}.\n\n" +
         "### The Four Fundamental Thermodynamic Processes (Monatomic Ideal Gas)\n" +
         "| Process | Constant | Key Relation | Work {{W}} | {{ΔU}} | First Law {{Q = ΔU + W}} |\n" +
@@ -439,7 +334,7 @@ export const guide: TopicGuide = {
         "| **Isovolumetric (Isochoric)** | Volume {{V}} | {{P / T = \"const\"}} | {{0}} | {{(3/2) V ΔP}} | {{Q = ΔU}} |\n" +
         "| **Isothermal** | Temperature {{T}} | {{P V = \"const\"}} | Area under hyperbola | {{0}} | {{Q = W}} |\n" +
         "| **Adiabatic** | No heat flow ({{Q = 0}}) | {{P V^(5/3) = \"const\"}} | {{-ΔU}} | {{-W}} | {{0 = ΔU + W}} |\n\n" +
-        "Notice that an **adiabatic curve** ({{P ∝ V^(-5/3)}}) is always **steeper** than an isotherm ({{P ∝ V^(-1)}}) passing through the same point, because adiabatic expansion drops both {{V}} *and* {{T}}, causing {{P}} to fall faster.\n\n" +
+        "Notice that an **adiabatic curve** ({{P ∝ V^(-5/3)}}) is always **steeper** than an isotherm ({{P ∝ V^(-1)}}) passing through the same point, because in an adiabatic expansion {{V}} rises *and* {{T}} falls, so {{P}} drops faster than it does at constant {{T}}.\n\n" +
         "### Cyclic Processes, Heat Engines & Carnot Efficiency\n" +
         "In any **closed cycle** returning to its starting point on a {{P}}–{{V}} diagram, {{ΔT = 0}} so {{ΔU_cycle = 0}}. By the First Law, net work equals net heat absorbed:\n" +
         "- {{W_net = Q_net = Q_H - Q_C}} = **enclosed area** of the loop (clockwise loop: heat engine, {{W_net > 0}}; anticlockwise loop: refrigerator/heat pump, {{W_net < 0}}).\n" +
@@ -455,51 +350,7 @@ export const guide: TopicGuide = {
         "  2. **Kelvin–Planck form:** It is impossible to construct a cyclic heat engine whose sole effect is to absorb heat from a single thermal reservoir and convert it completely into mechanical work (some heat {{Q_C}} must always be rejected).\n" +
         "  3. **Clausius form:** Thermal energy never flows spontaneously from a colder body to a hotter body without external work.",
       diagram:
-        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 280" role="img" aria-label="Carnot thermodynamic cycle on a pressure-volume diagram with clockwise arrows showing isothermal expansion at T_H, adiabatic expansion, isothermal compression at T_C, and adiabatic compression enclosing shaded net work W_net, alongside a heat engine reservoir flow diagram">' +
-        '<rect x="6" y="6" width="446" height="268" rx="12" fill="var(--surface-2)" stroke="var(--line)" stroke-width="1.2"/>' +
-        '<rect x="462" y="6" width="212" height="268" rx="12" fill="var(--surface-2)" stroke="var(--line)" stroke-width="1.2"/>' +
-        '<text x="229" y="26" text-anchor="middle" font-size="13" font-weight="700" fill="var(--ink)">Carnot Cycle on a p–V Diagram (HL)</text>' +
-        '<line x1="56" y1="234" x2="430" y2="234" stroke="var(--ink)" stroke-width="1.6"/>' +
-        '<line x1="56" y1="234" x2="56" y2="40" stroke="var(--ink)" stroke-width="1.6"/>' +
-        '<text x="242" y="258" text-anchor="middle" font-size="11" fill="var(--ink-2)">Volume V</text>' +
-        '<text x="24" y="138" text-anchor="middle" font-size="11" fill="var(--ink-2)" transform="rotate(-90 24 138)">Pressure P</text>' +
-        '<path d="M 118 68 Q 192 94 282 118 Q 332 162 376 196 Q 272 184 188 158 Q 148 118 118 68 Z" fill="#2563eb" fill-opacity="0.16"/>' +
-        '<path d="M 118 68 Q 192 94 282 118" fill="none" stroke="#dc2626" stroke-width="3"/>' +
-        '<path d="M 282 118 Q 332 162 376 196" fill="none" stroke="#7c3aed" stroke-width="3"/>' +
-        '<path d="M 376 196 Q 272 184 188 158" fill="none" stroke="#2563eb" stroke-width="3"/>' +
-        '<path d="M 188 158 Q 148 118 118 68" fill="none" stroke="#0d9488" stroke-width="3"/>' +
-        '<circle cx="118" cy="68" r="4" fill="#dc2626"/>' +
-        '<circle cx="282" cy="118" r="4" fill="#7c3aed"/>' +
-        '<circle cx="376" cy="196" r="4" fill="#2563eb"/>' +
-        '<circle cx="188" cy="158" r="4" fill="#0d9488"/>' +
-        '<text x="108" y="62" font-size="11" font-weight="700" fill="var(--ink)">A</text>' +
-        '<text x="288" y="112" font-size="11" font-weight="700" fill="var(--ink)">B</text>' +
-        '<text x="383" y="200" font-size="11" font-weight="700" fill="var(--ink)">C</text>' +
-        '<text x="172" y="168" font-size="11" font-weight="700" fill="var(--ink)">D</text>' +
-        '<text x="208" y="79" text-anchor="middle" font-size="9.5" font-weight="700" fill="#dc2626">1. Isothermal exp. (TH)</text>' +
-        '<text x="208" y="92" text-anchor="middle" font-size="9" fill="#dc2626">QH absorbed →</text>' +
-        '<text x="366" y="140" text-anchor="middle" font-size="9.5" font-weight="700" fill="#7c3aed">2. Adiabatic</text>' +
-        '<text x="366" y="152" text-anchor="middle" font-size="9" fill="#7c3aed">(Q = 0) ↘</text>' +
-        '<text x="282" y="212" text-anchor="middle" font-size="9.5" font-weight="700" fill="#2563eb">← 3. Isothermal comp. (TC, QC out)</text>' +
-        '<text x="108" y="122" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0d9488">4. Adiabatic</text>' +
-        '<text x="108" y="134" text-anchor="middle" font-size="9" fill="#0d9488">↖ (Q = 0)</text>' +
-        '<text x="242" y="144" text-anchor="middle" font-size="11" font-weight="700" fill="var(--ink)">Shaded area</text>' +
-        '<text x="242" y="159" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2563eb">Wnet = QH − QC</text>' +
-        '<text x="568" y="26" text-anchor="middle" font-size="12" font-weight="700" fill="var(--ink)">Heat Engine Flow</text>' +
-        '<rect x="492" y="42" width="152" height="36" rx="8" fill="#dc2626" opacity="0.18" stroke="#dc2626" stroke-width="1.5"/>' +
-        '<text x="568" y="64" text-anchor="middle" font-size="11" font-weight="700" fill="#dc2626">Hot Reservoir (TH)</text>' +
-        '<circle cx="542" cy="140" r="24" fill="#2563eb" opacity="0.16" stroke="#2563eb" stroke-width="1.8"/>' +
-        '<text x="542" y="144" text-anchor="middle" font-size="11" font-weight="700" fill="var(--ink)">Engine</text>' +
-        '<rect x="492" y="202" width="152" height="36" rx="8" fill="#2563eb" opacity="0.18" stroke="#2563eb" stroke-width="1.5"/>' +
-        '<text x="568" y="224" text-anchor="middle" font-size="11" font-weight="700" fill="#2563eb">Cold Reservoir (TC)</text>' +
-        '<line x1="542" y1="78" x2="542" y2="112" stroke="#dc2626" stroke-width="3"/>' +
-        '<text x="518" y="100" text-anchor="end" font-size="10.5" font-weight="700" fill="#dc2626">QH</text>' +
-        '<line x1="566" y1="140" x2="624" y2="140" stroke="#15803d" stroke-width="3"/>' +
-        '<text x="628" y="144" font-size="10.5" font-weight="700" fill="#15803d">Wnet</text>' +
-        '<line x1="542" y1="164" x2="542" y2="198" stroke="#2563eb" stroke-width="3"/>' +
-        '<text x="518" y="186" text-anchor="end" font-size="10.5" font-weight="700" fill="#2563eb">QC</text>' +
-        '<text x="568" y="259" text-anchor="middle" font-size="10" font-weight="700" fill="var(--ink)">ηCarnot = 1 − TC / TH</text>' +
-        '</svg>',
+        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 280" role="img" aria-label="Schematic Carnot cycle on a pressure-volume diagram with clockwise arrows: isothermal expansion A to B at the hot temperature, adiabatic expansion B to C, isothermal compression C to D at the cold temperature and adiabatic compression D to A, enclosing the shaded net work; alongside, a heat engine flow diagram with heat QH entering from the hot reservoir, net work leaving and heat QC rejected to the cold reservoir"><rect x="6" y="6" width="446" height="268" rx="12" fill="var(--surface-2)" stroke="var(--line)" stroke-width="1.2"/><rect x="462" y="6" width="212" height="268" rx="12" fill="var(--surface-2)" stroke="var(--line)" stroke-width="1.2"/><text x="229" y="26" text-anchor="middle" font-size="13" font-weight="700" fill="var(--ink)">Carnot Cycle on a p–V Diagram (HL)</text><line x1="56" y1="234" x2="430" y2="234" stroke="var(--ink)" stroke-width="1.6"/><line x1="56" y1="234" x2="56" y2="40" stroke="var(--ink)" stroke-width="1.6"/><text x="242" y="256" text-anchor="middle" font-size="11" fill="var(--ink-2)">Volume V</text><text x="26" y="138" text-anchor="middle" font-size="11" fill="var(--ink-2)" transform="rotate(-90 26 138)">Pressure P</text><path d="M 118 68 Q 192 94 282 118 Q 332 162 376 196 Q 272 184 188 158 Q 148 118 118 68 Z" fill="#2563eb" fill-opacity="0.16"/><path d="M 118 68 Q 192 94 282 118" fill="none" stroke="#dc2626" stroke-width="3"/><polygon points="211.6,98.2 197.6,100.7 201.3,88.4" fill="#dc2626"/><path d="M 282 118 Q 332 162 376 196" fill="none" stroke="#7c3aed" stroke-width="3"/><polygon points="340.8,168.0 326.9,164.8 335.0,154.9" fill="#7c3aed"/><path d="M 376 196 Q 272 184 188 158" fill="none" stroke="#2563eb" stroke-width="3"/><polygon points="259.9,176.9 273.7,173.3 271.1,185.8" fill="#2563eb"/><path d="M 188 158 Q 148 118 118 68" fill="none" stroke="#0d9488" stroke-width="3"/><polygon points="142.7,105.3 155.5,111.6 145.3,119.3" fill="#0d9488"/><circle cx="118" cy="68" r="4" fill="#dc2626"/><circle cx="282" cy="118" r="4" fill="#7c3aed"/><circle cx="376" cy="196" r="4" fill="#2563eb"/><circle cx="188" cy="158" r="4" fill="#0d9488"/><text x="104" y="64" font-size="11" font-weight="700" fill="var(--ink)">A</text><text x="288" y="112" font-size="11" font-weight="700" fill="var(--ink)">B</text><text x="383" y="200" font-size="11" font-weight="700" fill="var(--ink)">C</text><text x="172" y="170" font-size="11" font-weight="700" fill="var(--ink)">D</text><text x="180" y="62" font-size="10.5" font-weight="700" fill="#dc2626">1. Isothermal expansion at T<tspan font-size="7" dy="2.5">H</tspan></text><text x="196" y="75" font-size="10.5" fill="#dc2626">Q<tspan font-size="7" dy="2.5">H</tspan><tspan dy="-2.5"> absorbed</tspan></text><text x="330" y="142" font-size="10.5" font-weight="700" fill="#7c3aed">2. Adiabatic expansion</text><text x="342" y="155" font-size="10.5" fill="#7c3aed">(Q = 0)</text><text x="276" y="206" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2563eb">3. Isothermal compression at T<tspan font-size="7" dy="2.5">C</tspan></text><text x="276" y="219" text-anchor="middle" font-size="10.5" fill="#2563eb">Q<tspan font-size="7" dy="2.5">C</tspan><tspan dy="-2.5"> rejected</tspan></text><text x="102" y="121" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0d9488">4. Adiabatic</text><text x="102" y="134" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0d9488">compression</text><text x="102" y="147" text-anchor="middle" font-size="10.5" fill="#0d9488">(Q = 0)</text><text x="244" y="136" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--ink)">Shaded area</text><text x="244" y="150" text-anchor="middle" font-size="11" font-weight="700" fill="#2563eb">W<tspan font-size="7" dy="2.5">net</tspan><tspan dy="-2.5"> = Q</tspan><tspan font-size="7" dy="2.5">H</tspan><tspan dy="-2.5"> − Q</tspan><tspan font-size="7" dy="2.5">C</tspan></text><text x="444" y="266" text-anchor="end" font-size="8.5" fill="var(--ink-2)">Schematic, not to scale</text><text x="568" y="26" text-anchor="middle" font-size="12" font-weight="700" fill="var(--ink)">Heat Engine Flow</text><rect x="492" y="42" width="152" height="36" rx="8" fill="#dc2626" opacity="0.18" stroke="#dc2626" stroke-width="1.5"/><text x="568" y="64" text-anchor="middle" font-size="11" font-weight="700" fill="#dc2626">Hot reservoir at T<tspan font-size="7" dy="2.5">H</tspan></text><circle cx="542" cy="140" r="24" fill="#2563eb" opacity="0.16" stroke="#2563eb" stroke-width="1.8"/><text x="542" y="144" text-anchor="middle" font-size="11" font-weight="700" fill="var(--ink)">Engine</text><rect x="492" y="202" width="152" height="36" rx="8" fill="#2563eb" opacity="0.18" stroke="#2563eb" stroke-width="1.5"/><text x="568" y="224" text-anchor="middle" font-size="11" font-weight="700" fill="#2563eb">Cold reservoir at T<tspan font-size="7" dy="2.5">C</tspan></text><line x1="542" y1="79" x2="542" y2="104" stroke="#dc2626" stroke-width="4"/><polygon points="542.0,115.0 535.2,101.5 548.8,101.5" fill="#dc2626"/><text x="530" y="101" text-anchor="end" font-size="11" font-weight="700" fill="#dc2626">Q<tspan font-size="8" dy="2.5">H</tspan></text><line x1="567" y1="140" x2="604" y2="140" stroke="#15803d" stroke-width="4"/><polygon points="616.0,140.0 602.5,146.8 602.5,133.2" fill="#15803d"/><text x="622" y="144" font-size="11" font-weight="700" fill="#15803d">W<tspan font-size="8" dy="2.5">net</tspan></text><line x1="542" y1="165" x2="542" y2="189" stroke="#2563eb" stroke-width="4"/><polygon points="542.0,200.0 535.2,186.5 548.8,186.5" fill="#2563eb"/><text x="530" y="186" text-anchor="end" font-size="11" font-weight="700" fill="#2563eb">Q<tspan font-size="8" dy="2.5">C</tspan></text><text x="568" y="259" text-anchor="middle" font-size="11" font-weight="700" fill="var(--ink)">η<tspan font-size="8" dy="2.5">Carnot</tspan><tspan dy="-2.5"> = 1 − T</tspan><tspan font-size="8" dy="2.5">C</tspan><tspan dy="-2.5"> / T</tspan><tspan font-size="8" dy="2.5">H</tspan></text></svg>',
       diagramCaption:
         "Left: The Carnot cycle encloses maximum net work W_net = Q_H − Q_C per unit Q_H between T_H and T_C. Notice the steeper slopes of the two adiabatic legs (B→C and D→A) compared with the isotherms (A→B and C→D). Right: Energy conservation requires Q_H = W_net + Q_C.",
       workedExamples: [
@@ -516,7 +367,7 @@ export const guide: TopicGuide = {
           yourTurn: {
             question:
               "An ideal monatomic gas expands isobarically at constant pressure {{1.5 * 10^5}} Pa from {{0.020}} m³ to {{0.050}} m³. Calculate the total thermal energy {{Q}} supplied to the gas in joules.",
-            answer: { type: "number", value: 11250, display: "11250 J" },
+            answer: {"type":"number","value":11250,"tolerance":250,"display":"11250 J"},
             solution:
               "{{W = P ΔV = (1.5 * 10^5) * 0.030 = 4500}} J; {{ΔU = (3/2) P ΔV = 6750}} J; {{Q = ΔU + W = 11250}} J.",
           },
@@ -710,14 +561,14 @@ export const guide: TopicGuide = {
       "Confusing *luminosity* {{L}} (total power emitted, W) with *apparent brightness* {{b = L/(4 pi d^2)}} (intensity received at distance {{d}}, W m⁻²).",
       "In kinetic-theory explanations of Boyle's law (constant {{T}}), wrongly writing 'molecules move faster' instead of 'molecules collide with walls more frequently at the same average speed'.",
       "Forgetting to convert cm³ to m³ ({{10^(-6)}}) or kPa to Pa ({{10^3}}) when calculating {{W = P ΔV}} in joules.",
-      "[HL] Using the Carnot formula {{1 - T_C/T_H}} with temperatures in °C, or applying {{ΔU = (3/2) n R ΔT}} with {{Q}} when work {{W}} is non-zero.",
+      "[HL] Using the Carnot formula {{1 - T_C/T_H}} with temperatures in °C, or writing {{Q = (3/2) n R ΔT}} when work {{W}} is non-zero ({{ΔU = (3/2) n R ΔT}} always holds for an ideal monatomic gas, but {{Q = ΔU + W}}).",
       "[HL] Calculating heat engine efficiency using {{Q_net}} in the denominator instead of total heat **input** {{Q_H}} (always {{η = W_net / Q_H}}, only summing legs where {{Q > 0}}!).",
     ],
 
     mnemonics: [
       {
         topic: "Kelvin Conversion & Universal Rule",
-        device: "K-W-S-C-G: Kelvin Wins Every Single Gas & Radiation Formula",
+        device: "K-W-S-C-G: Kelvin Wins Stefan, Carnot & Gas questions",
         explanation:
           "**K**inetic energy, **W**ien's law, **S**tefan–Boltzmann, **C**arnot/entropy, and **G**as laws ALL demand Kelvin — never Celsius!",
         level: "SL",
@@ -762,7 +613,7 @@ export const guide: TopicGuide = {
         title: "Arctic Ice-Albedo Climate Feedback",
         emoji: "🧊",
         detail:
-          "Bright Arctic sea ice reflects ~85% of incoming sunlight ({{α ≈ 0.85}}), whereas dark open ocean absorbs ~94% ({{α ≈ 0.06}}). As warming melts ice, Earth's albedo drops, accelerating Arctic amplification.",
+          "Bright snow-covered Arctic sea ice reflects ~85% of incoming sunlight ({{α ≈ 0.85}}), whereas dark open ocean absorbs ~94% ({{α ≈ 0.06}}). As warming melts ice, Earth's albedo drops, accelerating Arctic amplification.",
       },
       {
         title: "Diesel Engines & Adiabatic Ignition (HL)",
@@ -780,7 +631,7 @@ export const guide: TopicGuide = {
         title: "Thermal Imaging Cameras",
         emoji: "📷",
         detail:
-          "Human skin at 310 K peaks at {{λ_max = 9.4}} μm (far infrared). Thermal cameras measure emitted IR intensity ({{e σ T^4}}) to detect fever, building insulation leaks, and overheating electrical circuits.",
+          "The human body (about 310 K) peaks at {{λ_max = 9.4}} μm (thermal infrared). Thermal cameras measure emitted IR intensity ({{e σ T^4}}) to detect fever, building insulation leaks, and overheating electrical circuits.",
       },
     ],
 
@@ -853,7 +704,7 @@ export const guide: TopicGuide = {
       {
         name: "Albedo & Radiative Equilibrium",
         formula: "{{α = P_scattered / P_incident}}; {{e σ T^4 = ((1 - α) S) / 4}}",
-        note: "Solar constant S = 1360 W m⁻²; Earth α ≈ 0.30",
+        note: "Solar constant S = 1360 W m⁻²; Earth α ≈ 0.30. The booklet gives S and defines albedo and emissivity, but does not print the balance equation",
         level: "SL",
       },
       {

@@ -16,28 +16,12 @@ export const morePapers: Paper[] = [
         level: "SL",
         commandTerm: "Distinguish",
         guideRef: "thermal-transfers-radiation",
-        marks: 3,
+        marks: 4,
         question:
           "Distinguish between **temperature**, **internal energy**, and **thermal energy (heat)**, and use a red-hot iron nail and a lukewarm swimming pool to illustrate how an object at a lower temperature can still store vastly more internal energy.",
         modelAnswer:
           "Absolute temperature measures the average random translational kinetic energy of the particles in a body ({{E_k = (3/2) k_B T}}), whereas internal energy {{U}} is the sum of the total random kinetic energy and total intermolecular potential energy of all particles combined. Thermal energy (heat) {{Q}} is not stored inside a single object; it is energy in transit flowing spontaneously from a hotter body to a colder body because of a temperature difference. Although the red-hot nail's atoms have a much higher average kinetic energy, the lukewarm swimming pool contains orders of magnitude more molecules, so summing kinetic and potential energies over all particles gives the pool a vastly larger total internal energy.",
-        markScheme: [
-          {
-            point:
-              "Defines absolute temperature via average random translational kinetic energy of particles.",
-            keywords: ["average", "translational", "kinetic"],
-          },
-          {
-            point:
-              "Defines internal energy as the sum of total random kinetic energy plus total intermolecular potential energy of all particles, and thermal energy (heat) as energy transferred spontaneously across a temperature difference.",
-            keywords: ["potential", "transit", "spontaneously"],
-          },
-          {
-            point:
-              "Applies the nail vs swimming pool comparison: far greater number of molecules in the pool outweighs lower average kinetic energy per particle.",
-            keywords: ["magnitude", "summing", "outweighs"],
-          },
-        ],
+        markScheme: [{"point":"Defines absolute temperature via average random translational kinetic energy of particles.","keywords":["average","translational","kinetic"]},{"point":"Defines internal energy as the sum of the total random kinetic energy and total intermolecular potential energy of all the particles.","keywords":["potential","intermolecular"]},{"point":"Defines thermal energy (heat) as energy transferred between bodies because of a temperature difference, not stored in a body.","keywords":["transit","spontaneously"]},{"point":"Applies the nail vs swimming pool comparison: far greater number of molecules in the pool outweighs lower average kinetic energy per particle.","keywords":["magnitude","summing","outweighs"]}],
         commonError:
           "Treating 'heat' as a property stored inside a body, or claiming that a hotter body always has greater internal energy without accounting for total particle number and intermolecular potential energy.",
         hints: [
@@ -156,28 +140,12 @@ export const morePapers: Paper[] = [
         level: "SL",
         commandTerm: "Define",
         guideRef: "greenhouse-effect",
-        marks: 3,
+        marks: 4,
         question:
           "Define **albedo** ({{α}}) and **emissivity** ({{e}}), and explain why the expression for a planet's global average absorbed solar intensity {{I_abs = ((1 - α) S) / 4}} includes both the factor {{(1 - α)}} and the geometric factor {{1/4}}.",
         modelAnswer:
           "Albedo {{α}} is the dimensionless ratio of incident radiation power scattered or reflected by a surface to the total incident radiation power: {{α = P_scattered / P_incident}}. Emissivity {{e}} is the dimensionless ratio of thermal power radiated per unit area by a real surface to that radiated by an ideal black body at the same Kelvin temperature: {{e = I_emitted / (σ T^4)}}.\n\nSince {{α}} is the reflected fraction, the remaining fraction {{(1 - α)}} is the portion absorbed by the planet. Finally, parallel solar rays are intercepted across the planet's circular cross-sectional disc of area {{pi R^2}}, whereas that absorbed power is distributed and radiated over the full spherical surface area {{4 pi R^2}}, giving the ratio {{pi R^2 / (4 pi R^2) = 1/4}}.",
-        markScheme: [
-          {
-            point:
-              "Defines albedo accurately as {{α = P_scattered / P_incident}} (ratio of reflected/scattered power to incident power).",
-            keywords: ["scattered", "reflected", "incident"],
-          },
-          {
-            point:
-              "Defines emissivity accurately as {{e = I_emitted / (σ T^4)}} (ratio of power per unit area emitted to that of an ideal black body at the same temperature).",
-            keywords: ["black body", "unit area", "emitted"],
-          },
-          {
-            point:
-              "Explains {{(1 - α)}} as the absorbed fraction AND {{1/4}} as the ratio of intercepted circular disc area {{pi R^2}} to full spherical area {{4 pi R^2}}.",
-            keywords: ["circular", "disc", "4 pi"],
-          },
-        ],
+        markScheme: [{"point":"Defines albedo accurately as {{α = P_scattered / P_incident}} (ratio of reflected/scattered power to incident power).","keywords":["scattered","reflected","incident"]},{"point":"Defines emissivity accurately as {{e = I_emitted / (σ T^4)}} (ratio of power per unit area emitted to that of an ideal black body at the same temperature).","keywords":["black body","unit area","emitted"]},{"point":"Explains {{(1 - α)}} as the fraction absorbed, because {{α}} is the fraction reflected.","keywords":["remaining","portion absorbed"]},{"point":"Explains {{1/4}} as the ratio of the intercepting circular disc area {{pi R^2}} to the full spherical area {{4 pi R^2}}.","keywords":["circular","disc","4 pi"]}],
         commonError:
           "Confusing albedo with the absorbed fraction (writing {{α S / 4}}), or claiming the factor {{1/4}} comes from cloud cover or day/night rotation alone rather than the ratio {{pi R^2 / (4 pi R^2)}}.",
         hints: [
@@ -276,7 +244,7 @@ export const morePapers: Paper[] = [
         question:
           "A rigid cylinder of volume {{0.030}} m³ contains {{2.5}} mol of ideal monatomic helium gas (molar mass {{M = 4.0 * 10^(-3)}} kg mol⁻¹) at temperature {{320}} K. Given {{R = 8.31}} J K⁻¹ mol⁻¹, calculate: (a) the gas pressure {{P}}, (b) the total internal energy {{U}} of the helium, and (c) the root-mean-square speed {{v_rms}} of the helium atoms.",
         modelAnswer:
-          "(a) Using the ideal gas equation {{P V = n R T}}:\n{{P = (n R T) / V = (2.5 * 8.31 * 320) / 0.030 = 6648 / 0.030 = 2.22 * 10^5}} Pa (222 kPa).\n\n(b) For an ideal monatomic gas, intermolecular potential energy is zero so total internal energy is purely translational kinetic energy:\n{{U = (3/2) n R T = 1.5 * 6648 = 9972}} J ≈ **9.97 kJ** (10.0 kJ).\n\n(c) Using {{v_rms = sqrt((3 R T) / M)}} with molar mass in SI units ({{M = 4.0 * 10^(-3)}} kg mol⁻¹):\n{{v_rms = sqrt((3 * 8.31 * 320) / (4.0 * 10^(-3))) = sqrt(7977.6 / 0.0040) = sqrt(1.994 * 10^6) = 1412}} m s⁻¹ ≈ **1410 m s⁻¹** (1.41 × 10³ m s⁻¹).",
+          "(a) Using the ideal gas equation {{P V = n R T}}:\n{{P = (n R T) / V = (2.5 * 8.31 * 320) / 0.030 = 6648 / 0.030 = 2.22 * 10^5}} Pa (222 kPa).\n\n(b) For an ideal monatomic gas, intermolecular potential energy is zero so total internal energy is purely translational kinetic energy:\n{{U = (3/2) n R T = 1.5 * 6648 = 9972}} J ≈ **9.97 kJ** (10 kJ to 2 s.f.).\n\n(c) Using {{v_rms = sqrt((3 R T) / M)}} with molar mass in SI units ({{M = 4.0 * 10^(-3)}} kg mol⁻¹):\n{{v_rms = sqrt((3 * 8.31 * 320) / (4.0 * 10^(-3))) = sqrt(7977.6 / 0.0040) = sqrt(1.994 * 10^6) = 1412}} m s⁻¹ ≈ **1410 m s⁻¹** (1.41 × 10³ m s⁻¹).",
         markScheme: [
           {
             point:
@@ -481,11 +449,11 @@ export const morePapers: Paper[] = [
         question:
           "Explain why a double-glazed window containing a narrow trapped layer of air between two glass panes reduces steady-state heat loss from a heated room far more effectively than a single pane of solid glass with the same total glass thickness.",
         modelAnswer:
-          "Air has a much smaller thermal conductivity {{k}} than solid glass because gas molecules are widely spaced with no rigid lattice or free electrons to pass vibrations rapidly. In steady-state conduction ({{ΔQ / Δt = k A ΔT / Δx}}), inserting a low-{{k}} air gap sharply cuts the rate of heat flow across the temperature difference. Furthermore, making the trapped air gap narrow suppresses bulk convection currents (preventing rising warm air and sinking cool air circulation), so energy transfer across the gap is restricted to slow conduction and radiation, greatly reducing total thermal loss.",
+          "Air has a much smaller thermal conductivity {{k}} than solid glass because gas molecules are widely spaced, with no rigid lattice to pass vibrations on rapidly. In steady-state conduction ({{ΔQ / Δt = k A ΔT / Δx}}), inserting a low-{{k}} air gap sharply cuts the rate of heat flow across the temperature difference. Furthermore, making the trapped air gap narrow suppresses bulk convection currents (preventing rising warm air and sinking cool air circulation), so energy transfer across the gap is restricted to slow conduction and radiation, greatly reducing total thermal loss.",
         markScheme: [
           {
             point:
-              "States that air has a much lower thermal conductivity {{k}} than glass (widely spaced molecules, no lattice vibrations or free electrons).",
+              "States that air has a much lower thermal conductivity {{k}} than glass (widely spaced molecules, no lattice to carry vibrations).",
             keywords: ["conductivity", "widely", "smaller"],
           },
           {
@@ -595,7 +563,7 @@ export const morePapers: Paper[] = [
         id: "b1-thermal-gases-p4-q04",
         kind: "written",
         difficulty: "core",
-        level: "SL",
+        level: "HL",
         commandTerm: "Evaluate",
         guideRef: "greenhouse-effect",
         marks: 4,
@@ -677,7 +645,7 @@ export const morePapers: Paper[] = [
           },
           {
             point:
-              "Evaluates {{(476 / 5.67 * 10^(-8))^(1/4)}} accurately to obtain {{T_s = 303}} K (302.7 K).",
+              "Evaluates {{(476 / (5.67 * 10^(-8)))^(1/4)}} accurately to obtain {{T_s = 303}} K (302.7 K).",
             keywords: ["8.395", "302.7", "303"],
           },
           {
@@ -724,11 +692,11 @@ export const morePapers: Paper[] = [
         question:
           "Starting from Newton's second law applied to a single ideal-gas molecule of mass {{m}} moving elastically along the {{x}}-axis inside a cubic container of side length {{L}}, derive the kinetic-theory pressure equation {{P = (1/3) ρ v_rms^2}} for {{N}} molecules moving randomly in three dimensions.",
         modelAnswer:
-          "1. When one molecule with {{x}}-velocity {{v_x}} strikes a face perpendicular to the {{x}}-axis elastically, its velocity reverses to {{-v_x}}, giving momentum change magnitude {{Δp = 2 m v_x}}.\n2. The molecule travels a round-trip distance {{2 L}} before striking the same face again, so the time interval between consecutive impacts is {{Δt = 2 L / v_x}}.\n3. By Newton's second law, the average force exerted by this single molecule on the wall is {{F_1 = Δp / Δt = (2 m v_x) / (2 L / v_x) = m v_x^2 / L}}. Summing over all {{N}} molecules and dividing by wall area {{A = L^2}} (with volume {{V = L^3}}) yields {{P = (N m mean(v_x^2)) / L^3 = (N m / V) mean(v_x^2)}}.\n4. Because random motion is isotropic across three perpendicular dimensions, {{v_rms^2 = mean(v_x^2) + mean(v_y^2) + mean(v_z^2)}} with {{mean(v_x^2) = (1/3) v_rms^2}}. Substituting gas density {{ρ = N m / V}} yields {{P = (1/3) ρ v_rms^2}}.",
+          "1. When one molecule with {{x}}-velocity {{v_x}} strikes a face perpendicular to the {{x}}-axis elastically, its velocity reverses to {{-v_x}}, giving momentum change magnitude {{Δp = 2m v_x}}.\n2. The molecule travels a round-trip distance {{2L}} before striking the same face again, so the time interval between consecutive impacts is {{Δt = 2L / v_x}}.\n3. By Newton's second law, the average force exerted by this single molecule on the wall is {{F_1 = Δp / Δt = (2m v_x) / (2L / v_x) = m v_x^2 / L}}. Summing over all {{N}} molecules and dividing by wall area {{A = L^2}} (with volume {{V = L^3}}) yields {{P = (N m mean(v_x^2)) / L^3 = (N m / V) mean(v_x^2)}}.\n4. Because random motion is isotropic across three perpendicular dimensions, {{v_rms^2 = mean(v_x^2) + mean(v_y^2) + mean(v_z^2)}} with {{mean(v_x^2) = (1/3) v_rms^2}}. Substituting gas density {{ρ = N m / V}} yields {{P = (1/3) ρ v_rms^2}}.",
         markScheme: [
           {
             point:
-              "States momentum change {{Δp = 2 m v_x}} for elastic rebound AND round-trip collision interval {{Δt = 2 L / v_x}}.",
+              "States momentum change {{Δp = 2 m v_x}} for elastic rebound AND round-trip collision interval {{Δt = 2L / v_x}}.",
             keywords: ["2 m v_x", "2 l / v_x", "round-trip"],
           },
           {
@@ -757,7 +725,7 @@ export const morePapers: Paper[] = [
             band: "1–2",
             marks: [1, 2],
             descriptor:
-              "Correctly writes {{Δp = 2 m v_x}} and {{Δt = 2 L / v_x}}, or states 3D isotropy without completing the algebra.",
+              "Correctly writes {{Δp = 2 m v_x}} and {{Δt = 2L / v_x}}, or states 3D isotropy without completing the algebra.",
           },
           {
             band: "3–4",
@@ -769,7 +737,7 @@ export const morePapers: Paper[] = [
         commonError:
           "Writing {{Δp = m v_x}} (omitting the factor of 2 on rebound) or {{Δt = L / v_x}} (forgetting the return trip to the opposite wall and back), or introducing {{1/3}} without justifying 3D directional symmetry.",
         hints: [
-          "Remember BOTH factors of 2: momentum changes by {{2 m v_x}} AND the molecule travels {{2 L}} between hits on the same wall (so the 2s cancel!).",
+          "Remember BOTH factors of 2: momentum changes by {{2m v_x}} AND the molecule travels {{2L}} between hits on the same wall (so the 2s cancel!).",
           "Finish by invoking 3D isotropy ({{mean(v_x^2) = mean(v_y^2) = mean(v_z^2) = (1/3) v_rms^2}}) and {{ρ = N m / V}}.",
         ],
         strategy: "Four-step kinetic theory derivation of gas pressure",
@@ -867,9 +835,9 @@ export const morePapers: Paper[] = [
         guideRef: "thermodynamics-hl",
         marks: 5,
         question:
-          "An ideal monatomic gas executes a clockwise right-triangular cycle {{A -> B -> C -> A}} on a {{P}}–{{V}} diagram with vertices {{A(0.020 \" m\"^3, 1.0 * 10^5 \" Pa\")}}, {{B(0.020 \" m\"^3, 5.0 * 10^5 \" Pa\")}}, and {{C(0.060 \" m\"^3, 1.0 * 10^5 \" Pa\")}}. (a) Calculate the net work {{W_net}} done by the gas per cycle. (b) Calculate {{Q_AB}}, {{Q_BC}}, and {{Q_CA}}, clearly stating whether heat enters or leaves the gas on each leg. (c) Determine the cycle's thermal efficiency {{η}} as a percentage.",
+          "An ideal monatomic gas executes a clockwise right-triangular cycle {{A -> B -> C -> A}} on a {{P}}–{{V}} diagram with vertices {{A(0.020 \" m\"^3, 1.0 * 10^5 \" Pa\")}}, {{B(0.020 \" m\"^3, 5.0 * 10^5 \" Pa\")}}, and {{C(0.060 \" m\"^3, 1.0 * 10^5 \" Pa\")}}. (a) Calculate the net work {{W_net}} done by the gas per cycle. (b) Calculate {{Q_AB}}, {{Q_BC}}, and {{Q_CA}}, clearly stating whether heat enters or leaves the gas on each leg. (c) Taking the heat input as the total for the legs with positive {{Q}} in part (b), determine the cycle's thermal efficiency {{η}} as a percentage.",
         modelAnswer:
-          "First compute {{P V}} at each vertex: {{P_A V_A = 2000}} J, {{P_B V_B = 10000}} J, and {{P_C V_C = 6000}} J.\n\n(a) For the clockwise triangle, {{W_net}} equals the enclosed area:\n{{W_net = +(1/2) ΔV ΔP = 0.5 * (0.060 - 0.020) * (5.0 - 1.0) * 10^5 = 0.5 * 0.040 * (4.0 * 10^5) = +8000}} J (**+8.0 kJ**).\n\n(b) Apply {{Q = ΔU + W}} with {{ΔU = (3/2)(P_f V_f - P_i V_i)}} to each leg:\n- **Leg A→B** (isovolumetric): {{W_AB = 0}}, {{ΔU_AB = (3/2)(10000 - 2000) = +12000}} J → {{Q_AB = +12000}} J (**heat enters**).\n- **Leg B→C** (straight-line expansion): {{W_BC = (1/2)(5.0 + 1.0) * 10^5 * 0.040 = +12000}} J (trapezium area), {{ΔU_BC = (3/2)(6000 - 10000) = -6000}} J → {{Q_BC = -6000 + 12000 = +6000}} J (**heat enters**, despite temperature falling!).\n- **Leg C→A** (isobaric compression): {{W_CA = (1.0 * 10^5)(0.020 - 0.060) = -4000}} J, {{ΔU_CA = (3/2)(2000 - 6000) = -6000}} J → {{Q_CA = -6000 - 4000 = -10000}} J (**heat leaves**).\n(Check: {{Q_net = 12000 + 6000 - 10000 = +8000}} J = {{W_net}}.)\n\n(c) Total heat INPUT sums only legs with {{Q > 0}}: {{Q_H = Q_AB + Q_BC = 12000 + 6000 = 18000}} J.\nThermal efficiency: {{η = W_net / Q_H = 8000 / 18000 = 4 / 9 = 44.4%}}.",
+          "First compute {{P V}} at each vertex: {{P_A V_A = 2000}} J, {{P_B V_B = 10000}} J, and {{P_C V_C = 6000}} J.\n\n(a) For the clockwise triangle, {{W_net}} equals the enclosed area:\n{{W_net = +(1/2) ΔV ΔP = 0.5 * (0.060 - 0.020) * (5.0 - 1.0) * 10^5 = 0.5 * 0.040 * (4.0 * 10^5) = +8000}} J (**+8.0 kJ**).\n\n(b) Apply {{Q = ΔU + W}} with {{ΔU = (3/2)(P_f V_f - P_i V_i)}} to each leg:\n- **Leg A→B** (isovolumetric): {{W_AB = 0}}, {{ΔU_AB = (3/2)(10000 - 2000) = +12000}} J → {{Q_AB = +12000}} J (**heat enters**).\n- **Leg B→C** (straight-line expansion): {{W_BC = (1/2)(5.0 + 1.0) * 10^5 * 0.040 = +12000}} J (trapezium area), {{ΔU_BC = (3/2)(6000 - 10000) = -6000}} J → {{Q_BC = -6000 + 12000 = +6000}} J (**net heat enters**, even though the gas ends up cooler!).\n- **Leg C→A** (isobaric compression): {{W_CA = (1.0 * 10^5)(0.020 - 0.060) = -4000}} J, {{ΔU_CA = (3/2)(2000 - 6000) = -6000}} J → {{Q_CA = -6000 - 4000 = -10000}} J (**heat leaves**).\n(Check: {{Q_net = 12000 + 6000 - 10000 = +8000}} J = {{W_net}}.)\n\n(c) Total heat INPUT sums only legs with {{Q > 0}}: {{Q_H = Q_AB + Q_BC = 12000 + 6000 = 18000}} J.\nThermal efficiency: {{η = W_net / Q_H = 8000 / 18000 = 4 / 9 = 44.4%}}.\n(Strictly, on the sloping leg B→C heat enters at first and leaves near the end. Counting only the heat that enters gives about 23 300 J and a true efficiency nearer 34%.)",
         markScheme: [
           {
             point:
@@ -938,52 +906,13 @@ export const morePapers: Paper[] = [
         level: "HL",
         commandTerm: "Discuss",
         guideRef: "thermodynamics-hl",
-        marks: 4,
+        marks: 5,
         question:
           "State the three equivalent forms of the **Second Law of Thermodynamics** (entropy, Kelvin–Planck, and Clausius), and demonstrate quantitatively using entropy calculations why spontaneous conduction of {{1200}} J of thermal energy from a {{600}} K reservoir to a {{400}} K reservoir is irreversible whereas the reverse spontaneous transfer is forbidden.",
         modelAnswer:
           "The three equivalent forms of the Second Law of Thermodynamics are:\n1. **Entropy form:** The total entropy of an isolated system (or the universe) can never decrease ({{ΔS_total >= 0}}, with equality only for ideal reversible processes and strict inequality for all real irreversible processes).\n2. **Kelvin–Planck form:** It is impossible to build a cyclic heat engine whose sole effect is to absorb thermal energy from a single thermal reservoir and convert it completely into mechanical work.\n3. **Clausius form:** Thermal energy never flows spontaneously from a colder body to a hotter body without external work.\n\nFor forward conduction of {{1200}} J from {{600}} K to {{400}} K: {{ΔS_H = -1200 / 600 = -2.0}} J K⁻¹ and {{ΔS_C = +1200 / 400 = +3.0}} J K⁻¹, giving {{ΔS_total = -2.0 + 3.0 = +1.0}} J K⁻¹ > 0. Because total entropy strictly increases, forward flow is allowed and irreversible. For the reverse spontaneous transfer of {{1200}} J from {{400}} K to {{600}} K, the signs flip: {{ΔS_total = -3.0 + 2.0 = -1.0}} J K⁻¹ < 0, which violates {{ΔS_total >= 0}} and is physically forbidden without external work.",
-        markScheme: [
-          {
-            point:
-              "States the entropy form accurately: total entropy of an isolated system never decreases ({{ΔS_total >= 0}}).",
-            keywords: ["isolated", "never decrease", "reversible"],
-          },
-          {
-            point:
-              "States BOTH the Kelvin–Planck form (no single-reservoir 100%-work cyclic engine) AND the Clausius form (no spontaneous cold-to-hot heat flow without external work).",
-            keywords: ["single", "sole", "colder"],
-          },
-          {
-            point:
-              "Calculates forward conduction entropy change: {{ΔS_H = -2.0}} J K⁻¹, {{ΔS_C = +3.0}} J K⁻¹, and {{ΔS_total = +1.0}} J K⁻¹ > 0 (irreversible).",
-            keywords: ["-2.0", "+3.0", "+1.0"],
-          },
-          {
-            point:
-              "Shows reverse transfer gives {{ΔS_total = -1.0}} J K⁻¹ < 0, violating the Second Law and proving it is forbidden spontaneously.",
-            keywords: ["-1.0", "violates", "flip"],
-          },
-        ],
-        markbands: [
-          {
-            band: "0",
-            marks: [0, 0],
-            descriptor: "No accurate statement of the Second Law or entropy calculation.",
-          },
-          {
-            band: "1–2",
-            marks: [1, 2],
-            descriptor:
-              "States one or two forms of the Second Law OR computes one entropy change without linking signs to irreversibility.",
-          },
-          {
-            band: "3–4",
-            marks: [3, 4],
-            descriptor:
-              "Accurately states all three equivalent forms AND demonstrates both forward (+1.0 J K⁻¹) and reverse (−1.0 J K⁻¹) entropy totals clearly.",
-          },
-        ],
+        markScheme: [{"point":"States the entropy form accurately: total entropy of an isolated system never decreases ({{ΔS_total >= 0}}).","keywords":["isolated","never decrease","reversible"]},{"point":"States the Kelvin–Planck form: no cyclic heat engine can take heat from a single reservoir and turn it completely into work.","keywords":["single","sole"]},{"point":"States the Clausius form: thermal energy never flows spontaneously from a colder body to a hotter body without external work.","keywords":["colder"]},{"point":"Calculates forward conduction entropy change: {{ΔS_H = -2.0}} J K⁻¹, {{ΔS_C = +3.0}} J K⁻¹, and {{ΔS_total = +1.0}} J K⁻¹ > 0 (irreversible).","keywords":["-2.0","+3.0","+1.0"]},{"point":"Shows reverse transfer gives {{ΔS_total = -1.0}} J K⁻¹ < 0, violating the Second Law and proving it is forbidden spontaneously.","keywords":["-1.0","violates","flip"]}],
+        markbands: [{"band":"0","marks":[0,0],"descriptor":"No accurate statement of the Second Law or entropy calculation."},{"band":"1–2","marks":[1,2],"descriptor":"States one or two forms of the Second Law OR computes one entropy change without linking signs to irreversibility."},{"band":"3–4","marks":[3,4],"descriptor":"States most of the three forms AND calculates at least one entropy total, linking its sign to what is allowed."},{"band":"5","marks":[5,5],"descriptor":"Accurately states all three equivalent forms AND demonstrates both forward (+1.0 J K⁻¹) and reverse (−1.0 J K⁻¹) entropy totals clearly."}],
         commonError:
           "Omitting the word 'cyclic' in the Kelvin–Planck statement (a single non-cyclic isothermal expansion CAN convert heat into work!), or omitting 'without external work' in the Clausius statement (refrigerators DO move heat from cold to hot using external work).",
         hints: [

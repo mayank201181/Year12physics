@@ -456,7 +456,7 @@ export const mcqPapers: Paper[] = [
           "Does the speed of light depend on source motion or observer motion?",
         ],
         explanation:
-          "Einstein's two postulates state that (1) physical laws take the same form in all **inertial** reference frames, and (2) the speed of light in vacuum, {{c}}, is invariant for all inertial observers regardless of source or observer velocity. Accelerating frames belong to general relativity.",
+          "Einstein's two postulates state that (1) physical laws take the same form in all **inertial** reference frames, and (2) the speed of light in vacuum, {{c}}, is invariant for all inertial observers regardless of source or observer velocity. The postulates are about inertial frames, not accelerating ones.",
       },
       {
         id: "a2-rotational-relativity-m2-q02",
@@ -571,7 +571,7 @@ export const mcqPapers: Paper[] = [
         options: ["0.60c", "0.75c", "0.88c", "1.20c"],
         answerIndex: 2,
         hints: [
-          "Use the inverse velocity addition formula {{u = (u' + v) / (1 + u'v/c^2)}} because both velocities point in the same direction.",
+          "Use the inverse velocity addition formula {{u = (u' + v) / (1 + u'v/c^2)}} because the probe's speed is given in the rocket's frame and you want it in the station's frame.",
           "Substitute {{u' = 0.60c}} and {{v = 0.60c}}.",
         ],
         explanation:
@@ -2527,7 +2527,7 @@ export const mcqPapers: Paper[] = [
           "So that the Euclidean area of every spacetime rectangle stays constant at {{γ^2}}.",
           "So that events simultaneous in frame {{S}} remain strictly simultaneous in frame {{S'}}.",
           "So that the {{ct'}}-axis and {{x'}}-axis remain perpendicular at {{90°}} on paper.",
-          "So that the 45° worldline of a light pulse bisects both axes and satisfies {{x' = ct'}} in {{S'}}.",
+          "So that the 45° worldline of a light pulse bisects the angle between the axes and satisfies {{x' = ct'}} in {{S'}}.",
         ],
         answerIndex: 3,
         hints: [

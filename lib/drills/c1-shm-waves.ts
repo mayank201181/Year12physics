@@ -10,7 +10,24 @@ function safeTrap(traps: Trap[], ans: number, tol: number, wrong: number, feedba
   traps.push({ spec: { type: "number", value: w, tolerance: Math.max(tol, 1e-4) }, feedback });
 }
 
-export const drills: Drill[] = [
+const STATES_PRECISION = /decimal place|significant figure|nearest/;
+
+/**
+ * The data in these questions carry 1–2 significant figures, so unless the question asks for a set precision
+ * an answer correctly rounded to 2 s.f. is right: widen the tolerance just enough to take it.
+ */
+function acceptTwoSigFigs(item: DrillItem): DrillItem {
+  const a = item.answer;
+  if (a.type !== "number" || STATES_PRECISION.test(item.prompt)) return item;
+  const tolerance = Math.max(a.tolerance ?? 0, clean(Math.abs(Number(a.value.toPrecision(2)) - a.value)));
+  return {
+    ...item,
+    answer: { ...a, tolerance },
+    traps: item.traps?.filter((t) => t.spec.type !== "number" || Math.abs(t.spec.value - a.value) > tolerance * 1.01),
+  };
+}
+
+const rawDrills: Drill[] = [
   // ===========================================================================
   // DRILL 1: WAVE EQUATION, STRING SPEED, EM SPECTRUM & INTENSITY (SL, level 1)
   // ===========================================================================
@@ -114,7 +131,7 @@ export const drills: Drill[] = [
           const traps: Trap[] = [];
           safeTrap(traps, v, tol, clean(ft / mu), "Remember to take the square root in v = √(F_T / μ)!");
           return {
-            prompt: `A stretched string with linear mass density {{μ = ${num(mu)}}} kg m⁻¹ is held at a tension of {{${num(ft)}}} N. Calculate the speed {{v}} of transverse waves on the string in m s⁻¹.`,
+            prompt: `A stretched string with linear mass density {{μ = ${num(mu)}}} kg m⁻¹ is held at a tension of {{${num(ft)}}} N. The wave speed on a stretched string is {{v = sqrt(F_T / μ)}}. Calculate the speed {{v}} of transverse waves on the string in m s⁻¹.`,
             answer: { type: "number", value: v, tolerance: tol, display: `${num(v)} m s⁻¹` },
             hint: "Apply {{v = sqrt(F_T / μ)}}.",
             traps,
@@ -165,7 +182,7 @@ export const drills: Drill[] = [
         const f = clean(v / lam);
         const tol = 0.01;
         return {
-          prompt: `A string of length {{${num(L)}}} m and mass {{${num(massG)}}} g is held at tension {{${num(ft)}}} N while vibrating at {{${num(f)}}} Hz. Calculate the wavelength {{λ}} of the waves on the string in metres.`,
+          prompt: `A string of length {{${num(L)}}} m and mass {{${num(massG)}}} g is held at tension {{${num(ft)}}} N while vibrating at {{${num(f)}}} Hz. The wave speed on a stretched string is {{v = sqrt(F_T / μ)}}, where {{μ}} is its mass per unit length. Calculate the wavelength {{λ}} of the waves on the string in metres.`,
           answer: { type: "number", value: lam, tolerance: tol, display: `${num(lam)} m` },
           hint: "Convert mass to kg to get {{μ = m/L}}, find {{v = sqrt(F_T / μ)}}, then compute {{λ = v / f}}.",
           solution: [
@@ -582,4 +599,9 @@ export const drills: Drill[] = [
       };
     },
   },
-];
+]; // exported below with the rounding rule applied
+
+export const drills: Drill[] = rawDrills.map((d): Drill => ({
+  ...d,
+  generate: (rng, tier) => acceptTwoSigFigs(d.generate(rng, tier)),
+}));

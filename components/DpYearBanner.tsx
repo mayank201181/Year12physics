@@ -20,7 +20,7 @@ export function DpYearBanner({
           IB DP2 · Year 13
         </span>
         <span className="text-ink">
-          Showing <strong>{dp2Count} DP2 {noun}</strong> first. {dp1Count} DP1 {noun} stay unlocked below for May 2029 revision.
+          Showing <strong>{dp2Count} DP2 {noun}</strong> first. {dp1Count} DP1 {noun} stay unlocked below for final-exam revision.
         </span>
       </div>
       <button

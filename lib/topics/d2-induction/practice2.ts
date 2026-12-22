@@ -55,7 +55,7 @@ export const morePapers: Paper[] = [
           "Now compare induced current and magnetic braking force in the closed coil versus the open coil.",
         ],
         modelAnswer:
-          "Both Coil X and Coil Y experience the exact same induced EMF (ε = −N ΔΦ/Δt) across their terminals because the rate of change of flux linkage is identical in each. However, only closed Coil X allows an induced current (I = ε/R) to circulate, creating an opposing magnetic field that exerts a repulsive braking force on the magnet; open Coil Y carries zero current and exerts no opposing magnetic force.",
+          "Both Coil X and Coil Y have the same induced EMF (ε = −N ΔΦ/Δt) because the rate of change of flux linkage is identical in each. However, only closed Coil X allows an induced current (I = ε/R) to circulate, creating an opposing magnetic field that exerts a repulsive braking force on the magnet; open Coil Y carries zero current and exerts no opposing magnetic force.",
         markScheme: [
           {
             point: "States that both coils develop the same induced EMF because flux linkage changes at the same rate in both.",
@@ -128,8 +128,8 @@ export const morePapers: Paper[] = [
             keywords: ["4.0 v", "ε₂ = 0", "0 v"],
           },
           {
-            point: "Calculates |ε₃| = 8.0 V during 0.50–0.60 s (using Δt = 0.10 s) and notes reversed/opposite polarity.",
-            keywords: ["8.0 v", "opposite polarity", "0.10 s"],
+            point: "Calculates |ε₃| = 8.0 V during 0.50–0.60 s (using Δt = 0.10 s).",
+            keywords: ["8.0 v","0.10 s"],
           },
           {
             point: "Calculates induced current I₃ = 8.0 / 4.0 = 2.0 A.",
@@ -155,7 +155,7 @@ export const morePapers: Paper[] = [
           {
             band: "3–4",
             marks: [3, 4],
-            descriptor: "Accurate piecewise EMF magnitudes (4.0 V, 0 V, 8.0 V with reversed sign), current (2.0 A), and total charge (0.20 C).",
+            descriptor: "Accurate piecewise EMF magnitudes (4.0 V, 0 V, 8.0 V), current (2.0 A), and total charge (0.20 C).",
             indicators: ["Cleanly distinguishes elapsed time t from interval duration Δt across all stages."],
           },
         ],
@@ -357,13 +357,13 @@ export const morePapers: Paper[] = [
         strategy: "Track flux change, induced current polarity, and net force across all entry/interior/exit stages",
         marks: 4,
         question:
-          "A closed square copper loop falls vertically from rest in a field-free region and passes completely through a tall horizontal slab of uniform magnetic field (taller than the loop) directed perpendicular to the loop's plane. Describe and explain how the loop's downward acceleration and induced current behave while (a) entering the top boundary, (b) travelling completely inside the slab, and (c) leaving the bottom boundary.",
+          "A closed square copper loop falls vertically from rest in a field-free region and passes completely through a tall horizontal slab of uniform magnetic field (taller than the loop) directed perpendicular to the loop's plane. Describe and explain how the loop's downward acceleration and its induced current (size and direction) behave while (a) entering the top boundary, (b) travelling completely inside the slab, and (c) leaving the bottom boundary.",
         hints: [
           "Determine when enclosed magnetic flux is increasing, constant, and decreasing.",
           "Remember that Lenz's law opposes motion at **both** boundaries, and compare exit speed with entry speed after free fall inside the slab.",
         ],
         modelAnswer:
-          "(a) While entering the top boundary, enclosed flux increases, inducing a current in one direction whose interaction with the field exerts an upward Lenz braking force on the bottom edge; this opposes weight so downward acceleration drops below g (and decreases as speed builds). (b) Once wholly inside the uniform slab, enclosed flux is constant (ΔΦ/Δt = 0) and equal motional EMFs on top and bottom edges cancel, so induced current and braking force drop to zero and the loop accelerates freely downward at g. (c) While leaving the bottom boundary, enclosed flux decreases, so induced current reverses direction to oppose the decrease, again producing an upward Lenz braking force on the top edge. Because the loop accelerated freely at g while inside, it can reach the bottom boundary faster than at entry, causing a larger exit current and a braking force that can even exceed mg (momentarily decelerating the loop upward).",
+          "(a) While entering the top boundary, enclosed flux increases, inducing a current in one direction whose interaction with the field exerts an upward Lenz braking force on the bottom edge; this opposes weight so downward acceleration drops below g (and decreases as speed builds). (b) Once wholly inside the uniform slab, enclosed flux is constant (ΔΦ/Δt = 0) and equal motional EMFs on top and bottom edges cancel, so induced current and braking force drop to zero and the loop accelerates freely downward at g. (c) While leaving the bottom boundary, enclosed flux decreases, so induced current reverses direction to oppose the decrease, again producing an upward Lenz braking force on the top edge. Because the loop accelerated freely at g while inside, it can reach the bottom boundary faster than at entry, causing a larger exit current and a braking force that can even exceed mg (the resultant force is then upward, so the loop slows down).",
         markScheme: [
           {
             point: "Entering: flux increases, inducing current and an upward Lenz braking force that reduces downward acceleration below g.",
@@ -566,7 +566,7 @@ export const morePapers: Paper[] = [
             keywords: ["heavily damped", "heavy magnetic damping", "swings freely", "much longer"],
           },
           {
-            point: "Explains that changing flux in Plate A induces large eddy currents (Faraday's law) producing strong opposing braking forces (Lenz's law) and I²R thermal dissipation.",
+            point: "Explains that changing flux in Plate A induces large eddy currents (Faraday's law), which feel strong opposing forces (Lenz's law), so the swing dies away quickly.",
             keywords: ["eddy currents", "opposing magnetic forces", "thermal energy", "lenz"],
           },
           {
@@ -672,7 +672,7 @@ export const morePapers: Paper[] = [
             keywords: ["return wire", "equal opposing", "identical opposing"],
           },
           {
-            point: "Concludes enclosed magnetic flux is constant (ΔΦ/Δt = 0), giving zero net EMF and zero current.",
+            point: "Concludes that the net EMF round the loop is zero (or that the flux it encloses is constant), so no current flows and the lamp cannot light.",
             keywords: ["constant magnetic flux", "strictly zero", "zero net emf"],
           },
         ],
@@ -849,7 +849,7 @@ export const morePapers: Paper[] = [
           {
             band: "3–4",
             marks: [3, 4],
-            descriptor: "Accurately calculates v_T, I, P_T, and a at 0.60 m s⁻², with partial explanation of the doubled-B power reduction.",
+            descriptor: "Accurately calculates v_T, I, P_T, and a at 0.60 m s⁻¹, with partial explanation of the doubled-B power reduction.",
             indicators: ["Correctly links proportional drag F_B ∝ v to a = 7.35 m s⁻²."],
           },
           {
@@ -894,7 +894,7 @@ export const morePapers: Paper[] = [
             keywords: ["extremum", "dφ/dt = 0", "momentarily zero"],
           },
           {
-            point: "Explains switching contacts at ε = 0 rectifies smoothly at exact polarity reversal and avoids sparking/high-current switching.",
+            point: "Explains that ε = 0 is the instant when the EMF is about to reverse, so switching there keeps the output the same way round (or: switching at zero current avoids sparking).",
             keywords: ["polarity reversal", "sparking", "rectifies"],
           },
           {

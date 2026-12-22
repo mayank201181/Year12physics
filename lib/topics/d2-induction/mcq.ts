@@ -282,8 +282,8 @@ export const mcqPapers: Paper[] = [
           "Identical strong magnets are dropped down two vertical copper pipes: Pipe X is solid, while Pipe Y has a narrow vertical slit cut along its entire length. What is observed?",
         options: [
           "Both magnets fall slowly at the same terminal speed",
-          "Magnet falls slowly in Pipe X, fast in Pipe Y",
-          "Magnet falls fast in Pipe X, slowly in Pipe Y",
+          "The magnet falls more slowly in Pipe X than in Pipe Y",
+          "The magnet falls more slowly in Pipe Y than in Pipe X",
           "Both magnets hover motionless halfway down each pipe",
         ],
         answerIndex: 1,
@@ -292,7 +292,7 @@ export const mcqPapers: Paper[] = [
           "A vertical slit cuts straight across horizontal circular current loops in the copper wall.",
         ],
         explanation:
-          "In solid Pipe X, large horizontal eddy currents circulate freely around the tube wall, creating strong Lenz magnetic braking so the magnet falls very slowly. In Pipe Y, the vertical slit interrupts those circular loops, drastically reducing eddy currents so the magnet falls almost in free fall.",
+          "In Pipe X, large eddy currents circulate right round the tube wall, so the magnetic braking is strong and the magnet falls slowly. In Pipe Y the slit breaks those loops. Only smaller loops can flow inside the wall, so the braking is weaker and the magnet falls **faster than in Pipe X** (but still more slowly than in free fall).",
       },
       {
         id: "d2-induction-m1-q15",
@@ -806,14 +806,14 @@ export const mcqPapers: Paper[] = [
         guideRef: "motional-emf",
         question:
           "A metal rod slides without friction down vertical conducting rails joined at the top by a resistor {{R}} inside a uniform horizontal magnetic field {{B}} perpendicular to the rails. It eventually reaches a terminal velocity {{v_T}}. What is the rod's downward acceleration at the instant when its downward speed equals {{0.40 v_T}}?",
-        options: ["{{0.16 g}}", "{{0.40 g}}", "{{0.60 g}}", "{{0.84 g}}"],
+        options: ["{{0.16g}}", "{{0.40g}}", "{{0.60g}}", "{{0.84g}}"],
         answerIndex: 2,
         hints: [
           "At terminal velocity {{v_T}}, the upward magnetic braking force balances weight: {{F_B(v_T) = m g}}.",
           "Because {{F_B = (B^2 L^2 / R) v}} is directly proportional to {{v}}, find {{F_B}} at {{0.40 v_T}} and apply {{m a = m g - F_B}}.",
         ],
         explanation:
-          "Since {{F_B ∝ v}} and {{F_B(v_T) = m g}}, at speed {{0.40 v_T}} the upward braking force is {{0.40 m g}}. Net downward force is {{m g - 0.40 m g = 0.60 m g}}, yielding acceleration {{a = 0.60 g}}. Getting {{0.84 g}} erroneously squares the speed ({{1 - 0.40^2}}), confusing braking force ({{∝ v}}) with electrical power ({{∝ v^2}}).",
+          "Since {{F_B ∝ v}} and {{F_B(v_T) = m g}}, at speed {{0.40 v_T}} the upward braking force is {{0.40 m g}}. Net downward force is {{m g - 0.40 m g = 0.60 m g}}, yielding acceleration {{a = 0.60g}}. Getting {{0.84g}} erroneously squares the speed ({{1 - 0.40^2}}), confusing braking force ({{∝ v}}) with electrical power ({{∝ v^2}}).",
       },
       {
         id: "d2-induction-m2-q20",
@@ -1309,7 +1309,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Identify",
         guideRef: "faraday-lenz-laws",
         question:
-          "A rigid circular copper ring lies completely inside a large, uniform, steady magnetic field {{B}} directed perpendicularly into its plane. Which single action will **NOT** induce an EMF around the ring?",
+          "A circular copper ring lies completely inside a large, uniform, steady magnetic field {{B}} directed perpendicularly into its plane. Which single action will **NOT** induce an EMF around the ring?",
         options: [
           "Rotating the ring steadily about one of its diameters",
           "Squashing the ring into a narrow oval of smaller area",
@@ -1501,7 +1501,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Calculate",
         guideRef: "motional-emf",
         question:
-          "In a prototype electromagnetic safety brake, a horizontal metal crossbar of mass {{0.040 kg}} and span {{0.50 m}} drops freely between two smooth vertical guide rails linked at the top by a {{0.50 Ω}} braking resistor. Taking {{g = 9.8 m s^(-2)}}, what uniform horizontal magnetic field {{B}} perpendicular to the shaft caps the steady descent speed at {{4.9 m s^(-1)}}?",
+          "In a prototype electromagnetic safety brake, a horizontal metal crossbar of mass {{0.040 kg}} and span {{0.50 m}} drops freely between two smooth vertical guide rails linked at the top by a {{0.50 Ω}} braking resistor. Taking {{g = 9.8 m s^(-2)}}, what uniform horizontal magnetic field {{B}} perpendicular to the plane of the rails caps the steady descent speed at {{4.9 m s^(-1)}}?",
         options: ["0.16 T", "0.80 T", "0.40 T", "0.20 T"],
         answerIndex: 2,
         hints: [

@@ -79,7 +79,7 @@ export const morePapers: Paper[] = [
           },
         ],
         commonError:
-          "Rounding masses to 3 significant figures before subtracting (which wipes out Δm completely) or using 1.60 × 10⁻¹⁹ J (eV) instead of 1.60 × 10⁻¹³ J (MeV) in part (d).",
+          "Rounding masses to 3 significant figures before subtracting (which makes Δm badly wrong) or using 1.60 × 10⁻¹⁹ J (eV) instead of 1.60 × 10⁻¹³ J (MeV) in part (d).",
       },
       {
         id: "e2-nuclear-stars-p3-q03",
@@ -104,7 +104,7 @@ export const morePapers: Paper[] = [
             keywords: ["removed", "subtract", "ambient"],
           },
           {
-            point: "Positions source within ~5 cm and inserts thin paper: a drop in corrected count rate confirms α radiation.",
+            point: "Inserts thin paper between the source and the nearby GM tube: a drop in count rate confirms α radiation. (Stating the ~5 cm distance is good practice but not required.)",
             keywords: ["paper", "5 cm"],
           },
           {
@@ -123,7 +123,7 @@ export const morePapers: Paper[] = [
         id: "e2-nuclear-stars-p3-q04",
         kind: "written",
         difficulty: "core",
-        level: "SL",
+        level: "HL",
         commandTerm: "Explain",
         guideRef: "binding-energy-decay",
         strategy: "Link steep initial rise to extra strong-force neighbours and high-A decline to strong-force saturation vs Coulomb growth",
@@ -189,7 +189,7 @@ export const morePapers: Paper[] = [
           },
         ],
         commonError:
-          "Subtracting reactant BE from product BE in the wrong order (getting a negative energy) or claiming most fission energy initially leaves as gamma rays rather than kinetic energy of the two recoiling fragments.",
+          "Subtracting the product BE from the reactant BE (the wrong order, which gives a negative energy) or claiming most fission energy initially leaves as gamma rays rather than kinetic energy of the two recoiling fragments.",
       },
       {
         id: "e2-nuclear-stars-p3-q06",
@@ -239,7 +239,7 @@ export const morePapers: Paper[] = [
         strategy: "Connect inherited high N/Z ratio to β⁻/γ decay, name Pu-239 from U-238 capture, and outline pond→vitrification→geological storage",
         marks: 3,
         question:
-          "Spent fuel rods removed from a uranium fission reactor remain intensely radioactive for millennia. Explain why fission fragments emit predominantly β⁻ and γ radiation, identify one long-lived transuranic isotope produced in the fuel, and outline how high-level waste is safely managed.",
+          "Spent fuel rods removed from a uranium fission reactor are intensely radioactive at first and remain hazardous for many thousands of years. Explain why fission fragments emit predominantly β⁻ and γ radiation, identify one long-lived transuranic isotope produced in the fuel, and outline how high-level waste is safely managed.",
         hints: [
           "Compare the neutron-to-proton ratio of heavy ²³⁵U with that needed by stable medium-mass nuclei.",
           "Recall what forms when ²³⁸U captures a neutron and undergoes two β⁻ decays, and list the three standard storage stages from the guide.",
@@ -256,7 +256,7 @@ export const morePapers: Paper[] = [
             keywords: ["plutonium", "239pu", "²³⁹pu", "pu-239"],
           },
           {
-            point: "Outlines multi-stage management: cooling ponds, vitrification in glass, and deep geological repositories.",
+            point: "Outlines how the waste is managed, with at least two of: cooling ponds, vitrification in glass / sealed canisters, deep geological repositories.",
             keywords: ["cooling ponds", "vitrified", "vitrification", "geological"],
           },
         ],
@@ -286,7 +286,7 @@ export const morePapers: Paper[] = [
             keywords: ["gravitational", "gravity", "inward"],
           },
           {
-            point: "Identifies outward radiation pressure (from fusion photons) and thermal gas pressure balancing gravity.",
+            point: "Identifies outward radiation pressure from fusion (with or without thermal gas pressure) balancing gravity.",
             keywords: ["radiation pressure", "thermal gas pressure", "gas pressure", "outward"],
           },
           {
@@ -388,7 +388,7 @@ export const morePapers: Paper[] = [
         id: "e2-nuclear-stars-p4-q01",
         kind: "written",
         difficulty: "core",
-        level: "SL",
+        level: "HL",
         commandTerm: "Compare and contrast",
         guideRef: "binding-energy-decay",
         strategy: "Systematically compare nuclear trigger, nucleon equation, A/Z changes, and emitted neutrino type",
@@ -400,7 +400,7 @@ export const morePapers: Paper[] = [
           "Check lepton number conservation carefully to pair e⁻ with ν̄_e and e⁺ with ν_e.",
         ],
         modelAnswer:
-          "Beta-minus decay occurs in nuclei that are excessively neutron-rich, whereas beta-plus decay occurs in nuclei that are excessively proton-rich. Inside the nucleus, β⁻ transforms a neutron into a proton ({{n -> p + e^- +}} ν̄_e), while β⁺ transforms a proton into a neutron ({{p -> n + e^+ +}} ν_e). Both modes leave nucleon number *A* completely unchanged, but they shift atomic number in opposite directions: β⁻ increases *Z* by +1 whereas β⁺ decreases *Z* by −1. To conserve electron lepton number, β⁻ emits an electron antineutrino (ν̄_e) alongside the negatively charged electron, whereas β⁺ emits an electron neutrino (ν_e) alongside the positively charged positron.",
+          "Beta-minus decay occurs in nuclei that are excessively neutron-rich, whereas beta-plus decay occurs in nuclei that are excessively proton-rich. Inside the nucleus, β⁻ transforms a neutron into a proton ({{n -> p + e^- +}} ν̄_e), while β⁺ transforms a proton into a neutron ({{p -> n + e^+ +}} ν_e). Both modes leave nucleon number *A* completely unchanged, but they shift atomic number in opposite directions: β⁻ increases *Z* by 1 whereas β⁺ decreases *Z* by 1. To conserve electron lepton number, β⁻ emits an electron antineutrino (ν̄_e) alongside the negatively charged electron, whereas β⁺ emits an electron neutrino (ν_e) alongside the positively charged positron.",
         markScheme: [
           {
             point: "Identifies β⁻ as occurring in neutron-rich nuclei and β⁺ in proton-rich nuclei.",
@@ -601,7 +601,7 @@ export const morePapers: Paper[] = [
             keywords: ["continuous", "e_max", "0 up to"],
           },
           {
-            point: "Explains Pauli's third particle — neutral, nearly massless electron antineutrino (ν̄_e) — shares energy, momentum, and spin (E_β + E_ν ≈ E_max).",
+            point: "Explains Pauli's third particle — neutral, nearly massless electron antineutrino (ν̄_e) — shares the released energy and momentum with the electron (E_β + E_ν ≈ E_max). Spin need not be mentioned.",
             keywords: ["antineutrino", "neutral", "nearly massless", "shares"],
           },
         ],
@@ -700,7 +700,7 @@ export const morePapers: Paper[] = [
           "Use ratio form {{(R_1 / R_2)^2 = (L_1 / L_2) / (T_1 / T_2)^4}} so all constants cancel cleanly.",
         ],
         modelAnswer:
-          "(a) By Wien's law, {{λ_max(A) = (2.90 * 10^(-3)) / 11600 = 2.50 * 10^(-7)}} m = {{250}} nm (in the ultraviolet). (b) Since {{T_A / T_☉ = 11600 / 5800 = 2.00}}, Stefan–Boltzmann ratio gives {{(R_A / R_☉)^2 = (L_A / L_☉) / (T_A / T_☉)^4 = 16 / 2^4 = 16 / 16 = 1.00}}, so {{R_A = 1.00 R_☉}}. (c) Comparing B to A with {{L_B / L_A = 256 / 16 = 16}} and {{T_A / T_B = 11600 / 2900 = 4.00}}, we obtain {{(R_B / R_A)^2 = (L_B / L_A)(T_A / T_B)^4 = 16 * 4^4 = 16 * 256 = 4096}}, giving {{R_B / R_A = sqrt(4096) = 64}}. (d) Star A (hot, luminous, solar-sized) lies on the upper-left Main Sequence, while Star B (cool, very luminous, {{64 R_☉}}) sits in the upper-right Red Giant region.",
+          "(a) By Wien's law, {{λ_max(A) = (2.90 * 10^(-3)) / 11600 = 2.50 * 10^(-7)}} m = {{250}} nm (in the ultraviolet). (b) Since {{T_A / T_☉ = 11600 / 5800 = 2.00}}, Stefan–Boltzmann ratio gives {{(R_A / R_☉)^2 = (L_A / L_☉) / (T_A / T_☉)^4 = 16 / 2^4 = 16 / 16 = 1.00}}, so {{R_A = 1.00 R_☉}}. (c) Comparing B to A with {{L_B / L_A = 256 / 16 = 16}} and {{T_A / T_B = 11600 / 2900 = 4.00}}, we obtain {{(R_B / R_A)^2 = (L_B / L_A)(T_A / T_B)^4 = 16 * 4^4 = 16 * 256 = 4096}}, giving {{R_B / R_A = sqrt(4096) = 64}}. (d) Star A (hotter and more luminous than the Sun) lies on the hot, left-hand side of the Main Sequence, while Star B (cool, very luminous, {{64 R_☉}}) sits in the upper-right Red Giant region.",
         markScheme: [
           {
             point: "Applies Wien's law to obtain λ_max(A) = 250 nm (2.50 × 10⁻⁷ m).",
@@ -715,7 +715,7 @@ export const morePapers: Paper[] = [
             keywords: ["64", "4096"],
           },
           {
-            point: "Places Star A on the upper-left Main Sequence and Star B in the upper-right Red Giant region.",
+            point: "Places Star A on the Main Sequence (hotter than the Sun, so to its left) and Star B in the upper-right Red Giant region.",
             keywords: ["main sequence", "red giant", "upper-right"],
           },
         ],
@@ -739,7 +739,7 @@ export const morePapers: Paper[] = [
           "Calculate {{p = 1 / 400}} arcsec and compare with the ~{{0.01}} arcsec atmospheric blurring threshold.",
         ],
         modelAnswer:
-          "(a) The mass ratio is {{M_X / M_Y = 9.0 / 0.25 = 36}}. Using {{L ∝ M^3.5}}, {{L_X / L_Y = 36^3.5 = 36^3 * 6 = 2.80 * 10^5}}. Since lifetime scales as {{τ ∝ M / L ∝ M^(-2.5)}}, {{τ_X / τ_Y = 36^(-2.5) = 1 / (36^2 * 6) = 1 / 7776 = 1.29 * 10^(-4)}} — Star X lives almost 8000 times shorter despite 36× more mass. (b) Star Y ({{0.25 M_☉ < 8 M_☉}}) will eventually leave a carbon–oxygen/helium White Dwarf held up by electron degeneracy pressure (possible below the Chandrasekhar limit of ~{{1.4 M_☉}}). Star X ({{9.0 M_☉ > 8 M_☉}}) will evolve into a Red Supergiant, develop an iron core, and explode as a Type II supernova leaving an ultra-dense Neutron Star supported by neutron degeneracy pressure (below the Oppenheimer–Volkoff limit of ~{{2–3 M_☉}}), or a Black Hole if the core exceeds that limit. (c) At {{400}} pc, the parallax angle is {{p = 1 / 400 = 0.0025}} arcsec, far smaller than the ~{{0.01}} arcsec ({{100}} pc) limit imposed by blurring from Earth's turbulent atmosphere; astronomers overcome this by placing astrometry telescopes like ESA's Gaia in space above the atmosphere.",
+          "(a) The mass ratio is {{M_X / M_Y = 9.0 / 0.25 = 36}}. Using {{L ∝ M^3.5}}, {{L_X / L_Y = 36^3.5 = 36^3 * 6 = 2.80 * 10^5}}. Since lifetime scales as {{τ ∝ M / L ∝ M^(-2.5)}}, {{τ_X / τ_Y = 36^(-2.5) = 1 / (36^2 * 6) = 1 / 7776 = 1.29 * 10^(-4)}} — Star X lives almost 8000 times shorter despite 36× more mass. (b) Star Y ({{0.25 M_☉ < 8 M_☉}}) will eventually leave a White Dwarf (made of helium, because its core never gets hot enough to fuse helium) held up by electron degeneracy pressure (possible below the Chandrasekhar limit of ~{{1.4 M_☉}}). Star X ({{9.0 M_☉ > 8 M_☉}}) will evolve into a Red Supergiant, develop an iron core, and explode as a Type II supernova leaving an ultra-dense Neutron Star supported by neutron degeneracy pressure (below the Oppenheimer–Volkoff limit of ~{{2–3 M_☉}}), or a Black Hole if the core exceeds that limit. (c) At {{400}} pc, the parallax angle is {{p = 1 / 400 = 0.0025}} arcsec, far smaller than the ~{{0.01}} arcsec ({{100}} pc) limit imposed by blurring from Earth's turbulent atmosphere; astronomers overcome this by placing astrometry telescopes like ESA's Gaia in space above the atmosphere.",
         markScheme: [
           {
             point: "Computes M_X / M_Y = 36 and luminosity ratio L_X / L_Y = 36^3.5 = 2.80 × 10⁵ (279 936).",

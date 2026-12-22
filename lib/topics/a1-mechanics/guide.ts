@@ -82,7 +82,7 @@ In real air, drag opposes the instantaneous velocity and increases with speed. C
 
   <!-- Max height H guide -->
   <line x1="258" y1="78" x2="258" y2="228" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="4 4"/>
-  <text x="264" y="162" font-size="12" font-weight="700" fill="#475569">H (max height)</text>
+  <text x="252" y="190" font-size="12" font-weight="700" text-anchor="end" fill="#475569">H (max height)</text>
   <!-- Range R guide -->
   <line x1="48" y1="248" x2="468" y2="248" stroke="#475569" stroke-width="1.4" marker-start="url(#ar-slate)" marker-end="url(#ar-slate)"/>
   <text x="258" y="264" font-size="12" font-weight="700" text-anchor="middle" fill="#1e293b">Range R = (u cos θ) T</text>
@@ -224,7 +224,7 @@ A **free-body diagram** isolates a single object and draws every external force 
   <!-- Block centred at (210, 148), rotated -26.57° -->
   <g transform="translate(210,148) rotate(-26.57)">
     <rect x="-34" y="-22" width="68" height="44" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
-    <text x="0" y="5" font-size="13" font-weight="800" text-anchor="middle" fill="#1e3a8a">m</text>
+    <text x="-21" y="-6" font-size="13" font-weight="800" text-anchor="middle" fill="#1e3a8a">m</text>
   </g>
   <circle cx="210" cy="148" r="3.5" fill="#1e293b"/>
 
@@ -232,13 +232,13 @@ A **free-body diagram** isolates a single object and draws every external force 
   <line x1="210" y1="148" x2="171" y2="69" stroke="#15803d" stroke-width="2.6" marker-end="url(#f-green)"/>
   <text x="150" y="64" font-size="13" font-weight="800" fill="#15803d">F_N</text>
 
-  <!-- Friction F_f: up the slope (+0.894, -0.447) * 76 = (+68, -34) -->
-  <line x1="210" y1="148" x2="278" y2="114" stroke="#d97706" stroke-width="2.6" marker-end="url(#f-amber)"/>
-  <text x="284" y="110" font-size="13" font-weight="800" fill="#b45309">F_f</text>
+  <!-- Friction F_f: up the slope (+0.894, -0.447) * 44.7 = (+40, -20), equal to mg sin θ (block at rest) -->
+  <line x1="210" y1="148" x2="250" y2="128" stroke="#d97706" stroke-width="2.6" marker-end="url(#f-amber)"/>
+  <text x="258" y="126" font-size="13" font-weight="800" fill="#b45309">F_f</text>
 
   <!-- Weight mg: straight down (0, +100) -->
   <line x1="210" y1="148" x2="210" y2="246" stroke="#dc2626" stroke-width="2.8" marker-end="url(#f-red)"/>
-  <text x="216" y="246" font-size="13" font-weight="800" fill="#dc2626">mg</text>
+  <text x="203" y="243" font-size="13" font-weight="800" text-anchor="end" fill="#dc2626">mg</text>
 
   <!-- Weight components (dashed): mg cos θ into slope (+0.447, +0.894)*89.4 = (+40, +80) -> (250, 228) -->
   <line x1="210" y1="148" x2="250" y2="228" stroke="#2563eb" stroke-width="2" stroke-dasharray="5 3" marker-end="url(#f-blue)"/>
@@ -289,9 +289,9 @@ A **free-body diagram** isolates a single object and draws every external force 
           problem:
             "A {{3.0}} kg block on a frictionless horizontal table is linked by a light inextensible string over a frictionless pulley to a hanging {{2.0}} kg mass ({{g = 9.81}} m s⁻²). Find (a) the common acceleration and (b) the string tension {{T}}.",
           steps: [
-            "(a) Treat both blocks together as one system of total mass {{M = 3.0 + 2.0 = 5.0}} kg. Tension is internal and cancels; the only external driving force along the string direction is the hanging weight {{m_2 g = 2.0 * 9.81 = 19.62}} N.",
+            "(a) Treat both blocks together as one system of total mass {{M = 3.0 + 2.0 = 5.0}} kg. Tension is internal and cancels; the only external driving force along the string direction is the hanging weight {{m_2g = 2.0 * 9.81 = 19.62}} N.",
             "By Newton's 2nd Law on the combined system: {{a = 19.62 / 5.0 = 3.924}} m s⁻² ≈ 3.92 m s⁻².",
-            "(b) Isolate the 3.0 kg block on the smooth table: its only horizontal force is tension {{T}}, so {{T = m_1 a = 3.0 * 3.924 = 11.77}} N ≈ 11.8 N. (Check on hanging mass: {{m_2 g - T = 19.62 - 11.77 = 7.85 = 2.0 * 3.924}} N!)",
+            "(b) Isolate the 3.0 kg block on the smooth table: its only horizontal force is tension {{T}}, so {{T = m_1 a = 3.0 * 3.924 = 11.77}} N ≈ 11.8 N. (Check on hanging mass: {{m_2g - T = 19.62 - 11.77 = 7.85 = 2.0 * 3.924}} N!)",
           ],
           answer: "a = 3.92 m s⁻²; tension T = 11.8 N.",
         },
@@ -310,7 +310,7 @@ A **free-body diagram** isolates a single object and draws every external force 
         "When a problem states 'constant velocity', immediately set ΣF = 0 — that includes steady climbs, descents, and terminal velocity.",
       ],
       thinkDeeper:
-        "A physics textbook rests motionless on a horizontal table. Its downward weight {{W}} and the table's upward normal force {{F_N}} are equal and opposite — yet they are **NOT** a Newton's 3rd Law pair. Why? They act on the *same* object (the book) and are *different* force types (gravitational vs electromagnetic contact). What is the actual 3rd-Law partner of the book's weight? It is the book's tiny upward gravitational pull on the entire planet Earth!",
+        "A physics textbook rests motionless on a horizontal table. Its downward weight {{W}} and the table's upward normal force {{F_N}} are equal and opposite — yet they are **NOT** a Newton's 3rd Law pair. Why? They act on the *same* object (the book) and are *different* force types (gravitational vs electromagnetic contact). What is the actual 3rd-Law partner of the book's weight? It is the book's upward gravitational pull on the Earth, which is exactly as large as {{W}} (it just cannot noticeably move something as massive as a planet)!",
     },
 
     // =========================================================================
@@ -334,7 +334,7 @@ A **free-body diagram** isolates a single object and draws every external force 
 **2. Conservation of linear momentum**
 In any **isolated (closed) system** where the net external force is zero ({{ΣF_ext = 0}}), total linear momentum is conserved in every direction:
 - 1D collision: {{m_1 u_1 + m_2 u_2 = m_1 v_1 + m_2 v_2}}
-- 2D collision: conserve {{x}}-momentum and {{y}}-momentum independently ({{Σp_x}} constant, {{Σp_y}} constant).
+- 2D collision (**HL only**): conserve {{x}}-momentum and {{y}}-momentum independently ({{Σp_x}} constant, {{Σp_y}} constant).
 - Explosions / recoils from rest: {{0 = m_1 v_1 + m_2 v_2}}, so fragments fly apart with equal-magnitude, opposite-direction momenta.
 
 **3. Uniform circular motion**
@@ -367,7 +367,7 @@ An object moving in a circle of radius {{r}} at constant speed {{v}} continuousl
   <text x="24" y="48" font-size="11.5" font-weight="700" fill="#1e293b">F</text>
 
   <!-- Sharp peak (hard impact): small Δt, huge F_max -->
-  <path d="M 52 215 Q 82 55 112 215 Z" fill="#fee2e2" fill-opacity="0.7" stroke="#dc2626" stroke-width="2.2"/>
+  <path d="M 52 215 Q 82 -39.5 112 215 Z" fill="#fee2e2" fill-opacity="0.7" stroke="#dc2626" stroke-width="2.2"/>
   <text x="88" y="64" font-size="10.5" font-weight="700" fill="#b91c1c">Hard impact</text>
   <text x="88" y="77" font-size="10" font-weight="600" fill="#b91c1c">(small Δt, high F)</text>
 
@@ -512,11 +512,11 @@ An object moving in a circle of radius {{r}} at constant speed {{v}} continuousl
   <text x="202" y="103" font-size="11.5" font-weight="800" text-anchor="middle" fill="#ffffff">750 W (75%)</text>
 
   <!-- Waste thermal branch: 200 W -> height 16 (y=120 to y=136) curving down to x=224..240 -->
-  <path d="M 116 120 C 178 120, 212 146, 212 198 L 204 198 L 220 222 L 236 198 L 228 198 C 228 140, 186 136, 116 136 Z" fill="#f97316" fill-opacity="0.88"/>
+  <path d="M 116 120 C 177.9 120, 228 154.9, 228 198 L 236 198 L 220 222 L 204 198 L 212 198 C 212 163.8, 169 136, 116 136 Z" fill="#f97316" fill-opacity="0.88"/>
   <text x="220" y="238" font-size="10.5" font-weight="700" text-anchor="middle" fill="#c2410c">Thermal 200 W</text>
 
   <!-- Waste sound/friction branch: 50 W -> height 4 (y=136 to y=140) curving down earlier -->
-  <path d="M 116 136 C 142 136, 154 156, 154 198 L 148 198 L 156 214 L 164 198 L 158 198 C 158 152, 145 140, 116 140 Z" fill="#eab308" fill-opacity="0.9"/>
+  <path d="M 116 136 C 139.2 136, 158 163.8, 158 198 L 164 198 L 156 214 L 148 198 L 154 198 C 154 166, 137 140, 116 140 Z" fill="#eab308" fill-opacity="0.9"/>
   <text x="140" y="228" font-size="10" font-weight="700" text-anchor="middle" fill="#a16207">Sound</text>
   <text x="140" y="240" font-size="10" font-weight="700" text-anchor="middle" fill="#a16207">50 W</text>
 
@@ -737,7 +737,7 @@ An object moving in a circle of radius {{r}} at constant speed {{v}} continuousl
       "Writing 'centripetal force' as a force label on an IB Paper 2 free-body diagram (examiners explicitly penalise this!).",
       "Using slope length d instead of vertical height h = d sin θ in ΔE_p = mgΔh, or using vertical height h instead of slope distance d in friction work W_f = F_f d.",
       "Leaving angles in degrees instead of radians when applying ω = Δθ/Δt, or forgetting to convert rpm to rev s⁻¹ (divide by 60) before computing ω = 2πf.",
-      "Using g = 10 m s⁻² when the IB exam paper requires g = 9.81 m s⁻² from the Data Booklet (only use g = 9.8 or 10 if explicitly instructed).",
+      "Using g = 10 m s⁻² out of habit: use the value printed in the question (9.81 m s⁻² throughout this app) or, if none is given, the Data Booklet value, g = 9.8 m s⁻².",
     ],
     mnemonics: [
       {

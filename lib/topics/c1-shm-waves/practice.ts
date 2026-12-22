@@ -151,7 +151,7 @@ export const practice: TopicPractice = {
       guideRef: "wave-model-graphs",
       strategy: "String wave speed v = √(F_T/μ)",
       question:
-        "A string of linear mass density {{μ = 0.0050}} kg m⁻¹ is stretched to a tension of {{18}} N. Calculate the speed {{v}} of transverse waves on the string in m s⁻¹.",
+        "A string of linear mass density {{μ = 0.0050}} kg m⁻¹ is stretched to a tension of {{18}} N. Calculate the speed {{v}} of transverse waves on the string in m s⁻¹. (Wave speed on a stretched string: {{v = sqrt(F_T / μ)}}.)",
       answer: { type: "number", value: 60, tolerance: 0.2, display: "60 m s⁻¹" },
       traps: [
         {
@@ -272,11 +272,11 @@ export const practice: TopicPractice = {
             "Oscillatory motion in which the acceleration is directly proportional to the displacement from a fixed equilibrium position, and is always directed towards that equilibrium position (opposite in direction to displacement, {{a = -ω^2 x}}).",
           markScheme: [
             {
-              point: "Acceleration is directly proportional to displacement from a fixed equilibrium position.",
+              point: "Acceleration (accept: restoring force) is directly proportional to displacement from a fixed equilibrium position.",
               keywords: ["proportional", "directly proportional"],
             },
             {
-              point: "Acceleration is always directed towards the equilibrium position (opposite to displacement).",
+              point: "Acceleration (accept: restoring force) is always directed towards the equilibrium position (opposite to displacement).",
               keywords: ["towards", "opposite", "fixed point", "equilibrium"],
             },
           ],
@@ -405,7 +405,7 @@ export const practice: TopicPractice = {
           strategy: "Qualitative kinematics and energy exchange across a half-cycle",
           marks: 4,
           question:
-            "Describe how the kinetic energy, potential energy, velocity, and acceleration of an undamped horizontal mass–spring oscillator change as the mass moves from maximum positive extension ({{+x_0}}) through equilibrium ({{0}}) to maximum compression ({{-x_0}}).",
+            "Describe how the kinetic energy, potential energy, velocity, and acceleration of an undamped horizontal mass–spring oscillator change as the mass moves from maximum positive extension ({{+x_0}}) through equilibrium ({{0}}) to maximum compression ({{-x_0}}), and state what happens to its total mechanical energy.",
           hints: [
             "Break the motion into three landmarks: at {{+x_0}}, at {{x = 0}}, and at {{-x_0}}.",
             "Track both the energy transfer between {{E_p}} and {{E_k}} and the directions of {{v}} and {{a}}.",
@@ -495,7 +495,7 @@ export const practice: TopicPractice = {
           guideRef: "wave-model-graphs",
           strategy: "Rearranging string speed formula for tension",
           question:
-            "A violin string of length {{0.60}} m has mass {{1.5}} g and carries transverse waves at speed {{180}} m s⁻¹. Calculate the tension {{F_T}} in the string in newtons.",
+            "A violin string of length {{0.60}} m has mass {{1.5}} g and carries transverse waves at speed {{180}} m s⁻¹. Calculate the tension {{F_T}} in the string in newtons. (Wave speed on a stretched string: {{v = sqrt(F_T / μ)}}, where {{μ}} is the mass per unit length.)",
           answer: { type: "number", value: 81, tolerance: 0.5, display: "81 N" },
           traps: [
             {
@@ -681,11 +681,11 @@ export const practice: TopicPractice = {
               keywords: ["power per unit area", "p/a", "inversely proportional"],
             },
             {
-              point: "Assumption 1: source radiates uniformly in all directions / negligible physical size.",
+              point: "One valid assumption, e.g. the source radiates uniformly in all directions; OR the source is small enough to count as a point; OR the medium does not absorb or scatter the wave.",
               keywords: ["uniformly in all directions", "all directions", "negligible size", "isotropic"],
             },
             {
-              point: "Assumption 2: no absorption / scattering / energy loss in the medium.",
+              point: "A second, different valid assumption, e.g. no absorption / scattering / energy loss in the medium (or whichever of the ideas above has not been used yet).",
               keywords: ["non-absorbing", "no absorption", "dissipated", "no energy"],
             },
             {
@@ -1022,7 +1022,7 @@ export const practice: TopicPractice = {
           guideRef: "wave-model-graphs",
           strategy: "Scaling string wave speed v ∝ √F_T",
           question:
-            "A harp string of length {{1.20}} m and mass {{6.0}} g carries transverse waves at {{120}} m s⁻¹. If the tension on this same string is multiplied by {{2.25}}, calculate the new wave speed in m s⁻¹.",
+            "A harp string of length {{1.20}} m and mass {{6.0}} g carries transverse waves at {{120}} m s⁻¹. If the tension on this same string is multiplied by {{2.25}}, calculate the new wave speed in m s⁻¹. (Wave speed on a stretched string: {{v = sqrt(F_T / μ)}}, where {{μ}} is the mass per unit length.)",
           answer: { type: "number", value: 180, tolerance: 0.5, display: "180 m s⁻¹" },
           traps: [
             {
@@ -1347,7 +1347,7 @@ export const practice: TopicPractice = {
       guideRef: "wave-model-graphs",
       strategy: "Comparing wave speed v with max particle SHM speed v_y,max",
       question:
-        "A sinusoidal transverse wave of amplitude {{A = 0.025}} m and frequency {{f = 40}} Hz travels along a string of linear mass density {{μ = 0.0040}} kg m⁻¹ held at tension {{F_T = 40}} N. Calculate the ratio {{v / v_max}} of the wave speed to the maximum transverse particle speed (give your answer to 1 decimal place).",
+        "A sinusoidal transverse wave of amplitude {{A = 0.025}} m and frequency {{f = 40}} Hz travels along a string of linear mass density {{μ = 0.0040}} kg m⁻¹ held at tension {{F_T = 40}} N. Calculate the ratio {{v / v_max}} of the wave speed to the maximum transverse particle speed (give your answer to 1 decimal place). (Wave speed on a stretched string: {{v = sqrt(F_T / μ)}}.)",
       answer: { type: "number", value: 15.9, tolerance: 0.15, display: "15.9" },
       hints: [
         "First find the wave propagation speed along the string: {{v = sqrt(F_T / μ)}}.",
@@ -1390,20 +1390,20 @@ export const practice: TopicPractice = {
       id: "c1-shm-waves-ch-q07",
       kind: "written",
       difficulty: "challenge",
-      level: "HL",
+      level: "SL",
       commandTerm: "Deduce",
-      guideRef: "shm-equations-hl",
+      guideRef: "shm-foundations",
       strategy: "Combining Newton's 2nd law with SHM maximum acceleration",
       marks: 5,
       question:
-        "A small block of mass {{m}} sits on top of a horizontal platform executing **vertical** SHM of frequency {{f}} and amplitude {{x_0}}. (a) Identify the vertical forces on the block at the highest point of oscillation and write an expression for the normal contact force {{F_N}}. (b) Deduce the maximum amplitude {{x_0,max}} before the block loses contact with the platform, and evaluate {{x_0,max}} for {{f = 2.5}} Hz (take {{g = 9.8}} m s⁻²).",
+        "A small block of mass {{m}} sits on top of a horizontal platform executing **vertical** SHM of frequency {{f}} and amplitude {{x_0}}. (a) Identify the vertical forces on the block at the highest point of oscillation and write an expression for the normal contact force {{F_N}}. (b) Deduce the maximum amplitude {{x_(0,max)}} before the block loses contact with the platform, and evaluate {{x_(0,max)}} for {{f = 2.5}} Hz (take {{g = 9.8}} m s⁻²).",
       hints: [
         "At the top ({{x = +x_0}}), the acceleration points **downwards** with magnitude {{ω^2 x_0}}.",
         "Write Newton's second law downwards: {{mg - F_N = m a}}.",
-        "The block just begins to lift off when {{F_N = 0}}, giving {{ω^2 x_0,max = g}}.",
+        "The block just begins to lift off when {{F_N = 0}}, giving {{ω^2 x_(0,max) = g}}.",
       ],
       modelAnswer:
-        "(a) At the top turning point, two vertical forces act on the block: weight {{mg}} downwards and normal reaction {{F_N}} upwards. Since the platform accelerates downwards at {{a = ω^2 x_0}}, Newton's second law gives {{mg - F_N = m ω^2 x_0}}, so {{F_N = m(g - ω^2 x_0)}}. (b) Loss of contact first happens when {{F_N}} drops to zero, requiring {{ω^2 x_0,max = g}}, so {{x_0,max = g / ω^2 = g / (4π^2 f^2)}}. Substituting {{g = 9.8}} m s⁻² and {{f = 2.5}} Hz gives {{x_0,max = 9.8 / (4π^2 * 6.25) = 9.8 / (25π^2) ≈ 0.040}} m ({{4.0}} cm).",
+        "(a) At the top turning point, two vertical forces act on the block: weight {{mg}} downwards and normal reaction {{F_N}} upwards. Since the platform accelerates downwards at {{a = ω^2 x_0}}, Newton's second law gives {{mg - F_N = m ω^2 x_0}}, so {{F_N = m(g - ω^2 x_0)}}. (b) Loss of contact first happens when {{F_N}} drops to zero, requiring {{ω^2 x_(0,max) = g}}, so {{x_(0,max) = g / ω^2 = g / (4π^2 f^2)}}. Substituting {{g = 9.8}} m s⁻² and {{f = 2.5}} Hz gives {{x_(0,max) = 9.8 / (4π^2 * 6.25) = 9.8 / (25π^2) ≈ 0.040}} m ({{4.0}} cm).",
       markScheme: [
         {
           point: "Identifies downward weight mg and upward normal reaction F_N at the top point.",
@@ -1447,7 +1447,7 @@ export const practice: TopicPractice = {
         {
           band: "5",
           marks: [5, 5],
-          descriptor: "Complete, exam-standard HL derivation and numerical evaluation to 0.040 m (4.0 cm).",
+          descriptor: "Complete, exam-standard derivation and numerical evaluation to 0.040 m (4.0 cm).",
           indicators: ["All five mark points clearly demonstrated with correct units."],
         },
       ],
@@ -1462,7 +1462,7 @@ export const practice: TopicPractice = {
       strategy: "Equating inverse-square intensities between and beyond two sources",
       marks: 5,
       question:
-        "Two isotropic point radio transmitters A ({{P_A = 16}} W) and B ({{P_B = 4.0}} W) are placed {{120}} m apart along a straight road. (a) Calculate the exact distance {{x}} from A (between A and B) where both signals have equal intensity, and locate the **second** point along the road outside segment AB where intensities are also equal. (b) State how the wave amplitudes compare at these points, assuming identical broadcast frequencies.",
+        "Two isotropic point radio transmitters A ({{P_A = 16}} W) and B ({{P_B = 4.0}} W) are placed {{120}} m apart along a straight road. (a) Calculate the exact distance {{x}} from A (between A and B) where both signals have equal intensity, and locate the **second** point along the road outside segment AB where intensities are also equal. (b) State how the amplitude of the wave from A compares with that of the wave from B at each of these points, assuming identical broadcast frequencies.",
       hints: [
         "Set {{P_A / (4π x^2) = P_B / (4π (120 - x)^2)}} and take the positive square root of both sides.",
         "For the external point beyond weaker transmitter B, use distance {{x - 120}} from B.",

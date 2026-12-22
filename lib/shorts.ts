@@ -653,7 +653,7 @@ export const SHORTS: ShortClip[] = [
     "durationSec": 22,
     "youtubeId": "xYgWMREM8dc",
     "captions": [],
-    "level": "SL"
+    "level": "HL"
   },
   {
     "id": "e1-atom-quantum-s2",
@@ -672,7 +672,7 @@ export const SHORTS: ShortClip[] = [
     "durationSec": 69,
     "youtubeId": "RVsipUOBkOY",
     "captions": [],
-    "level": "SL"
+    "level": "HL"
   },
   {
     "id": "e1-atom-quantum-s3",

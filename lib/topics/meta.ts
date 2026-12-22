@@ -253,8 +253,8 @@ export const TOPIC_META: TopicMeta[] = [
       },
       {
         id: "doppler-effect-sl-hl",
-        heading: "C.5 Doppler Effect: Wavefronts, Redshift & Quantitative Equations",
-        level: "HL",
+        heading: "C.5 Doppler Effect: Wavefronts & Redshift, plus Sound Equations [HL]",
+        level: "SL",
         covers: "SL core: qualitative wavefront compression/stretching & astronomical EM Doppler shift Δf/f ≈ Δλ/λ ≈ v/c (cosmological redshift). HL extension: quantitative sound Doppler equations for moving source f' = f v/(v ∓ u_s) and moving observer f' = f (v ± u_o)/v.",
       },
     ],

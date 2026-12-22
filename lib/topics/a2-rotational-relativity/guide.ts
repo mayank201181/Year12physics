@@ -66,37 +66,40 @@ For an extended rigid body to remain completely at rest (or move with constant l
 
 1. **Translational equilibrium:** {{ΣF_x = 0}} and {{ΣF_y = 0}}
 2. **Rotational equilibrium:** {{Στ = 0}} about **any** chosen axis (taking anticlockwise as positive and clockwise as negative, or balancing clockwise and anticlockwise torques).`,
-      diagram: `<svg viewBox="0 0 520 230" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram comparing single lever-arm torque τ = Fr sin θ about a pivot and a pure couple τ = Fd">
+      diagram: `<svg viewBox="0 0 520 230" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Left: a force F acts on a beam at distance r from pivot P, at angle θ to r. The perpendicular lever arm d⊥ = r sin θ runs from P and meets the line of action of F at a right angle. Right: a pure couple of two equal, opposite forces a distance d apart, τ = Fd">
   <rect x="0" y="0" width="520" height="230" fill="#ffffff" rx="10"/>
   <!-- Left panel: Lever arm torque -->
   <rect x="10" y="10" width="275" height="210" fill="#f8fafc" stroke="#cbd5e1" rx="8"/>
   <text x="148" y="30" font-size="13" font-weight="700" text-anchor="middle" fill="#1e293b">1. Torque about Pivot P: τ = Fr sin θ</text>
   <!-- Beam -->
-  <rect x="44" y="146" width="175" height="12" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8" rx="3"/>
+  <rect x="44" y="112" width="178" height="12" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8" rx="3"/>
   <!-- Pivot triangle -->
-  <polygon points="44,158 34,178 54,178" fill="#64748b"/>
-  <circle cx="44" cy="152" r="4.5" fill="#1e293b"/>
-  <text x="44" y="194" font-size="11" font-weight="700" text-anchor="middle" fill="#1e293b">Pivot P</text>
-  <!-- Position vector r -->
-  <line x1="48" y1="168" x2="205" y2="168" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="4 3"/>
-  <text x="128" y="182" font-size="11" font-weight="700" text-anchor="middle" fill="#2563eb">r (lever distance)</text>
-  <!-- Line of action extended -->
-  <line x1="125" y1="208" x2="255" y2="56" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4 4"/>
-  <!-- Perpendicular lever arm d_perp -->
-  <line x1="44" y1="152" x2="145" y2="184" stroke="#059669" stroke-width="2"/>
-  <text x="90" y="198" font-size="10.5" font-weight="700" fill="#059669">d⊥ = r sin θ</text>
+  <polygon points="44,124 34,144 54,144" fill="#64748b"/>
+  <text x="44" y="158" font-size="11" font-weight="700" text-anchor="middle" fill="#1e293b">Pivot P</text>
+  <!-- Distance r from P to the point where F acts -->
+  <line x1="44" y1="98" x2="200" y2="98" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <line x1="44" y1="93" x2="44" y2="103" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="118" y="91" font-size="11" font-weight="700" text-anchor="middle" fill="#2563eb">r (P to where F acts)</text>
+  <!-- Line of action: the line that F lies along, extended both ways -->
+  <line x1="153" y1="199.4" x2="245" y2="40.1" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="4 4"/>
+  <text x="171" y="195.5" font-size="10" font-weight="600" fill="#64748b">line of action of F</text>
+  <!-- Perpendicular lever arm d_perp, meeting the line of action at 90 degrees -->
+  <line x1="44" y1="118" x2="161" y2="185.5" stroke="#059669" stroke-width="2.2"/>
+  <polyline points="165,178.6 158.1,174.6 154.1,181.5" fill="none" stroke="#059669" stroke-width="1.4"/>
+  <text x="66" y="188" font-size="10.5" font-weight="700" fill="#059669">d⊥ = r sin θ</text>
+  <circle cx="44" cy="118" r="4.5" fill="#1e293b"/>
   <!-- Force vector F -->
-  <line x1="205" y1="146" x2="250" y2="62" stroke="#dc2626" stroke-width="3"/>
-  <polygon points="250,62 241,70 250,74" fill="#dc2626"/>
-  <text x="256" y="70" font-size="12" font-weight="800" fill="#dc2626">F</text>
-  <!-- F sin theta component -->
-  <line x1="205" y1="146" x2="205" y2="62" stroke="#7c3aed" stroke-width="2" stroke-dasharray="4 3"/>
-  <polygon points="205,62 200,72 210,72" fill="#7c3aed"/>
-  <text x="198" y="75" font-size="10.5" font-weight="700" text-anchor="end" fill="#7c3aed">F sin θ</text>
-  <!-- Horizontal reference and angle arc -->
-  <line x1="205" y1="146" x2="262" y2="146" stroke="#64748b" stroke-width="1.2" stroke-dasharray="3 3"/>
-  <path d="M 232 146 A 27 27 0 0 0 218 122" fill="none" stroke="#d97706" stroke-width="2"/>
-  <text x="236" y="135" font-size="11" font-weight="700" fill="#d97706">θ</text>
+  <line x1="200" y1="118" x2="237" y2="53.9" stroke="#dc2626" stroke-width="3"/>
+  <polygon points="240,48.7 238.8,60.7 230.2,55.7" fill="#dc2626"/>
+  <text x="248" y="60.7" font-size="12" font-weight="800" fill="#dc2626">F</text>
+  <!-- F sin theta component (perpendicular to r) -->
+  <line x1="200" y1="118" x2="200" y2="54.7" stroke="#7c3aed" stroke-width="2" stroke-dasharray="4 3"/>
+  <polygon points="200,48.7 195,58.7 205,58.7" fill="#7c3aed"/>
+  <text x="193" y="60.7" font-size="10.5" font-weight="700" text-anchor="end" fill="#7c3aed">F sin θ</text>
+  <!-- r extended, and the angle between r and F -->
+  <line x1="222" y1="118" x2="266" y2="118" stroke="#64748b" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <path d="M 226 118 A 26 26 0 0 0 213 95.5" fill="none" stroke="#d97706" stroke-width="2"/>
+  <text x="229" y="105" font-size="11" font-weight="700" fill="#d97706">θ</text>
   <!-- Right panel: Couple -->
   <rect x="295" y="10" width="215" height="210" fill="#f8fafc" stroke="#cbd5e1" rx="8"/>
   <text x="402" y="30" font-size="13" font-weight="700" text-anchor="middle" fill="#1e293b">2. Pure Couple: τ = Fd</text>
@@ -136,9 +139,9 @@ For an extended rigid body to remain completely at rest (or move with constant l
           yourTurn: {
             question:
               "A mechanic pulls on a spanner of length {{0.35 m}} with a force of {{40 N}} at an angle of {{30°}} to the handle. Calculate the magnitude of the torque about the nut, in N m.",
-            answer: { type: "number", value: 7, display: "7 N m" },
+            answer: { type: "number", value: 7, display: "7.0 N m" },
             solution:
-              "{{τ = F r sin θ = 40 * 0.35 * sin(30°) = 40 * 0.35 * 0.5 = 7 N m}}.",
+              "{{τ = F r sin θ = 40 * 0.35 * sin(30°) = 40 * 0.35 * 0.5 = 7.0 N m}}.",
           },
         },
         {
@@ -226,7 +229,7 @@ A spinning body stores **rotational kinetic energy**:
 
 {{E_(k,rot) = (1/2)Iω^2 = L^2 / (2I)}}
 
-Look closely at {{L^2 / (2I)}}: if an ice skater pulls her arms inward with zero external torque, {{L}} is constant while {{I}} **decreases**, so {{E_(k,rot)}} **increases**! That extra energy comes from internal chemical work done by her muscles pulling mass inward.
+Look closely at {{L^2 / (2I)}}: if an ice skater pulls her arms inward with zero external torque, {{L}} is constant while {{I}} **decreases**, so {{E_(k,rot)}} **increases**! That extra energy comes from work done by her muscles (using stored chemical energy) as they pull mass inward.
 
 For a round body of radius {{R}} **rolling without slipping**, the contact point with the ground is instantaneously at rest, giving the no-slip constraints {{v = Rω}} and {{a = Rα}}. Its total kinetic energy splits between translation of the centre of mass and rotation about the centre of mass:
 
@@ -243,24 +246,24 @@ Notice that **mass {{m}} and radius {{R}} cancel completely**—only the mass di
   <rect x="10" y="10" width="245" height="215" fill="#f8fafc" stroke="#cbd5e1" rx="8"/>
   <text x="132" y="29" font-size="12.5" font-weight="700" text-anchor="middle" fill="#1e293b">Rolling Without Slipping (v = Rω)</text>
   <!-- Incline triangle -->
-  <polygon points="32,195 235,195 32,75" fill="#e2e8f0" stroke="#64748b" stroke-width="1.8"/>
+  <polygon points="46,195 246,195 46,84" fill="#e2e8f0" stroke="#64748b" stroke-width="1.8"/>
   <!-- Height marker -->
-  <line x1="22" y1="75" x2="22" y2="195" stroke="#059669" stroke-width="1.8"/>
-  <line x1="17" y1="75" x2="27" y2="75" stroke="#059669" stroke-width="1.8"/>
-  <line x1="17" y1="195" x2="27" y2="195" stroke="#059669" stroke-width="1.8"/>
-  <text x="16" y="140" font-size="11" font-weight="700" fill="#059669" text-anchor="end">h</text>
+  <line x1="34" y1="84" x2="34" y2="195" stroke="#059669" stroke-width="1.8"/>
+  <line x1="29" y1="84" x2="39" y2="84" stroke="#059669" stroke-width="1.8"/>
+  <line x1="29" y1="195" x2="39" y2="195" stroke="#059669" stroke-width="1.8"/>
+  <text x="23" y="143" font-size="11" font-weight="700" fill="#059669" text-anchor="middle">h</text>
   <!-- Hoop (behind) -->
-  <circle cx="96" cy="95" r="19" fill="none" stroke="#dc2626" stroke-width="4.5"/>
-  <circle cx="96" cy="95" r="2.5" fill="#dc2626"/>
-  <text x="118" y="80" font-size="10.5" font-weight="700" fill="#dc2626">Hoop (slower)</text>
+  <circle cx="111" cy="94.7" r="19" fill="none" stroke="#dc2626" stroke-width="4.5"/>
+  <circle cx="111" cy="94.7" r="2.5" fill="#dc2626"/>
+  <text x="137" y="80" font-size="10.5" font-weight="700" fill="#dc2626">Hoop (slower)</text>
   <!-- Solid cylinder (ahead) -->
-  <circle cx="166" cy="136" r="19" fill="#93c5fd" stroke="#2563eb" stroke-width="2.5"/>
-  <circle cx="166" cy="136" r="2.5" fill="#1e293b"/>
-  <text x="188" y="124" font-size="10.5" font-weight="700" fill="#2563eb">Cylinder (faster)</text>
-  <!-- Friction arrow at contact -->
-  <line x1="156" y1="152" x2="132" y2="138" stroke="#d97706" stroke-width="2.2"/>
-  <polygon points="132,138 141,139 137,146" fill="#d97706"/>
-  <text x="128" y="160" font-size="10" font-weight="700" fill="#d97706">f_s (static)</text>
+  <circle cx="183.9" cy="136.4" r="19" fill="#93c5fd" stroke="#2563eb" stroke-width="2.5"/>
+  <circle cx="183.9" cy="136.4" r="2.5" fill="#1e293b"/>
+  <text x="250" y="109" font-size="10.5" font-weight="700" text-anchor="end" fill="#2563eb">Cylinder (faster)</text>
+  <!-- Static friction on the cylinder at the contact point, up the slope -->
+  <line x1="172.2" y1="157.5" x2="152.1" y2="146.3" stroke="#d97706" stroke-width="2.4"/>
+  <polygon points="147.7,143.9 157.5,144.8 153.6,151.8" fill="#d97706"/>
+  <text x="106" y="172" font-size="10.5" font-weight="700" fill="#b45309">f<tspan dy="3" font-size="8">s</tspan><tspan dy="-3"> (static)</tspan></text>
   <text x="132" y="213" font-size="10.5" font-weight="600" text-anchor="middle" fill="#475569">Static friction gives τ, does zero work!</text>
 
   <!-- Right side: Energy bars -->
@@ -285,9 +288,9 @@ Notice that **mass {{m}} and radius {{R}} cancel completely**—only the mass di
 
   <!-- Legend -->
   <rect x="282" y="192" width="12" height="12" fill="#3b82f6" rx="2"/>
-  <text x="298" y="202" font-size="10" font-weight="600" fill="#334155">E_k,trans = ½mv²</text>
+  <text x="298" y="202" font-size="10" font-weight="600" fill="#334155">E<tspan dy="3" font-size="7.5">k,trans</tspan><tspan dy="-3"> = ½mv²</tspan></text>
   <rect x="394" y="192" width="12" height="12" fill="#f97316" rx="2"/>
-  <text x="410" y="202" font-size="10" font-weight="600" fill="#334155">E_k,rot = ½Iω²</text>
+  <text x="410" y="202" font-size="10" font-weight="600" fill="#334155">E<tspan dy="3" font-size="7.5">k,rot</tspan><tspan dy="-3"> = ½Iω²</tspan></text>
 </svg>`,
       diagramCaption:
         "A thin hoop puts 50% of its mgh into rotational kinetic energy, whereas a solid cylinder puts only 33.3% into rotation—so the solid cylinder translates faster and wins the race regardless of mass or radius.",
@@ -307,7 +310,7 @@ Notice that **mass {{m}} and radius {{R}} cancel completely**—only the mass di
           yourTurn: {
             question:
               "A freely spinning turntable with moment of inertia {{0.40 kg m^2}} rotates at {{6.0 rad s^(-1)}}. A piece of clay drops vertically onto it, raising the total moment of inertia to {{0.60 kg m^2}}. Calculate the new angular speed in rad s⁻¹.",
-            answer: { type: "number", value: 4, display: "4 rad s⁻¹" },
+            answer: { type: "number", value: 4, display: "4.0 rad s⁻¹" },
             solution:
               "{{I_1 ω_1 = I_2 ω_2}} ⇒ {{0.40 * 6.0 = 0.60 * ω_2}} ⇒ {{ω_2 = 2.4 / 0.60 = 4.0 rad s^(-1)}}.",
           },
@@ -397,7 +400,7 @@ The **proper time interval** {{Δt_0}} between two events is the time measured i
 
 {{Δt = γ Δt_0}}
 
-**"Moving clocks run slow."** Proper time is always the **shortest** possible time interval between two timelike-separated events.
+**"Moving clocks run slow."** Proper time is always the **shortest** time interval that any inertial frame measures between two timelike-separated events.
 
 ### Length Contraction & Proper Length {{L_0}}
 
@@ -568,70 +571,61 @@ A **Minkowski diagram** plots position {{x}} horizontally and **{{ct}}** vertica
   2. The **{{x'}}-axis** is the line of {{t' = 0}} ({{ct = (v/c)x}}), tilted anticlockwise from {{x}} by the **same angle** {{θ = tan^(-1)(v/c)}}.
 - Both axes close symmetrically like scissors toward the 45° light cone as {{v → c}}.
 - **Reading coordinates & simultaneity:** Lines of constant {{t'}} (simultaneous events in {{S'}}) run **parallel to the {{x'}}-axis**; lines of constant {{x'}} run **parallel to the {{ct'}}-axis**.`,
-      diagram: `<svg viewBox="0 0 520 265" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Minkowski spacetime diagram showing S axes (x, ct), tilted S' axes (x', ct') at angle θ = tan⁻¹(v/c), 45 degree light cone, and lines of simultaneity">
+      diagram: `<svg viewBox="0 0 520 265" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Minkowski spacetime diagram drawn for v = 0.50c with equal scales on x and ct: S axes (x, ct), S' axes (x', ct') both tilted inward by θ = tan⁻¹(v/c), the 45 degree light cone, and events A and B that are simultaneous in S. Lines through A and B parallel to x' meet the ct' axis higher for A and lower for B, so B happens first in S'">
   <rect x="0" y="0" width="520" height="265" fill="#ffffff" rx="10"/>
-  <!-- Grid background -->
-  <g stroke="#e2e8f0" stroke-width="1">
-    <line x1="60" y1="30" x2="60" y2="235"/><line x1="110" y1="30" x2="110" y2="235"/>
-    <line x1="160" y1="30" x2="160" y2="235"/><line x1="210" y1="30" x2="210" y2="235"/>
-    <line x1="260" y1="30" x2="260" y2="235"/><line x1="310" y1="30" x2="310" y2="235"/>
-    <line x1="30" y1="45" x2="330" y2="45"/><line x1="30" y1="95" x2="330" y2="95"/>
-    <line x1="30" y1="145" x2="330" y2="145"/><line x1="30" y1="195" x2="330" y2="195"/>
-  </g>
-  <!-- Origin at (110, 195), scale: 100px = 2 units -->
+  <!-- Grid: 50 px = 1 unit on BOTH axes, origin at (110, 195) -->
+  <g stroke="#e2e8f0" stroke-width="1"><line x1="60" y1="30" x2="60" y2="235"/><line x1="110" y1="30" x2="110" y2="235"/><line x1="160" y1="30" x2="160" y2="235"/><line x1="210" y1="30" x2="210" y2="235"/><line x1="260" y1="30" x2="260" y2="235"/><line x1="310" y1="30" x2="310" y2="235"/><line x1="30" y1="45" x2="330" y2="45"/><line x1="30" y1="95" x2="330" y2="95"/><line x1="30" y1="145" x2="330" y2="145"/></g>
   <!-- Light cone 45 deg -->
-  <line x1="110" y1="195" x2="290" y2="15" stroke="#f59e0b" stroke-width="2.2" stroke-dasharray="6 4"/>
+  <line x1="110" y1="195" x2="285" y2="20" stroke="#f59e0b" stroke-width="2.2" stroke-dasharray="6 4"/>
   <line x1="110" y1="195" x2="30" y2="115" stroke="#f59e0b" stroke-width="1.8" stroke-dasharray="6 4"/>
-  <text x="292" y="25" font-size="11" font-weight="700" fill="#b45309">Light cone (x = ct, 45°)</text>
-
-  <!-- S axes (x and ct) -->
-  <line x1="30" y1="195" x2="325" y2="195" stroke="#1e293b" stroke-width="2.2"/>
+  <text x="291" y="24" font-size="11" font-weight="700" fill="#b45309">Light cone</text>
+  <text x="291" y="38" font-size="10.5" font-weight="700" fill="#b45309">x = ct (45°)</text>
+  <!-- S axes -->
+  <line x1="30" y1="195" x2="318" y2="195" stroke="#1e293b" stroke-width="2.2"/>
   <polygon points="325,195 316,190 316,200" fill="#1e293b"/>
   <text x="330" y="199" font-size="13" font-weight="800" fill="#1e293b">x</text>
-
-  <line x1="110" y1="235" x2="110" y2="20" stroke="#1e293b" stroke-width="2.2"/>
+  <line x1="110" y1="235" x2="110" y2="27" stroke="#1e293b" stroke-width="2.2"/>
   <polygon points="110,20 105,29 115,29" fill="#1e293b"/>
-  <text x="103" y="20" font-size="13" font-weight="800" text-anchor="end" fill="#1e293b">ct</text>
-
-  <!-- S' axes for v = 0.5c: ct' has dx/dct = 0.5, x' has dct/dx = 0.5 -->
-  <!-- ct' from (110,195) to (110+85, 195-170) = (195, 25) -->
-  <line x1="95" y1="225" x2="195" y2="25" stroke="#2563eb" stroke-width="2.4"/>
-  <polygon points="195,25 186,31 195,35" fill="#2563eb"/>
-  <text x="200" y="34" font-size="13" font-weight="800" fill="#2563eb">ct′</text>
-
-  <!-- x' from (110,195) to (110+190, 195-95) = (300, 100) -->
-  <line x1="50" y1="225" x2="300" y2="100" stroke="#2563eb" stroke-width="2.4"/>
-  <polygon points="300,100 290,100 294,108" fill="#2563eb"/>
-  <text x="305" y="101" font-size="13" font-weight="800" fill="#2563eb">x′</text>
-
-  <!-- Angle arcs θ -->
-  <path d="M 110 135 A 60 60 0 0 1 137 141" fill="none" stroke="#7c3aed" stroke-width="2"/>
-  <text x="124" y="131" font-size="11" font-weight="700" fill="#7c3aed">θ</text>
-  <path d="M 175 195 A 65 65 0 0 0 168 166" fill="none" stroke="#7c3aed" stroke-width="2"/>
-  <text x="178" y="182" font-size="11" font-weight="700" fill="#7c3aed">θ</text>
-
-  <!-- Simultaneous events A and B in S (same horizontal line ct = 95) -->
-  <line x1="110" y1="125" x2="265" y2="125" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="3 3"/>
-  <!-- Line of simultaneity in S' through B parallel to x' -->
-  <line x1="145" y1="165" x2="275" y2="100" stroke="#059669" stroke-width="1.6" stroke-dasharray="4 3"/>
-  <circle cx="155" cy="125" r="4.5" fill="#dc2626"/>
-  <text x="150" y="116" font-size="11" font-weight="800" fill="#dc2626">A</text>
-  <circle cx="225" cy="125" r="4.5" fill="#dc2626"/>
-  <text x="231" y="118" font-size="11" font-weight="800" fill="#dc2626">B</text>
-
+  <text x="103" y="24" font-size="13" font-weight="800" text-anchor="end" fill="#1e293b">ct</text>
+  <!-- S' axes for v = 0.5c: ct' is x = 0.5ct, x' is ct = 0.5x -->
+  <line x1="95" y1="225" x2="192" y2="31" stroke="#2563eb" stroke-width="2.4"/>
+  <polygon points="195,25 195,36.2 186.1,31.7" fill="#2563eb"/>
+  <text x="201" y="34" font-size="13" font-weight="800" fill="#2563eb">ct′</text>
+  <line x1="50" y1="225" x2="294" y2="103" stroke="#2563eb" stroke-width="2.4"/>
+  <polygon points="300,100 293.3,108.9 288.8,100" fill="#2563eb"/>
+  <text x="305" y="102" font-size="13" font-weight="800" fill="#2563eb">x′</text>
+  <!-- Equal tilt angles θ -->
+  <path d="M 110 157 A 38 38 0 0 1 127 161" fill="none" stroke="#7c3aed" stroke-width="2"/>
+  <text x="117" y="152" font-size="11" font-weight="700" text-anchor="middle" fill="#7c3aed">θ</text>
+  <path d="M 175 195 A 65 65 0 0 0 168.1 165.9" fill="none" stroke="#7c3aed" stroke-width="2"/>
+  <text x="179" y="183" font-size="11" font-weight="700" fill="#7c3aed">θ</text>
+  <!-- A and B: same ct in S -->
+  <line x1="110" y1="85" x2="262.5" y2="85" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="3 3"/>
+  <!-- Lines of simultaneity in S' through A and through B, parallel to x', back to ct' -->
+  <line x1="122.5" y1="93.7" x2="173.3" y2="68.3" stroke="#059669" stroke-width="1.8" stroke-dasharray="5 3"/>
+  <line x1="140" y1="135" x2="267.5" y2="71.2" stroke="#059669" stroke-width="1.8" stroke-dasharray="5 3"/>
+  <circle cx="173.3" cy="68.3" r="3.6" fill="#059669"/>
+  <text x="180.3" y="74.3" font-size="11" font-weight="700" fill="#059669">t′<tspan dy="2.5" font-size="8">A</tspan></text>
+  <circle cx="140" cy="135" r="3.6" fill="#059669"/>
+  <text x="134" y="133" font-size="11" font-weight="700" text-anchor="end" fill="#059669">t′<tspan dy="2.5" font-size="8">B</tspan></text>
+  <circle cx="140" cy="85" r="4.5" fill="#dc2626"/>
+  <text x="133" y="78" font-size="12" font-weight="800" text-anchor="middle" fill="#dc2626">A</text>
+  <circle cx="240" cy="85" r="4.5" fill="#dc2626"/>
+  <text x="246" y="100" font-size="12" font-weight="800" text-anchor="middle" fill="#dc2626">B</text>
   <!-- Explanatory key panel on right -->
-  <rect x="348" y="20" width="162" height="225" fill="#f8fafc" stroke="#cbd5e1" rx="8"/>
-  <text x="429" y="42" font-size="12" font-weight="800" text-anchor="middle" fill="#1e293b">Key Geometry</text>
-  <text x="358" y="66" font-size="10.5" font-weight="700" fill="#7c3aed">tan θ = v / c</text>
-  <text x="358" y="84" font-size="10" fill="#334155">• ct′ is worldline x′ = 0</text>
-  <text x="358" y="100" font-size="10" fill="#334155">• x′ is line t′ = 0</text>
-  <text x="358" y="122" font-size="10.5" font-weight="700" fill="#dc2626">Events A &amp; B:</text>
-  <text x="358" y="138" font-size="10" fill="#334155">Simultaneous in S</text>
-  <text x="358" y="152" font-size="10" fill="#334155">(same horizontal ct).</text>
-  <text x="358" y="174" font-size="10.5" font-weight="700" fill="#059669">In frame S′:</text>
-  <text x="358" y="190" font-size="10" fill="#334155">Parallel to x′ hits ct′</text>
-  <text x="358" y="204" font-size="10" fill="#334155">lower for B than A:</text>
-  <text x="358" y="220" font-size="10.5" font-weight="700" fill="#059669">B happens BEFORE A!</text>
+  <rect x="364" y="20" width="146" height="225" fill="#f8fafc" stroke="#cbd5e1" rx="8"/>
+  <text x="437" y="42" font-size="12" font-weight="800" text-anchor="middle" fill="#1e293b">Key Geometry</text>
+  <text x="373" y="64" font-size="10.5" font-weight="700" fill="#7c3aed">tan θ = v / c</text>
+  <text x="373" y="78" font-size="10" fill="#334155">(drawn for v = 0.50c)</text>
+  <text x="373" y="95" font-size="10" fill="#334155">• ct′ is worldline x′ = 0</text>
+  <text x="373" y="109" font-size="10" fill="#334155">• x′ is line t′ = 0</text>
+  <text x="373" y="131" font-size="10.5" font-weight="700" fill="#dc2626">Events A &amp; B:</text>
+  <text x="373" y="146" font-size="10" fill="#334155">Simultaneous in S</text>
+  <text x="373" y="159" font-size="10" fill="#334155">(same horizontal ct).</text>
+  <text x="373" y="181" font-size="10.5" font-weight="700" fill="#059669">In frame S′:</text>
+  <text x="373" y="196" font-size="10" fill="#334155">Lines parallel to x′ hit</text>
+  <text x="373" y="209" font-size="10" fill="#334155">ct′ lower for B than A:</text>
+  <text x="373" y="226" font-size="10.5" font-weight="700" fill="#059669">B happens BEFORE A!</text>
 </svg>`,
       diagramCaption:
         "In a Minkowski diagram, frame S' (moving at +v) has axes ct' and x' tilted symmetrically by θ = tan⁻¹(v/c) toward the 45° light cone. Events A and B are simultaneous in S, but B has a smaller t' coordinate so B occurs earlier in S'.",
@@ -884,25 +878,25 @@ A **Minkowski diagram** plots position {{x}} horizontally and **{{ct}}** vertica
         emoji: "⛸️",
         title: "Olympic Figure Skaters & Platform Divers",
         detail:
-          "By pulling arms and legs close to their spin axis, divers slash their moment of inertia {{I}} by a factor of 3–4, tripling or quadrupling their angular speed {{ω}} mid-air to complete triple somersaults before opening out to stop spinning just before entry.",
+          "By pulling arms and legs close to their spin axis, divers slash their moment of inertia {{I}} by a factor of 3–4, tripling or quadrupling their angular speed {{ω}} mid-air to complete triple somersaults before opening out to slow their spin just before entry.",
       },
       {
         emoji: "🌌",
-        title: "Millisecond Pulsars & Conservation of Angular Momentum",
+        title: "Pulsars & Conservation of Angular Momentum",
         detail:
-          "When a massive star collapses into a 20 km neutron star, its moment of inertia plummets by ten orders of magnitude, spinning it up to hundreds of revolutions per second purely by conservation of {{L = Iω}}.",
+          "When the core of a massive star collapses into a neutron star about 20 km across, its moment of inertia falls by a factor of tens of thousands, so conservation of {{L = Iω}} spins the newborn pulsar up to tens of revolutions per second (the Crab pulsar turns about 30 times a second). Millisecond pulsars, at hundreds of revolutions per second, were spun up later by gas falling in from a companion star, which exerts an external torque.",
       },
       {
         emoji: "⚡",
         title: "CERN LHC Particle Lifetimes",
         detail:
-          "Protons in the Large Hadron Collider reach {{0.999999991c}} ({{γ ≈ 7460}}). Unstable particles created in collisions live thousands of times longer in the lab frame, leaving measurable centimetre-long tracks in silicon detectors before decaying.",
+          "Protons in the Large Hadron Collider reach {{0.999999991c}} ({{γ ≈ 7460}}). Short-lived particles made in the collisions, such as B mesons, also move at close to {{c}}: they often live ten or more times longer in the lab frame, so they fly a few millimetres to about a centimetre before decaying, far enough for silicon detectors to pick out the decay point.",
       },
       {
         emoji: "🏎️",
-        title: "Flywheel Energy Storage & Formula 1 KERS",
+        title: "Flywheel Energy Storage & Racing-Car KERS",
         detail:
-          "High-speed carbon-fibre flywheels place mass near the outer rim (maximising {{I}}) and spin at tens of thousands of rpm to store megajoules of rotational kinetic energy {{(1/2)Iω^2}} for instant hybrid power recovery.",
+          "High-speed carbon-fibre flywheels place mass near the outer rim (maximising {{I}}) and spin at up to tens of thousands of rpm, storing rotational kinetic energy {{(1/2)Iω^2}} that can be released in seconds to steady a power grid or boost a hybrid racing car. A flywheel system developed by the Williams Formula 1 team was raced by Audi at Le Mans; Formula 1 cars themselves used batteries.",
       },
       {
         emoji: "🧲",
