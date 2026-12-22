@@ -412,7 +412,7 @@ In one period {{T}}, a wave profile advances by exactly one wavelength {{λ}}, g
 - **Wave speed {{v}}** is determined by the **medium** (stiffness/tension and inertia/density).
 - **Wavelength {{λ = v/f}}** adjusts automatically whenever {{v}} changes.
 
-For a transverse wave on a stretched string of tension {{F_T}} (often written {{T}} in tables) and linear mass density {{μ = m/L}} (mass per unit length in kg m⁻¹) the speed is as follows. This formula is **not in the IB data booklet**, so an exam question that needs it should give it to you:
+For a transverse wave on a stretched string of tension {{F_T}} (often written {{T}} in tables) and linear mass density {{μ = m/L}} (mass per unit length, in kg m⁻¹), the wave speed is given by the formula below. It is **not in the IB data booklet**, so an exam question that needs it should give it to you:
 
 {{v = sqrt(F_T / μ)}}
 

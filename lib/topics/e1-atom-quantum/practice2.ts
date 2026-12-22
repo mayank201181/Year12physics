@@ -6,7 +6,7 @@ export const morePapers: Paper[] = [
   // ===========================================================================
   {
     id: "e1-atom-quantum-p3",
-    title: "Written Paper 3",
+    title: "Written Set 3",
     level: "SL",
     questions: [
       {
@@ -291,7 +291,7 @@ export const morePapers: Paper[] = [
         markbands: [
           { band: "0", marks: [0, 0], descriptor: "Response does not reach a standard described by the descriptors below." },
           { band: "1–2", marks: [1, 2], descriptor: "Completes either the angular-momentum/speed part or the Balmer-γ calculation with an arithmetic or unit slip." },
-          { band: "3–4", marks: [3, 4], descriptor: "Accurate calculations of L₂ = 2.11 × 10⁻³⁴ J s, v₂ = 1.09 × 10⁶ m s⁻¹, and λ = 435 nm (violet visible)." },
+          { band: "3–4", marks: [3, 4], descriptor: "Accurate calculations of L₂ = 2.11 × 10⁻³⁴ J s, v₂ = 1.09 × 10⁶ m s⁻¹, and λ = 435 nm (visible, blue–violet)." },
         ],
         commonError:
           "Computing E₅ = −13.6 / 5 = −2.72 eV instead of dividing by 5² = 25, or forgetting to divide by 2π in L = nh/(2π).",
@@ -446,7 +446,7 @@ export const morePapers: Paper[] = [
   // ===========================================================================
   {
     id: "e1-atom-quantum-p4",
-    title: "Written Paper 4",
+    title: "Written Set 4",
     level: "HL",
     questions: [
       {

@@ -30,9 +30,9 @@ export const extras: TopicExtras = {
     },
     {
       title: "Singing Tube Open–Closed Pipe Lab",
-      emoji: "🍾",
+      emoji: "🧪",
       materials: [
-        "A tall, straight-sided tube closed at the bottom, such as a measuring cylinder or long test tube (not a bottle with a narrow neck: it resonates in a different way and will not fit the formula below)",
+        "A straight-sided tube closed at the bottom and at least 25 cm deep, such as a tall measuring cylinder (not a bottle with a narrow neck: it resonates in a different way and will not fit the formula below)",
         "Water, a ruler, and a free phone audio-spectrum app (such as Phyphox)",
       ],
       steps: [

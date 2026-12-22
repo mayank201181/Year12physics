@@ -1267,7 +1267,7 @@ export const mcqPapers: Paper[] = [
           "Why do space telescopes like Gaia extend parallax measurements far beyond ground-based limits?",
         ],
         explanation:
-          "At 100 pc, {{p = 1 / 100 = 0.01}} arcsec — a tiny angle, far smaller than the blurring (roughly 1 arcsec) caused by Earth's turbulent atmosphere, so it cannot be measured reliably from the ground. Space observatories such as ESA's Gaia (retired in 2025) work above the atmosphere and can measure much smaller parallaxes, so they reach much further.",
+          "At 100 pc, {{p = 1 / 100 = 0.01}} arcsec. Earth's turbulent atmosphere blurs each star's image by roughly 1 arcsec. Averaging many measurements reduces the effect, but shifts smaller than about 0.01 arcsec still cannot be measured reliably from the ground. Space observatories such as ESA's Gaia (retired in 2025) work above the atmosphere and can measure much smaller parallaxes, so they reach much further.",
       },
       {
         id: "e2-nuclear-stars-m3-q13",
@@ -1469,7 +1469,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "e2-nuclear-stars-m4",
-    title: "MCQ Paper 4 · Binding Energy, Decay & Reactors",
+    title: "MCQ Set 4 · Binding Energy, Decay & Reactors",
     level: "SL",
     questions: [
       {
@@ -1958,7 +1958,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "e2-nuclear-stars-m5",
-    title: "MCQ Paper 5 · Decay Kinetics, Reactors & Stars",
+    title: "MCQ Set 5 · Decay Kinetics, Reactors & Stars",
     level: "SL",
     questions: [
       {
@@ -2399,7 +2399,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "fusion-stars-hr",
         strategy: "Link endothermic synthesis beyond Fe-56 to Type II supernova energy",
         question:
-          "In which of these places are elements heavier than iron-56 (such as gold and uranium) synthesized?",
+          "In which of these situations are elements heavier than iron-56 (such as gold and uranium) synthesized?",
         options: [
           "Inside the steady main-sequence cores of Sun-like stars via the proton–proton chain.",
           "Inside cooling carbon–oxygen white dwarfs stabilized by electron degeneracy pressure.",
@@ -2447,7 +2447,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "e2-nuclear-stars-m6",
-    title: "MCQ Paper 6 · HL Synthesis & Astrophysics",
+    title: "MCQ Set 6 · HL Synthesis & Astrophysics",
     level: "HL",
     questions: [
       {

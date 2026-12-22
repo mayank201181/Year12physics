@@ -326,7 +326,7 @@ Never apply the small-angle approximation to a diffraction grating—angles rout
         "Single-slit first minimum is at {{θ = λ / b}} (**radians**); the central maximum has angular width {{2 λ / b}}—twice the width of any secondary maximum.",
         "In a modulated double-slit pattern, slit separation {{d}} sets the fine fringe spacing while slit width {{b}} sets the overarching diffraction envelope.",
         "Missing orders occur when {{d / b = n / m}}; increasing {{b}} narrows the envelope and leaves *fewer* fringes visible inside the central maximum.",
-        "For a diffraction grating, {{n λ = d sin θ}} with {{d = 1 / N}} ({{N}} = lines per metre); always use {{sin θ}} (never small-angle {{θ}}) and round {{d / λ}} **down** for {{n_max}}.",
+        "For a diffraction grating, {{n λ = d sin θ}} with {{d = 1 / (\"lines per metre\")}}; always use {{sin θ}} (never small-angle {{θ}}) and round {{d / λ}} **down** for {{n_max}}.",
         "Increasing the number of illuminated slits {{N}} keeps maxima at the same angles, makes them sharper, and boosts peak intensity as {{N^2}}.",
       ],
       whyItWorks:

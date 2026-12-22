@@ -151,7 +151,7 @@ export const practice: TopicPractice = {
       guideRef: "wave-model-graphs",
       strategy: "String wave speed v = √(F_T/μ)",
       question:
-        "A string of linear mass density {{μ = 0.0050}} kg m⁻¹ is stretched to a tension of {{18}} N. Calculate the speed {{v}} of transverse waves on the string in m s⁻¹. (Wave speed on a stretched string: {{v = sqrt(F_T / μ)}}.)",
+        "A string of linear mass density {{μ = 0.0050}} kg m⁻¹ is stretched to a tension of {{18}} N. Calculate the speed {{v}} of transverse waves on the string in m s⁻¹. (Wave speed on a stretched string: {{v = sqrt(F_T / μ)}}, where {{F_T}} is the tension.)",
       answer: { type: "number", value: 60, tolerance: 0.2, display: "60 m s⁻¹" },
       traps: [
         {
@@ -251,7 +251,7 @@ export const practice: TopicPractice = {
     // -------------------------------------------------------------------------
     {
       id: "c1-shm-waves-p1",
-      title: "Practice Paper 1 — Structured Core IB Questions (SL)",
+      title: "Written Set 1 — Structured Core IB Questions (SL)",
       level: "SL",
       questions: [
         {
@@ -403,7 +403,7 @@ export const practice: TopicPractice = {
           commandTerm: "Describe",
           guideRef: "shm-foundations",
           strategy: "Qualitative kinematics and energy exchange across a half-cycle",
-          marks: 4,
+          marks: 5,
           question:
             "Describe how the kinetic energy, potential energy, velocity, and acceleration of an undamped horizontal mass–spring oscillator change as the mass moves from maximum positive extension ({{+x_0}}) through equilibrium ({{0}}) to maximum compression ({{-x_0}}), and state what happens to its total mechanical energy.",
           hints: [
@@ -413,24 +413,7 @@ export const practice: TopicPractice = {
           ],
           modelAnswer:
             "At maximum positive extension, the block is momentarily stationary with zero kinetic energy, peak elastic potential energy, and maximum leftward acceleration. Travelling towards the midpoint, elastic potential energy converts into kinetic energy as speed rises and leftward acceleration diminishes. Passing through zero displacement, speed and kinetic energy peak while elastic potential energy and acceleration both vanish. Compressing the spring towards {{-x_0}}, kinetic energy transforms back into elastic potential energy while acceleration reverses rightwards, decelerating the block to rest at {{-x_0}}; throughout the entire journey, total mechanical energy stays strictly constant.",
-          markScheme: [
-            {
-              point: "At +x₀: momentarily at rest (E_k = 0), maximum elastic potential energy, maximum acceleration towards equilibrium.",
-              keywords: ["stationary", "rest", "elastic potential", "leftward"],
-            },
-            {
-              point: "Approaching x = 0: E_p converts into E_k as speed increases and acceleration magnitude decreases.",
-              keywords: ["converts", "transforms", "speed rises", "increases", "diminishes"],
-            },
-            {
-              point: "At x = 0: speed and E_k reach maximum while E_p and acceleration are zero.",
-              keywords: ["vanish", "zero displacement", "peak", "fastest"],
-            },
-            {
-              point: "Moving to −x₀: acceleration reverses direction, E_k converts back to E_p until rest at −x₀, with constant total mechanical energy.",
-              keywords: ["reverses", "decelerating", "constant", "conserved"],
-            },
-          ],
+          markScheme: [{"point":"At +x₀: momentarily at rest (E_k = 0), maximum elastic potential energy, maximum acceleration towards equilibrium.","keywords":["stationary","rest","elastic potential","leftward"]},{"point":"Approaching x = 0: E_p converts into E_k as speed increases and acceleration magnitude decreases.","keywords":["converts","transforms","speed rises","increases","diminishes"]},{"point":"At x = 0: speed and E_k reach maximum while E_p and acceleration are zero.","keywords":["vanish","zero displacement","peak","fastest"]},{"point":"Moving to −x₀: E_k converts back into E_p as the mass slows to rest at −x₀, and the acceleration now points the other way (still towards equilibrium).","keywords":["reverses","decelerating","opposite direction","other way","back into"]},{"point":"Total mechanical energy stays constant throughout.","keywords":["constant","conserved","stays the same","does not change"]}],
           markbands: [
             {
               band: "0",
@@ -444,8 +427,8 @@ export const practice: TopicPractice = {
               indicators: ["Mentions energy swap between E_k and E_p OR identifies speed/acceleration at one landmark."],
             },
             {
-              band: "3–4",
-              marks: [3, 4],
+              band: "3–5",
+              marks: [3,5],
               descriptor: "Clear, coherent progression across all three positions accurately linking E_k, E_p, velocity, direction reversal of acceleration, and constant total energy.",
               indicators: ["Explicitly notes reversal of acceleration past x = 0 and conservation of total mechanical energy."],
             },
@@ -682,11 +665,11 @@ export const practice: TopicPractice = {
             },
             {
               point: "One valid assumption, e.g. the source radiates uniformly in all directions; OR the source is small enough to count as a point; OR the medium does not absorb or scatter the wave.",
-              keywords: ["uniformly in all directions", "all directions", "negligible size", "isotropic"],
+              keywords: ["uniformly in all directions","all directions","negligible size","isotropic","point source","very small"],
             },
             {
               point: "A second, different valid assumption, e.g. no absorption / scattering / energy loss in the medium (or whichever of the ideas above has not been used yet).",
-              keywords: ["non-absorbing", "no absorption", "dissipated", "no energy"],
+              keywords: ["non-absorbing","no absorption","does not absorb","doesn't absorb","not absorbed","dissipated","no energy","no scattering"],
             },
             {
               point: "Combines I ∝ A² with I ∝ 1/r² to deduce A ∝ 1/r (inversely proportional to distance).",
@@ -727,7 +710,7 @@ export const practice: TopicPractice = {
     // -------------------------------------------------------------------------
     {
       id: "c1-shm-waves-p2",
-      title: "Practice Paper 2 — Quantitative SHM (HL) & Wave Synthesis",
+      title: "Written Set 2 — Quantitative SHM (HL) & Wave Synthesis",
       level: "HL",
       questions: [
         {
@@ -1022,7 +1005,7 @@ export const practice: TopicPractice = {
           guideRef: "wave-model-graphs",
           strategy: "Scaling string wave speed v ∝ √F_T",
           question:
-            "A harp string of length {{1.20}} m and mass {{6.0}} g carries transverse waves at {{120}} m s⁻¹. If the tension on this same string is multiplied by {{2.25}}, calculate the new wave speed in m s⁻¹. (Wave speed on a stretched string: {{v = sqrt(F_T / μ)}}, where {{μ}} is the mass per unit length.)",
+            "A harp string of length {{1.20}} m and mass {{6.0}} g carries transverse waves at {{120}} m s⁻¹. If the tension on this same string is multiplied by {{2.25}}, calculate the new wave speed in m s⁻¹. (Wave speed on a stretched string: {{v = sqrt(F_T / μ)}}, where {{F_T}} is the tension and {{μ}} is the mass per unit length.)",
           answer: { type: "number", value: 180, tolerance: 0.5, display: "180 m s⁻¹" },
           traps: [
             {
@@ -1488,8 +1471,8 @@ export const practice: TopicPractice = {
           keywords: ["240 m", "= 240", "120 m past"],
         },
         {
-          point: "Concludes amplitudes are equal (A_A = A_B) because I ∝ A² at identical frequency.",
-          keywords: ["amplitudes are equal", "a_a = a_b", "equal amplitude", "i ∝ a^2"],
+          point: "States that the two amplitudes are equal (A_A = A_B) at each of the two points (the reason, I ∝ A² at the same frequency, is not needed for the mark).",
+          keywords: ["amplitudes are equal","a_a = a_b","equal amplitude","same amplitude","amplitudes are the same"],
         },
       ],
       markbands: [

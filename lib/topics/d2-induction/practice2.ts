@@ -6,7 +6,7 @@ export const morePapers: Paper[] = [
   // ===========================================================================
   {
     id: "d2-induction-p3",
-    title: "Written Paper 3",
+    title: "Written Set 3",
     level: "HL",
     questions: [
       {
@@ -129,7 +129,7 @@ export const morePapers: Paper[] = [
           },
           {
             point: "Calculates |ε₃| = 8.0 V during 0.50–0.60 s (using Δt = 0.10 s).",
-            keywords: ["8.0 v","0.10 s"],
+            keywords: ["8.0 v","8 v","= 8.0"],
           },
           {
             point: "Calculates induced current I₃ = 8.0 / 4.0 = 2.0 A.",
@@ -363,7 +363,7 @@ export const morePapers: Paper[] = [
           "Remember that Lenz's law opposes motion at **both** boundaries, and compare exit speed with entry speed after free fall inside the slab.",
         ],
         modelAnswer:
-          "(a) While entering the top boundary, enclosed flux increases, inducing a current in one direction whose interaction with the field exerts an upward Lenz braking force on the bottom edge; this opposes weight so downward acceleration drops below g (and decreases as speed builds). (b) Once wholly inside the uniform slab, enclosed flux is constant (ΔΦ/Δt = 0) and equal motional EMFs on top and bottom edges cancel, so induced current and braking force drop to zero and the loop accelerates freely downward at g. (c) While leaving the bottom boundary, enclosed flux decreases, so induced current reverses direction to oppose the decrease, again producing an upward Lenz braking force on the top edge. Because the loop accelerated freely at g while inside, it can reach the bottom boundary faster than at entry, causing a larger exit current and a braking force that can even exceed mg (the resultant force is then upward, so the loop slows down).",
+          "(a) While entering the top boundary, enclosed flux increases, inducing a current in one direction (I = BLv/R for side L and resistance R, so it grows as the loop speeds up), whose interaction with the field exerts an upward Lenz braking force on the bottom edge; this opposes weight so downward acceleration drops below g (and decreases as speed builds). (b) Once wholly inside the uniform slab, enclosed flux is constant (ΔΦ/Δt = 0) and equal motional EMFs on top and bottom edges cancel, so induced current and braking force drop to zero and the loop accelerates freely downward at g. (c) While leaving the bottom boundary, enclosed flux decreases, so induced current reverses direction to oppose the decrease, again producing an upward Lenz braking force on the top edge. Because the loop accelerated freely at g while inside, it can reach the bottom boundary faster than at entry, causing a larger exit current and a braking force that can even exceed mg (the resultant force is then upward, so the loop slows down).",
         markScheme: [
           {
             point: "Entering: flux increases, inducing current and an upward Lenz braking force that reduces downward acceleration below g.",
@@ -480,7 +480,7 @@ export const morePapers: Paper[] = [
   // ===========================================================================
   {
     id: "d2-induction-p4",
-    title: "Written Paper 4",
+    title: "Written Set 4",
     level: "HL",
     questions: [
       {
@@ -567,7 +567,7 @@ export const morePapers: Paper[] = [
           },
           {
             point: "Explains that changing flux in Plate A induces large eddy currents (Faraday's law), which feel strong opposing forces (Lenz's law), so the swing dies away quickly.",
-            keywords: ["eddy currents", "opposing magnetic forces", "thermal energy", "lenz"],
+            keywords: ["eddy currents","opposing magnetic forces","oppose","lenz"],
           },
           {
             point: "Explains that the slots break/interrupt large closed current paths, increasing resistance and greatly reducing eddy currents and braking.",
@@ -668,12 +668,12 @@ export const morePapers: Paper[] = [
             keywords: ["west", "east", "positively charged", "electrons"],
           },
           {
-            point: "Explains that the return wire moves at the same velocity through the same field, inducing an equal opposing EMF.",
-            keywords: ["return wire", "equal opposing", "identical opposing"],
+            point: "Explains EITHER that the return wire moves at the same velocity through the same field, so it has an equal, opposing EMF, OR that the loop of wing and wire keeps the same area in the same field, so the flux through it does not change.",
+            keywords: ["return wire","equal opposing","identical opposing","equal and opposite","constant magnetic flux","flux is constant","flux does not change","no change in flux"],
           },
           {
-            point: "Concludes that the net EMF round the loop is zero (or that the flux it encloses is constant), so no current flows and the lamp cannot light.",
-            keywords: ["constant magnetic flux", "strictly zero", "zero net emf"],
+            point: "Concludes that the net EMF round the loop is therefore zero, so no current flows and the lamp cannot light.",
+            keywords: ["strictly zero","zero net emf","net emf is zero","no net emf","emfs cancel","no current","zero current"],
           },
         ],
         commonError:
@@ -895,7 +895,7 @@ export const morePapers: Paper[] = [
           },
           {
             point: "Explains that ε = 0 is the instant when the EMF is about to reverse, so switching there keeps the output the same way round (or: switching at zero current avoids sparking).",
-            keywords: ["polarity reversal", "sparking", "rectifies"],
+            keywords: ["polarity reversal","sparking","rectifies","about to reverse","changes direction","change direction","changes sign","same direction"],
           },
           {
             point: "States larger load resistance R leaves ε₀ = NBAω unchanged while reducing induced current I = ε/R and electrical power.",

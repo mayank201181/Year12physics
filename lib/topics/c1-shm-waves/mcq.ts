@@ -6,7 +6,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "c1-shm-waves-m1",
-    title: "MCQ Paper 1 — Core SHM, Waves & EM Spectrum (SL)",
+    title: "MCQ Set 1 — Core SHM, Waves & EM Spectrum (SL)",
     level: "SL",
     questions: [
       {
@@ -171,7 +171,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "wave-model-graphs",
         strategy: "String wave speed",
         question:
-          "A taut string with linear mass density {{μ = 5.0 * 10^(-3)}} kg m⁻¹ is held at a tension of {{72}} N. What is the speed of transverse waves along the string? (Wave speed on a stretched string: {{v = sqrt(F_T / μ)}}.)",
+          "A taut string with linear mass density {{μ = 5.0 * 10^(-3)}} kg m⁻¹ is held at a tension of {{72}} N. What is the speed of transverse waves along the string? (Wave speed on a stretched string: {{v = sqrt(F_T / μ)}}, where {{F_T}} is the tension.)",
         options: [
           "{{120}} m s⁻¹",
           "{{60}} m s⁻¹",
@@ -465,7 +465,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "c1-shm-waves-m2",
-    title: "MCQ Paper 2 — Oscillators, Wave Graphs & HL SHM",
+    title: "MCQ Set 2 — Oscillators, Wave Graphs & HL SHM",
     level: "SL",
     questions: [
       {
@@ -1157,7 +1157,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "wave-model-graphs",
         strategy: "Two-step string wave calculation",
         question:
-          "A string of length {{0.80}} m and mass {{4.0}} g is stretched under a tension of {{50}} N. Waves of frequency {{250}} Hz are sent along the string. What is their wavelength? (Wave speed on a stretched string: {{v = sqrt(F_T / μ)}}, where {{μ}} is the mass per unit length.)",
+          "A string of length {{0.80}} m and mass {{4.0}} g is stretched under a tension of {{50}} N. Waves of frequency {{250}} Hz are sent along the string. What is their wavelength? (Wave speed on a stretched string: {{v = sqrt(F_T / μ)}}, where {{F_T}} is the tension and {{μ}} is the mass per unit length.)",
         options: ["{{2.5}} m", "{{0.20}} m", "{{0.80}} m", "{{0.40}} m"],
         answerIndex: 3,
         hints: [
@@ -1347,7 +1347,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "c1-shm-waves-m4",
-    title: "MCQ Paper 4 — Oscillators, Wave Motion & Spectra (SL)",
+    title: "MCQ Set 4 — Oscillators, Wave Motion & Spectra (SL)",
     level: "SL",
     questions: [
       {
@@ -1610,7 +1610,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "wave-model-graphs",
         strategy: "Finding string mass from v = √(F_T / μ)",
         question:
-          "Transverse waves travel at {{80}} m s⁻¹ along a {{2.0}} m guitar string held under a tension of {{64}} N. What is the total mass of the {{2.0}} m string? (Wave speed on a stretched string: {{v = sqrt(F_T / μ)}}, where {{μ}} is the mass per unit length.)",
+          "Transverse waves travel at {{80}} m s⁻¹ along a {{2.0}} m guitar string held under a tension of {{64}} N. What is the total mass of the {{2.0}} m string? (Wave speed on a stretched string: {{v = sqrt(F_T / μ)}}, where {{F_T}} is the tension and {{μ}} is the mass per unit length.)",
         options: ["{{5.0}} g", "{{10}} g", "{{40}} g", "{{20}} g"],
         answerIndex: 3,
         hints: [
@@ -1799,7 +1799,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "c1-shm-waves-m5",
-    title: "MCQ Paper 5 — Analytical SHM, Phase & Wave Analysis (HL)",
+    title: "MCQ Set 5 — Analytical SHM, Phase & Wave Analysis (HL)",
     level: "HL",
     questions: [
       {
@@ -2240,7 +2240,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "c1-shm-waves-m6",
-    title: "MCQ Paper 6 — Exam-Style Synthesis & Problem Solving (SL/HL)",
+    title: "MCQ Set 6 — Exam-Style Synthesis & Problem Solving (SL/HL)",
     level: "HL",
     questions: [
       {

@@ -2,7 +2,7 @@ import type { TopicExtras } from "../types";
 
 export const extras: TopicExtras = {
   hook:
-    "If you expanded a hydrogen atom's nucleus to the size of a marble sitting on the centre spot of the Singapore National Stadium pitch, the nearest electron would be orbiting somewhere out in the top-tier car park — and yet a single faint ultraviolet photon can knock an electron clean out of a slab of metal in less than a femtosecond!",
+    "If you expanded a hydrogen atom's nucleus to the size of a marble sitting on the centre spot of the Singapore National Stadium pitch, the nearest electron would be orbiting somewhere out in the top-tier car park — and yet a single ultraviolet photon can knock an electron clean out of a slab of metal in less than a femtosecond!",
 
   didYouKnow: [
     "Albert Einstein won the 1921 Nobel Prize in Physics primarily for explaining the **photoelectric effect** (1905) — not for special or general relativity!",
@@ -25,7 +25,7 @@ export const extras: TopicExtras = {
       ],
       steps: [
         "Tape the two index cards across one end of the tube leaving a crisp 0.5 mm vertical slit.",
-        "Mount a wedge of the CD/DVD (cut it with strong scissors under a cloth and wear eye protection: discs can splinter) inside the far end, angled at 30°–45° toward a viewing peephole cut in the side of the tube.",
+        "Mount a wedge of the CD/DVD inside the far end, angled at 30°–45° toward a viewing peephole cut in the side of the tube. (To cut the wedge, wear eye protection and use strong scissors slowly, keeping your fingers clear: discs can splinter.)",
         "Point the slit toward a sunlit white wall (never directly at the Sun!) to observe a smooth continuous rainbow spectrum.",
         "Now point the slit at a fluorescent tube lamp or yellow street light: instead of a smooth rainbow, spot the razor-sharp mercury (green 546 nm, violet 436 nm) or sodium (yellow 589 nm) atomic emission lines!",
       ],

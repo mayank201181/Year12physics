@@ -1218,7 +1218,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         explanation:
-          "Electrons are leptons, so they do not feel the strong nuclear force and probe the nucleus through the electromagnetic force, avoiding the complex strong-nuclear-force distortion that affects α-particles (hadrons) at femtometre separations.",
+          "Electrons are leptons: they do not feel the strong nuclear force, and they probe the nucleus through the electromagnetic force. This avoids the complex strong-nuclear-force distortion that affects α-particles (hadrons) at femtometre separations.",
         hints: [
           "Which fundamental force complicates high-energy α-particle scattering close to a nucleus?",
           "Do electrons feel the strong nuclear force?",
@@ -1417,7 +1417,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "e1-atom-quantum-m4",
-    title: "MCQ Paper 4",
+    title: "MCQ Set 4",
     level: "SL",
     questions: [
       {
@@ -1887,7 +1887,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "e1-atom-quantum-m5",
-    title: "MCQ Paper 5",
+    title: "MCQ Set 5",
     level: "HL",
     questions: [
       {
@@ -2358,7 +2358,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "e1-atom-quantum-m6",
-    title: "MCQ Paper 6",
+    title: "MCQ Set 6",
     level: "HL",
     questions: [
       {

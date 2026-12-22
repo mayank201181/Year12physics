@@ -409,7 +409,7 @@ export const paper: ExamPaper = {
           keywords: ["speed peaks", "kinetic energy is maximum", "potential energy is zero"],
         },
         {
-          point: "States that total mechanical energy stays constant throughout (no friction or damping) while kinetic and elastic potential energy interchange. (That this happens twice per period is not required.)",
+          point: "States that the total mechanical energy stays constant throughout. (Not required: the reason, which is no friction or damping; or that kinetic and elastic potential energy are exchanged twice per period.)",
           keywords: ["twice per period", "constant", "dissipative"],
         },
       ],
@@ -710,8 +710,8 @@ export const paper: ExamPaper = {
           keywords: ["helium", "mass decreases", "mc²", "mc^2"],
         },
         {
-          point: "Fission: slow (thermal) neutrons, which feel no Coulomb repulsion, are absorbed by U-235; a moderator slows the neutrons so that the chain reaction keeps going. (Control rods or critical mass are useful extra detail, not required.)",
-          keywords: ["thermal neutrons", "moderator", "control rods"],
+          point: "Fission: gives a condition that keeps the chain reaction going, e.g. slow (thermal) neutrons, which U-235 absorbs easily, supplied by a moderator; or at least a critical mass of fuel. (Control rods, and neutrons feeling no Coulomb repulsion, are useful extra detail, not required.)",
+          keywords: ["thermal neutron","slow neutron","moderator","critical mass"],
         },
         {
           point: "Fusion requires very high core temperature (~10⁷ K) and density to overcome electrostatic Coulomb repulsion between positive nuclei so the strong nuclear force binds them.",

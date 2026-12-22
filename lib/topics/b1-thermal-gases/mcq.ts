@@ -1287,7 +1287,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "b1-thermal-gases-m4",
-    title: "MCQ Paper 4",
+    title: "MCQ Set 4",
     level: "SL",
     questions: [
       {
@@ -1742,7 +1742,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "b1-thermal-gases-m5",
-    title: "MCQ Paper 5",
+    title: "MCQ Set 5",
     level: "SL",
     questions: [
       {
@@ -2172,7 +2172,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "b1-thermal-gases-m6",
-    title: "MCQ Paper 6",
+    title: "MCQ Set 6",
     level: "HL",
     questions: [
       {

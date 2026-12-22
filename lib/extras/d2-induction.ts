@@ -17,7 +17,7 @@ export const extras: TopicExtras = {
         "1 strong cylindrical neodymium magnet: about 20 mm wide for a foil roll, or 10–12 mm for a 15 mm copper pipe (keep it well away from phones, bank cards, pacemakers and small children)",
         "1 full roll of aluminium kitchen foil, still wound on its cardboard core (or a 30 cm length of 15 mm copper plumbing pipe)",
         "1 plain cardboard tube of identical length",
-        "Smartphone stopwatch",
+        "Smartphone stopwatch (keep the phone at least 30 cm from the magnet)",
       ],
       steps: [
         "Drop the magnet through the plain cardboard tube and time how long it takes to hit a cushion below (typically around 0.25 s for a 30 cm tube).",

@@ -620,11 +620,11 @@ export const practice: TopicPractice = {
             "Advantages: (1) Fission fuel has an extraordinarily high specific energy (~8 × 10¹³ J kg⁻¹ for U-235, millions of times higher than coal), requiring minimal fuel transport; (2) Reactors supply continuous, weather-independent baseload power with near-zero operational CO₂ emissions. Challenges: (1) Spent fuel contains intensely radioactive fission fragments and plutonium requiring secure cooling ponds and deep geological storage for thousands of years; (2) Loss of control or of cooling risks core meltdown and widespread radionuclide release (as at Chernobyl and Fukushima), alongside proliferation risks from enriched fuel or plutonium.",
           markScheme: [
             {
-              point: "Advantage 1: extremely high specific energy (or energy density) of the fuel / tiny fuel mass required.",
+              point: "One valid advantage, e.g. extremely high specific energy (or energy density) of the fuel, so very little is needed; or reliable, continuous (baseload) output.",
               keywords: ["energy density","specific energy","high density","minimal fuel","baseload"],
             },
             {
-              point: "Advantage 2: virtually zero operational CO₂ / greenhouse gas emissions.",
+              point: "A second, different advantage, e.g. virtually zero CO₂ / greenhouse gas emissions in operation.",
               keywords: ["co₂", "co2", "greenhouse", "carbon"],
             },
             {
@@ -1100,7 +1100,7 @@ export const practice: TopicPractice = {
             { band: "0", marks: [0, 0], descriptor: "No relevant comparison." },
             { band: "1–2", marks: [1, 2], descriptor: "Names final remnants (white dwarf vs neutron star/black hole) with minimal evolutionary or HR detail." },
             { band: "3–4", marks: [3, 4], descriptor: "Outlines both tracks accurately on the HR diagram, omitting either iron fusion limit or degeneracy pressures." },
-            { band: "5–6", marks: [5, 6], descriptor: "Thorough IB comparison covering shared initial expansion, HR positions, planetary nebula vs supernova, iron barrier, electron vs neutron degeneracy pressure, and mass limits." },
+            { band: "5–6", marks: [5, 6], descriptor: "Thorough IB comparison covering shared initial expansion, HR positions, planetary nebula vs supernova, iron barrier, and electron vs neutron degeneracy pressure." },
           ],
         },
       ],

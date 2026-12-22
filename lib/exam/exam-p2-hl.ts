@@ -148,7 +148,7 @@ export const paper: ExamPaper = {
       marks: 5,
       strategy: "Apply Στ_ext = 0 → L conserved, express E_k = L²/(2I), and identify internal muscular work",
       question:
-        "An ice skater spins freely on frictionless ice with arms outstretched at angular velocity `ω₁`, and then pulls both arms tightly against the chest so angular velocity rises to `ω₂ = 2.5 ω₁`. Explain why angular momentum is conserved, deduce the ratio of final to initial moment of inertia `I₂ / I₁`, explain quantitatively how the skater's rotational kinetic energy changes, and explain where any change in energy comes from and what transfers it.",
+        "An ice skater spins freely on frictionless ice with arms outstretched at angular velocity `ω₁`, and then pulls both arms tightly against the chest so angular velocity rises to `ω₂ = 2.5 ω₁`. Explain why angular momentum is conserved, deduce the ratio of final to initial moment of inertia `I₂ / I₁`, explain quantitatively how the skater's rotational kinetic energy changes, and explain where any change in energy comes from and how it is transferred.",
       hints: [
         "What condition on external torque guarantees conservation of angular momentum `L = Iω`?",
         "Use `I₁ ω₁ = I₂ ω₂` to evaluate `I₂ / I₁`.",
@@ -580,8 +580,8 @@ export const paper: ExamPaper = {
           keywords: ["more negative", "shrink", "radius", "decreases"],
         },
         {
-          point: "Resolves the paradox: at the smaller `r`, `E_k = GMm/(2r)` and so `v` are larger; the extra kinetic energy comes from the gravitational potential energy lost, which is more than the energy turned into heat. (The exact 2 : 1 split is not required.)",
-          keywords: ["half", "heat", "faster", "extra kinetic"],
+          point: "Resolves the paradox: at the smaller `r`, `E_k = GMm/(2r)` (or `v = √(GM/r)`) is larger, so the spacecraft moves faster. Also accept: more gravitational potential energy is lost than is turned into heat, and the rest becomes kinetic energy. (The exact half-and-half split is not required.)",
+          keywords: ["half","heat","faster","extra kinetic","speeds up","kinetic energy increases","kinetic energy rises","e_k increases","e_k rises"],
         },
       ],
       markbands: [
@@ -599,13 +599,13 @@ export const paper: ExamPaper = {
         {
           band: "3–4",
           marks: [3, 4],
-          descriptor: "Correctly derives `E_k`, `E_p`, and `E_T = −GMm/(2r)` and notes `r` decreases, with partial explanation of how gravitational PE feeds both heat and kinetic energy.",
+          descriptor: "Correctly derives `E_k`, `E_p`, and `E_T = −GMm/(2r)` and notes `r` decreases, with only a partial explanation of why the speed rises.",
           indicators: ["Clean derivation; brief or qualitative resolution of the drag paradox"],
         },
         {
           band: "5",
           marks: [5, 5],
-          descriptor: "Complete step-by-step derivation from Newton's laws plus a crystal-clear energy-partition explanation of why losing total energy lowers `r` and boosts orbital speed.",
+          descriptor: "Complete step-by-step derivation from Newton's laws plus a clear explanation of why losing total energy lowers `r` and raises the orbital speed.",
           indicators: ["Explicit `mv²/r = GMm/r²` start and 50/50 split of lost `E_p` between thermal dissipation and `ΔE_k`"],
         },
       ],

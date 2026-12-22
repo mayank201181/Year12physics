@@ -1288,7 +1288,7 @@ export const mcqPapers: Paper[] = [
   // =========================================================================
   {
     id: "a2-rotational-relativity-m4",
-    title: "MCQ Paper 4",
+    title: "MCQ Set 4",
     level: "HL",
     questions: [
       {
@@ -1709,7 +1709,7 @@ export const mcqPapers: Paper[] = [
   // =========================================================================
   {
     id: "a2-rotational-relativity-m5",
-    title: "MCQ Paper 5",
+    title: "MCQ Set 5",
     level: "HL",
     questions: [
       {
@@ -2134,7 +2134,7 @@ export const mcqPapers: Paper[] = [
   // =========================================================================
   {
     id: "a2-rotational-relativity-m6",
-    title: "MCQ Paper 6",
+    title: "MCQ Set 6",
     level: "HL",
     questions: [
       {

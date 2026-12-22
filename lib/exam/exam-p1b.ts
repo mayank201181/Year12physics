@@ -458,8 +458,8 @@ export const paper: ExamPaper = {
         "A large current drawn for several minutes runs the cell down: its reactants are used up and reaction products build up around the electrodes. Its internal resistance `r` rises and its EMF `ε` falls, so the terminal p.d. drops below the value that `V = ε − Ir` predicts. (The cell also warms up, which is another reason why `r` does not stay constant.) To reduce this, the student should close the switch only long enough to take each reading and open it between readings, so that the cell can recover and is not drained.",
       markScheme: [
         {
-          point: "Identifies that the large current, drawn for several minutes, changes the cell: it runs down (its reactants are used up), so `r` rises or `ε` falls. Also accept: the cell heats up, so `r` does not stay constant.",
-          keywords: ["runs down","run down","running down","used up","polaris","deplet","discharg","heats","heating","temperature"],
+          point: "Identifies one valid cause linked to the large current flowing for several minutes: the cell runs down (its reactants are used up), or its internal resistance `r` rises, or its EMF `ε` falls, or it heats up so that `r` changes.",
+          keywords: ["runs down","run down","running down","used up","polaris","deplet","discharg","heats","heating","temperature","internal resistance","emf falls","emf drops","emf decreases"],
         },
         {
           point: "Proposes opening the switch between measurements / taking readings rapidly / allowing cooling time.",

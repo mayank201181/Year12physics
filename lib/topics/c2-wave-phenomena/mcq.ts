@@ -209,7 +209,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "standing-waves-resonance",
         strategy: "String speed and fundamental frequency",
         question:
-          "A stretched wire fixed at both ends has a fundamental frequency of 110 Hz. If the tension in the wire is multiplied by 4 while its length and mass per unit length stay constant, what is the new fundamental frequency? (Wave speed on a stretched string: {{v = sqrt(T / μ)}}.)",
+          "A stretched wire fixed at both ends has a fundamental frequency of 110 Hz. If the tension in the wire is multiplied by 4 while its length and mass per unit length stay constant, what is the new fundamental frequency? (Wave speed on a stretched string: {{v = sqrt(T / μ)}}, where {{T}} is the tension and {{μ}} is the mass per unit length.)",
         options: ["156 Hz", "220 Hz", "440 Hz", "55 Hz"],
         answerIndex: 1,
         explanation:
@@ -1309,7 +1309,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "c2-wave-phenomena-m4",
-    title: "MCQ Paper 4 — Refraction, Interference, Standing Waves & Redshift (SL)",
+    title: "MCQ Set 4 — Refraction, Interference, Standing Waves & Redshift (SL)",
     level: "SL",
     questions: [
       {
@@ -1770,7 +1770,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "c2-wave-phenomena-m5",
-    title: "MCQ Paper 5 — Single-Slit Modulation, Gratings & Quantitative Doppler (SL + HL)",
+    title: "MCQ Set 5 — Single-Slit Modulation, Gratings & Quantitative Doppler (SL + HL)",
     level: "HL",
     questions: [
       {
@@ -2049,7 +2049,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "standing-waves-resonance",
         strategy: "Simultaneous length and tension scaling on a string",
         question:
-          "A guitar string of vibrating length {{L}} under tension {{T}} has a fundamental frequency of 200 Hz. Its vibrating length is halved to {{L / 2}} while its tension is reduced to {{T / 4}} (mass per unit length unchanged). What is the new fundamental frequency? (Wave speed on a stretched string: {{v = sqrt(T / μ)}}.)",
+          "A guitar string of vibrating length {{L}} under tension {{T}} has a fundamental frequency of 200 Hz. Its vibrating length is halved to {{L / 2}} while its tension is reduced to {{T / 4}} (mass per unit length unchanged). What is the new fundamental frequency? (Wave speed on a stretched string: {{v = sqrt(T / μ)}}, where {{μ}} is the mass per unit length.)",
         options: ["50 Hz", "100 Hz", "200 Hz", "400 Hz"],
         answerIndex: 2,
         explanation:
@@ -2191,7 +2191,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "c2-wave-phenomena-m6",
-    title: "MCQ Paper 6 — Exam-Style Synthesis & Problem Solving (SL & HL)",
+    title: "MCQ Set 6 — Exam-Style Synthesis & Problem Solving (SL & HL)",
     level: "HL",
     questions: [
       {

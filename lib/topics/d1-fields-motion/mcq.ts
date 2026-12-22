@@ -1384,7 +1384,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "d1-fields-motion-m4",
-    title: "MCQ Paper 4",
+    title: "MCQ Set 4",
     level: "SL",
     questions: [
       {
@@ -1846,7 +1846,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "d1-fields-motion-m5",
-    title: "MCQ Paper 5",
+    title: "MCQ Set 5",
     level: "SL",
     questions: [
       {
@@ -2323,7 +2323,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "d1-fields-motion-m6",
-    title: "MCQ Paper 6",
+    title: "MCQ Set 6",
     level: "SL",
     questions: [
       {

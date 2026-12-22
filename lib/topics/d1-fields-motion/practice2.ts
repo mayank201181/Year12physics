@@ -6,7 +6,7 @@ export const morePapers: Paper[] = [
   // ===========================================================================
   {
     id: "d1-fields-motion-p3",
-    title: "Written Paper 3",
+    title: "Written Set 3",
     level: "SL",
     questions: [
       {
@@ -197,7 +197,7 @@ export const morePapers: Paper[] = [
           },
           {
             point: "Equates ½mv² = ΔE_p to find impact speed v = 3.55 × 10³ m s⁻¹ (accept 3.56 × 10³ m s⁻¹, from the rounded 3.16 GJ).",
-            keywords: ["3.55", "3554", "3550"],
+            keywords: ["3.55","3.56","3554","3555","3550","3560"],
           },
         ],
         markbands: [
@@ -349,11 +349,11 @@ export const morePapers: Paper[] = [
           },
           {
             point: "Adds downward magnetic force to weight upon current reversal to get R = 2W = 0.235 N (accept 0.236 N, from W = 0.118 N).",
-            keywords: ["0.235", "2(0.1177)", "w + f"],
+            keywords: ["0.235","0.236","2(0.1177)","w + f"],
           },
           {
             point: "Applies F = BIL sin 30° accurately to obtain 0.0589 N (accept 0.0590 N, from I = 1.18 A).",
-            keywords: ["0.0589", "sin 30"],
+            keywords: ["0.0589","0.059","sin 30"],
           },
           {
             point: "Concludes the rod does not lift off because 0.0589 N < 0.118 N (weight).",
@@ -430,7 +430,7 @@ export const morePapers: Paper[] = [
   // ===========================================================================
   {
     id: "d1-fields-motion-p4",
-    title: "Written Paper 4",
+    title: "Written Set 4",
     level: "SL",
     questions: [
       {
@@ -630,7 +630,7 @@ export const morePapers: Paper[] = [
           },
           {
             point: "Equates ½mv_max² = 0.2697 J to find maximum speed v_max = 519 m s⁻¹ (accept 520 m s⁻¹, from 0.270 J).",
-            keywords: ["519", "2.697"],
+            keywords: ["519","520","2.697"],
           },
         ],
         markbands: [
@@ -849,7 +849,7 @@ export const morePapers: Paper[] = [
           },
           {
             point: "Evaluates the energy ratio ΔE₂ / ΔE₁ = 6/5 = 1.20 (or ΔE₁ / ΔE₂ = 5/6 = 0.83).",
-            keywords: ["6/5", "1.20", "20%"],
+            keywords: ["6/5","1.20","1.2","20%","0.83"],
           },
           {
             point: "Shows remaining energy from the 3R orbit to infinity is ΔE_rem = +GMm/(6R) = (1/6)ΔE₂.",

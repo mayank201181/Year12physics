@@ -6,7 +6,7 @@ export const morePapers: Paper[] = [
   // ===========================================================================
   {
     id: "a1-mechanics-p3",
-    title: "Written Paper 3",
+    title: "Written Set 3",
     level: "SL",
     questions: [
       {
@@ -321,7 +321,7 @@ export const morePapers: Paper[] = [
           },
           {
             point: "Identifies that the lost kinetic energy becomes thermal energy (sound, and friction as the cause, are not required).",
-            keywords: ["thermal energy", "sound", "friction"],
+            keywords: ["heat","thermal"],
           },
         ],
         markbands: [
@@ -423,7 +423,7 @@ export const morePapers: Paper[] = [
           },
           {
             point: "Justifies it by EITHER gravitational PE depending only on vertical height (energy conservation) OR the normal reaction doing no work because it is perpendicular to the path.",
-            keywords: ["everywhere perpendicular", "zero work", "vertical elevation"],
+            keywords: ["perpendicular","no work","zero work","depends only on","only depends on","energy is conserved","conservation of energy","vertical elevation"],
           },
         ],
         markbands: [
@@ -443,7 +443,7 @@ export const morePapers: Paper[] = [
   // ===========================================================================
   {
     id: "a1-mechanics-p4",
-    title: "Written Paper 4",
+    title: "Written Set 4",
     level: "SL",
     questions: [
       {
@@ -822,7 +822,7 @@ export const morePapers: Paper[] = [
           },
           {
             point: "Explains that since m << M and the momenta are equal, the much lighter alpha particle takes nearly all of Q (by E_k ∝ 1/mass or by its much higher speed).",
-            keywords: ["m << m", "far lighter", "much higher speed"],
+            keywords: ["lighter","inversely proportional","1/m","1/mass","m << m","much higher speed"],
           },
         ],
         markbands: [
@@ -855,7 +855,7 @@ export const morePapers: Paper[] = [
         markScheme: [
           {
             point: "Uses energy conservation with vertical drop h = L: mgL = ½mv² (a note that tension does no work is not required).",
-            keywords: ["zero work", "mgl = ½mv", "v² = 2gl"],
+            keywords: ["mgl","mgh","2.35","energy is conserved","conservation of energy","v² = 2gl"],
           },
           {
             point: "Calculates bottom speed v = √(2 × 9.81 × 0.80) = 3.96 m s⁻¹.",

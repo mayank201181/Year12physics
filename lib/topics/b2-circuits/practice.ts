@@ -403,7 +403,7 @@ export const practice: TopicPractice = {
           hints: [
             "Start with Joule heating as current increases through the tungsten filament.",
             "Describe what happens to the positive lattice ions and electron collisions.",
-            "State the resulting change in {{V / I}} and explicitly warn against taking the local tangent slope.",
+            "State the resulting change in {{V / I}}. For the last part, say which two readings from the graph give {{R}} at that voltage (the slope of the tangent does not).",
           ],
           modelAnswer:
             "As applied p.d. rises, larger current causes Joule heating so the filament temperature rises significantly. Hotter positive lattice ions vibrate with greater amplitude, making collisions with drifting conduction electrons more frequent. Consequently, resistance increases and the I–V curve flattens rather than staying linear. At any chosen operating point, resistance must be calculated from the coordinate ratio V/I (not the reciprocal of the tangent gradient).",
@@ -418,11 +418,11 @@ export const practice: TopicPractice = {
             },
             {
               point: "More frequent collisions with drifting electrons increase the resistance, so the current is no longer proportional to the p.d.",
-              keywords: ["collisions", "flattens", "more frequent"],
+              keywords: ["collisions","collide","more frequent","not proportional","flattens"],
             },
             {
               point: "Resistance at that voltage = V ÷ I, using the coordinates of that point on the graph (the tangent need not be mentioned).",
-              keywords: ["ratio v/i", "v/i", "not the reciprocal", "tangent"],
+              keywords: ["v/i","v / i","v ÷ i","v by i","ratio of","divided by current","divided by the current"],
             },
           ],
           markbands: [
@@ -724,7 +724,7 @@ export const practice: TopicPractice = {
             "At 1.0 kV, line current is I = 100 000 / 1000 = 100 A, so thermal dissipation in the 2.0 Ω cable is I²R = 100² × 2.0 = 20 000 W (20 kW, a 20% loss). At 20 kV, line current drops twenty-fold to I = 100 000 / 20 000 = 5.0 A, cutting cable waste to 5.0² × 2.0 = 50 W (0.05% loss). Because cable heating scales as I²R = (P/V)²R ∝ 1/V², multiplying transmission voltage by 20 slashes resistive losses by a factor of 400, enabling far higher grid efficiency and thinner conductors.",
           markScheme: [
             {
-              point: "Finds the line current from I = P / V: 100 A at 1.0 kV and 5.0 A at 20 kV.",
+              point: "Uses I = P / V to find a line current: 100 A at 1.0 kV or 5.0 A at 20 kV (one correct current is enough).",
               keywords: ["100 a","5.0 a","5 a"],
             },
             {
@@ -812,7 +812,7 @@ export const practice: TopicPractice = {
             },
             {
               point: "Terminal p.d. = electrical energy transferred to the external circuit per unit charge (also accept: EMF minus the lost volts Ir, so it is less than the EMF while there is a current).",
-              keywords: ["external", "lost volts", "internal resistance", "smaller than emf"],
+              keywords: ["external","lost volts","internal resistance","to the lamp","in the lamp","less than the emf","lower than the emf","smaller than emf"],
             },
           ],
         },
@@ -975,7 +975,7 @@ export const practice: TopicPractice = {
             },
             {
               point: "Plots terminal p.d. V against current I across multiple settings (or 1/I against R).",
-              keywords: ["plot v", "against i", "v against i", "multiple"],
+              keywords: ["against i","1/i","plot v","v against i","graph of v","multiple"],
             },
             {
               point: "Identifies y-intercept as EMF ε and magnitude of negative gradient as internal resistance r (for 1/I against R: gradient = 1/ε and intercept = r/ε).",

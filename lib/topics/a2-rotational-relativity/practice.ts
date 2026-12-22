@@ -413,7 +413,7 @@ export const practice: TopicPractice = {
           commandTerm: "Explain",
           guideRef: "moment-inertia-angular-momentum",
           strategy: "Conservation of L with changing I",
-          marks: 4,
+          marks: 5,
           question:
             "A platform diver leaves the board rotating slowly with arms and legs extended, pulls into a tight tuck mid-air, and then opens out before entering the water. Neglecting air resistance, explain what happens during the tuck to the diver's angular momentum, angular velocity, and rotational kinetic energy, identifying the source of any energy change.",
           hints: [
@@ -422,29 +422,8 @@ export const practice: TopicPractice = {
           ],
           modelAnswer:
             "During flight, gravity acts through the diver's centre of mass so the net external torque is zero and total angular momentum L = Iω remains constant. Pulling limbs closer to the rotation axis reduces r for body segments, decreasing the moment of inertia I = Σmr². Because L = Iω is constant and I decreases, the diver's angular velocity ω increases proportionally. Since rotational kinetic energy is E_k = L²/(2I), decreasing I at constant L causes rotational kinetic energy to increase; this additional mechanical energy comes from chemical energy in the diver's muscles, which do internal work pulling the limbs inward.",
-          markScheme: [
-            {
-              point: "States zero net external torque (gravity acts through CM) so angular momentum L stays constant.",
-              keywords: ["external torque", "constant", "conserved"],
-            },
-            {
-              point: "Explains tucking brings mass closer to the axis, decreasing moment of inertia I.",
-              keywords: ["decreases", "moment of inertia", "closer to the axis"],
-            },
-            {
-              point: "Deduces angular velocity ω increases because L = Iω is constant.",
-              keywords: ["angular velocity", "increases"],
-            },
-            {
-              point: "States rotational kinetic energy increases (via L²/(2I)) due to internal muscular work.",
-              keywords: ["kinetic energy", "muscles", "internal", "work"],
-            },
-          ],
-          markbands: [
-            { band: "0", marks: [0, 0], descriptor: "No relevant physics or incorrect statements throughout." },
-            { band: "1–2", marks: [1, 2], descriptor: "Identifies conservation of angular momentum or decrease in I, but omits or misstates the kinetic energy change and its source." },
-            { band: "3–4", marks: [3, 4], descriptor: "Clearly links zero external torque to constant L, explains reduced I and higher ω, and correctly identifies increased kinetic energy supplied by internal muscular work." },
-          ],
+          markScheme: [{"point":"States zero net external torque (gravity acts through CM) so angular momentum L stays constant.","keywords":["external torque","constant","conserved"]},{"point":"Explains tucking brings mass closer to the axis, decreasing moment of inertia I.","keywords":["decreases","moment of inertia","closer to the axis"]},{"point":"Deduces angular velocity ω increases because L = Iω is constant.","keywords":["angular velocity","increases"]},{"point":"States that rotational kinetic energy increases (E_k = L²/(2I) shows why, but the formula is not required).","keywords":["kinetic energy to increase","kinetic energy increases","energy increases","energy goes up","energy rises","ke increases","increase in kinetic","increase in rotational","more kinetic energy","l²/(2i)","l²/2i"]},{"point":"Names the source: the diver's muscles (accept chemical energy in the muscles, or the internal work they do pulling the limbs in).","keywords":["muscle","chemical energy","internal work"]}],
+          markbands: [{"band":"0","marks":[0,0],"descriptor":"No relevant physics or incorrect statements throughout."},{"band":"1–2","marks":[1,2],"descriptor":"Identifies conservation of angular momentum or decrease in I, but omits or misstates the kinetic energy change and its source."},{"band":"3–4","marks":[3,4],"descriptor":"Links constant L to smaller I and higher ω and says that kinetic energy increases, but leaves out one step or the energy source."},{"band":"5","marks":[5,5],"descriptor":"Clearly links zero external torque to constant L, explains reduced I and higher ω, and states that the extra kinetic energy comes from the diver's muscles."}],
         },
         {
           id: "a2-rotational-relativity-p1-q09",
@@ -637,7 +616,7 @@ export const practice: TopicPractice = {
           commandTerm: "Derive",
           guideRef: "moment-inertia-angular-momentum",
           strategy: "Coupled rolling dynamics and no-slip threshold",
-          marks: 6,
+          marks: 7,
           question:
             "A uniform solid sphere ({{I = (2/5)mR^2}}) rolls without slipping down a rough incline at angle {{θ}} to the horizontal. (a) Derive expressions for its centre-of-mass acceleration {{a}} and the static friction force {{f_s}} in terms of {{m}}, {{g}}, and {{θ}}. (b) Deduce the minimum coefficient of static friction {{μ_s}} required to prevent slipping, and explain what happens to {{a}} and to the rotation if the sphere is instead released from rest on a completely frictionless incline.",
           hints: [
@@ -646,38 +625,8 @@ export const practice: TopicPractice = {
           ],
           modelAnswer:
             "(a) Along the incline, Newton's second law gives mg sin θ − f_s = ma. About the sphere's centre of mass, static friction provides the only torque: f_s R = Iα = (2/5)mR²(a/R), which simplifies to f_s = (2/5)ma. Substituting into the linear equation gives mg sin θ = (7/5)ma, so a = (5/7)g sin θ and f_s = (2/7)mg sin θ. (b) Normal reaction is N = mg cos θ, so preventing slipping requires f_s ≤ μ_s N, giving (2/7)mg sin θ ≤ μ_s mg cos θ and hence μ_s ≥ (2/7) tan θ. On a completely frictionless incline, zero torque acts about the centre of mass, so the sphere does not rotate at all and instead slides purely linearly with the larger acceleration a = g sin θ.",
-          markScheme: [
-            {
-              point: "Writes translational equation mg sin θ − f_s = ma.",
-              keywords: ["mg sin", "ma"],
-            },
-            {
-              point: "Uses rotational law f_s R = (2/5)mR²(a/R) to obtain f_s = (2/5)ma.",
-              keywords: ["2/5", "only torque", "simplifies"],
-            },
-            {
-              point: "Derives a = (5/7)g sin θ.",
-              keywords: ["5/7", "7/5"],
-            },
-            {
-              point: "Derives f_s = (2/7)mg sin θ.",
-              keywords: ["2/7"],
-            },
-            {
-              point: "Uses f_s ≤ μ_s mg cos θ to deduce μ_s ≥ (2/7) tan θ.",
-              keywords: ["mg cos", "tan"],
-            },
-            {
-              point: "Explains that without friction there is zero torque, so it slides without rotating at a = g sin θ.",
-              keywords: ["slides", "zero torque", "does not rotate"],
-            },
-          ],
-          markbands: [
-            { band: "0", marks: [0, 0], descriptor: "No valid equations or physical explanation." },
-            { band: "1–2", marks: [1, 2], descriptor: "Writes translational or rotational equation alone without coupling via a = Rα." },
-            { band: "3–4", marks: [3, 4], descriptor: "Derives a and f_s accurately, or derives μ_s with an incomplete frictionless analysis." },
-            { band: "5–6", marks: [5, 6], descriptor: "Full algebraic derivation of a = (5/7)g sin θ, f_s = (2/7)mg sin θ, μ_s ≥ (2/7) tan θ, plus clear physical explanation of pure sliding without friction." },
-          ],
+          markScheme: [{"point":"Writes translational equation mg sin θ − f_s = ma.","keywords":["mg sin","ma"]},{"point":"Uses rotational law f_s R = (2/5)mR²(a/R) to obtain f_s = (2/5)ma.","keywords":["2/5","only torque","simplifies"]},{"point":"Derives a = (5/7)g sin θ.","keywords":["5/7","7/5"]},{"point":"Derives f_s = (2/7)mg sin θ.","keywords":["2/7"]},{"point":"Uses f_s ≤ μ_s mg cos θ to deduce μ_s ≥ (2/7) tan θ.","keywords":["mg cos","tan"]},{"point":"Frictionless incline: gives the new acceleration, a = g sin θ (that it is larger need not be stated).","keywords":["a = g sin","larger acceleration","greater acceleration","acceleration increases"]},{"point":"Frictionless incline: explains that no torque acts about the centre, so the sphere slides without rotating.","keywords":["zero torque","no torque","not rotate","without rotating","without turning","no rotation"]}],
+          markbands: [{"band":"0","marks":[0,0],"descriptor":"No valid equations or physical explanation."},{"band":"1–2","marks":[1,2],"descriptor":"Writes translational or rotational equation alone without coupling via a = Rα."},{"band":"3–4","marks":[3,4],"descriptor":"Derives a and f_s accurately, or derives μ_s with an incomplete frictionless analysis."},{"band":"5–6","marks":[5,6],"descriptor":"Derives a, f_s and μ_s correctly, with one slip or with one of the two frictionless results missing."},{"band":"7","marks":[7,7],"descriptor":"Full algebraic derivation of a = (5/7)g sin θ, f_s = (2/7)mg sin θ, μ_s ≥ (2/7) tan θ, plus both frictionless results: a = g sin θ, and no rotation because there is no torque."}],
         },
       ],
     },
@@ -815,16 +764,16 @@ export const practice: TopicPractice = {
               keywords: ["time dilation","22"],
             },
             {
-              point: "(a) Uses this to explain survival: mean range vτ ≈ 6.6 km, comparable with 10 km (or the trip of ≈ 34 μs is only about 1.5 dilated lifetimes), instead of only ≈ 660 m without dilation.",
-              keywords: ["6.6 km","660","1.5"],
+              point: "(a) Uses this to explain survival: mean range vτ ≈ 6.6 km is comparable with 10 km, OR the trip of ≈ 34 μs is only about 1.5 dilated lifetimes (the 660 m range without dilation is not required).",
+              keywords: ["6.6 km","6600","6.57","34 μs","33.5","1.5"],
             },
             {
-              point: "(b) Muon frame: lifetime stays 2.2 μs but the atmosphere is length-contracted to L₀/γ ≈ 1.0 km.",
+              point: "(b) Muon frame: the atmosphere is length-contracted to L₀/γ ≈ 1.0 km (that the muon's own lifetime is still 2.2 μs need not be stated).",
               keywords: ["length contraction", "1.0 km", "1 km", "remains 2.2", "stays 2.2"],
             },
             {
-              point: "(b) Uses this to explain survival: the contracted atmosphere passes in ≈ 3.3 μs (about 1.5 lifetimes), so a large fraction survives, the same as in Earth's frame.",
-              keywords: ["3.3","same survival","same fraction"],
+              point: "(b) Uses this to explain survival: 1.0 km passes in ≈ 3.3 μs, about 1.5 lifetimes, OR 1.0 km is only about 1.5 times the 660 m covered in one lifetime (agreement with the Earth frame is not required).",
+              keywords: ["3.3","3.35","3.4","1.5 lifetimes","1.5 times","same survival","same fraction"],
             },
           ],
           markbands: [
@@ -1383,7 +1332,7 @@ export const practice: TopicPractice = {
         },
         {
           point: "Explains that this flip skips over several years of Earth time (1.8 yr to 8.2 yr, about 6.4 yr; the figures are not required), so both twins agree that B is younger.",
-          keywords: ["6.4", "pivot", "self-consistent"],
+          keywords: ["jump","skip","missing","6.4","pivot","self-consistent"],
         },
       ],
       markbands: [

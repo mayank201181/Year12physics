@@ -267,7 +267,7 @@ export const practice: TopicPractice = {
     // -------------------------------------------------------------------------
     {
       id: "b1-thermal-gases-p1",
-      title: "Practice Paper 1 · Structured IB Paper 2 Problems (SL & HL)",
+      title: "Paper 2 · Set 1: Structured Problems (SL & HL)",
       level: "SL",
       questions: [
         {
@@ -607,7 +607,7 @@ export const practice: TopicPractice = {
             "A fixed mass of ideal gas inside a sealed rigid steel tank is warmed from 300 K to 400 K. Use the kinetic model of an ideal gas to explain why the pressure exerted on the tank walls rises.",
           modelAnswer:
             "Raising Kelvin temperature increases the average random translational kinetic energy and hence the average speed of the gas molecules. Faster molecules undergo a larger change in momentum during each elastic collision with the walls and also strike the walls more frequently (greater collision rate). By Newton's second law (F = Δp/Δt), the greater average normal force per unit wall area increases the gas pressure.",
-          markScheme: [{"point":"Links higher temperature to greater average molecular kinetic energy and higher average speed.","keywords":["average speed","kinetic energy","molecules"]},{"point":"Explains that each collision with a wall gives a larger change in momentum, so a larger force ({{F = Δp / Δt}}).","keywords":["momentum","newton"]},{"point":"Explains that collisions with the walls are also more frequent, so the average force per unit area (the pressure) is greater.","keywords":["frequently","collision rate","per unit"]}],
+          markScheme: [{"point":"Links higher temperature to greater average molecular kinetic energy and higher average speed.","keywords":["average speed","kinetic energy","molecules"]},{"point":"Explains that each collision with a wall gives a larger change in momentum, so a larger force ({{F = Δp / Δt}}).","keywords":["momentum","newton"]},{"point":"Explains that collisions with the walls are also more frequent, so the average force per unit area (the pressure) is greater.","keywords":["frequent","more often","collision rate","rate of collision","per unit"]}],
           hints: [
             "State what happens to average molecular speed when Kelvin temperature rises.",
             "There are TWO microscopic reasons force per unit area increases at constant volume — mention both momentum change per hit and collision rate!",
@@ -688,11 +688,11 @@ export const practice: TopicPractice = {
               keywords: ["q = 0", "drop", "own"],
             },
             {
-              point: "Cites steeper adiabatic relation PV^(5/3) = const compared to isothermal PV = const.",
+              point: "States that the adiabatic curve is steeper than the isotherm (PV^(5/3) = const against PV = const; the equations are not required).",
               keywords: ["steeper", "5/3", "hyperbolic"],
             },
             {
-              point: "Concludes that the adiabat lies below the isotherm and does less mechanical work.",
+              point: "States that the adiabatic expansion does less work (the reason, a smaller area because its curve lies below the isotherm, is not required).",
               keywords: ["lower", "less", "area"],
             },
           ],
@@ -738,7 +738,7 @@ export const practice: TopicPractice = {
             },
             {
               point: "Identifies that thermal energy (the water's latent heat, plus the compressor's work) is released to the surroundings, raising their entropy.",
-              keywords: ["electrical", "compressor", "latent"],
+              keywords: ["heat","latent","thermal energy"],
             },
             {
               point: "Concludes that the surroundings' entropy increase exceeds the water's entropy decrease (ΔS_universe > 0).",
@@ -759,7 +759,7 @@ export const practice: TopicPractice = {
     // -------------------------------------------------------------------------
     {
       id: "b1-thermal-gases-p2",
-      title: "Practice Paper 2 · Climate Balance, Gas Models & HL Cycles",
+      title: "Paper 2 · Set 2: Climate Balance, Gas Models & HL Cycles",
       level: "HL",
       questions: [
         {
@@ -925,8 +925,8 @@ export const practice: TopicPractice = {
               keywords: ["forcing", "imbalance", "optical"],
             },
             {
-              point: "Evaluates amplifying climate feedbacks (e.g. ice-albedo loss or water-vapour feedback).",
-              keywords: ["feedbacks", "ice-albedo", "amplified"],
+              point: "Explains one feedback that amplifies the warming (e.g. less ice, so lower albedo and more sunlight absorbed; or more water vapour, itself a greenhouse gas).",
+              keywords: ["ice-albedo","ice albedo","melt","water vapour","water-vapour","feedbacks"],
             },
           ],
           markbands: [
@@ -990,46 +990,13 @@ export const practice: TopicPractice = {
           level: "SL",
           commandTerm: "State",
           guideRef: "gas-laws-kmt",
-          marks: 4,
+          marks: 5,
           question:
             "State three assumptions of the kinetic model of an ideal gas, and explain why a real gas deviates markedly from ideal behaviour at very high pressure and low temperature.",
           modelAnswer:
             "Three assumptions of the ideal-gas kinetic model are: (1) the total volume of the molecules themselves is negligible compared with the container volume; (2) no intermolecular forces act between particles except during collisions; and (3) all collisions between molecules and with container walls are perfectly elastic (and of negligible duration). At very high pressure, molecules are packed tightly together so their finite molecular volume is no longer negligible relative to the container. At low temperature, molecules move slowly with small kinetic energy, so attractive intermolecular forces become significant and can even cause liquefaction.",
-          markScheme: [
-            {
-              point: "States two correct assumptions of the kinetic model (any two of: very many identical particles in random motion; negligible molecular volume; no intermolecular forces except during collisions; perfectly elastic collisions; negligible collision time).",
-              keywords: ["negligible", "container", "volume"],
-            },
-            {
-              point: "States a third correct assumption from the same list.",
-              keywords: ["intermolecular", "elastic", "collisions"],
-            },
-            {
-              point: "High pressure deviation: molecules packed close so finite particle volume is no longer negligible.",
-              keywords: ["packed", "finite", "tightly"],
-            },
-            {
-              point: "Low temperature deviation: low kinetic energy makes attractive forces significant (leading to liquefaction).",
-              keywords: ["attractive", "liquefaction", "slowly"],
-            },
-          ],
-          markbands: [
-            {
-              band: "0",
-              marks: [0, 0],
-              descriptor: "No valid kinetic-theory assumptions stated.",
-            },
-            {
-              band: "1–2",
-              marks: [1, 2],
-              descriptor: "Lists 2–3 assumptions accurately OR explains one real-gas deviation condition.",
-            },
-            {
-              band: "3–4",
-              marks: [3, 4],
-              descriptor: "Accurately states 3 ideal-gas assumptions AND links high-pressure/low-temperature real-gas failures directly to finite molecular size and attractive forces.",
-            },
-          ],
+          markScheme: [{"point":"States one correct assumption of the kinetic model (any of: negligible molecular volume; no intermolecular forces except during collisions; perfectly elastic collisions; very many identical particles in random motion; negligible collision time).","keywords":["volume","negligible"]},{"point":"States a second, different assumption from that list.","keywords":["intermolecular","no force"]},{"point":"States a third, different assumption from that list.","keywords":["elastic","random"]},{"point":"High pressure deviation: molecules packed close so finite particle volume is no longer negligible.","keywords":["packed","finite","tightly","close together","closer together"]},{"point":"Low temperature deviation: low kinetic energy makes attractive forces significant (leading to liquefaction).","keywords":["attract","liquef","condense","slowly"]}],
+          markbands: [{"band":"0","marks":[0,0],"descriptor":"No valid kinetic-theory assumptions stated."},{"band":"1–2","marks":[1,2],"descriptor":"Gives one or two correct assumptions OR explains one real-gas deviation condition."},{"band":"3–4","marks":[3,4],"descriptor":"Gives three correct assumptions, or two with at least one deviation explained through finite molecular size or attractive forces."},{"band":"5","marks":[5,5],"descriptor":"Accurately states 3 ideal-gas assumptions AND links high-pressure/low-temperature real-gas failures directly to finite molecular size and attractive forces."}],
           hints: [
             "List assumptions specifically about molecular volume, intermolecular forces, and elastic collisions.",
             "Link high pressure to *molecular size* and low temperature to *intermolecular attractions / liquefaction*.",
@@ -1605,7 +1572,7 @@ export const practice: TopicPractice = {
         },
         {
           point: "Deduces that the final temperature is lower than 300 K (the exact value, the geometric mean √(400×200) ≈ 283 K, is not required).",
-          keywords: ["geometric", "283", "lower"],
+          keywords: ["below 300","less than 300","lower than 300","lower temperature","lower final temperature","283","geometric"],
         },
         {
           point: "Links the difference in final thermal energy directly to the maximum extracted mechanical work.",

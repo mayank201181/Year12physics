@@ -737,7 +737,7 @@ An object moving in a circle of radius {{r}} at constant speed {{v}} continuousl
       "Writing 'centripetal force' as a force label on an IB Paper 2 free-body diagram (examiners explicitly penalise this!).",
       "Using slope length d instead of vertical height h = d sin θ in ΔE_p = mgΔh, or using vertical height h instead of slope distance d in friction work W_f = F_f d.",
       "Leaving angles in degrees instead of radians when applying ω = Δθ/Δt, or forgetting to convert rpm to rev s⁻¹ (divide by 60) before computing ω = 2πf.",
-      "Using g = 10 m s⁻² out of habit: use the value printed in the question (9.81 m s⁻² throughout this app) or, if none is given, the Data Booklet value, g = 9.8 m s⁻².",
+      "Using g = 10 m s⁻² out of habit: use the value printed in the question (9.81 m s⁻² in this topic, 9.8 or 10 in some others) or, if none is given, the Data Booklet value, g = 9.8 m s⁻².",
     ],
     mnemonics: [
       {

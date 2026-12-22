@@ -6,7 +6,7 @@ export const morePapers: Paper[] = [
   // ===========================================================================
   {
     id: "c2-wave-phenomena-p3",
-    title: "Written Paper 3 — Refraction, Interference, Standing Waves & Redshift (SL)",
+    title: "Written Set 3 — Refraction, Interference, Standing Waves & Redshift (SL)",
     level: "SL",
     questions: [
       {
@@ -98,7 +98,7 @@ export const morePapers: Paper[] = [
           },
           {
             point: "At 40.0° (< θ_c), the ray refracts out into the air, bending away from the normal (the angle 58.8° and the weak partial reflection are not needed for the mark).",
-            keywords: ["away from the normal", "58.8°", "partially reflects"],
+            keywords: ["away from the normal","58.8°","58.7°","refracts out","refracts into the air"],
           },
           {
             point: "At 55.0° (> θ_c), the ray undergoes total internal reflection (100% reflected back into water).",
@@ -205,7 +205,7 @@ export const morePapers: Paper[] = [
         strategy: "String harmonic wavelength, wave speed, and tension T = μ v²",
         marks: 4,
         question:
-          "A steel string of length {{0.60}} m and total mass {{1.50}} g is fixed at both ends and vibrates in its 3rd harmonic at {{750}} Hz. Calculate (a) the standing-wave wavelength, (b) the distance between adjacent nodes, (c) the transverse wave speed on the string, and (d) the tension in the string, using {{v = sqrt(T / μ)}} where {{μ}} is the mass per unit length.",
+          "A steel string of length {{0.60}} m and total mass {{1.50}} g is fixed at both ends and vibrates in its 3rd harmonic at {{750}} Hz. Calculate (a) the standing-wave wavelength, (b) the distance between adjacent nodes, (c) the transverse wave speed on the string, and (d) the tension {{T}} in the string, using {{v = sqrt(T / μ)}} where {{μ}} is the mass per unit length.",
         hints: [
           "For a fixed string in harmonic {{n = 3}}, use {{λ_3 = (2L) / 3}} and remember adjacent nodes are {{λ / 2}} apart.",
           "Calculate wave speed from {{v = f λ_3}}.",
@@ -307,7 +307,7 @@ export const morePapers: Paper[] = [
         commandTerm: "Compare and contrast",
         guideRef: "standing-waves-resonance",
         strategy: "Contrasting light, critical, and heavy damping regimes",
-        marks: 3,
+        marks: 4,
         question:
           "Compare and contrast light damping, critical damping, and heavy damping for a mechanical oscillator displaced and released from rest, and justify which regime is engineered into an analogue voltmeter pointer.",
         hints: [
@@ -317,20 +317,7 @@ export const morePapers: Paper[] = [
         ],
         modelAnswer:
           "All three damping regimes dissipate mechanical energy through resistive forces so the oscillator eventually settles at equilibrium. Under light damping (underdamping), the oscillator swings back and forth past equilibrium with exponentially decaying amplitude over many cycles. Under heavy damping (overdamping), no oscillation occurs, but the system creeps slowly back to rest. Critical damping returns the displaced oscillator to equilibrium in the shortest possible time without overshooting or oscillating. Analogue voltmeters use critical damping so the pointer moves rapidly to the exact reading and stops dead without bouncing or lagging sluggishly.",
-        markScheme: [
-          {
-            point: "Light vs heavy damping: light damping oscillates with decreasing amplitude, whereas heavy damping returns slowly without oscillating. (A clear similarity, e.g. all three lose energy to resistive forces and end at equilibrium, may replace one half of this contrast.)",
-            keywords: ["exponentially decaying", "creeps slowly", "dissipate mechanical energy"],
-          },
-          {
-            point: "Critical damping returns to equilibrium in the shortest possible time with zero overshoot/oscillation.",
-            keywords: ["shortest possible time", "without overshooting"],
-          },
-          {
-            point: "Voltmeter uses critical damping so the needle settles rapidly on the reading without bouncing or sluggish lag.",
-            keywords: ["settles rapidly", "without bouncing", "moves rapidly to the exact reading"],
-          },
-        ],
+        markScheme: [{"point":"Any one similarity, e.g. in all three, resistive forces take energy from the oscillator and it ends at rest at equilibrium.","keywords":["dissipate mechanical energy","resistive forces","lose energy","loses energy","energy is lost"]},{"point":"Light damping oscillates with decreasing amplitude, whereas heavy damping returns slowly without oscillating.","keywords":["exponentially decaying","decreasing amplitude","amplitude decreases","amplitude gets smaller","creeps slowly","returns slowly"]},{"point":"Critical damping returns to equilibrium in the shortest possible time without overshooting or oscillating.","keywords":["shortest possible time","shortest time","quickest","without overshooting","no overshoot"]},{"point":"The voltmeter uses critical damping, so the needle settles quickly on the reading without swinging past it or creeping up to it slowly.","keywords":["settles rapidly","settles quickly","without bouncing","moves rapidly to the exact reading"]}],
         commonError:
           "Selecting heavy damping for an analogue meter needle, overlooking that overdamping makes the pointer creep too slowly for practical readings.",
       },
@@ -363,7 +350,7 @@ export const morePapers: Paper[] = [
           },
           {
             point: "Calculates radial speed v ≈ 3 × 10⁵ m s⁻¹ (accept 3.06 × 10⁵ or 3.1 × 10⁵ m s⁻¹, or the same in km s⁻¹; Δλ = 0.6 nm has only 1 s.f.).",
-            keywords: ["3.06 * 10^5","3.06 × 10","306 km","3.1 * 10^5","3 * 10^5","3 × 10","300 km"],
+            keywords: ["3.06 * 10^5","3.06 × 10^5","306 km","3.1 * 10^5","3.1 × 10^5","3 * 10^5","3 × 10^5","3.0 × 10^5","300 km"],
           },
           {
             point: "Explains local gravitational attraction overcomes cosmic expansion for nearby galaxies, while expansion dominates at vast distances.",
@@ -455,7 +442,7 @@ export const morePapers: Paper[] = [
   // ===========================================================================
   {
     id: "c2-wave-phenomena-p4",
-    title: "Written Paper 4 — Single-Slit Modulation, Gratings & Quantitative Doppler (HL)",
+    title: "Written Set 4 — Single-Slit Modulation, Gratings & Quantitative Doppler (HL)",
     level: "HL",
     questions: [
       {
@@ -466,7 +453,7 @@ export const morePapers: Paper[] = [
         commandTerm: "Calculate",
         guideRef: "single-slit-grating-hl",
         strategy: "Single-slit central width, higher minima, and slit-width scaling",
-        marks: 3,
+        marks: 4,
         question:
           "Violet laser light ({{λ = 420}} nm) illuminates a narrow single slit of width {{b = 0.070}} mm and forms a diffraction pattern on a screen {{2.00}} m away. (a) Calculate the full linear width of the central maximum and the linear distance from the centre to the 3rd dark minimum. (b) Predict how both the central width and central peak intensity change if slit width {{b}} is doubled.",
         hints: [
@@ -476,20 +463,7 @@ export const morePapers: Paper[] = [
         ],
         modelAnswer:
           "(a) The first dark minimum sits at {{y_1 = (λ D) / b = (420 * 10^(-9) * 2.00) / (0.070 * 10^(-3)) = 12.0 * 10^(-3)}} m = {{12.0}} mm. The full linear width of the central maximum is {{2 y_1 = 24.0}} mm, and the 3rd dark minimum lies at {{y_3 = 3 y_1 = 36.0}} mm from the centre. (b) Doubling slit width {{b}} halves the central maximum width (to {{12.0}} mm) and increases the central peak intensity sharply (by a factor of 4, since twice as much light power passes through the wider slit and is focused into half the width).",
-        markScheme: [
-          {
-            point: "Calculates full central maximum width 2λD / b = 24.0 mm (from y₁ = 12.0 mm).",
-            keywords: ["24.0 mm", "24 mm"],
-          },
-          {
-            point: "Calculates distance to 3rd dark minimum y₃ = 3λD / b = 36.0 mm.",
-            keywords: ["36.0 mm", "36 mm"],
-          },
-          {
-            point: "Predicts doubling b halves the central width and increases central peak intensity (the factor of 4 is not needed for the mark).",
-            keywords: ["halves", "increases the central peak intensity", "factor of 4"],
-          },
-        ],
+        markScheme: [{"point":"Calculates full central maximum width 2λD / b = 24.0 mm (from y₁ = 12.0 mm).","keywords":["24.0 mm","24 mm"]},{"point":"Calculates distance to 3rd dark minimum y₃ = 3λD / b = 36.0 mm.","keywords":["36.0 mm","36 mm"]},{"point":"Predicts that doubling b halves the width of the central maximum.","keywords":["halves","halved","half as wide","half the width"]},{"point":"Predicts that the central peak becomes more intense (the factor of 4 is not needed for the mark).","keywords":["increases the central peak intensity","intensity increases","more intense","brighter","factor of 4"]}],
         commonError:
           "Reporting the half-width y₁ = 12.0 mm as the full central maximum width, or assuming wider slits always make diffraction patterns wider.",
       },

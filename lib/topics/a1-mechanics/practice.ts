@@ -1110,7 +1110,7 @@ export const practice: TopicPractice = {
             },
             {
               point: "Stage (ii): mechanical energy is conserved during the swing (the reason, that tension does no work, is not required).",
-              keywords: ["mechanical energy is conserved", "tension acts perpendicular"],
+              keywords: ["energy is conserved","conservation of energy","conservation of mechanical energy","energy conservation","tension acts perpendicular"],
             },
             {
               point: "Equates kinetic energy after impact to gravitational PE at peak: ½Mv² = Mgh (or h = v²/2g).",
@@ -1118,14 +1118,14 @@ export const practice: TopicPractice = {
             },
             {
               point: "Calculates maximum vertical rise h = 16.0 / 19.62 = 0.815 m (accept 0.81 m to 0.82 m).",
-              keywords: ["0.815", "0.82"],
+              keywords: ["0.81","0.82"],
             },
           ],
           markbands: [
             { band: "0", marks: [0, 0], descriptor: "Attempts to equate initial bullet kinetic energy directly to Mgh without momentum conservation." },
             { band: "1–2", marks: [1, 2], descriptor: "Identifies momentum conservation in stage (i) and finds v = 4.0 m s⁻¹, but confuses energy laws or miscomputes height." },
             { band: "3–4", marks: [3, 4], descriptor: "Correctly applies momentum conservation in stage (i) and mechanical energy conservation in stage (ii) to get h ≈ 0.815 m, with partial explanation of energy dissipation." },
-            { band: "5–6", marks: [5, 6], descriptor: "Complete two-stage analysis with exact values (v = 4.00 m s⁻¹, h = 0.815 m), clear physical justification of why KE is lost in stage (i) (energy goes to heat and deformation)." },
+            { band: "5–6", marks: [5, 6], descriptor: "Complete two-stage analysis with exact values (v = 4.00 m s⁻¹, h = 0.815 m) and a clear physical reason why KE is lost in stage (i) (it becomes heat and deforms the wood)." },
           ],
         },
       ],
@@ -1363,7 +1363,7 @@ export const practice: TopicPractice = {
         },
         {
           point: "Deduces that Q, with the smaller mass, has a much larger F_d/m and so a smaller acceleration (or: reaches a lower terminal velocity).",
-          keywords: ["ten times larger", "lower speed", "terminal velocity", "much lower"],
+          keywords: ["smaller acceleration","lower acceleration","less acceleration","accelerates less","terminal velocity","terminal speed","ten times larger","lower speed","much lower"],
         },
         {
           point: "Concludes solid steel sphere P maintains greater downward speed and hits the ground earlier than Q.",

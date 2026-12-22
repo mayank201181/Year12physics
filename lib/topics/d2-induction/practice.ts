@@ -694,8 +694,8 @@ export const practice: TopicPractice = {
               keywords: ["lenz", "opposing motion", "braking force"],
             },
             {
-              point: "The braking force falls as the speed falls and is zero at v = 0 (no changing flux, so no eddy currents), so mechanical/friction brakes are needed to hold the train stationary.",
-              keywords: ["proportional to speed", "falls smoothly to zero", "v = 0", "friction"],
+              point: "With the train at rest there is no changing flux, so there are no eddy currents and no braking force; a mechanical/friction brake is needed to hold it still. (That the force gets weaker as the train slows is not needed for the mark.)",
+              keywords: ["v = 0","falls smoothly to zero","no braking force","no changing flux","no change in flux","no eddy currents","friction","proportional to speed"],
             },
             {
               point: "Kinetic energy of the train dissipates as thermal energy (Joule heating I²R) in the copper fins.",

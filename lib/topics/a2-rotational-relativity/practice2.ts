@@ -6,7 +6,7 @@ export const morePapers: Paper[] = [
   // =========================================================================
   {
     id: "a2-rotational-relativity-p3",
-    title: "Written Paper 3",
+    title: "Written Set 3",
     level: "HL",
     questions: [
       {
@@ -66,8 +66,8 @@ export const morePapers: Paper[] = [
             keywords: ["centripetal acceleration", "radially inward", "velocity vector"],
           },
           {
-            point: "Explains why both act at once and at right angles: the speck speeds up while it is also turning, and the tangent is perpendicular to the radius (accept: the two components are orthogonal, so they combine by Pythagoras).",
-            keywords: ["orthogonal", "direct sum"],
+            point: "Explains why they are perpendicular: one acts along the tangent and the other along the radius, which meet at 90° (accept: they are orthogonal, so they combine by Pythagoras).",
+            keywords: ["right angle","90°","pythagoras","orthogonal","direct sum"],
           },
         ],
         commonError:
@@ -444,7 +444,7 @@ export const morePapers: Paper[] = [
   // =========================================================================
   {
     id: "a2-rotational-relativity-p4",
-    title: "Written Paper 4",
+    title: "Written Set 4",
     level: "HL",
     questions: [
       {
@@ -586,7 +586,7 @@ export const morePapers: Paper[] = [
           },
           {
             point: "Calculates classical prediction of 5 half-lives leaving 100 particles (four times fewer).",
-            keywords: ["5 half-lives", "100 particles", "four times"],
+            keywords: ["5 half","100","four times"],
           },
         ],
         markbands: [

@@ -428,7 +428,7 @@ export const practice: TopicPractice = {
           commandTerm: "Explain",
           marks: 3,
           question:
-            "Explain why a distance-of-closest-approach calculation at 6.40 MeV provides only an upper limit for the silver nuclear radius, and explain what happens to the scattering pattern if the α-particle energy is increased enough to touch the nucleus.",
+            "Explain why a distance-of-closest-approach calculation at 6.40 MeV provides only an upper limit for the silver nuclear radius, and explain what happens to the scattering pattern if the α-particle energy is increased enough for the particle to touch the nucleus.",
           modelAnswer:
             "At 6.40 MeV, electrostatic Coulomb repulsion halts and reverses the α-particle well outside the nuclear boundary (21.1 fm is several times larger than silver's ~5.7 fm radius), so the actual nucleus must be smaller than this turning distance. Additionally, ignoring recoil of the silver nucleus slightly alters the value. Once α-energy is raised high enough to approach within ~10⁻¹⁵ m of the nuclear surface, the attractive short-range strong nuclear force acts alongside Coulomb repulsion, causing measured large-angle scattering intensities to deviate below Rutherford's purely electrostatic prediction.",
           markScheme: [
@@ -495,8 +495,8 @@ export const practice: TopicPractice = {
               keywords: ["cancels", "3u", "au"],
             },
             {
-              point: "Concludes that nucleons are closely packed, each taking up about the same volume in every nucleus (like incompressible spheres).",
-              keywords: ["incompressible", "closely packed", "short-range"],
+              point: "Concludes that nucleons are packed equally closely in every nucleus. (Accept: closely or tightly packed; each takes up about the same volume; like incompressible spheres.)",
+              keywords: ["incompressible","closely packed","tightly packed","packed tightly","packed closely","equally close","same volume","same spacing","equally spaced"],
             },
           ],
           hints: [
@@ -569,8 +569,8 @@ export const practice: TopicPractice = {
               keywords: ["spiral", "lose energy"],
             },
             {
-              point: "Bohr postulated discrete stationary orbits with quantized angular momentum mvr = nh/(2π), in which the electron does not radiate (photons are emitted only in jumps between orbits).",
-              keywords: ["stationary", "angular momentum", "transitions", "nh/2π"],
+              point: "Bohr postulated that the electron can be only in certain allowed (stationary) orbits and that it does not radiate while it is in one. (Good extra detail, not required: mvr = nh/(2π); photons are emitted only in jumps between orbits.)",
+              keywords: ["stationary","allowed orbit","certain orbits","not radiate","without radiating","angular momentum","transitions","nh/2π"],
             },
           ],
           hints: [
@@ -666,7 +666,7 @@ export const practice: TopicPractice = {
             },
             {
               point: "Links Bohr's energy levels to hydrogen's discrete line spectrum (photon energy = difference between two levels, for example from E_n = −13.6/n² eV).",
-              keywords: ["−13.6/n²", "-13.6/n²", "spectral wavelengths"],
+              keywords: ["−13.6/n²","-13.6/n²","spectral wavelengths","difference between two","difference between energy","difference between the energy","difference between the levels","energy difference","energy gap"],
             },
             {
               point: "States a genuine limitation of the Bohr model (fails for multi-electron atoms, cannot explain line intensities, fine structure, or classical trajectory assumption).",
@@ -965,7 +965,7 @@ export const practice: TopicPractice = {
             },
             {
               point: "The rings are a diffraction/interference pattern, which is a wave property (it appears because the electrons' de Broglie wavelength is comparable with the spacing of the atomic planes in graphite).",
-              keywords: ["interatomic", "interference", "randomly oriented", "crystal planes"],
+              keywords: ["diffract","interatomic","interference","randomly oriented","crystal planes"],
             },
             {
               point: "Increasing V raises momentum p = √(2meV) and decreases de Broglie wavelength λ = h/p.",
@@ -1101,7 +1101,7 @@ export const practice: TopicPractice = {
             },
             {
               point: "Electron diffraction: λ = h/p (or h/√(2meV)) linked to the observed interference rings (for example, the rings shrink as the accelerating voltage rises).",
-              keywords: ["√(2mev)", "concentric", "shrink"],
+              keywords: ["√(2mev)","h/p","concentric","shrink","diffraction rings","interference rings","bright rings"],
             },
             {
               point: "Synthesis/evaluation: dissolves classical wave/particle split — wave superposition governs propagation while discrete quanta govern interaction/detection.",

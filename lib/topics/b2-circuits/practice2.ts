@@ -227,7 +227,7 @@ export const morePapers: Paper[] = [
           },
           {
             point: "The current through the ammeter, and so its reading, becomes extremely large (no limit for an ideal battery).",
-            keywords: ["surge current", "unbounded", "damaging", "dangerously large"],
+            keywords: ["very large","extremely large","huge","infinite current","dangerously large","unbounded","surge"],
           },
           {
             point: "Ideal voltmeter has infinite resistance, reducing series current to 0 A.",
@@ -552,7 +552,7 @@ export const morePapers: Paper[] = [
           },
           {
             point: "Halves diameter to obtain radius r = 0.20 mm = 2.0 × 10⁻⁴ m (or uses A = πd² / 4 with d = 4.0 × 10⁻⁴ m).",
-            keywords: ["0.20 mm", "2.0 × 10⁻⁴", "2.0 * 10^-4", "halving"],
+            keywords: ["0.20 mm","2.0 × 10⁻⁴","halving","d²/4","4.0 × 10⁻⁴"],
           },
           {
             point: "Computes cross-sectional area A = πr² = 1.26 × 10⁻⁷ m² (accept 1.25–1.26 × 10⁻⁷).",

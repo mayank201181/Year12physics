@@ -171,7 +171,7 @@ The **half-life** T_½ is the average time taken for half of the undecayed radio
       whyItWorks:
         "[HL] Why does binding energy per nucleon flatten and then gently decrease above A ≈ 60? Because the strong nuclear force saturates! Its range is only ~2–3 fm, so each nucleon only pulls on its immediate neighbours regardless of how huge the nucleus gets — contributing roughly a constant binding energy per nucleon. Meanwhile, the electrostatic repulsion between protons is infinite-range: every new proton repels ALL Z − 1 other protons, growing roughly as {{Z^2 / R ∝ Z^2 / A^(1/3)}}. Above Fe-56, that cumulative Coulomb penalty gradually reduces the net binding energy per nucleon.",
       strategies: [
-        "Keep at least 5 decimal places for atomic masses in u until the very final step: mass defects are tiny (~0.01–0.1 u for light nuclei), so premature rounding destroys accuracy!",
+        "Keep at least 5 decimal places for atomic masses in u until the very final step: mass defects are tiny (0.030 u for ⁴He and only 0.0024 u for ²H), so premature rounding destroys accuracy!",
         "Check reaction energy release two equivalent ways: {{Q = (m_reactants - m_products) c^2}} OR {{Q = Σ E_(B,products) - Σ E_(B,reactants)}} — note the opposite order of subtraction!",
         "Use a quick halving table ({{t = 0, T_½, 2T_½, 3T_½ ...}}) on SL half-life questions rather than guessing exponentials.",
       ],
@@ -354,7 +354,7 @@ Spectroscopy of emitted radiation reveals deep nuclear structure:
       level: "SL",
       discovery: {
         problem:
-          "Uranium-235 is far more likely to split when it captures a *slow* (thermal) neutron (~0.025 eV) than a fast one, yet each fission spits out 2 or 3 *fast* neutrons (~2 MeV). If you pile up pure natural uranium (99.3% U-238, 0.7% U-235), fast neutrons mostly bounce away or get swallowed by U-238 without causing fission. How would you redesign the pile so that one fission reliably triggers the next — without letting the reaction run away into a meltdown?",
+          "A uranium-235 nucleus is far more likely to capture a *slow* (thermal) neutron (~0.025 eV), and so split, than a *fast* one, yet each fission spits out 2 or 3 *fast* neutrons (~2 MeV). If you pile up pure natural uranium (99.3% U-238, 0.7% U-235), fast neutrons mostly bounce away or get swallowed by U-238 without causing fission. How would you redesign the pile so that one fission reliably triggers the next — without letting the reaction run away into a meltdown?",
         idea:
           "You need two separate engineering tricks: (1) enrich the fuel slightly (~3–5% U-235) and surround the fuel rods with a **moderator** of light nuclei (like water or graphite) that slows fast neutrons down to thermal speeds via elastic collisions; and (2) insert neutron-absorbing **control rods** (boron or cadmium) to tune the chain reaction so on average *exactly one* neutron from each fission triggers the next fission.",
       },
@@ -378,7 +378,7 @@ Every major component has a distinct IB exam role:
 5. **Turbine, Generator & Containment Shielding:** steam drives a turbine coupled to an AC electrical generator. Thick steel pressure vessels and reinforced concrete shielding absorb penetrating γ-rays and stray neutrons.
 
 ### Radioactive Waste, Advantages & Safety Challenges
-Fission fragments (like ¹³⁷Cs and ⁹⁰Sr) have far too many neutrons for their smaller proton numbers, making spent fuel rods intensely **β⁻ and γ radioactive** with half-lives from seconds up to about 30 years for the most active fragments, plus long-lived transuranic isotopes like ²³⁹Pu (half-life ~24 000 years) formed by neutron capture in ²³⁸U:
+Fission fragments (like ¹³⁷Cs and ⁹⁰Sr) have far too many neutrons for their smaller proton numbers, making spent fuel rods intensely **β⁻ and γ radioactive**. Most of this radiation comes from fragments with half-lives of seconds up to about 30 years. Neutron capture in ²³⁸U also leaves long-lived transuranic isotopes such as ²³⁹Pu (half-life ~24 000 years) in the fuel.
 - **Advantages:** extremely high specific energy (energy per kilogram: ~{{8 * 10^13}} J kg⁻¹ for ²³⁵U vs ~{{3 * 10^7}} J kg⁻¹ for coal), continuous baseload power, and virtually zero operational CO₂ emissions.
 - **Disadvantages:** high-level radioactive waste must be cooled in storage ponds for years, vitrified in glass, and isolated in deep geological repositories; risk of core meltdown if the chain reaction runs out of control (Chernobyl, 1986) or cooling fails (Fukushima, 2011); high decommissioning costs; nuclear weapons proliferation risks.`,
       diagram: `<svg viewBox="0 0 640 330" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Schematic of a pressurized water nuclear fission reactor showing fuel rods, moderator, movable control rods, primary coolant loop, heat exchanger, steam turbine and concrete shielding">
@@ -801,7 +801,7 @@ Four main regions appear:
     ],
     examMistakes: [
       "Forgetting to subtract background count rate *before* halving (or forgetting to add it back when asked for the GM counter reading).",
-      "Rounding atomic masses to 3 s.f. before subtracting — mass defects of light nuclei are only a few hundredths or tenths of 1 u, so keep ALL given digits until the final energy calculation!",
+      "Rounding atomic masses to 3 s.f. before subtracting — the mass defect of a light nucleus is tiny (0.030 u for ⁴He, 0.0024 u for ²H), so keep ALL given digits until the final energy calculation!",
       "[HL] Plugging {{λ}} in days⁻¹ or hours⁻¹ into {{A = λ N}} and labelling the answer 'Bq' — Bq strictly requires {{λ}} in **s⁻¹**!",
       "[HL] Forgetting the minus sign when reading {{λ}} from a {{ln(A)}} vs *t* graph (gradient is {{ -λ }}, so {{λ}} itself is positive).",
       "Multiplying electrical power by efficiency instead of **dividing** ({{P_th = P_elec / η}}) when calculating nuclear fuel consumption rate.",

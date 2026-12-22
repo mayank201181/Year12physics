@@ -6,7 +6,7 @@ export const morePapers: Paper[] = [
   // ===========================================================================
   {
     id: "e2-nuclear-stars-p3",
-    title: "Written Paper 3 · Nuclear Binding, Fission & Stars",
+    title: "Written Set 3 · Nuclear Binding, Fission & Stars",
     level: "SL",
     questions: [
       {
@@ -381,7 +381,7 @@ export const morePapers: Paper[] = [
   // ===========================================================================
   {
     id: "e2-nuclear-stars-p4",
-    title: "Written Paper 4 · HL Decay Calculus & Astrophysics",
+    title: "Written Set 4 · HL Decay Calculus & Astrophysics",
     level: "HL",
     questions: [
       {
@@ -601,7 +601,7 @@ export const morePapers: Paper[] = [
             keywords: ["continuous", "e_max", "0 up to"],
           },
           {
-            point: "Explains Pauli's third particle — neutral, nearly massless electron antineutrino (ν̄_e) — shares the released energy and momentum with the electron (E_β + E_ν ≈ E_max). Spin need not be mentioned.",
+            point: "Explains that a third particle, the electron antineutrino (ν̄_e), shares the released energy and momentum with the electron (E_β + E_ν ≈ E_max), so β⁻ energies can vary. (Neutral and nearly massless: good extra detail, not required. Spin need not be mentioned.)",
             keywords: ["antineutrino", "neutral", "nearly massless", "shares"],
           },
         ],

@@ -377,7 +377,7 @@ Combining this quantization rule with Coulomb centripetal force {{m v^2/r = k e^
         "Bohr quantized orbital angular momentum as {{mvr = nh/(2π)}}, deriving hydrogen's energy levels {{E_n = -13.6/n^2}} eV.",
       ],
       whyItWorks:
-        "Why does electron diffraction outperform α-scattering for measuring nuclear radius? First, electrons are leptons, so they do not feel the strong force and probe the nucleus through the electromagnetic force (no messy strong-force distortion). Second, their tiny rest mass means relativistic energies of a few hundred MeV give de Broglie wavelengths of a few fm — comparable to nuclear diameters so crisp diffraction minima appear.",
+        "Why does electron diffraction outperform α-scattering for measuring nuclear radius? First, electrons are leptons: they do not feel the strong force, and they probe the nucleus through the electromagnetic force (no messy strong-force distortion). Second, their tiny rest mass means relativistic energies of a few hundred MeV give de Broglie wavelengths of a few fm — comparable to nuclear diameters so crisp diffraction minima appear.",
       strategies: [
         "For ratio problems with {{R = R_0 A^(1/3)}}, never plug in {{R_0}} unnecessarily — just take {{R_2/R_1 = (A_2/A_1)^(1/3)}} directly!",
         "When computing closest approach, remember the α-particle charge is **+2e** (not +e) and convert MeV to joules by multiplying by {{1.60 * 10^(-13)}}.",
@@ -568,7 +568,7 @@ where the **Compton wavelength** of the electron is {{h/(m_e c) ≈ 2.43 * 10^(-
         "Above {{f_0}}, increasing intensity increases the **number** of photoelectrons per second (current) while leaving {{E_(k,max)}} and {{V_s}} unchanged.",
         "On a {{V_s}} vs *f* graph, all metals produce parallel straight lines of gradient {{h/e}}, x-intercept {{f_0}}, and y-intercept {{-Φ/e}}.",
         "Compton scattering {{Δλ = (h/(m_e c))(1 - cos θ)}} depends ONLY on scattering angle θ (not on {{λ_i}}) and confirms photons carry momentum {{p = h/λ}}.",
-        "Compton shifts are fractional ~{{10^(-5)}} for visible light (negligible) but several percent for X-rays, and they can exceed 100% for γ-rays.",
+        "The fractional Compton shift {{Δλ/λ_i}} is only ~{{10^(-5)}} for visible light (negligible) but several percent for X-rays, and it can exceed 100% for γ-rays.",
       ],
       whyItWorks:
         "Why doesn't the stopping potential change when you double the light intensity? Because stopping potential measures the kinetic energy of the *single fastest electron*. Doubling intensity at constant frequency doubles the arrival rate of photons — like throwing twice as many identical tennis balls per second — so twice as many electrons get knocked out, but no single electron receives more energy.",

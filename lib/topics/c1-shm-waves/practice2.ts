@@ -6,7 +6,7 @@ export const morePapers: Paper[] = [
   // ===========================================================================
   {
     id: "c1-shm-waves-p3",
-    title: "Written Paper 3 — SL Foundations, Oscillators & Wave Phenomena",
+    title: "Written Set 3 — SL Foundations, Oscillators & Wave Phenomena",
     level: "SL",
     questions: [
       {
@@ -269,7 +269,7 @@ export const morePapers: Paper[] = [
         strategy: "String linear density μ = m/L, v = √(F_T/μ), and tension scaling",
         marks: 4,
         question:
-          "A steel cello string of length {{0.70}} m has mass {{5.6}} g and is tightened to a tension of {{180}} N. (a) Calculate the linear mass density {{μ}} and transverse wave speed {{v}} along the string. (b) If the string is vibrated at {{250}} Hz, calculate the wavelength of the travelling wave, and calculate the new wave speed if the tension is raised to {{320}} N. (Wave speed on a stretched string: {{v = sqrt(F_T / μ)}}.)",
+          "A steel cello string of length {{0.70}} m has mass {{5.6}} g and is tightened to a tension of {{180}} N. (a) Calculate the linear mass density {{μ}} and transverse wave speed {{v}} along the string. (b) If the string is vibrated at {{250}} Hz, calculate the wavelength of the travelling wave, and calculate the new wave speed if the tension is raised to {{320}} N. (Wave speed on a stretched string: {{v = sqrt(F_T / μ)}}, where {{F_T}} is the tension.)",
         hints: [
           "Convert {{5.6}} g to kilograms first: {{m = 5.6 * 10^(-3)}} kg, then compute {{μ = m / L}}.",
           "Substitute into {{v = sqrt(F_T / μ)}} and then {{λ = v / f}}.",
@@ -405,11 +405,11 @@ export const morePapers: Paper[] = [
           },
           {
             point: "Uses I ∝ A² and I ∝ 1/r² ⇒ A ∝ 1/r to show amplitude decreases by a factor of 2.5 (to 0.40, 40% or two-fifths of its value).",
-            keywords: ["0.40", "40%", "1 / r", "1/r", "two-fifths"],
+            keywords: ["0.40","40%","1/r","a ∝ 1 / r","two-fifths","factor of 2.5","2.5 times"],
           },
           {
             point: "Explains why the law holds: space is a near-vacuum so negligible energy is absorbed, and/or the Sun's power simply spreads over spheres of area 4πr² (either idea earns the mark).",
-            keywords: ["vacuum", "negligible absorption", "spherical", "4π r"],
+            keywords: ["vacuum","negligible absorption","no absorption","absorbed","empty space","spherical","4π r"],
           },
         ],
         markbands: [
@@ -448,7 +448,7 @@ export const morePapers: Paper[] = [
   // ===========================================================================
   {
     id: "c1-shm-waves-p4",
-    title: "Written Paper 4 — HL Quantitative SHM, Phase & Wave Synthesis",
+    title: "Written Set 4 — HL Quantitative SHM, Phase & Wave Synthesis",
     level: "HL",
     questions: [
       {
@@ -716,14 +716,14 @@ export const morePapers: Paper[] = [
         strategy: "Separating string wave speed from particle SHM kinematics",
         marks: 5,
         question:
-          "A sinusoidal transverse wave of amplitude {{A = 0.015}} m and frequency {{f = 40}} Hz travels along a string of length {{1.50}} m and mass {{9.0}} g stretched to a tension of {{86.4}} N. (a) Calculate the wave propagation speed {{v}} and wavelength {{λ}}. (b) Calculate the maximum transverse speed {{v_(y,max)}} and maximum transverse acceleration {{a_(y,max)}} of a point on the string. (c) Explain briefly why the wave speed {{v}} stays constant while a string particle's transverse speed varies continuously. (Wave speed on a stretched string: {{v = sqrt(F_T / μ)}}, where {{μ}} is the mass per unit length.)",
+          "A sinusoidal transverse wave of amplitude {{A = 0.015}} m and frequency {{f = 40}} Hz travels along a string of length {{1.50}} m and mass {{9.0}} g stretched to a tension of {{86.4}} N. (a) Calculate the wave propagation speed {{v}} and wavelength {{λ}}. (b) Calculate the maximum transverse speed {{v_(y,max)}} and maximum transverse acceleration {{a_(y,max)}} of a point on the string. (c) Explain briefly why the wave speed {{v}} stays constant while a string particle's transverse speed varies continuously. (Wave speed on a stretched string: {{v = sqrt(F_T / μ)}}, where {{F_T}} is the tension and {{μ}} is the mass per unit length.)",
         hints: [
           "Convert {{9.0}} g to {{9.0 * 10^(-3)}} kg to find {{μ = m / L}}, then {{v = sqrt(F_T / μ)}} and {{λ = v / f}}.",
           "Every point on the string executes SHM with {{ω = 2πf}}, so {{v_(y,max) = ω A}} and {{a_(y,max) = ω^2 A}}.",
           "Contrast what controls wave propagation speed (medium properties) vs what governs a single particle's transverse speed (its SHM about equilibrium).",
         ],
         modelAnswer:
-          "(a) Linear mass density is {{μ = (9.0 * 10^(-3)) / 1.50 = 6.0 * 10^(-3)}} kg m⁻¹ ({{0.0060}} kg m⁻¹). Wave speed is {{v = sqrt(86.4 / 0.0060) = sqrt(14400) = 120}} m s⁻¹, giving wavelength {{λ = v / f = 120 / 40 = 3.00}} m. (b) Angular frequency is {{ω = 2πf = 80π ≈ 251.3}} rad s⁻¹, so maximum transverse particle speed is {{v_(y,max) = ω A = 80π * 0.015 = 1.20π ≈ 3.77}} m s⁻¹ ({{3.8}} m s⁻¹), and maximum transverse acceleration is {{a_(y,max) = ω^2 A = (80π)^2 * 0.015 = 96π^2 ≈ 947}} m s⁻² ({{950}} m s⁻²). (c) Wave speed {{v = sqrt(F_T / μ)}} is fixed strictly by the uniform medium properties (constant tension and linear density), whereas each individual string particle executes vertical SHM, accelerating from zero at crests/troughs to {{v_(y,max)}} at equilibrium because the net force on it from the neighbouring string keeps changing.",
+          "(a) Linear mass density is {{μ = (9.0 * 10^(-3)) / 1.50 = 6.0 * 10^(-3)}} kg m⁻¹ ({{0.0060}} kg m⁻¹). Wave speed is {{v = sqrt(86.4 / 0.0060) = sqrt(14400) = 120}} m s⁻¹, giving wavelength {{λ = v / f = 120 / 40 = 3.00}} m. (b) Angular frequency is {{ω = 2πf = 80π ≈ 251.3}} rad s⁻¹, so maximum transverse particle speed is {{v_(y,max) = ω A = 80π * 0.015 = 1.20π ≈ 3.77}} m s⁻¹ ({{3.8}} m s⁻¹), and maximum transverse acceleration is {{a_(y,max) = ω^2 A = (80π)^2 * 0.015 = 96π^2 ≈ 947}} m s⁻² ({{950}} m s⁻²). (c) Wave speed {{v = sqrt(F_T / μ)}} is fixed strictly by the uniform medium properties (constant tension and linear density), whereas each individual string particle executes vertical SHM, speeding up from rest at a crest or trough to {{v_(y,max)}} at equilibrium and then slowing down again, because the neighbouring string always pulls it back towards equilibrium.",
         markScheme: [
           {
             point: "Finds μ = 0.0060 kg m⁻¹ and wave speed v = √(86.4 / 0.0060) = 120 m s⁻¹.",

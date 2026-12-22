@@ -490,7 +490,7 @@ export const practice: TopicPractice = {
           guideRef: "standing-waves-resonance",
           strategy: "Combining v = √(T/μ) with f₁ = v/(2L)",
           question:
-            "A stretched guitar string of length 0.80 m has linear mass density {{μ = 1.0 * 10^(-3)}} kg m⁻¹ and is held under a tension of 160 N. The wave speed on a string is {{v = sqrt(T / μ)}}. Calculate its fundamental frequency in Hz.",
+            "A stretched guitar string of length 0.80 m has linear mass density {{μ = 1.0 * 10^(-3)}} kg m⁻¹ and is held under a tension of 160 N. The wave speed on a string is {{v = sqrt(T / μ)}}, where {{T}} is the tension. Calculate its fundamental frequency in Hz.",
           answer: { type: "number", value: 250, tolerance: 1, display: "250 Hz" },
           traps: [
             {
@@ -546,11 +546,11 @@ export const practice: TopicPractice = {
           question:
             "Compare and contrast a standing wave on a stretched string with a progressive transverse wave travelling along an identical string. Give at least one similarity, and refer to energy transfer, amplitude, and phase.",
           modelAnswer:
-            "Both waves share the same wave speed determined by string tension and mass density, and obey v = fλ. However, a progressive wave transfers energy along the string, whereas a standing wave stores vibrational energy locally with zero net energy transfer. In an undamped progressive wave every point oscillates with the same amplitude and phase varies continuously with position; in a standing wave amplitude varies spatially from zero at nodes to maximum at antinodes, points between adjacent nodes oscillate in phase, and points across a node oscillate in antiphase (π rad). Finally, adjacent standing-wave nodes are separated by half a wavelength rather than a full wavelength.",
+            "Both waves share the same wave speed determined by string tension and mass density, and obey v = fλ. However, a progressive wave transfers energy along the string, whereas a standing wave stores vibrational energy locally with zero net energy transfer. In an undamped progressive wave every point oscillates with the same amplitude and phase varies continuously with position; in a standing wave amplitude varies spatially from zero at nodes to maximum at antinodes, points between adjacent nodes oscillate in phase, and points across a node oscillate in antiphase (π rad).",
           markScheme: [
             {
               point: "Similarity (any one), e.g. both obey v = fλ with the same wave speed on identical strings; both are transverse oscillations of the string; both can have the same frequency and wavelength.",
-              keywords: ["same wave speed", "obey v = fλ", "transverse"],
+              keywords: ["same wave speed","same speed","obey v = fλ","v = fλ","transverse","same frequency","same wavelength"],
             },
             {
               point: "Energy transfer: progressive wave transfers energy along string; standing wave has zero net energy transfer.",
@@ -1360,7 +1360,7 @@ export const practice: TopicPractice = {
       guideRef: "standing-waves-resonance",
       strategy: "Quadratic tension scaling T ∝ f²",
       question:
-        "A stretched piano wire of fixed length and mass per unit length vibrates at a fundamental frequency of 220 Hz. The wave speed on a wire is {{v = sqrt(T / μ)}}. By what **percentage** must the tension in the wire be increased to raise its fundamental frequency by 10% to 242 Hz?",
+        "A stretched piano wire of fixed length and mass per unit length vibrates at a fundamental frequency of 220 Hz. The wave speed on a wire is {{v = sqrt(T / μ)}}, where {{T}} is the tension and {{μ}} is the mass per unit length. By what **percentage** must the tension in the wire be increased to raise its fundamental frequency by 10% to 242 Hz?",
       answer: { type: "number", value: 21, tolerance: 0.2, display: "21%" },
       traps: [
         {
