@@ -254,10 +254,8 @@ function checkNumber(spec: Extract<AnswerSpec, { type: "number" }>, input: strin
     }
   }
   if (!p) {
-    // "4 stereoisomers", "3-fold", "loss of 29", "m/z 105": the right number with a word or two round it.
-    const worded = /\b(?:hundred|thousand|million|billion|trillion|dozen|half|halves|thirds?|quarters?|percent|and|or|to|by|over|out|plus|minus|times|less|more)\b/i.test(input)
-      ? null
-      : input.match(/^\s*(?:m\/z|(?:a\s+)?(?:loss|gain)\s+of)?\s*([+\-−–]?\d[\d,]*(?:\.\d+)?)\s*(?:-\s*fold|[a-z]+(?:\s[a-z]+){0,3})?\s*$/i);
+    // "4 stereoisomers", "3-fold", "loss of 29", "m/z 105": the right number with a harmless word beside it.
+    const worded = input.match(/^\s*(?:m\/z|(?:a\s+)?(?:loss|gain)\s+of)?\s*([+\-−–]?\d[\d,]*(?:\.\d+)?)\s*(?:-?\s*fold|stereo\s*-?isomers?|enantiomers?|diastereomers?)?\s*$/i);
     const bare = worded ? parseNumberAnswer(worded[1]) : null;
     if (bare && near(bare.value, spec.value, spec.tolerance)) return { status: "correct" };
     const sum = sumValue(input);
