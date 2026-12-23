@@ -269,7 +269,7 @@ export const practice: TopicPractice = {
   papers: [
     {
       id: "c2-wave-phenomena-p1",
-      title: "Paper 2 · Refraction, Interference & Standing Waves (SL Core)",
+      title: "Written Set 1 · Refraction, Interference & Standing Waves (SL Core)",
       level: "SL",
       questions: [
         {
@@ -767,7 +767,7 @@ export const practice: TopicPractice = {
     // =========================================================================
     {
       id: "c2-wave-phenomena-p2",
-      title: "Paper 2 · Single-Slit, Gratings, Pipes & Doppler (SL + HL)",
+      title: "Written Set 2 · Single-Slit, Gratings, Pipes & Doppler (SL + HL)",
       level: "HL",
       questions: [
         {

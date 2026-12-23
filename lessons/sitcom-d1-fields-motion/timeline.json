@@ -271,7 +271,7 @@
      "id": "specEx",
      "start": 476.635,
      "end": 492.933,
-     "cap": "**Ethan:** Carbon-12 Example! **E = 4.0 × 10⁴ V m⁻¹**, **B = 0.20 T**, **q = +1.60 × 10⁻¹⁹ C**, **m = 1.992 × 10⁻²⁶ kg**. **(a)** **v = E/B = 2.0 × 10⁵ m s⁻¹**! **(b)** **r = mv/(qB) = 0.125 m (12.5 cm)** — detector hit at **diameter 2r = 25.0 cm**!",
+     "cap": "**Ethan:** Carbon-12 Example! **E = 4.0 × 10⁴ V m⁻¹**, **B = 0.20 T**, **q = +1.60 × 10⁻¹⁹ C**, **m = 1.992 × 10⁻²⁶ kg**. **(a)** **v = E/B = 2.0 × 10⁵ m s⁻¹**! **(b)** **r = mv/(qB) = 0.125 m (12.5 cm)** — detector hit at **diameter 2r = 0.249 m ≈ 25 cm**!",
      "who": "ethan"
     },
     {
@@ -309,7 +309,7 @@
      "id": "parEx",
      "start": 544.025,
      "end": 558.681,
-     "cap": "**Ethan:** Power-Cable Example! **r = 0.10 m**, **I₁ = 5.0 A** & **I₂ = 8.0 A** same direction, **L = 2.0 m**: **F/L = (2.00 × 10⁻⁷ × 5.0 × 8.0)/0.10 = 8.0 × 10⁻⁵ N m⁻¹** → **F = 1.6 × 10⁻⁴ N**, **ATTRACTIVE** toward the **5.0 A** cable!",
+     "cap": "**Ethan:** Power-Cable Example! **r = 0.10 m**, **I₁ = 5.0 A** & **I₂ = 8.0 A** same direction, **L = 2.0 m**: **F/L = (2.00 × 10⁻⁷ × 5.0 × 8.0)/0.10 = 8.0 × 10⁻⁵ N m⁻¹** → **F = 1.6 × 10⁻⁴ N** on each cable, **ATTRACTIVE**: the **8.0 A** cable is pulled toward the **5.0 A** one!",
      "who": "ethan"
     },
     {

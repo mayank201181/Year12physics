@@ -68,7 +68,7 @@ scene('rutherford', S => {
   E('circle', { cx: ncx, cy: ncy, r: 11, fill: ball('#EF4444', '#991B1B'), stroke: '#FFFFFF', 'stroke-width': 1.5 }, ruthG);
   T(ruthG, ncx, ncy + 4, '+', { size: 14, weight: 800, anchor: 'middle', fill: '#FFFFFF' });
   T(ruthG, ncx + 22, ncy + 30, 'Au (+79e)', { size: 13, weight: 800, anchor: 'start', fill: '#FCA5A5' });
-  T(ruthG, ncx + 22, ncy + 45, '~10⁻¹⁵ m', { size: 12.5, weight: 700, anchor: 'start', fill: '#FCA5A5' });
+  T(ruthG, ncx + 22, ncy + 45, '~7×10⁻¹⁵ m', { size: 12.5, weight: 700, anchor: 'start', fill: '#FCA5A5' });
 
   // Static trajectory guide paths
   E('path', { d: 'M-318,-88 L30,-88', fill: 'none', stroke: '#38BDF8', 'stroke-width': 2.5, opacity: 0.75 }, ruthG);

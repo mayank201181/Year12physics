@@ -6,7 +6,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "b2-circuits-m1",
-    title: "Paper 1A · Set 1: Current, Ohm's Law & Kirchhoff Basics",
+    title: "MCQ Set 1 · Current, Ohm's Law & Kirchhoff Basics",
     level: "SL",
     questions: [
       {
@@ -439,7 +439,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "b2-circuits-m2",
-    title: "Paper 1A · Set 2: Networks, Internal Resistance & Power",
+    title: "MCQ Set 2 · Networks, Internal Resistance & Power",
     level: "SL",
     questions: [
       {
@@ -870,7 +870,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "b2-circuits-m3",
-    title: "Paper 1A · Set 3: Dividers, Sensors & Synthesis",
+    title: "MCQ Set 3 · Dividers, Sensors & Synthesis",
     level: "SL",
     questions: [
       {
@@ -1297,7 +1297,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "b2-circuits-m4",
-    title: "Paper 1A · Set 4: Mixed Practice",
+    title: "MCQ Set 4 · Mixed Practice",
     level: "SL",
     questions: [
       {
@@ -1719,7 +1719,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "b2-circuits-m5",
-    title: "Paper 1A · Set 5: Mixed Practice",
+    title: "MCQ Set 5 · Mixed Practice",
     level: "SL",
     questions: [
       {
@@ -2166,7 +2166,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "b2-circuits-m6",
-    title: "Paper 1A · Set 6: Mixed Practice",
+    title: "MCQ Set 6 · Mixed Practice",
     level: "SL",
     questions: [
       {

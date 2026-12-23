@@ -72,8 +72,8 @@ scene('spectra', S => {
   E('rect', { x: -318, y: -112, width: 636, height: 68, rx: 8, fill: '#020617', stroke: '#475569', 'stroke-width': 2.5 }, specG);
   const specLines = [
     { x: -245, col: '#8B5CF6', nm: '410' },
-    { x: -180, col: '#3B82F6', nm: '434' },
-    { x: -45, col: '#06B6D4', nm: '486' },
+    { x: -200, col: '#3B82F6', nm: '434' },
+    { x: -103, col: '#06B6D4', nm: '486' },
     { x: 215, col: '#EF4444', nm: '656 nm' },
   ];
   specLines.forEach(s => {
@@ -85,7 +85,7 @@ scene('spectra', S => {
   T(specG, -318, 2, 'ABSORPTION (white light through cool gas): dark lines at IDENTICAL λ', { size: 16.5, weight: 800, fill: '#FFE45C' });
   const rId = 'e1Rainbow';
   const rGrad = E('linearGradient', { id: rId, x1: 0, y1: 0, x2: 1, y2: 0 }, defs());
-  [['0', '#6D28D9'], ['0.22', '#2563EB'], ['0.45', '#06B6D4'], ['0.62', '#22C55E'], ['0.78', '#EAB308'], ['1', '#DC2626']].forEach(([o, c]) => {
+  [['0', '#6D28D9'], ['0.14', '#6D28D9'], ['0.26', '#2563EB'], ['0.34', '#06B6D4'], ['0.47', '#22C55E'], ['0.61', '#EAB308'], ['0.72', '#EA580C'], ['0.80', '#DC2626'], ['1', '#B91C1C']].forEach(([o, c]) => {
     E('stop', { offset: o, 'stop-color': c }, rGrad);
   });
   E('rect', { x: -318, y: 14, width: 636, height: 68, rx: 8, fill: `url(#${rId})`, stroke: '#475569', 'stroke-width': 2.5 }, specG);

@@ -215,9 +215,9 @@ scene('acgen', S => {
       attr(phDotC, 'cx', cx); attr(phDotC, 'cy', -74 - 42 * Math.cos(f * TAU));
       attr(phDotS, 'cx', cx); attr(phDotS, 'cy', 64 - 42 * Math.sin(f * TAU));
       const angI = Math.round(deg);
-      const nearPerp = Math.abs(Math.cos(f * TAU)) > 0.72;
+      const cP = Math.abs(Math.cos(f * TAU)), sP = Math.abs(Math.sin(f * TAU));
       setText(phInfo1, `θ = ${angI}°`);
-      setText(phInfo2, nearPerp ? 'Φ ≈ MAX · ε ≈ 0' : 'Φ ≈ 0 · |ε| ≈ MAX!');
+      setText(phInfo2, sP < 0.1 ? 'Φ ≈ MAX · ε ≈ 0' : cP < 0.1 ? 'Φ ≈ 0 · |ε| ≈ MAX!' : `|Φ| = ${Math.round(cP * 100)}% · |ε| = ${Math.round(sP * 100)}%`);
     }
     if (t >= at('double1') && t <= end('double1') + 0.3) {
       const p = P(t, at('double1') + 0.6, 1.2, ease);

@@ -37,7 +37,7 @@ scene('circular', S => {
 
   // Right-side formula box
   E('rect', { x: 16, y: -135, width: 312, height: 270, rx: 16, fill: 'rgba(255,255,255,0.05)', stroke: '#38BDF8', 'stroke-width': 2.5 }, ucmG);
-  T(ucmG, 172, -96, 'IB DATA BOOKLET FORMULAS', { size: 17.5, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(ucmG, 172, -96, 'CIRCULAR MOTION FORMULAS', { size: 17.5, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   T(ucmG, 172, -52, 'ω = Δθ/Δt = 2π/T = 2πf', { size: 19, weight: 800, anchor: 'middle', fill: '#56D69B' });
   T(ucmG, 172, -20, '(rad s⁻¹ · convert rpm ÷ 60!)', { size: 15.5, weight: 700, anchor: 'middle', fill: '#CBD5E1', font: FB });
   T(ucmG, 172, 20, 'v = ω r', { size: 22, weight: 800, anchor: 'middle', fill: '#38BDF8' });

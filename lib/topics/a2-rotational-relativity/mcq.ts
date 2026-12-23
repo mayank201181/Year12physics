@@ -6,7 +6,7 @@ export const mcqPapers: Paper[] = [
   // =========================================================================
   {
     id: "a2-rotational-relativity-m1",
-    title: "Paper 1A · Rigid Body Mechanics (A.4)",
+    title: "MCQ Set 1 · Rigid Body Mechanics (A.4)",
     level: "HL",
     questions: [
       {
@@ -431,7 +431,7 @@ export const mcqPapers: Paper[] = [
   // =========================================================================
   {
     id: "a2-rotational-relativity-m2",
-    title: "Paper 1A · Special Relativity & Spacetime (A.5)",
+    title: "MCQ Set 2 · Special Relativity & Spacetime (A.5)",
     level: "HL",
     questions: [
       {
@@ -867,7 +867,7 @@ export const mcqPapers: Paper[] = [
   // =========================================================================
   {
     id: "a2-rotational-relativity-m3",
-    title: "Paper 1A · Mixed HL Synthesis (A.4 & A.5)",
+    title: "MCQ Set 3 · Mixed HL Synthesis (A.4 & A.5)",
     level: "HL",
     questions: [
       {

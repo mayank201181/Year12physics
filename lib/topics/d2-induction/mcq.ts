@@ -6,7 +6,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "d2-induction-m1",
-    title: "Paper 1A · Magnetic Flux, Faraday & Lenz",
+    title: "MCQ Set 1 · Magnetic Flux, Faraday & Lenz",
     level: "HL",
     questions: [
       {
@@ -425,7 +425,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "d2-induction-m2",
-    title: "Paper 1A · Motional EMF & Moving Loops",
+    title: "MCQ Set 2 · Motional EMF & Moving Loops",
     level: "HL",
     questions: [
       {
@@ -846,7 +846,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "d2-induction-m3",
-    title: "Paper 1A · AC Generators & Mixed D.4 HL",
+    title: "MCQ Set 3 · AC Generators & Mixed D.4 HL",
     level: "HL",
     questions: [
       {

@@ -12,7 +12,7 @@ scene('refract', S => {
 
   // 1. Wavefronts, Rays & Normal ('wave1')
   const cWave = ibphyCompare(d.fg,
-    { title: 'WAVEFRONTS & RAYS', col: '#38BDF8', body: '• **Wavefront:** joins neighbouring points oscillating **in phase** (e.g. crests)\n• **Ray:** direction of energy transfer, **perpendicular (90°)** to wavefronts' },
+    { title: 'WAVEFRONTS & RAYS', col: '#38BDF8', body: '• **Wavefront:** joins neighbouring points oscillating **in phase** (e.g. all along one crest)\n• **Ray:** direction of energy transfer, **perpendicular (90°)** to wavefronts' },
     { title: 'MEASURING ANGLES', col: '#F5B731', body: '• Angles **θ₁, θ₂** are ALWAYS measured between the **ray and the NORMAL**\n• Never to the surface!\n• Surface angle given? **Subtract from 90°!**' },
     { w: 720 });
 
@@ -243,14 +243,14 @@ scene('refract', S => {
         const x1 = lerp(-310, -214, s);
         attr(dInc1[i], 'x1', x1); attr(dInc1[i], 'x2', x1);
         op(dInc1[i], Math.min(1, s * 5, (1 - s) * 5));
-        const r = lerp(12, 132, s);
+        const r = lerp(12, 108, s);
         attr(dArc1[i], 'd', `M${(-210 + r * 0.12).toFixed(1)},${(-8 - r * 0.92).toFixed(1)} A${r.toFixed(1)},${r.toFixed(1)} 0 0 1 ${(-210 + r * 0.12).toFixed(1)},${(-8 + r * 0.92).toFixed(1)}`);
         op(dArc1[i], Math.min(1, s * 5, (1 - s) * 4));
         // Right wide slit
         const x2 = lerp(34, 130, s);
         attr(dInc2[i], 'x1', x2); attr(dInc2[i], 'x2', x2);
         op(dInc2[i], Math.min(1, s * 5, (1 - s) * 5));
-        const xo = lerp(146, 305, s), bend = s * 16;
+        const xo = lerp(146, 242, s), bend = s * 16;
         attr(dOut2[i], 'd', `M${(xo - bend).toFixed(1)},${(-54 - bend * 0.4).toFixed(1)} Q${xo.toFixed(1)},-54 ${xo.toFixed(1)},-40 L${xo.toFixed(1)},24 Q${xo.toFixed(1)},38 ${(xo - bend).toFixed(1)},${(38 + bend * 0.4).toFixed(1)}`);
         op(dOut2[i], Math.min(1, s * 5, (1 - s) * 4));
       }

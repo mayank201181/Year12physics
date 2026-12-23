@@ -261,7 +261,7 @@ export const practice: TopicPractice = {
     // -------------------------------------------------------------------------
     {
       id: "d1-fields-motion-p1",
-      title: "Paper 2 · Gravitational & Electric Fields Structured",
+      title: "Written Set 1 · Gravitational & Electric Fields Structured",
       level: "SL",
       questions: [
         {
@@ -727,7 +727,7 @@ export const practice: TopicPractice = {
     // -------------------------------------------------------------------------
     {
       id: "d1-fields-motion-p2",
-      title: "Paper 2 · Potentials, Escape Velocity & Motion in EM Fields",
+      title: "Written Set 2 · Potentials, Escape Velocity & Motion in EM Fields",
       level: "SL",
       questions: [
         {

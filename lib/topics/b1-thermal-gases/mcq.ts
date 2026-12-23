@@ -7,7 +7,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "b1-thermal-gases-m1",
-    title: "Paper 1A · Set 1: Thermal Transfers, Greenhouse & Gas Foundations",
+    title: "MCQ Set 1 · Thermal Transfers, Greenhouse & Gas Foundations",
     level: "SL",
     questions: [
       {
@@ -453,7 +453,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "b1-thermal-gases-m2",
-    title: "Paper 1A · Set 2: Quantitative Calorimetry, Radiation & Gas Problems",
+    title: "MCQ Set 2 · Quantitative Calorimetry, Radiation & Gas Problems",
     level: "SL",
     questions: [
       {
@@ -855,7 +855,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "b1-thermal-gases-m3",
-    title: "Paper 1A · Set 3: Graphs, Models & HL Thermodynamic Cycles",
+    title: "MCQ Set 3 · Graphs, Models & HL Thermodynamic Cycles",
     level: "HL",
     questions: [
       {

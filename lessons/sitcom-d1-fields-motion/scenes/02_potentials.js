@@ -112,7 +112,7 @@ scene('potentials', S => {
 
   // Left: Concentric widening equipotentials around M (-148, -10)
   const ex0 = -148, ey0 = -10;
-  [44, 68, 118].forEach(rad => E('circle', { cx: ex0, cy: ey0, r: rad, fill: 'none', stroke: '#FACC15', 'stroke-width': 2.5, 'stroke-dasharray': '7 5' }, eqG));
+  [39, 59, 118].forEach(rad => E('circle', { cx: ex0, cy: ey0, r: rad, fill: 'none', stroke: '#FACC15', 'stroke-width': 2.5, 'stroke-dasharray': '7 5' }, eqG));
   for (let i = 0; i < 8; i++) {
     const a = i * TAU / 8;
     const x1 = ex0 + Math.cos(a) * 128, y1 = ey0 + Math.sin(a) * 128;
@@ -121,8 +121,8 @@ scene('potentials', S => {
   }
   E('circle', { cx: ex0, cy: ey0, r: 24, fill: ball('#2563EB', '#1E3A8A'), stroke: '#93C5FD', 'stroke-width': 2 }, eqG);
   T(eqG, ex0, ey0 + 6, 'M', { size: 16, weight: 800, anchor: 'middle', fill: '#FFFFFF' });
-  T(eqG, ex0 + 48, ey0 - 16, '−30', { size: 13.5, weight: 800, fill: '#FDE047' });
-  T(eqG, ex0 + 70, ey0 - 34, '−20', { size: 13.5, weight: 800, fill: '#FDE047' });
+  T(eqG, ex0 + 5, ey0 - 43, '−30', { size: 13.5, weight: 800, fill: '#FDE047' });
+  T(eqG, ex0 + 5, ey0 - 63, '−20', { size: 13.5, weight: 800, fill: '#FDE047' });
   T(eqG, ex0 + 96, ey0 - 70, '−10', { size: 13.5, weight: 800, fill: '#FDE047' });
   const eqOrb = E('circle', { r: 7.5, fill: '#56D69B', stroke: '#FFFFFF', 'stroke-width': 2 }, eqG);
   T(eqG, ex0, 126, 'Equal ΔV gaps WIDEN outward!', { size: 14.5, weight: 800, anchor: 'middle', fill: '#FFE45C', font: FB });
@@ -156,20 +156,20 @@ scene('potentials', S => {
 
   // Potential profile curve V(x) = -A/(x-xE) - B/(xM-x)
   let nuD = '';
-  for (let i = 0; i <= 70; i++) {
-    const f = lerp(0.09, 0.935, i / 70);
+  for (let i = 0; i <= 280; i++) {
+    const f = lerp(0.235, 0.9952, i / 280);
     const x = lerp(-265, 265, f);
-    const v = -(28 / f) - (6 / (1 - f));
-    const y = clamp(-118 - v * 0.95, -118, 92);
+    const v = -(81 / f) - (1 / (1 - f));
+    const y = clamp(-118 - v * 0.6, -118, 92);
     nuD += (i ? ' L' : 'M') + x.toFixed(1) + ',' + y.toFixed(1);
   }
   E('path', { d: nuD, fill: 'none', stroke: '#38BDF8', 'stroke-width': 4 }, nuG);
-  // Neutral point peak around f = 0.683 (x = 97, y = -58)
-  const npx = 97, npy = -58;
+  // Neutral point at f = 0.9 (mass ratio 81 : 1 -> x = 212, y = -58)
+  const npx = 212, npy = -58;
   E('line', { x1: npx - 58, y1: npy, x2: npx + 58, y2: npy, stroke: '#FFE45C', 'stroke-width': 3, 'stroke-dasharray': '6 4' }, nuG);
   E('circle', { cx: npx, cy: npy, r: 8, fill: '#56D69B', stroke: '#FFFFFF', 'stroke-width': 2.5 }, nuG);
-  T(nuG, npx - 18, npy - 20, 'Neutral Point: gradient ΔV_g/Δr = 0 → g = 0', { size: 15.5, weight: 800, anchor: 'middle', fill: '#56D69B', font: FB });
-  T(nuG, 36, 46, 'Saddle peak stays BELOW zero (V_E + V_M < 0)!', { size: 15, weight: 800, anchor: 'middle', fill: '#FCA5A5', font: FB });
+  T(nuG, npx - 62, npy - 20, 'Neutral Point: gradient ΔV_g/Δr = 0 → g = 0', { size: 15.5, weight: 800, anchor: 'middle', fill: '#56D69B', font: FB });
+  T(nuG, 64, 86, 'Saddle peak stays BELOW zero (V_E + V_M < 0)!', { size: 15, weight: 800, anchor: 'middle', fill: '#FCA5A5', font: FB });
 
   E('rect', { x: -325, y: 124, width: 650, height: 68, rx: 12, fill: 'rgba(167,139,250,0.16)', stroke: '#A78BFA', 'stroke-width': 2 }, nuG);
   T(nuG, 0, 152, 'Vector fields g_E and g_M point opposite and CANCEL (g = 0),', { size: 16, weight: 800, anchor: 'middle', fill: '#FFFFFF', font: FB });
@@ -222,8 +222,8 @@ scene('potentials', S => {
     }
     if (t >= at('eqp1') && t <= end('eqp1') + 0.3) {
       const ang = (t - at('eqp1')) * 1.1;
-      attr(eqOrb, 'cx', ex0 + Math.cos(ang) * 68);
-      attr(eqOrb, 'cy', ey0 + Math.sin(ang) * 68);
+      attr(eqOrb, 'cx', ex0 + Math.cos(ang) * 59);
+      attr(eqOrb, 'cy', ey0 + Math.sin(ang) * 59);
     }
   };
 });

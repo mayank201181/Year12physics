@@ -24,7 +24,7 @@
       ],
       [
         "Standard gravity (g)",
-        "IB Data Booklet free-fall acceleration near Earth: 9.81 m s⁻²"
+        "IB Data Booklet free-fall acceleration near Earth: 9.8 m s⁻² (9.81 in these examples)"
       ]
     ],
     "qs": [

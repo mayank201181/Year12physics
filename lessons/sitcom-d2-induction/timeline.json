@@ -132,7 +132,7 @@
      "id": "far1",
      "start": 179.611,
      "end": 197.04,
-     "cap": "**Dr Lin:** **[HL]** **Electromotive force (EMF, ε)** is voltage induced by changing flux. **Faraday's law**: \"The magnitude of the induced EMF is directly proportional to (and in SI units equal to) the rate of change of magnetic flux linkage\": **ε = −N(ΔΦ/Δt)**. A steady **10 T** MRI field induces **ZERO** EMF!",
+     "cap": "**Dr Lin:** **[HL]** **Induced electromotive force (EMF, ε)** is the voltage produced by changing flux. **Faraday's law**: \"The magnitude of the induced EMF is directly proportional to (and in SI units equal to) the rate of change of magnetic flux linkage\": **ε = −N(ΔΦ/Δt)**. A steady **10 T** MRI field induces **ZERO** EMF!",
      "who": "prof_lin"
     },
     {
@@ -178,7 +178,7 @@
    "short": "D.4 Falling Magnets",
    "card": true,
    "start": 274.327,
-   "end": 366.213,
+   "end": 366.853,
    "lines": [
     {
      "id": "drop1",
@@ -211,15 +211,15 @@
     {
      "id": "slit1",
      "start": 336.404,
-     "end": 349.631,
-     "cap": "**Vector:** Cut a **vertical slit** down the copper pipe → circumferential eddy loops break → braking **vanishes**! Slice it into **horizontal washers** instead → eddy currents still circulate around each ring, so the magnet **STILL falls slowly**!",
+     "end": 349.844,
+     "cap": "**Vector:** Cut a **vertical slit** down the copper pipe → the big eddy loops round it break → braking gets **weaker** (small loops still flow in the wall)! Slice it into **horizontal washers** instead → eddy currents still circulate around each ring, so the magnet **STILL falls slowly**!",
      "who": "vector"
     },
     {
      "id": "apps1",
-     "start": 349.911,
-     "end": 365.313,
-     "cap": "**Dr Lin:** Real-world induction: wear-free **eddy brakes** on drop towers & Shinkansen trains (**F ∝ v**); **20–50 kHz induction cooktops** heating ferromagnetic pans while glass stays cool; **guitar pickups** & **dynamic microphones** turning vibrations into AC voltage!",
+     "start": 350.124,
+     "end": 365.953,
+     "cap": "**Dr Lin:** Real-world induction: wear-free **eddy brakes** on drop towers & roller coasters (**F ∝ v** at low speed); **20–50 kHz induction cooktops** heating ferromagnetic pans (the hot pan then heats the glass); **guitar pickups** & **dynamic microphones** turning vibrations into AC voltage!",
      "who": "prof_lin"
     }
    ]
@@ -229,55 +229,55 @@
    "title": "D.4 [HL] Motional EMF & sliding rails",
    "short": "D.4 Motional EMF",
    "card": true,
-   "start": 366.213,
-   "end": 491.596,
+   "start": 366.853,
+   "end": 492.236,
    "lines": [
     {
      "id": "deriv1",
-     "start": 368.013,
-     "end": 385.571,
+     "start": 368.653,
+     "end": 386.211,
      "cap": "**Dr Lin:** **[HL]** A straight rod of length **L** moving at **v** perpendicular to uniform **B** induces **motional EMF**: **ε = B v L** (oblique: **B v L sin φ**). **Derivation 1 (Swept Area):** on U-rails, rod sweeps **ΔA = L v Δt** → **|ε| = ΔΦ/Δt = B v L**!",
      "who": "prof_lin"
     },
     {
      "id": "deriv2",
-     "start": 385.851,
-     "end": 403.259,
-     "cap": "**Quanta:** **Derivation 2 (Lorentz Force — NO wires needed!):** electrons feel **F_B = e v B**, piling up until internal **E = ε/L** balances it: **eE = evB ⇒ E = vB ⇒ ε = E L = B v L**! Special Relativity agrees: moving **B** creates **E' = vB**!",
+     "start": 386.491,
+     "end": 403.899,
+     "cap": "**Quanta:** **Derivation 2 (Lorentz Force — NO wires needed!):** electrons feel **F_B = e v B**, piling up until internal **E = ε/L** balances it: **eE = evB ⇒ E = vB ⇒ ε = E L = B v L**! Special Relativity agrees: moving **B** creates **E' ≈ vB**!",
      "who": "quanta"
     },
     {
      "id": "brake1",
-     "start": 403.539,
-     "end": 421.011,
+     "start": 404.179,
+     "end": 421.651,
      "cap": "**Vector:** Close rails across **R**: current **I = BvL/R** (Lenz or **Fleming's Right-Hand Rule**) feels opposing braking **F_B = BIL = B²L²v/R** — double **B** or **L** to **quadruple** braking! Pulling at **F_app = F_B** gives **P_mech = F_app v = B²L²v²/R = ε²/R = I²R = P_elec**!",
      "who": "vector"
     },
     {
      "id": "rodEx",
-     "start": 421.291,
-     "end": 438.443,
+     "start": 421.931,
+     "end": 439.083,
      "cap": "**Ethan:** Sliding-Rod Example! **L = 0.40 m**, **v = 5.0 m s⁻¹**, **R = 1.5 Ω**, **B = 0.60 T**: **ε = BvL = 1.2 V**, **I = 0.80 A**, **F_app = F_B = 0.192 N** (**0.19 N**), and **P_mech = 0.192 × 5.0 = 0.96 W = P_elec = (0.80)² × 1.5**!",
      "who": "ethan"
     },
     {
      "id": "vertEx",
-     "start": 438.723,
-     "end": 458.904,
+     "start": 439.363,
+     "end": 459.544,
      "cap": "**Dr Lin:** Vertical-Rails Terminal Speed! **m = 0.040 kg**, **L = 0.50 m**, **R = 0.50 Ω**, **B = 0.70 T**, **g = 9.8 m s⁻²**. Balance **B²L²v_T/R = mg** → **v_T = mgR/(B²L²) = 0.196 / 0.1225 = 1.60 m s⁻¹**!",
      "who": "prof_lin"
     },
     {
      "id": "wing1",
-     "start": 459.184,
-     "end": 476.016,
+     "start": 459.824,
+     "end": 476.656,
      "cap": "**Ethan:** Aircraft wingspan **L = 32 m** at **250 m s⁻¹** cuts ONLY Earth's **vertical** field (**B_V = 5.0 × 10⁻⁵ T**): **ε = 0.40 V**! Tap it with a cabin wire? **NO!** The return wire moves at the same **v**, inducing an opposing **0.40 V**!",
      "who": "ethan"
     },
     {
      "id": "loop1",
-     "start": 476.296,
-     "end": 490.696,
+     "start": 476.936,
+     "end": 491.336,
      "cap": "**Flux:** Same for a **closed rectangular loop** moving wholly inside uniform **B**: leading and trailing edges induce equal opposing **BvL** EMFs → **ε_net = 0** (**ΔΦ = 0**)! Current flows **ONLY** when entering or leaving the field boundary!",
      "who": "flux"
     }
@@ -288,48 +288,48 @@
    "title": "D.4 [HL] AC generators & phase shift",
    "short": "D.4 AC Generators",
    "card": true,
-   "start": 491.596,
-   "end": 599.973,
+   "start": 492.236,
+   "end": 600.613,
    "lines": [
     {
      "id": "spin1",
-     "start": 493.396,
-     "end": 513.151,
+     "start": 494.036,
+     "end": 513.791,
      "cap": "**Dr Lin:** **[HL]** An **AC generator** spins an **N**-turn coil (area **A**) at **ω = 2πf = 2π/T** in uniform **B**. Starting **⊥ B** (**θ = 0**): **NΦ(t) = N B A cos(ωt)**. Faraday gives **ε(t) = N B A ω sin(ωt) = ε₀ sin(ωt)**, peak **ε₀ = N B A ω = 2πf N B A** (**NBA-ω: NBA Wow!**).",
      "who": "prof_lin"
     },
     {
      "id": "phase1",
-     "start": 513.431,
-     "end": 527.724,
+     "start": 514.071,
+     "end": 528.364,
      "cap": "**Flux:** **90° (π/2 rad) Phase Shift!** Plane **⊥ B** (**θ = 0°, 180°**): flux is **MAX (±NBA)**, cosine slope is flat → **ε = 0**! Plane **∥ B** (**θ = 90°, 270°**): flux crosses **ZERO** at steepest slope → **|ε| = ε₀ (MAX)**!",
      "who": "flux"
     },
     {
      "id": "double1",
-     "start": 528.004,
-     "end": 544.196,
+     "start": 528.644,
+     "end": 544.836,
      "cap": "**Vector:** Double spin rate (**f → 2f**): each half-turn sweeps **2NBA** in **half the time**, changing **TWO** trace features — **peak EMF DOUBLES (2ε₀)** AND **period HALVES (T/2)**, while peak flux **NBA** stays fixed! Doubling **N, B, or A** doubles **ε₀** at unchanged **f**!",
      "who": "vector"
     },
     {
      "id": "rings1",
-     "start": 544.476,
-     "end": 562.161,
+     "start": 545.116,
+     "end": 562.801,
      "cap": "**Quanta:** **Two slip rings** give smooth alternating **AC** (**ε₀ sin ωt**); a **split-ring commutator** swaps contacts every half-turn at **ε = 0** for pulsating **DC** (**|ε₀ sin ωt|**). Closing a load draws **I** and creates Lenz opposing torque (**EV regenerative braking**!); higher **R** lowers **I** and makes it **easier** to spin!",
      "who": "quanta"
     },
     {
      "id": "genEx",
-     "start": 562.441,
-     "end": 579.956,
+     "start": 563.081,
+     "end": 580.596,
      "cap": "**Ethan:** AC Generator Example! **N = 200**, **A = 0.015 m²**, **f = 50 Hz** (Singapore grid!), **B = 0.20 T**: **NΦ₀ = 0.60 Wb**, **ω = 100π ≈ 314.2 rad s⁻¹**, **ε₀ = 60π ≈ 188 V**! Double to **100 Hz**: **ε₀' = 120π ≈ 377 V** and **T' = 0.010 s (10 ms)**!",
      "who": "ethan"
     },
     {
      "id": "oscEx",
-     "start": 580.236,
-     "end": 599.073,
+     "start": 580.876,
+     "end": 599.713,
      "cap": "**Dr Lin:** Oscilloscope Trace! Peak **ε₀ = 12.0 V**, **T = 0.040 s** → **f = 25 Hz**, **ω = 50π** → **NΦ₀ = 12.0 / (50π) = 0.0764 Wb**! Quick check: **N = 100, A = 0.020 m², B = 0.40 T, ω = 25 rad s⁻¹** → **ε₀ = 20 V**!",
      "who": "prof_lin"
     }
@@ -340,62 +340,62 @@
    "title": "Save yourself some marks",
    "short": "★",
    "card": true,
-   "start": 599.973,
-   "end": 686.34,
+   "start": 600.613,
+   "end": 686.98,
    "lines": [
     {
      "id": "intro",
-     "start": 601.773,
-     "end": 608.003,
+     "start": 602.413,
+     "end": 608.643,
      "cap": "**Dr Lin:** Three Higher Level D.4 memory hooks and six IB examiner traps — protect every induction mark.",
      "who": "prof_lin"
     },
     {
      "id": "hooks",
-     "start": 608.283,
-     "end": 623.664,
+     "start": 608.923,
+     "end": 624.304,
      "cap": "**Ethan:** **N-C-N**: Normal goes with Cosine, Never the plane! **C-O-G**: Change → Oppose → Grip! **NBA-ω (NBA Wow!)**: **ε₀ = NBAω = 2πfNBA**!",
      "who": "ethan"
     },
     {
      "id": "t1",
-     "start": 623.944,
-     "end": 632.712,
+     "start": 624.584,
+     "end": 633.352,
      "cap": "**Flux:** Trap 1: forgetting **1 cm² = 10⁻⁴ m²** (not 10⁻²!), or dropping turns **N** in **NΦ** and **ε = −N ΔΦ/Δt**!",
      "who": "flux"
     },
     {
      "id": "t2",
-     "start": 632.992,
-     "end": 643.211,
+     "start": 633.632,
+     "end": 643.851,
      "cap": "**Dr Lin:** Trap 2: plugging plane angle **α** into **BA cos θ** instead of normal **θ = 90° − α**, or claiming a **180°** flip gives zero change (**2NBA**!)!",
      "who": "prof_lin"
     },
     {
      "id": "t3",
-     "start": 643.491,
-     "end": 653.005,
+     "start": 644.131,
+     "end": 653.645,
      "cap": "**Quanta:** Trap 3: writing \"Lenz's law opposes the magnetic field\" — IB markschemes penalise omitting **change**! Always write \"opposes the **change** in magnetic flux\"!",
      "who": "quanta"
     },
     {
      "id": "t4",
-     "start": 653.285,
-     "end": 665.467,
+     "start": 653.925,
+     "end": 666.107,
      "cap": "**Vector:** Trap 4: saying **zero EMF** in an open coil (an **EMF** IS induced; **current** is zero!), or drawing identical exit pulses (**exit = opposite, taller, narrower, equal area**!)!",
      "who": "vector"
     },
     {
      "id": "t5",
-     "start": 665.747,
-     "end": 675.645,
+     "start": 666.387,
+     "end": 676.285,
      "cap": "**Ethan:** Trap 5: forgetting to **square B and L** in braking force **F_B = B²L²v/R** (**4×**!), or claiming a loop wholly inside uniform **B** carries current (**ε_net = 0**!)!",
      "who": "ethan"
     },
     {
      "id": "t6",
-     "start": 675.925,
-     "end": 685.44,
+     "start": 676.565,
+     "end": 686.08,
      "cap": "**Dr Lin:** Trap 6: confusing **f** (Hz) with **ω = 2πf**, saying max EMF happens at max flux (**90° out of phase**!), or doubling **f** without doubling peak EMF **ε₀**!",
      "who": "prof_lin"
     }
@@ -406,109 +406,109 @@
    "title": "Quick-fire quiz",
    "short": "?",
    "card": true,
-   "start": 686.34,
-   "end": 823.935,
+   "start": 686.98,
+   "end": 825.365,
    "lines": [
     {
      "id": "intro",
-     "start": 688.14,
-     "end": 694.327,
+     "start": 688.78,
+     "end": 694.967,
      "cap": "**Ethan:** Five rapid Higher Level D.4 questions! Say each answer out loud before the timer closes.",
      "who": "ethan"
     },
     {
      "id": "q1",
-     "start": 694.607,
-     "end": 706.553,
+     "start": 695.247,
+     "end": 707.193,
      "cap": "**Flux:** Question 1: A **100**-turn coil (**A = 0.020 m²**) sits in **B = 0.50 T** with its **plane** at **30°** to **B**. Find flux linkage **NΦ** in Wb!",
      "who": "flux"
     },
     {
      "id": "a1",
-     "start": 710.833,
-     "end": 717.745,
+     "start": 711.473,
+     "end": 718.385,
      "cap": "**Flux:** **0.50 Wb!** Normal **θ = 60°**, so **NΦ = 100 × 0.50 × 0.020 × cos 60° = 0.50 Wb**!",
      "who": "flux"
     },
     {
      "id": "q2",
-     "start": 718.025,
-     "end": 725.897,
+     "start": 718.665,
+     "end": 726.537,
      "cap": "**Dr Lin:** Question 2: A bar magnet falls through a coil. Compared with entry, how do the exit pulse's **polarity, height, width, and area** compare?",
      "who": "prof_lin"
     },
     {
      "id": "a2",
-     "start": 730.177,
-     "end": 737.281,
+     "start": 730.817,
+     "end": 737.921,
      "cap": "**Dr Lin:** **Opposite polarity, taller peak, narrower width, and EQUAL area NΦ_max** — gravity makes it exit faster!",
      "who": "prof_lin"
     },
     {
      "id": "q3",
-     "start": 737.561,
-     "end": 749.892,
+     "start": 738.201,
+     "end": 750.532,
      "cap": "**Vector:** Question 3: A **0.50 m** rod slides at **4.0 m s⁻¹** across perpendicular **0.40 T** on rails with **R = 2.0 Ω**. Find **ε**, **I**, and **F_B**!",
      "who": "vector"
     },
     {
      "id": "a3",
-     "start": 754.172,
-     "end": 761.02,
+     "start": 754.812,
+     "end": 761.66,
      "cap": "**Vector:** **ε = 0.80 V** (**BvL**), **I = 0.40 A** (**ε/R**), and **F_B = 0.080 N** (**BIL**) opposing motion!",
      "who": "vector"
     },
     {
      "id": "q4",
-     "start": 761.3,
-     "end": 771.561,
+     "start": 761.94,
+     "end": 772.201,
      "cap": "**Quanta:** Question 4: An AC generator peaks at **30 V** at **25 Hz**. Double to **50 Hz**: find new **peak EMF**, **period T**, and **flux** at peak EMF!",
      "who": "quanta"
     },
     {
      "id": "a4",
-     "start": 775.841,
-     "end": 780.407,
+     "start": 776.481,
+     "end": 781.047,
      "cap": "**Quanta:** **60 V**, period **0.020 s (20 ms)**, occurring when **flux linkage is ZERO** (plane **∥ B**)!",
      "who": "quanta"
     },
     {
      "id": "q5",
-     "start": 780.687,
-     "end": 787.577,
-     "cap": "**Ethan:** Question 5: Why does a **vertical slit** destroy copper-pipe braking, while slicing into **horizontal washers** still slows the magnet?",
+     "start": 781.327,
+     "end": 787.919,
+     "cap": "**Ethan:** Question 5: Why does a **vertical slit** weaken copper-pipe braking, while slicing into **horizontal washers** hardly changes it?",
      "who": "ethan"
     },
     {
      "id": "a5",
-     "start": 791.857,
-     "end": 799.153,
-     "cap": "**Dr Lin:** Eddy currents circulate **horizontally**! A vertical slit breaks every loop (**I → 0**), while horizontal rings keep each circular path intact!",
+     "start": 792.199,
+     "end": 800.583,
+     "cap": "**Dr Lin:** Eddy currents circulate **horizontally**! A vertical slit breaks every loop that runs right round (only small ones stay), while horizontal rings keep each circular path intact!",
      "who": "prof_lin"
     },
     {
      "id": "outro",
-     "start": 799.433,
-     "end": 806.772,
+     "start": 800.863,
+     "end": 808.202,
      "cap": "**Dr Lin:** Induction mastery unlocked. Now open **Practise** for the Quick check, flashcards, drills, and AI-marked IB exam questions!",
      "who": "prof_lin"
     },
     {
      "id": "sting1",
-     "start": 807.052,
-     "end": 814.924,
+     "start": 808.482,
+     "end": 816.354,
      "cap": "**Flux:** Five out of five, Ethan! Welcome to the **Change It or Lose It Club** — normal angles locked, Lenz minus signs preserved!",
      "who": "flux"
     },
     {
      "id": "sting2",
-     "start": 815.204,
-     "end": 822.735,
+     "start": 816.634,
+     "end": 824.165,
      "cap": "**Ethan:** YES! So a giant stationary 10-tesla MRI magnet induces HUGE voltage — WAIT, **ZERO**! Change it or lose it!",
      "who": "ethan"
     }
    ]
   }
  ],
- "total": 823.935
+ "total": 825.365
 }

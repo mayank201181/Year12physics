@@ -17,7 +17,7 @@ scene('recap', S => {
 
   const TRAPS = [
     ['t1', 'TRAP 1 · SIGNS', '✗  Forgetting the minus sign on rebounds: m(v − u) = 0\n✓  Reverse direction flips sign: **|Δp| = m(v_after + v_before)**!'],
-    ['t2', 'TRAP 2 · SUVAT & g', '✗  Using SUVAT on skydivers/springs, or using g = 10 m s⁻²\n✓  SUVAT = **constant a ONLY** · IB Data Booklet **g = 9.81 m s⁻²**!'],
+    ['t2', 'TRAP 2 · SUVAT & g', '✗  Using SUVAT on skydivers/springs, or using g = 10 m s⁻²\n✓  SUVAT = **constant a ONLY** · **g** from the question, or the Data Booklet’s **9.8 m s⁻²**!'],
     ['t3', 'TRAP 3 · FBDs', '✗  Labelling "centripetal force" or ma on FBDs, or F_N = mg blindly\n✓  Draw **REAL forces only** · Check slopes & angled pulls for **F_N**!'],
     ['t4', 'TRAP 4 · RAMPS', '✗  Setting static friction = μ_s F_N always, or swapping sin/cos\n✓  Static self-adjusts (**F_f ≤ μ_s F_N**) · Check **θ → 0°** (mg sin 0° = 0)!'],
     ['t5', 'TRAP 5 · ENERGY', '✗  Using slope d in mgΔh, height h in F_f d, or getting η > 100%\n✓  Vertical **h** in **mgΔh** · Slope **d** in **F_f d** · Always **P_in > P_out**!'],

@@ -93,8 +93,8 @@ scene('inertia', S => {
   // 6. Real-World Trio ('real1')
   const rwSteps = ibphySteps(d.fg, 'CONSERVATION OF L & FLYWHEELS IN ACTION', [
     ['DIVERS', 'Tucking cuts **I** by 3–4× → triples/quadruples **ω** mid-air!'],
-    ['PULSARS', 'Collapsing star shrinks → **I** plummets → **hundreds rev/s**!'],
-    ['F1 KERS', 'Carbon flywheels put mass at the **rim** → huge **I** & **½Iω²**!'],
+    ['PULSARS', 'Core collapses → **I** plummets → **tens of rev/s**!'],
+    ['FLYWHEELS', 'Racing-car type: mass at the **rim** → huge **I** & **½Iω²**!'],
   ], { w: 720, stroke: IBPHY.violet });
 
   d.shot(0, { set: 'room', cast: { prof_lin: { x: 205, y: 495, s: 0.95, mood: 'neutral' } } })

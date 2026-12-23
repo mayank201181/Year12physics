@@ -74,7 +74,7 @@ scene('wires', S => {
     ['FORMULA', '**F/L = (μ₀/2π)·(I₁I₂/r)** (**2.00×10⁻⁷**)'],
     ['PER METRE', '**F/L = (2.00×10⁻⁷×5.0×8.0)/0.10 = 8.0×10⁻⁵**'],
     ['FORCE F', '**L = 2.0 m** → **F = 1.6 × 10⁻⁴ N**'],
-    ['DIRECTION', 'Same direction → **ATTRACTIVE** (toward 5 A)!'],
+    ['DIRECTION', 'Same way → **ATTRACT**: 8 A pulled toward 5 A!'],
   ], { w: 720, stroke: IBPHY.emerald });
 
   // 4. Unified Theme D Summary Grid ('sumD')

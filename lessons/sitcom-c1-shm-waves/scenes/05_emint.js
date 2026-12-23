@@ -84,7 +84,7 @@ scene('emint', S => {
   E('rect', { x: 12, y: 20, width: 314, height: 114, rx: 14, fill: 'rgba(255,255,255,0.06)', stroke: '#F5B731', 'stroke-width': 2 }, spG);
   T(spG, 169, 50, 'JWST INFRARED MIRROR', { size: 16.5, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   T(spG, 169, 80, 'Cosmic expansion stretches starlight', { size: 15, weight: 700, anchor: 'middle', fill: '#E2E8F0', font: FB });
-  T(spG, 169, 110, 'into IR (0.6 μm – 28 μm)!', { size: 16, weight: 800, anchor: 'middle', fill: '#56D69B', font: FB });
+  T(spG, 169, 110, 'into IR: JWST sees 0.6–28 μm!', { size: 16, weight: 800, anchor: 'middle', fill: '#56D69B', font: FB });
 
   T(spG, 0, 180, 'Mnemonic: Real Men In Violet Underwear X-ray Ghosts!', { size: 18, weight: 800, anchor: 'middle', fill: '#56D69B', font: FB });
 
@@ -139,7 +139,7 @@ scene('emint', S => {
 
   // 5. Inverse-square assumptions + Voyager 1 ('invLimit')
   const cLim = ibphyCard(d.fg,
-    '**WHEN DOES I ∝ 1/r² BREAK DOWN?**\n• Requires an **isotropic point source** spreading in a **non-absorbing medium**!\n• **Collimated laser beams** barely diverge (nearly constant area → not 1/r²)\n• **Fog or murky water** absorbs energy on top of spreading\n• **Voyager 1** (23 W from >24 billion km): received **I ≈ 10⁻²² W m⁻²**!',
+    '**WHEN DOES I ∝ 1/r² BREAK DOWN?**\n• Requires an **isotropic point source** spreading in a **non-absorbing medium**!\n• **Collimated laser beams** barely diverge (nearly constant area → not 1/r²)\n• **Fog or murky water** absorbs energy on top of spreading\n• **Voyager 1** (23 W **focused beam**, >24 billion km): received **I ≈ 10⁻²² W m⁻²**!',
     { w: 715, size: 22, tab: 'ASSUMPTIONS & REAL SPACE', tabCol: '#0F766E', stroke: IBPHY.teal, boldFill: '#FFE45C' });
 
   // 6. Intensity-Amplitude Scaling Board ('amp1')

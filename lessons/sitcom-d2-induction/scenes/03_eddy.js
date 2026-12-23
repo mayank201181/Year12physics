@@ -141,12 +141,12 @@ scene('eddy', S => {
 
   // Left: Vertical Slit (fast drop)
   E('rect', { x: -325, y: -140, width: 314, height: 266, rx: 14, fill: 'rgba(255,107,107,0.10)', stroke: '#FF6B6B', 'stroke-width': 2.5 }, slitG);
-  T(slitG, -168, -108, 'VERTICAL SLIT  →  FAST FALL!', { size: 16, weight: 800, anchor: 'middle', fill: '#FF6B6B' });
+  T(slitG, -168, -108, 'VERTICAL SLIT  →  FALLS FASTER', { size: 16, weight: 800, anchor: 'middle', fill: '#FF6B6B' });
   E('rect', { x: -206, y: -82, width: 32, height: 126, rx: 4, fill: 'rgba(217,119,6,0.35)', stroke: '#F59E0B', 'stroke-width': 2.5 }, slitG);
   E('rect', { x: -162, y: -82, width: 32, height: 126, rx: 4, fill: 'rgba(217,119,6,0.35)', stroke: '#F59E0B', 'stroke-width': 2.5 }, slitG);
   T(slitG, -168, -14, 'GAP', { size: 12, weight: 800, anchor: 'middle', fill: '#FF6B6B' });
-  T(slitG, -168, 72, 'Cuts across EVERY horizontal', { size: 14.5, weight: 700, anchor: 'middle', fill: '#E2E8F0', font: FB });
-  T(slitG, -168, 96, 'eddy path → I ≈ 0, no braking!', { size: 14.5, weight: 800, anchor: 'middle', fill: '#FCA5A5', font: FB });
+  T(slitG, -168, 72, 'Cuts the big loops round the pipe', { size: 14.5, weight: 700, anchor: 'middle', fill: '#E2E8F0', font: FB });
+  T(slitG, -168, 96, 'small loops stay → weaker braking!', { size: 14.5, weight: 800, anchor: 'middle', fill: '#FCA5A5', font: FB });
 
   // Right: Horizontal Washers (still slow!)
   E('rect', { x: 11, y: -140, width: 314, height: 266, rx: 14, fill: 'rgba(86,214,155,0.10)', stroke: '#56D69B', 'stroke-width': 2.5 }, slitG);
@@ -166,7 +166,7 @@ scene('eddy', S => {
   T(appG, 0, -182, 'REAL-WORLD ELECTROMAGNETIC INDUCTION', { size: 21, weight: 800, anchor: 'middle', fill: '#FFE45C' });
 
   const apps = [
-    { x: -215, col: '#38BDF8', title: 'EDDY BRAKES', l1: 'Shinkansen trains &', l2: 'drop-tower rides', l3: 'Thick metal fins in B', l4: 'Wear-free, fail-safe!' },
+    { x: -215, col: '#38BDF8', title: 'EDDY BRAKES', l1: 'Roller coasters &', l2: 'drop-tower rides', l3: 'Thick metal fins in B', l4: 'Wear-free, fail-safe!' },
     { x: 0,    col: '#F59E0B', title: 'INDUCTION HOBS', l1: '20–50 kHz AC coil', l2: 'under glass cooktop', l3: 'Eddy currents heat', l4: 'pan base via I²R!' },
     { x: 215,  col: '#A78BFA', title: 'GUITARS & MICS', l1: 'Vibrating steel string', l2: 'or mic diaphragm', l3: 'Continuously alters Φ', l4: '→ AC audio signal!' },
   ];

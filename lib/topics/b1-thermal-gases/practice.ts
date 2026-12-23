@@ -267,7 +267,7 @@ export const practice: TopicPractice = {
     // -------------------------------------------------------------------------
     {
       id: "b1-thermal-gases-p1",
-      title: "Paper 2 · Set 1: Structured Problems (SL & HL)",
+      title: "Written Set 1 · Structured Problems (SL & HL)",
       level: "SL",
       questions: [
         {
@@ -759,7 +759,7 @@ export const practice: TopicPractice = {
     // -------------------------------------------------------------------------
     {
       id: "b1-thermal-gases-p2",
-      title: "Paper 2 · Set 2: Climate Balance, Gas Models & HL Cycles",
+      title: "Written Set 2 · Climate Balance, Gas Models & HL Cycles",
       level: "HL",
       questions: [
         {

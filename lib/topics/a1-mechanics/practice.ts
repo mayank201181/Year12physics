@@ -236,7 +236,7 @@ export const practice: TopicPractice = {
   papers: [
     {
       id: "a1-mechanics-p1",
-      title: "Paper 2 · Practice Set 1 — Structured Calculations & Explanations",
+      title: "Written Set 1 · Structured Calculations & Explanations",
       level: "SL",
       questions: [
         {
@@ -688,7 +688,7 @@ export const practice: TopicPractice = {
     // =========================================================================
     {
       id: "a1-mechanics-p2",
-      title: "Paper 2 · Practice Set 2 — Exam-Standard IB Extended Problems",
+      title: "Written Set 2 · Exam-Standard IB Extended Problems",
       level: "SL",
       questions: [
         {

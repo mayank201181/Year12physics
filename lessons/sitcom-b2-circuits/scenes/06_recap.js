@@ -17,7 +17,7 @@ scene('recap', S => {
 
   const TRAPS = [
     ['t1', 'TRAP 1 · OHM & I–V', '✗  Using tangent gradient 1/(dI/dV) on curves, or omitting constant T\n✓  Always **chord ratio R = V/I** · Ohm\'s law needs **I ∝ V at constant T**!'],
-    ['t2', 'TRAP 2 · PARALLEL 1/R', '✗  Stopping at 1/R_p = 0.25 Ω instead of inverting to 4.0 Ω\n✓  **INVERT at the end** · Sanity check: **R_p < smallest branch resistor**!'],
+    ['t2', 'TRAP 2 · PARALLEL 1/R', '✗  Stopping at 1/R_p = 0.25 Ω⁻¹ instead of inverting to 4.0 Ω\n✓  **INVERT at the end** · Sanity check (2 branches): **½R_smallest ≤ R_p < R_smallest**!'],
     ['t3', 'TRAP 3 · WIRE AREA', '✗  Plugging diameter into πr², or using 1 mm² = 10⁻³ m²\n✓  Convert **mm → m** and halve **BEFORE** squaring · Stretching to **2L → 4R**!'],
     ['t4', 'TRAP 4 · CELLS & V–I', '✗  Reading a false-origin intercept visually, or subtracting r when flipped\n✓  Compute **r = −ΔV/ΔI** & **ε = V + Ir** · Internal **r ALWAYS ADDS**!'],
     ['t5', 'TRAP 5 · POWER FORM', '✗  Assuming higher R always dissipates more power in every circuit\n✓  **Series** (same I): **P = I²R** (big R) · **Parallel** (same V): **P = V²/R** (small R)!'],

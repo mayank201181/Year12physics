@@ -261,7 +261,7 @@ export const practice: TopicPractice = {
     // -------------------------------------------------------------------------
     {
       id: "e1-atom-quantum-p1",
-      title: "Paper 2 · Atomic Spectra, Rutherford, Nuclear Radius & Bohr",
+      title: "Written Set 1 · Atomic Spectra, Rutherford, Nuclear Radius & Bohr",
       level: "SL",
       questions: [
         {
@@ -693,7 +693,7 @@ export const practice: TopicPractice = {
     // -------------------------------------------------------------------------
     {
       id: "e1-atom-quantum-p2",
-      title: "Paper 2 · Photoelectric Effect, Compton & Matter Waves (HL)",
+      title: "Written Set 2 · Photoelectric Effect, Compton & Matter Waves (HL)",
       level: "HL",
       questions: [
         {

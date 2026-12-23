@@ -38,7 +38,7 @@ scene('thermal', S => {
 
   // Heating curve polyline vertices:
   // (-290, 112) solid -> (-255, 75) melt start -> (-195, 75) melt end -> (-110, -55) boil start -> (18, -55) boil end -> (58, -110) gas
-  const pts = [[-290, 112], [-255, 75], [-195, 75], [-110, -55], [18, -55], [58, -110]];
+  const pts = [[-267, 112], [-255, 75], [-195, 75], [-110, -55], [18, -55], [35, -110]];
   const pathD = 'M' + pts.map(p => p[0] + ',' + p[1]).join(' L');
   E('path', { d: pathD, fill: 'none', stroke: 'rgba(148,163,184,0.28)', 'stroke-width': 4 }, hcG);
   const traceP = E('path', { d: pathD, fill: 'none', stroke: '#38BDF8', 'stroke-width': 5, 'stroke-linecap': 'round', 'stroke-linejoin': 'round', pathLength: 1, 'stroke-dasharray': '1 1', 'stroke-dashoffset': 1 }, hcG);
@@ -49,11 +49,11 @@ scene('thermal', S => {
 
   T(hcG, -225, 58, 'Melt (mL_f)', { size: 16, weight: 800, anchor: 'middle', fill: '#F5B731' });
   T(hcG, -155, 14, 'mcΔT', { size: 16, weight: 800, anchor: 'middle', fill: '#38BDF8' });
-  T(hcG, -46, -72, 'Boil (mL_v >> mL_f)', { size: 16, weight: 800, anchor: 'middle', fill: '#FF6B6B' });
-  T(hcG, 38, -118, 'Gas', { size: 16, weight: 800, anchor: 'middle', fill: '#56D69B' });
+  T(hcG, -60, -72, 'Boil (mL_v >> mL_f)', { size: 16, weight: 800, anchor: 'middle', fill: '#FF6B6B' });
+  T(hcG, 64, -110, 'Gas', { size: 16, weight: 800, anchor: 'middle', fill: '#56D69B' });
 
   // Glowing live dot on curve
-  const dot = E('circle', { cx: -290, cy: 112, r: 9, fill: '#FFE45C', stroke: '#FFFFFF', 'stroke-width': 2.5 }, hcG);
+  const dot = E('circle', { cx: -267, cy: 112, r: 9, fill: '#FFE45C', stroke: '#FFFFFF', 'stroke-width': 2.5 }, hcG);
 
   // Right column inside panel: Live Particle Box + KE / PE bars
   const pBox = particleBox(hcG, 210, 125, { n: 18, r: 8, color: '#38BDF8', dark: '#0369A1', seed: 29 });
@@ -157,7 +157,7 @@ scene('thermal', S => {
       const f = clamp((s - s0) / (l || 1));
       return { x: lerp(a[0], b[0], f), y: lerp(a[1], b[1], f), idx, f };
     }
-    return { x: 58, y: -110, idx: 4, f: 1 };
+    return { x: 35, y: -110, idx: 4, f: 1 };
   };
 
   return t => {

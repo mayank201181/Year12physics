@@ -93,7 +93,7 @@ scene('torque', S => {
   T(cplG, 0, -166, 'PURE COUPLE:  ΣF = 0  ·  τ_couple = F d', { size: 24, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   const wheel = G(cplG); tr(wheel, -130, 8);
   E('circle', { r: 102, fill: 'rgba(56,189,248,0.12)', stroke: '#38BDF8', 'stroke-width': 6 }, wheel);
-  E('line', { x1: -102, y1: 0, x2: 102, y2: 0, stroke: '#56D69B', 'stroke-width': 3, 'stroke-dasharray': '7 5' }, wheel);
+  E('line', { x1: -232, y1: 8, x2: -28, y2: 8, stroke: '#56D69B', 'stroke-width': 3, 'stroke-dasharray': '7 5' }, cplG);
   E('line', { x1: 0, y1: -102, x2: 0, y2: 102, stroke: 'rgba(148,163,184,0.35)', 'stroke-width': 2.5 }, wheel);
   E('circle', { r: 8, fill: '#FFE45C' }, wheel);
   T(cplG, -130, -8, 'd', { size: 22, weight: 800, anchor: 'middle', fill: '#56D69B' });

@@ -53,7 +53,7 @@ scene('cold', S => {
   E('rect', { x: 90, y: -110, width: 236, height: 204, rx: 14, fill: 'rgba(255,255,255,0.06)', stroke: '#A78BFA', 'stroke-width': 2 }, chordG);
   T(chordG, 208, -72, 'B.5 BEDROCK', { size: 19, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   T(chordG, 208, -32, '• Charge conserved', { size: 17.5, weight: 700, anchor: 'middle', fill: '#56D69B', font: FB });
-  T(chordG, 208, -2, '  (ΣI = 0 everywhere)', { size: 16.5, weight: 700, anchor: 'middle', fill: '#E2E8F0', font: FB });
+  T(chordG, 208, -2, '  (ΣI = 0 at a junction)', { size: 16.5, weight: 700, anchor: 'middle', fill: '#E2E8F0', font: FB });
   T(chordG, 208, 36, '• Energy drops as V', { size: 17.5, weight: 700, anchor: 'middle', fill: '#38BDF8', font: FB });
   T(chordG, 208, 66, '  (ΣV = 0 around loop)', { size: 16.5, weight: 700, anchor: 'middle', fill: '#E2E8F0', font: FB });
 

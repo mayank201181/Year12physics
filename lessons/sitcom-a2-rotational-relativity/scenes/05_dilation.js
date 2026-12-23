@@ -13,7 +13,7 @@ scene('dilation', S => {
 
   // 1. Proper Time vs Proper Length ('prop1')
   const propComp = ibphyCompare(d.fg,
-    { title: 'PROPER TIME  Δt₀', col: '#38BDF8', body: '**ONE clock present at BOTH events** (same x)\n• NOT always Earth!\n• **Shortest** possible time\n• Dilated: **Δt = γΔt₀ ≥ Δt₀**' },
+    { title: 'PROPER TIME  Δt₀', col: '#38BDF8', body: '**ONE clock present at BOTH events** (same x)\n• NOT always Earth!\n• **Shortest** time in any inertial frame\n• Dilated: **Δt = γΔt₀ ≥ Δt₀**' },
     { title: 'PROPER LENGTH  L₀', col: '#56D69B', body: 'Measured in object\'s **REST frame** (endpoints at rest)\n• **Longest** possible length\n• Contracted: **L = L₀ / γ ≤ L₀**\n• **Parallel to v ONLY!**' },
     { w: 725 });
 
@@ -93,7 +93,7 @@ scene('dilation', S => {
   // 5. Real-World Proof: GPS & CERN LHC ('gps1')
   const gpsComp = ibphyCompare(d.fg,
     { title: 'GPS SATELLITES', col: '#38BDF8', body: 'Orbit at **~3.9 km s⁻¹**\n• SR dilation: **−7 μs/day**\n• GR gravity: **+45 μs/day**\n• Without corrections:\n  **>11 km/day** map drift!' },
-    { title: 'CERN LHC PROTONS', col: '#FFE45C', body: 'Speed **0.999999991c**\n• Lorentz factor **γ ≈ 7460**\n• Unstable particles live\n  thousands of times longer,\n  leaving cm detector tracks!' },
+    { title: 'CERN LHC PROTONS', col: '#FFE45C', body: 'Speed **0.999999991c**\n• Lorentz factor **γ ≈ 7460**\n• Short-lived B mesons live\n  ten or more times longer:\n  they fly about 1 cm!' },
     { w: 720 });
 
   d.shot(0, { set: 'room', cast: { prof_lin: { x: 205, y: 495, s: 0.95, mood: 'neutral' } } })

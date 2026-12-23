@@ -232,7 +232,7 @@ export const practice: TopicPractice = {
   papers: [
     {
       id: "d2-induction-p1",
-      title: "Paper 2 · Flux, Faraday, Lenz & Motional EMF",
+      title: "Written Set 1 · Flux, Faraday, Lenz & Motional EMF",
       level: "HL",
       questions: [
         {
@@ -730,7 +730,7 @@ export const practice: TopicPractice = {
     // =========================================================================
     {
       id: "d2-induction-p2",
-      title: "Paper 2 · AC Generators & Integrated D.4 HL",
+      title: "Written Set 2 · AC Generators & Integrated D.4 HL",
       level: "HL",
       questions: [
         {

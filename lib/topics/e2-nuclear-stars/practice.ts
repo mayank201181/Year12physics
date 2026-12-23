@@ -234,7 +234,7 @@ export const practice: TopicPractice = {
   papers: [
     {
       id: "e2-nuclear-stars-p1",
-      title: "Paper P1 · Binding Energy, Decay & Fission Reactors",
+      title: "Written Set 1 · Binding Energy, Decay & Fission Reactors",
       level: "SL",
       questions: [
         {
@@ -682,7 +682,7 @@ export const practice: TopicPractice = {
     // =========================================================================
     {
       id: "e2-nuclear-stars-p2",
-      title: "Paper P2 · HL Exponential Decay & Stellar Astrophysics",
+      title: "Written Set 2 · HL Exponential Decay & Stellar Astrophysics",
       level: "SL",
       questions: [
         {

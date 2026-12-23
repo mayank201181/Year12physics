@@ -55,7 +55,7 @@ scene('cold', S => {
     { w: 695, size: 23, tab: 'PEAK & SIGN-FLIP CHECK', tabCol: '#6D28D9', stroke: IBPHY.violet, boldFill: '#FFE45C' });
 
   const cQuanta = ibphyCard(d.fg,
-    '**CONSERVATION LOCKS:**\n• Isolated linear momentum **p** conserved in **ALL** collisions\n• Mechanical energy (**E_k + E_p + E_H**) skips curved paths\n• IB Data Booklet standard: **g = 9.81 m s⁻²** (not 10!)',
+    '**CONSERVATION LOCKS:**\n• Isolated linear momentum **p** conserved in **ALL** collisions\n• Mechanical energy (**E_k + E_p + E_H**) skips curved paths\n• IB Data Booklet: **g = 9.8 m s⁻²**, not 10 (we use 9.81)',
     { w: 695, size: 24, tab: 'IB THEME A RULES', tabCol: '#0F766E', stroke: IBPHY.teal, boldFill: '#56D69B' });
 
   const cPanic = ibphyCard(d.fg,

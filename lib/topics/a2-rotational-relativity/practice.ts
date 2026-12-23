@@ -228,7 +228,7 @@ export const practice: TopicPractice = {
     // -----------------------------------------------------------------------
     {
       id: "a2-rotational-relativity-p1",
-      title: "Paper 2 · Rigid Body Mechanics (A.4 HL)",
+      title: "Written Set 1 · Rigid Body Mechanics (A.4 HL)",
       level: "HL",
       questions: [
         {
@@ -636,7 +636,7 @@ export const practice: TopicPractice = {
     // -----------------------------------------------------------------------
     {
       id: "a2-rotational-relativity-p2",
-      title: "Paper 2 · Special Relativity & Spacetime (A.5 HL)",
+      title: "Written Set 2 · Special Relativity & Spacetime (A.5 HL)",
       level: "HL",
       questions: [
         {

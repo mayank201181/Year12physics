@@ -7,7 +7,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "e1-atom-quantum-m1",
-    title: "Paper 1A · Atomic Spectra, Rutherford & Nuclear Sizing",
+    title: "MCQ Set 1 · Atomic Spectra, Rutherford & Nuclear Sizing",
     level: "SL",
     questions: [
       {
@@ -477,7 +477,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "e1-atom-quantum-m2",
-    title: "Paper 1A · Photoelectric Effect & Compton Scattering",
+    title: "MCQ Set 2 · Photoelectric Effect & Compton Scattering",
     level: "HL",
     questions: [
       {
@@ -947,7 +947,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "e1-atom-quantum-m3",
-    title: "Paper 1A · Matter Waves, Duality & Mixed Synthesis",
+    title: "MCQ Set 3 · Matter Waves, Duality & Mixed Synthesis",
     level: "HL",
     questions: [
       {

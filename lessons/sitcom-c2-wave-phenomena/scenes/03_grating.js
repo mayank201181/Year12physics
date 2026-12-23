@@ -123,8 +123,8 @@ scene('grating', S => {
   E('rect', { x: -322, y: -136, width: 306, height: 222, rx: 14, fill: 'rgba(255,255,255,0.05)', stroke: '#94A3B8', 'stroke-width': 2 }, snlG);
   T(snlG, -169, -104, '2 Slits (Broad fringes)', { size: 17.5, weight: 800, anchor: 'middle', fill: '#CBD5E1' });
   E('line', { x1: -302, y1: 50, x2: -36, y2: 50, stroke: '#64748B', 'stroke-width': 2 }, snlG);
-  E('path', { d: 'M-292,50 Q-260,-30 -228,50 Q-169,-62 -110,50 Q-78,-30 -46,50', fill: 'rgba(56,189,248,0.25)', stroke: '#38BDF8', 'stroke-width': 3.5 }, snlG);
-  T(snlG, -169, 74, 'θ = −1, 0, +1', { size: 15.5, weight: 700, anchor: 'middle', fill: '#94A3B8' });
+  E('path', { d: 'M-302,50 Q-260,-54 -215,50 Q-169,-62 -123,50 Q-78,-54 -36,50', fill: 'rgba(56,189,248,0.25)', stroke: '#38BDF8', 'stroke-width': 3.5 }, snlG);
+  T(snlG, -169, 74, 'n = −1, 0, +1', { size: 15.5, weight: 700, anchor: 'middle', fill: '#94A3B8' });
 
   E('rect', { x: 16, y: -136, width: 306, height: 222, rx: 14, fill: 'rgba(86,214,155,0.08)', stroke: '#56D69B', 'stroke-width': 2.5 }, snlG);
   T(snlG, 169, -104, 'Many Slits N (Razor-sharp!)', { size: 17.5, weight: 800, anchor: 'middle', fill: '#56D69B' });

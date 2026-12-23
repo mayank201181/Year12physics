@@ -6,7 +6,7 @@ export const morePapers: Paper[] = [
   // ===========================================================================
   {
     id: "b2-circuits-p3",
-    title: "Paper 2 · Set 3: Mixed Practice",
+    title: "Written Set 3 · Mixed Practice",
     level: "SL",
     questions: [
       {
@@ -461,7 +461,7 @@ export const morePapers: Paper[] = [
   // ===========================================================================
   {
     id: "b2-circuits-p4",
-    title: "Paper 2 · Set 4: Mixed Practice",
+    title: "Written Set 4 · Mixed Practice",
     level: "SL",
     questions: [
       {

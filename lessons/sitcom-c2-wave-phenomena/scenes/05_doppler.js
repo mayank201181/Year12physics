@@ -69,7 +69,7 @@ scene('doppler', S => {
   // Lab rest spectrum
   T(emG, -300, -96, 'Lab (at rest):', { size: 16.5, weight: 800, fill: '#FFFFFF' });
   E('rect', { x: -300, y: -86, width: 600, height: 52, rx: 8, fill: `url(#${specId})`, stroke: '#CBD5E1', 'stroke-width': 2 }, emG);
-  const baseLines = [-190, -50, 120];
+  const baseLines = [-190, -50, 120], shiftBy = [46, 53, 62];
   baseLines.forEach(lx => E('line', { x1: lx, y1: -86, x2: lx, y2: -34, stroke: '#0A1424', 'stroke-width': 6 }, emG));
 
   // Receding galaxy spectrum
@@ -79,9 +79,10 @@ scene('doppler', S => {
 
   // Shift indicator arrows
   const shArr = G(emG);
-  baseLines.forEach(lx => {
-    E('line', { x1: lx, y1: -10, x2: lx + 56, y2: -10, stroke: '#FFE45C', 'stroke-width': 3.5 }, shArr);
-    E('polygon', { points: `${lx + 62},-10 ${lx + 50},-16 ${lx + 50},-4`, fill: '#FFE45C' }, shArr);
+  baseLines.forEach((lx, i) => {
+    const w = shiftBy[i];
+    E('line', { x1: lx, y1: -10, x2: lx + w - 6, y2: -10, stroke: '#FFE45C', 'stroke-width': 3.5 }, shArr);
+    E('polygon', { points: `${lx + w},-10 ${lx + w - 12},-16 ${lx + w - 12},-4`, fill: '#FFE45C' }, shArr);
   });
   T(emG, 0, -22, '+Δλ (Red = Receding)', { size: 16, weight: 800, anchor: 'middle', fill: '#FFE45C' });
 
@@ -172,9 +173,8 @@ scene('doppler', S => {
     // Redshift absorption lines sliding smoothly right
     if (t >= at('em1') && t <= end('em1') + 0.3) {
       const p = P(t, at('em1') + 0.6, 1.4, easeOut);
-      const dx = 62 * p;
       shiftLines.forEach((ln, i) => {
-        const x = baseLines[i] + dx;
+        const x = baseLines[i] + shiftBy[i] * p;
         attr(ln, 'x1', x); attr(ln, 'x2', x);
       });
       op(shArr, P(t, at('em1') + 1.2, 0.5, linear));

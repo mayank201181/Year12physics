@@ -104,7 +104,7 @@ scene('photoelec', S => {
   T(ctrlG, 170, 82, 'electrons escape per second!', { size: 16, weight: 700, anchor: 'middle', fill: '#E2E8F0', font: FB });
 
   E('rect', { x: -326, y: 128, width: 652, height: 64, rx: 12, fill: 'rgba(86,214,155,0.12)', stroke: '#56D69B', 'stroke-width': 2 }, ctrlG);
-  T(ctrlG, 0, 166, 'Real world: Photovoltaic solar panels & digital CMOS camera sensors!', { size: 17.5, weight: 800, anchor: 'middle', fill: '#56D69B', font: FB });
+  T(ctrlG, 0, 166, 'Real world (INTERNAL photoelectric effect): solar panels & camera chips!', { size: 17.5, weight: 800, anchor: 'middle', fill: '#56D69B', font: FB });
 
   // 5. SHOWPIECE: Animated Millikan Stopping-Potential V_s vs f Graph ('mill1')
   const millG = G(d.fg);

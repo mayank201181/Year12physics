@@ -1,5 +1,5 @@
 import type { Drill } from "./types.ts";
-import { clean, num, roundTo } from "./helpers.ts";
+import { clean, num, roundTo, withSigFigs } from "./helpers.ts";
 
 function roundSig(n: number, sig = 3): number {
   if (n === 0) return 0;
@@ -15,7 +15,7 @@ const ISOTOPES = [
   { name: "radioisotope U", unit: "minutes" },
 ] as const;
 
-export const drills: Drill[] = [
+const rawDrills: Drill[] = [
   // ===========================================================================
   // DRILL 1: Half-Life, Background Radiation & Decay Chains [SL, level 1]
   // ===========================================================================
@@ -474,3 +474,9 @@ export const drills: Drill[] = [
     },
   },
 ];
+
+/** Answers asked for to 3 significant figures are shown with all three. */
+export const drills: Drill[] = rawDrills.map((d): Drill => ({
+  ...d,
+  generate: (rng, tier) => withSigFigs(d.generate(rng, tier)),
+}));

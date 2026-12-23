@@ -39,7 +39,7 @@ scene('greenhouse', S => {
   // Bottom Albedo Scale bar
   E('rect', { x: -320, y: 78, width: 640, height: 118, rx: 14, fill: 'rgba(255,255,255,0.05)', stroke: '#475569', 'stroke-width': 2 }, gmG);
   T(gmG, 0, 108, 'SURFACE ALBEDO α  (REFLECTED FRACTION — ABSORBED = 1 − α)', { size: 16.5, weight: 800, anchor: 'middle', fill: '#FFE45C' });
-  [[-240, 'Ocean', '0.06', '#1D4ED8'], [-120, 'Forest', '0.15', '#15803D'], [0, 'Earth avg', '0.30', '#38BDF8'], [120, 'Clouds', '0.50', '#94A3B8'], [240, 'Snow/Ice', '0.85', '#F8FAFC']].forEach(([x, name, val, col]) => {
+  [[-240, 'Ocean', '0.06', '#1D4ED8'], [-120, 'Forest', '0.15', '#15803D'], [0, 'Earth avg', '0.30', '#38BDF8'], [120, 'Clouds', '0.50', '#94A3B8'], [240, 'Snow', '0.85', '#F8FAFC']].forEach(([x, name, val, col]) => {
     E('rect', { x: x - 48, y: 122, width: 96, height: 56, rx: 10, fill: 'rgba(15,23,42,0.85)', stroke: col, 'stroke-width': 2.5 }, gmG);
     T(gmG, x, 146, name, { size: 15, weight: 800, anchor: 'middle', fill: col });
     T(gmG, x, 169, 'α ≈ ' + val, { size: 16, weight: 800, anchor: 'middle', fill: '#FFFFFF' });
@@ -72,7 +72,7 @@ scene('greenhouse', S => {
   // 3. SHOWPIECE: Animated Earth Radiative Energy Balance Sankey Diagram ('sankey1')
   const skG = G(d.fg);
   E('rect', { x: -358, y: -232, width: 716, height: 464, rx: 22, fill: 'rgba(15,23,42,0.96)', stroke: IBPHY.accent, 'stroke-width': 4 }, skG);
-  T(skG, 0, -188, 'EARTH RADIATIVE ENERGY BALANCE (W m⁻²)', { size: 22, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(skG, 0, -188, 'SIMPLIFIED EARTH ENERGY BALANCE (W m⁻²)', { size: 22, weight: 800, anchor: 'middle', fill: '#FFE45C' });
 
   // Atmosphere band (y = -72..-6) and Earth surface (y = 112..168)
   E('rect', { x: -332, y: -72, width: 664, height: 66, rx: 12, fill: 'rgba(14,165,233,0.22)', stroke: '#38BDF8', 'stroke-width': 2, 'stroke-dasharray': '7 4' }, skG);
@@ -162,7 +162,7 @@ scene('greenhouse', S => {
   // 4-node cycle on the left
   const nodes = [
     [-120, -106, 'Global T ↑', '#EF4444', 148, 48, 6],
-    [16, 0, 'Ice melts\n(α: 0.85→0.06)', '#38BDF8', 152, 62, -6],
+    [16, 0, 'Snowy ice melts\n(α: 0.85→0.06)', '#38BDF8', 152, 62, -6],
     [-120, 106, 'Lower global α', '#F5B731', 156, 48, 6],
     [-256, 0, 'More\n(1 − α)S / 4', '#F97316', 148, 62, -6],
   ];

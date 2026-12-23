@@ -7,7 +7,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "e2-nuclear-stars-m1",
-    title: "Paper M1 · Core Concepts & Calculations",
+    title: "MCQ Set 1 · Core Concepts & Calculations",
     level: "SL",
     questions: [
       {
@@ -489,7 +489,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "e2-nuclear-stars-m2",
-    title: "Paper M2 · Nuclear Stability, Reactors & Stars",
+    title: "MCQ Set 2 · Nuclear Stability, Reactors & Stars",
     level: "SL",
     questions: [
       {
@@ -979,7 +979,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "e2-nuclear-stars-m3",
-    title: "Paper M3 · Synthesis & Higher-Order Thinking",
+    title: "MCQ Set 3 · Synthesis & Higher-Order Thinking",
     level: "SL",
     questions: [
       {

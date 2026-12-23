@@ -92,7 +92,7 @@ scene('motional', S => {
   T(der2G, 166, 104, 'Works for isolated wings/rods!', { size: 14, weight: 700, anchor: 'middle', fill: '#CBD5E1', font: FB });
 
   E('rect', { x: -325, y: 138, width: 650, height: 58, rx: 12, fill: 'rgba(20,184,166,0.16)', stroke: '#14B8A6', 'stroke-width': 2 }, der2G);
-  T(der2G, 0, 174, 'Theme A.5 Special Relativity link: in the rod’s rest frame, moving B creates E’ = vB!', { size: 15.5, weight: 800, anchor: 'middle', fill: '#FFFFFF', font: FB });
+  T(der2G, 0, 174, 'Theme A.5 Special Relativity link: in the rod’s rest frame, moving B creates E’ ≈ vB!', { size: 15.5, weight: 800, anchor: 'middle', fill: '#FFFFFF', font: FB });
 
   // 3. SHOWPIECE 2: Closed Loop Current, Magnetic Braking & Power Balance ('brake1')
   const brkG = G(d.fg);

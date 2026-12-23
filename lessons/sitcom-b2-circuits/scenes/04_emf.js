@@ -31,7 +31,7 @@ scene('emf', S => {
   T(carG, -180, -96, 'ENGINE OFF (I = 0 A)', { size: 17.5, weight: 800, anchor: 'middle', fill: '#38BDF8' });
   T(carG, -180, -48, 'V = ε = 12.6 V', { size: 24, weight: 800, anchor: 'middle', fill: '#56D69B' });
   T(carG, -180, -6, 'Zero current → zero Ir', { size: 17, weight: 700, anchor: 'middle', fill: '#E2E8F0', font: FB });
-  T(carG, -180, 30, 'Headlights bright!', { size: 17, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(carG, -180, 30, 'Nothing switched on', { size: 17, weight: 800, anchor: 'middle', fill: '#FFE45C' });
 
   arrow(carG, -26, -40, 26, -40, { color: '#FFE45C', width: 5, head: 14 });
 
@@ -183,8 +183,8 @@ scene('emf', S => {
 
   // 7. Efficiency (R >> r) & Lab Supply Safety ('eff1')
   const cEff = ibphyCompare(d.fg,
-    { title: 'POWER VS EFFICIENCY', col: '#56D69B', body: '• **Max Power (R = r)**: audio speakers & solar MPPT (**η = 50%**)\n• **Max Efficiency (R ≫ r)**: Singapore power grid — minimal loss in generator coils!' },
-    { title: 'INTERNAL r & SAFETY', col: '#F5B731', body: '• **5 kV lab supply**: **MΩ** internal **r** caps short-circuit current to safe **mA**\n• **12 V car battery**: **r ≈ 0.01 Ω** delivers hundreds of amps — can weld a wrench!' },
+    { title: 'POWER VS EFFICIENCY', col: '#56D69B', body: '• **Max Power (R = r)**: radio aerials & solar-panel trackers (**η = 50%**)\n• **Max Efficiency (R ≫ r)**: Singapore power grid — minimal loss in generator coils!' },
+    { title: 'INTERNAL r & SAFETY', col: '#F5B731', body: '• **5 kV school supply**: **MΩ** internal **r** caps current to about **1 mA**, but the shock is still nasty — **don’t touch**!\n• **12 V car battery**: **r ≈ 0.01 Ω** delivers hundreds of amps — can weld a wrench!' },
     { w: 720 });
 
   d.shot(0, { set: 'room', cast: { prof_lin: { x: 205, y: 495, s: 0.95, mood: 'neutral' } } })

@@ -6,7 +6,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "a1-mechanics-m1",
-    title: "Paper 1A · Set 1 — Foundations & Core Concepts",
+    title: "MCQ Set 1 · Foundations & Core Concepts",
     level: "SL",
     questions: [
       {
@@ -432,7 +432,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "a1-mechanics-m2",
-    title: "Paper 1A · Set 2 — Multi-Step IB Applications",
+    title: "MCQ Set 2 · Multi-Step IB Applications",
     level: "SL",
     questions: [
       {
@@ -828,7 +828,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "a1-mechanics-m3",
-    title: "Paper 1A · Set 3 — Exam-Style Synthesis & Graphs",
+    title: "MCQ Set 3 · Exam-Style Synthesis & Graphs",
     level: "SL",
     questions: [
       {

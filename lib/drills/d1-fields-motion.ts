@@ -1,5 +1,5 @@
 import type { Drill, DrillItem, Rng } from "./types.ts";
-import { clean, num, roundTo } from "./helpers.ts";
+import { clean, num, roundTo, withSigFigs } from "./helpers.ts";
 
 const G = 6.67e-11;
 const K_E = 8.99e9;
@@ -17,11 +17,11 @@ function fmtSci(n: number): string {
   const sign = s < 0 ? "-" : "";
   const abs = Math.abs(s);
   const exp = Math.floor(Math.log10(abs));
-  const mant = clean(abs / Math.pow(10, exp), 3);
+  const mant = (abs / Math.pow(10, exp)).toFixed(2);
   return `{{${sign}${mant} * 10^(${exp})}}`;
 }
 
-export const drills: Drill[] = [
+const rawDrills: Drill[] = [
   // ===========================================================================
   // DRILL 1 — SL, Level 1: Gravitation, Orbits & Coulomb / Uniform E-Fields
   // ===========================================================================
@@ -707,3 +707,9 @@ export const drills: Drill[] = [
     },
   },
 ];
+
+/** Answers asked for to 3 significant figures are shown with all three. */
+export const drills: Drill[] = rawDrills.map((d): Drill => ({
+  ...d,
+  generate: (rng, tier) => withSigFigs(d.generate(rng, tier)),
+}));

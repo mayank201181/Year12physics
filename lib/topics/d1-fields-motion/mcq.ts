@@ -7,7 +7,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "d1-fields-motion-m1",
-    title: "Paper 1A · Gravitational & Electric Fields Core",
+    title: "MCQ Set 1 · Gravitational & Electric Fields Core",
     level: "SL",
     questions: [
       {
@@ -469,7 +469,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "d1-fields-motion-m2",
-    title: "Paper 1A · Motion in EM Fields, Orbits & Potentials",
+    title: "MCQ Set 2 · Motion in EM Fields, Orbits & Potentials",
     level: "SL",
     questions: [
       {
@@ -932,7 +932,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "d1-fields-motion-m3",
-    title: "Paper 1A · Mixed SL & HL Synthesis",
+    title: "MCQ Set 3 · Mixed SL & HL Synthesis",
     level: "SL",
     questions: [
       {

@@ -66,7 +66,7 @@ scene('matterwaves', S => {
 
   // Left: Electron gun -> beam -> Graphite target -> diffracted cones
   E('rect', { x: -328, y: -148, width: 400, height: 254, rx: 14, fill: '#081326', stroke: '#334155', 'stroke-width': 2.5 }, diffG);
-  T(diffG, -128, -120, 'Davisson–Germer (Ni) & G. P. Thomson (Graphite)', { size: 13.5, weight: 800, anchor: 'middle', fill: '#BAE6FD' });
+  T(diffG, -128, -120, 'Davisson–Germer (Ni) · G. P. Thomson (metal films)', { size: 13.5, weight: 800, anchor: 'middle', fill: '#BAE6FD' });
   // Gun
   E('rect', { x: -310, y: -40, width: 62, height: 42, rx: 6, fill: '#475569', stroke: '#CBD5E1', 'stroke-width': 2 }, diffG);
   T(diffG, -279, -14, 'e⁻ gun', { size: 13.5, weight: 800, anchor: 'middle', fill: '#FFFFFF' });
@@ -104,7 +104,7 @@ scene('matterwaves', S => {
     ['1 · E_k = eV', 'E_k = 1.60×10⁻¹⁹ × 2500 = **4.00 × 10⁻¹⁶ J**', '#38BDF8'],
     ['2 · p = √2mE', 'p = √(2 × 9.11×10⁻³¹ × 4.00×10⁻¹⁶) = **2.70 × 10⁻²³ kg m s⁻¹**', '#A78BFA'],
     ['3 · λ = h/p', 'λ = 6.63×10⁻³⁴ / 2.70×10⁻²³ = **2.46×10⁻¹¹ m (0.0246 nm)**', '#56D69B'],
-    ['4 · TEM LINK', 'Matches graphite (~0.14–0.21 nm)! **50–300 kV** TEMs resolve viruses!', '#FFE45C'],
+    ['4 · TEM LINK', 'Graphite gaps: 0.12 & 0.21 nm. **50–300 kV** TEMs resolve viruses!', '#FFE45C'],
   ];
   const mEls = mRows.map(([tag, txt, col], i) => {
     const r = G(ex3G), y = -114 + i * 82;
@@ -145,7 +145,7 @@ scene('matterwaves', S => {
 
   // 6. Never Use E = hc/lambda for Electrons Warning ('trap2')
   const trap2C = ibphyCard(d.fg,
-    '**STOP! NEVER USE E = hc / λ FOR ELECTRONS OR PROTONS!**\n• **E = hc / λ** applies STRICTLY to **massless photons** moving at speed **c**\n• Non-relativistic particles with mass **m** use **λ = h / p = h / √(2mE_k)**\n• (Only ultra-relativistic **100 MeV** electrons with **v ≈ c** approach **E ≈ pc**!)',
+    '**STOP! NEVER USE E = hc / λ FOR NON-RELATIVISTIC ELECTRONS OR PROTONS!**\n• **E = hc / λ** applies STRICTLY to **massless photons** moving at speed **c**\n• Non-relativistic particles with mass **m** use **λ = h / p = h / √(2mE_k)**\n• (Only ultra-relativistic **100 MeV** electrons with **v ≈ c** approach **E ≈ pc**!)',
     { w: 710, size: 22, tab: 'MASSIVE VS MASSLESS', tabCol: '#B91C1C', stroke: IBPHY.bad, boldFill: '#FFE45C' });
 
   // 7. SHOWPIECE 2: Animated Bohr Circular Standing Electron Wave ('stand1')

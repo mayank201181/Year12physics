@@ -186,7 +186,7 @@ scene('flux', S => {
   E('ellipse', { cx: 0, cy: 0, rx: 18, ry: 68, fill: 'rgba(245,183,49,0.24)', stroke: '#F5B731', 'stroke-width': 4.5 }, flipCoil);
   E('line', { x1: 0, y1: 0, x2: 84, y2: 0, stroke: '#FF6B6B', 'stroke-width': 3.5, 'stroke-linecap': 'round' }, flipCoil);
   E('polygon', { points: '92,0 80,-6 80,6', fill: '#FF6B6B' }, flipCoil);
-  T(flipCoil, 66, -14, 'n', { size: 17, weight: 800, anchor: 'middle', fill: '#FF6B6B' });
+  const flipN = T(flipCoil, 66, -14, 'n', { size: 17, weight: 800, anchor: 'middle', fill: '#FF6B6B' });
   const flipRead = T(flipG, -148, 96, 'θ = 0°  →  NΦ = +0.40 Wb', { size: 16.5, weight: 800, anchor: 'middle', fill: '#56D69B', font: FB });
 
   // Right arithmetic breakdown
@@ -255,7 +255,7 @@ scene('flux', S => {
     if (t >= at('flipEx')) {
       const p = P(t, at('flipEx') + 1.0, 2.4, ease);
       const deg = 180 * p;
-      tr(flipCoil, fx0, fy0, 1, -deg);
+      tr(flipCoil, fx0, fy0, 1, -deg); attr(flipN, 'transform', `rotate(${deg.toFixed(1)} 66 -19)`);
       const val = 0.40 * Math.cos(deg * Math.PI / 180);
       const sign = val >= 0 ? '+' : '−';
       setText(flipRead, `θ = ${Math.round(deg)}°  →  NΦ = ${sign}${Math.abs(val).toFixed(2)} Wb`);

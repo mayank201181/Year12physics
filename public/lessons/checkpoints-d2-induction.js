@@ -171,7 +171,7 @@
       ],
       [
         "Vertical slit vs rings [HL]",
-        "Vertical cuts break horizontal eddy loops, while stacked horizontal rings preserve braking"
+        "A vertical cut breaks the loops round the pipe and weakens the braking; stacked horizontal rings keep it"
       ]
     ],
     "qs": [
@@ -187,15 +187,15 @@
         "e": "Gravity accelerates the magnet so it exits faster (steeper ΔΦ/Δt → taller, shorter Δt → narrower) with opposite sign, while both enclose area NΦ_max."
       },
       {
-        "q": "Why does cutting a full-length vertical slit down a copper pipe destroy magnetic braking, whereas slicing it into horizontal washers still slows the magnet?",
+        "q": "Why does cutting a full-length vertical slit down a copper pipe weaken the magnetic braking, whereas slicing it into horizontal washers hardly changes it?",
         "o": [
           "Copper becomes magnetic only in horizontal rings",
-          "Eddy currents circulate horizontally around the wall, so a vertical slit breaks every loop",
+          "Eddy currents circulate horizontally around the wall, so a vertical slit breaks every loop that goes right round",
           "Horizontal washers increase the magnet’s weight",
           "Vertical slits eliminate gravity inside the tube"
         ],
         "a": 1,
-        "e": "Induced eddy currents flow horizontally around the circumference; a vertical cut breaks every circular current path, whereas horizontal cuts leave each ring’s path intact."
+        "e": "Induced eddy currents flow horizontally around the circumference; a vertical cut breaks every path that goes right round the pipe (only smaller loops in the wall remain, so the braking is weaker), whereas horizontal cuts leave each ring’s path intact."
       }
     ]
   },

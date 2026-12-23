@@ -51,11 +51,11 @@ scene('momentum', S => {
   T(impG, -294, -124, 'F', { size: 20, weight: 800, anchor: 'end', fill: '#E2E8F0' });
 
   // Sharp hard-impact peak (small Δt, huge peak)
-  const hardCurve = E('path', { d: 'M-245,112 Q-185,-225 -125,112 Z', fill: 'rgba(239,68,68,0.34)', stroke: '#FF6B6B', 'stroke-width': 4 }, impG);
+  const hardCurve = E('path', { d: 'M-245,112 Q-206,-328 -167,112 Z', fill: 'rgba(239,68,68,0.34)', stroke: '#FF6B6B', 'stroke-width': 4 }, impG);
   const hardLbl = T(impG, -108, -92, 'Hard impact (~15 ms)\nSmall Δt → HUGE F!', { size: 17.5, weight: 800, fill: '#FCA5A5' });
 
   // Broad airbag curve (large Δt, much lower peak, SAME area)
-  const softCurve = E('path', { d: 'M-245,112 Q15,-56 275,112 Z', fill: 'rgba(56,189,248,0.34)', stroke: '#38BDF8', 'stroke-width': 4 }, impG);
+  const softCurve = E('path', { d: 'M-245,112 Q15,46 275,112 Z', fill: 'rgba(56,189,248,0.34)', stroke: '#38BDF8', 'stroke-width': 4 }, impG);
   const softLbl = T(impG, 110, -24, 'Airbag / crumple (~100 ms)\nLarge Δt → 6× LOWER F!', { size: 17.5, weight: 800, anchor: 'middle', fill: '#BAE6FD' });
 
   const areaBadge = chip(impG, 'IDENTICAL AREA  →  SAME Δp!  (Airbag increases Δt, NOT Δp)', { size: 17.5, fill: '#1E293B', stroke: IBPHY.gold, sw: 2.5, color: '#FFE45C' });
@@ -63,7 +63,7 @@ scene('momentum', S => {
 
   // 4. Conservation of Momentum ('cons1')
   const cCons = ibphyCard(d.fg,
-    '**ISOLATED SYSTEM (ΣF_ext = 0):**\nBy Newton\'s 3rd Law: **F_AB Δt = −F_BA Δt** → **Δ(p_A + p_B) = 0**\n• **1D:** **m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂**\n• **2D:** conserve **Σp_x** and **Σp_y** independently!\n• **Explosions from rest:** **0 = m₁v₁ + m₂v₂**',
+    '**ISOLATED SYSTEM (ΣF_ext = 0):**\nBy Newton\'s 3rd Law: **F_AB Δt = −F_BA Δt** → **Δ(p_A + p_B) = 0**\n• **1D:** **m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂**\n• **2D (HL only):** conserve **Σp_x** and **Σp_y** independently!\n• **Explosions from rest:** **0 = m₁v₁ + m₂v₂**',
     { w: 705, size: 23, tab: 'MOMENTUM CONSERVATION', tabCol: '#B45309', stroke: IBPHY.gold, boldFill: '#FFE45C' });
 
   // 5. Collision Classification ('coll1')

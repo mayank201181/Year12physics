@@ -1,6 +1,6 @@
 import type { Drill, DrillItem } from "./types.ts";
 import type { Trap } from "../types.ts";
-import { clean, num, roundTo } from "./helpers.ts";
+import { clean, num, roundTo, withSigFigs } from "./helpers.ts";
 
 function safeTrap(traps: Trap[], ans: number, tol: number, wrong: number, feedback: string) {
   const w = clean(wrong);
@@ -603,5 +603,5 @@ const rawDrills: Drill[] = [
 
 export const drills: Drill[] = rawDrills.map((d): Drill => ({
   ...d,
-  generate: (rng, tier) => acceptTwoSigFigs(d.generate(rng, tier)),
+  generate: (rng, tier) => withSigFigs(acceptTwoSigFigs(d.generate(rng, tier))),
 }));

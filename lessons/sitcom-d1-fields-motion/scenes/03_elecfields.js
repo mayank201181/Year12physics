@@ -152,9 +152,15 @@ scene('elecfields', S => {
   // Panel 1: Bar Magnet (closed loops!)
   E('rect', { x: -326, y: -138, width: 204, height: 244, rx: 14, fill: 'rgba(255,255,255,0.05)', stroke: '#F06A8A', 'stroke-width': 2 }, magG);
   T(magG, -224, -110, 'Bar Magnet', { size: 17, weight: 800, anchor: 'middle', fill: '#FCA5A5' });
-  E('ellipse', { cx: -224, cy: -14, rx: 74, ry: 48, fill: 'none', stroke: '#38BDF8', 'stroke-width': 2.2 }, magG);
-  E('ellipse', { cx: -224, cy: -14, rx: 86, ry: 68, fill: 'none', stroke: '#38BDF8', 'stroke-width': 1.8, opacity: 0.7 }, magG);
+  [['M-278,-20 C-306,-66 -142,-66 -170,-20', -54.5], ['M-278,-14 C-336,-104 -112,-104 -170,-14', -81.5], ['M-278,-8 C-306,38 -142,38 -170,-8', 26.5], ['M-278,-14 C-336,76 -112,76 -170,-14', 53.5]].forEach(([p, y]) => {
+    E('path', { d: p, fill: 'none', stroke: '#38BDF8', 'stroke-width': 2 }, magG);
+    E('polygon', { points: `-215,${y} -227,${y - 5} -227,${y + 5}`, fill: '#38BDF8' }, magG);
+  });
   const barM = magnet(magG, 108, 30); tr(barM, -224, -14);
+  [-25, -3].forEach(y => {
+    E('line', { x1: -174, y1: y, x2: -274, y2: y, stroke: '#FFFFFF', 'stroke-width': 1.6, 'stroke-dasharray': '4 3' }, magG);
+    E('polygon', { points: `-233,${y} -224,${y - 4} -224,${y + 4}`, fill: '#FFFFFF' }, magG);
+  });
   T(magG, -224, 72, 'CLOSED LOOPS!', { size: 15, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   T(magG, -224, 94, 'No monopoles!', { size: 14.5, weight: 700, anchor: 'middle', fill: '#CBD5E1', font: FB });
 

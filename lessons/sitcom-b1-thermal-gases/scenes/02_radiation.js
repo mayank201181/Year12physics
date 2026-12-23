@@ -47,28 +47,28 @@ scene('radiation', S => {
   // Visible rainbow band (x = -195..-120, y = -142..126)
   const bandCols = ['#6366F1', '#3B82F6', '#22C55E', '#EAB308', '#F97316', '#EF4444'];
   bandCols.forEach((col, i) => E('rect', { x: -195 + i * 12.5, y: -142, width: 13, height: 268, fill: col, opacity: 0.25 }, wnG));
-  T(wnG, -158, -124, 'Visible', { size: 15, weight: 800, anchor: 'middle', fill: '#FDE68A' });
+  T(wnG, -158, -147, 'Visible', { size: 15, weight: 800, anchor: 'middle', fill: '#FDE68A' });
 
   // Axes: origin (-290, 126), x to 310, y up to -146
   E('line', { x1: -290, y1: 126, x2: 316, y2: 126, stroke: '#94A3B8', 'stroke-width': 3 }, wnG);
   E('line', { x1: -290, y1: 126, x2: -290, y2: -148, stroke: '#94A3B8', 'stroke-width': 3 }, wnG);
   T(wnG, 15, 166, 'Wavelength λ (μm)', { size: 18, weight: 700, anchor: 'middle', fill: '#CBD5E1', font: FB });
   T(wnG, -314, -142, 'I_λ', { size: 18, weight: 800, anchor: 'middle', fill: '#CBD5E1' });
-  [[-195, '0.4'], [-120, '0.7'], [20, '1.5'], [210, '2.5']].forEach(([x, lbl]) => T(wnG, x, 146, lbl, { size: 15, weight: 700, anchor: 'middle', fill: '#94A3B8' }));
+  [[-195, '0.4'], [-124, '0.7'], [-52, '1.0'], [66, '1.5'], [185, '2.0']].forEach(([x, lbl]) => T(wnG, x, 146, lbl, { size: 15, weight: 700, anchor: 'middle', fill: '#94A3B8' }));
 
   // Three Planck-like curves (3000 K red, 4500 K amber, 6000 K blue-white)
-  const c3000 = E('path', { d: 'M-240,125 C-180,120 -110,55 -40,55 C30,55 120,104 295,123', fill: 'none', stroke: '#EF4444', 'stroke-width': 4, pathLength: 1, 'stroke-dasharray': '1 1', 'stroke-dashoffset': 1 }, wnG);
-  const c4500 = E('path', { d: 'M-265,125 C-220,115 -165,-25 -115,-25 C-60,-25 30,72 295,121', fill: 'none', stroke: '#F59E0B', 'stroke-width': 4.5, pathLength: 1, 'stroke-dasharray': '1 1', 'stroke-dashoffset': 1 }, wnG);
-  const c6000 = E('path', { d: 'M-276,125 C-246,105 -202,-128 -164,-128 C-122,-128 -45,25 60,92 C140,115 220,121 295,123', fill: 'none', stroke: '#38BDF8', 'stroke-width': 5, pathLength: 1, 'stroke-dasharray': '1 1', 'stroke-dashoffset': 1 }, wnG);
+  const c3000 = E('path', { d: 'M-238,126 L-224,125 L-209,121 L-195,114 L-181,107 L-166,101 L-152,97 L-138,94 L-124,93 L-109,93 L-95,94 L-81,95 L-67,97 L-52,99 L-19,104 L14,108 L47,112 L81,115 L114,117 L164,119 L230,121 L295,123', fill: 'none', stroke: '#EF4444', 'stroke-width': 4, pathLength: 1, 'stroke-dasharray': '1 1', 'stroke-dashoffset': 1 }, wnG);
+  const c4500 = E('path', { d: 'M-252,126 L-245,125 L-238,122 L-231,116 L-224,107 L-216,95 L-209,82 L-202,69 L-195,56 L-188,46 L-181,37 L-174,31 L-166,27 L-159,25 L-152,24 L-145,25 L-138,26 L-131,29 L-124,32 L-109,39 L-95,47 L-81,55 L-67,62 L-52,69 L-36,77 L-19,83 L-3,89 L31,97 L64,104 L97,109 L130,113 L180,116 L230,119 L295,121', fill: 'none', stroke: '#F59E0B', 'stroke-width': 4.5, pathLength: 1, 'stroke-dasharray': '1 1', 'stroke-dashoffset': 1 }, wnG);
+  const c6000 = E('path', { d: 'M-259,125 L-252,123 L-245,113 L-238,92 L-231,60 L-224,21 L-216,-19 L-209,-55 L-202,-84 L-195,-106 L-188,-120 L-181,-127 L-174,-128 L-166,-125 L-159,-118 L-152,-110 L-145,-99 L-131,-76 L-117,-52 L-102,-30 L-88,-10 L-74,8 L-60,24 L-52,31 L-36,45 L-19,57 L-3,67 L14,76 L31,83 L47,89 L64,94 L97,101 L130,107 L180,113 L230,117 L295,120', fill: 'none', stroke: '#38BDF8', 'stroke-width': 5, pathLength: 1, 'stroke-dasharray': '1 1', 'stroke-dashoffset': 1 }, wnG);
 
   // Peak vertical markers
-  const pk3 = E('line', { x1: -40, y1: 55, x2: -40, y2: 126, stroke: '#EF4444', 'stroke-width': 2, 'stroke-dasharray': '4 4' }, wnG);
-  const pk4 = E('line', { x1: -115, y1: -25, x2: -115, y2: 126, stroke: '#F59E0B', 'stroke-width': 2, 'stroke-dasharray': '4 4' }, wnG);
-  const pk6 = E('line', { x1: -164, y1: -128, x2: -164, y2: 126, stroke: '#38BDF8', 'stroke-width': 2, 'stroke-dasharray': '4 4' }, wnG);
+  const pk3 = E('line', { x1: -118, y1: 93, x2: -118, y2: 126, stroke: '#EF4444', 'stroke-width': 2, 'stroke-dasharray': '4 4' }, wnG);
+  const pk4 = E('line', { x1: -152, y1: 24, x2: -152, y2: 126, stroke: '#F59E0B', 'stroke-width': 2, 'stroke-dasharray': '4 4' }, wnG);
+  const pk6 = E('line', { x1: -175, y1: -128, x2: -175, y2: 126, stroke: '#38BDF8', 'stroke-width': 2, 'stroke-dasharray': '4 4' }, wnG);
 
-  const l3 = T(wnG, 46, 56, '3000 K (0.97 μm)', { size: 16.5, weight: 800, fill: '#F87171' });
-  const l4 = T(wnG, -34, -26, '4500 K (0.64 μm)', { size: 16.5, weight: 800, fill: '#F5B731' });
-  const l6 = T(wnG, -86, -112, '6000 K (Sun)', { size: 17.5, weight: 800, fill: '#38BDF8' });
+  const l3 = T(wnG, -92, -56, '4000 K: peak 0.73 μm', { size: 15.5, weight: 800, fill: '#F87171' });
+  const l4 = T(wnG, -92, -84, '5000 K: peak 0.58 μm', { size: 15.5, weight: 800, fill: '#F5B731' });
+  const l6 = T(wnG, -92, -112, '6000 K: peak 0.48 μm', { size: 15.5, weight: 800, fill: '#38BDF8' });
 
   // Wien formula callout box in top-right empty space
   E('rect', { x: 102, y: -146, width: 234, height: 112, rx: 14, fill: 'rgba(15,23,42,0.92)', stroke: IBPHY.gold, 'stroke-width': 2.5 }, wnG);
@@ -110,7 +110,7 @@ scene('radiation', S => {
 
   // 6. JWST & Thermal Cameras ('jwst1')
   const cJwst = ibphyCard(d.fg,
-    "**INFRARED ASTRONOMY & THERMAL CAMERAS:**\n• **JWST** cools mirrors to **~40 K** behind a 5-layer sunshield so its own **σAT⁴** glow doesn't blind IR sensors!\n• Human skin at **310 K** peaks at **λ_max = 9.4 μm** (far-IR), letting thermal cameras spot fever & heat leaks!",
+    "**INFRARED ASTRONOMY & THERMAL CAMERAS:**\n• **JWST** cools mirrors to **~40 K** behind a 5-layer sunshield so its own **σAT⁴** glow doesn't blind IR sensors!\n• The human body (about **310 K**) peaks at **λ_max = 9.4 μm** (thermal IR), letting thermal cameras spot fever & heat leaks!",
     { w: 700, size: 23, tab: 'REAL-WORLD RADIATION', tabCol: '#0F766E', stroke: IBPHY.teal, boldFill: '#56D69B' });
 
   d.shot(0, { set: 'stage', cast: { prof_lin: { x: 205, y: 495, s: 0.95, mood: 'happy' } } })

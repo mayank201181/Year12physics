@@ -6,7 +6,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "c2-wave-phenomena-m1",
-    title: "Paper 1A · Refraction, Interference & Standing Waves (SL Core)",
+    title: "MCQ Set 1 · Refraction, Interference & Standing Waves (SL Core)",
     level: "SL",
     questions: [
       {
@@ -447,7 +447,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "c2-wave-phenomena-m2",
-    title: "Paper 1A · Wave Phenomena, Resonance & Redshift (SL + HL Mix)",
+    title: "MCQ Set 2 · Wave Phenomena, Resonance & Redshift (SL + HL Mix)",
     level: "SL",
     questions: [
       {
@@ -893,7 +893,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "c2-wave-phenomena-m3",
-    title: "Paper 1A · Diffraction Gratings, Modulation & Doppler (HL Focus)",
+    title: "MCQ Set 3 · Diffraction Gratings, Modulation & Doppler (HL Focus)",
     level: "HL",
     questions: [
       {

@@ -85,7 +85,7 @@ scene('standing', S => {
 
   // Bottom bottle octave jump & pressure note
   E('rect', { x: -328, y: 150, width: 656, height: 56, rx: 12, fill: 'rgba(86,214,155,0.14)', stroke: '#56D69B', 'stroke-width': 2 }, hpG);
-  T(hpG, 0, 183, 'Closed end = disp. NODE / press. ANTINODE · Open bottle → λ halves (octave up!)', { size: 14.8, weight: 800, anchor: 'middle', fill: '#56D69B', font: FB });
+  T(hpG, 0, 183, 'Closed end = disp. NODE / press. ANTINODE · Open both ends → λ halves (octave up!)', { size: 14.8, weight: 800, anchor: 'middle', fill: '#56D69B', font: FB });
 
   // 4. Worked Example: Organ Pipe ('pipeEx')
   const cPipeEx = ibphyCompare(d.fg,
@@ -148,8 +148,8 @@ scene('standing', S => {
 
   // Three resonance curves: Light (sharp tall near f0), Moderate (lower, broader, shifted left), Heavy (flat, further left)
   const rLight = E('path', { d: 'M-280,68 C-120,62 -46,20 -8,-122 C28,20 110,82 280,100', fill: 'none', stroke: '#38BDF8', 'stroke-width': 4.5, pathLength: 1, 'stroke-dasharray': '1 1', 'stroke-dashoffset': 1 }, resG);
-  const rMod = E('path', { d: 'M-280,68 C-140,60 -70,12 -22,-32 C34,16 120,82 280,102', fill: 'none', stroke: '#F5B731', 'stroke-width': 4, pathLength: 1, 'stroke-dasharray': '1 1', 'stroke-dashoffset': 1 }, resG);
-  const rHeavy = E('path', { d: 'M-280,68 C-160,60 -100,44 -54,44 C30,52 130,86 280,104', fill: 'none', stroke: '#56D69B', 'stroke-width': 4, pathLength: 1, 'stroke-dasharray': '1 1', 'stroke-dashoffset': 1 }, resG);
+  const rMod = E('path', { d: 'M-280,68 C-130,66 -62,30 -22,-32 C20,30 110,84 280,102', fill: 'none', stroke: '#F5B731', 'stroke-width': 4, pathLength: 1, 'stroke-dasharray': '1 1', 'stroke-dashoffset': 1 }, resG);
+  const rHeavy = E('path', { d: 'M-280,68 C-190,67 -110,48 -54,48 C20,48 120,88 280,104', fill: 'none', stroke: '#56D69B', 'stroke-width': 4, pathLength: 1, 'stroke-dasharray': '1 1', 'stroke-dashoffset': 1 }, resG);
 
   T(resG, 18, -112, 'Light damping (tall, sharp at f₀)', { size: 16, weight: 800, fill: '#38BDF8' });
   T(resG, 30, -34, 'Moderate (lower, broader, left-shifted)', { size: 15.5, weight: 800, fill: '#FFE45C' });

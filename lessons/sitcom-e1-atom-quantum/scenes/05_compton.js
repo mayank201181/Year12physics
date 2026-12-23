@@ -79,7 +79,7 @@ scene('compton', S => {
   T(eqG, 0, 58, 'h / (m_e c) ≈ 2.43 × 10⁻¹² m  =  2.43 pm  =  0.00243 nm', { size: 19, weight: 800, anchor: 'middle', fill: '#FFE45C', font: FB });
 
   E('rect', { x: -320, y: 100, width: 640, height: 82, rx: 14, fill: 'rgba(239,68,68,0.14)', stroke: '#FF6B6B', 'stroke-width': 2.5 }, eqG);
-  T(eqG, 0, 134, 'KEY RULE: Δλ is ALWAYS POSITIVE (λ_f ≥ λ_i)', { size: 18, weight: 800, anchor: 'middle', fill: '#FCA5A5' });
+  T(eqG, 0, 134, 'KEY RULE: Δλ is NEVER NEGATIVE (λ_f ≥ λ_i)', { size: 18, weight: 800, anchor: 'middle', fill: '#FCA5A5' });
   T(eqG, 0, 164, 'Depends ONLY on scattering angle θ — NEVER on incident λ_i!', { size: 17, weight: 700, anchor: 'middle', fill: '#FFFFFF', font: FB });
 
   // 4. Scattering Angle Sweep 0 / 90 / 180 ('ang1')

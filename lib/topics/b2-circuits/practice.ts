@@ -264,7 +264,7 @@ export const practice: TopicPractice = {
     // -------------------------------------------------------------------------
     {
       id: "b2-circuits-p1",
-      title: "Paper 2 · Set 1: Current, Resistivity & Kirchhoff Circuits",
+      title: "Written Set 1 · Current, Resistivity & Kirchhoff Circuits",
       level: "SL",
       questions: [
         {
@@ -766,7 +766,7 @@ export const practice: TopicPractice = {
     // -------------------------------------------------------------------------
     {
       id: "b2-circuits-p2",
-      title: "Paper 2 · Set 2: EMF, Internal Resistance & Potential Dividers",
+      title: "Written Set 2 · EMF, Internal Resistance & Potential Dividers",
       level: "SL",
       questions: [
         {

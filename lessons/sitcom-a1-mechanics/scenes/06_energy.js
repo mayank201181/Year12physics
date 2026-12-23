@@ -111,11 +111,11 @@ scene('energy', S => {
   const snkUseT = T(snkG, 26, -70, 'Useful mechanical: 750 W (75%)', { size: 20, weight: 800, anchor: 'middle', fill: '#FFFFFF' });
 
   // Thermal waste curving down: 200 W (height 24: y=-30 to -6)
-  const snkTh = E('path', { d: 'M-177,-30 C-65,-30 10,8 10,80 L-4,80 L22,116 L48,80 L34,80 C34,-2 -50,-6 -177,-6 Z', fill: '#F97316', opacity: 0.92 }, snkG);
+  const snkTh = E('path', { d: 'M-177,-30 L-76,-30 A110,110 0 0 1 34,80 L48,80 L22,116 L-4,80 L10,80 A86,86 0 0 0 -76,-6 L-177,-6 Z', fill: '#F97316', opacity: 0.92 }, snkG);
   const snkThT = T(snkG, 118, 102, 'Thermal 200 W', { size: 18, weight: 800, fill: '#FDBA74' });
 
   // Sound waste curving down: 50 W (height 6: y=-6 to 0)
-  const snkSnd = E('path', { d: 'M-177,-6 C-122,-6 -96,24 -96,82 L-106,82 L-93,106 L-80,82 L-90,82 C-90,20 -116,0 -177,0 Z', fill: '#EAB308', opacity: 0.95 }, snkG);
+  const snkSnd = E('path', { d: 'M-178,-6 A88,88 0 0 1 -90,82 L-80,82 L-93,106 L-106,82 L-96,82 A82,82 0 0 0 -178,0 Z', fill: '#EAB308', opacity: 0.95 }, snkG);
   const snkSndT = T(snkG, -158, 104, 'Sound 50 W', { size: 17, weight: 800, anchor: 'middle', fill: '#FDE047' });
 
   E('rect', { x: -325, y: 136, width: 650, height: 64, rx: 12, fill: 'rgba(20,184,166,0.16)', stroke: '#14B8A6', 'stroke-width': 2 }, snkG);

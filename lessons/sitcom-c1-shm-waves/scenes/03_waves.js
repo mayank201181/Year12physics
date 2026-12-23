@@ -32,7 +32,7 @@ scene('waves', S => {
   E('line', { x1: 0, y1: -118, x2: 0, y2: -86, stroke: '#FFE45C', 'stroke-width': 2.5, 'stroke-dasharray': '3 3' }, mexG);
   T(mexG, 0, -126, 'Each fan ONLY moves up & down!', { size: 17, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   arrow(mexG, -170, 56, 170, 56, { color: '#56D69B', width: 4 });
-  T(mexG, 0, 86, 'Wave profile & energy travel sideways (15 m s⁻¹) →', { size: 17, weight: 800, anchor: 'middle', fill: '#56D69B', font: FB });
+  T(mexG, 0, 86, 'The wave profile travels sideways (15 m s⁻¹) →', { size: 17, weight: 800, anchor: 'middle', fill: '#56D69B', font: FB });
 
   // Bottom Mechanical vs EM box
   E('rect', { x: -324, y: 112, width: 648, height: 84, rx: 14, fill: 'rgba(255,255,255,0.06)', stroke: '#38BDF8', 'stroke-width': 2 }, mexG);
@@ -82,7 +82,7 @@ scene('waves', S => {
   E('circle', { cx: ex, cy: ey, r: 142, fill: '#1E3A5F', stroke: '#38BDF8', 'stroke-width': 3 }, seiG);
   E('circle', { cx: ex, cy: ey, r: 76, fill: ball('#F97316', '#B45309'), stroke: '#FDBA74', 'stroke-width': 2.5 }, seiG);
   E('circle', { cx: ex, cy: ey, r: 30, fill: '#FDE68A', stroke: '#FFFFFF', 'stroke-width': 1.5 }, seiG);
-  T(seiG, ex, ey + 5, 'Liquid Core', { size: 13.5, weight: 800, anchor: 'middle', fill: '#0F172A' });
+  T(seiG, ex, ey - 1, 'Solid\ninner', { size: 12, weight: 800, anchor: 'middle', fill: '#0F172A', lh: 14 }); T(seiG, ex - 53, ey - 1, 'Liquid\nouter', { size: 12, weight: 800, anchor: 'middle', fill: '#0F172A', lh: 14 });
   // Earthquake epicentre at top (ex, ey - 142)
   E('circle', { cx: ex, cy: ey - 142, r: 8, fill: '#EF4444', stroke: '#FFFFFF', 'stroke-width': 2 }, seiG);
   T(seiG, ex, ey - 156, 'Epicentre', { size: 14, weight: 800, anchor: 'middle', fill: '#FCA5A5' });
@@ -93,8 +93,8 @@ scene('waves', S => {
   ].map(dStr => E('path', { d: dStr, fill: 'none', stroke: '#38BDF8', 'stroke-width': 3.5, pathLength: 1, 'stroke-dasharray': '1 1' }, seiG));
   // S-waves (amber, curve through solid mantle only, blocked at core!)
   const sPaths = [
-    `M${ex},${ey - 142} Q${ex - 115},${ey - 40} ${ex - 122},${ey + 72}`,
-    `M${ex},${ey - 142} Q${ex + 115},${ey - 40} ${ex + 122},${ey + 72}`,
+    `M${ex},${ey - 142} Q${ex - 55},${ey - 43} ${ex - 138},${ey + 32}`,
+    `M${ex},${ey - 142} Q${ex + 55},${ey - 43} ${ex + 138},${ey + 32}`,
   ].map(dStr => E('path', { d: dStr, fill: 'none', stroke: '#FFE45C', 'stroke-width': 3.5, 'stroke-dasharray': '8 5', pathLength: 1 }, seiG));
   // Shadow zone arc at bottom
   T(seiG, ex, ey + 170, 'S-wave Shadow Zone (no shear in liquids!)', { size: 15, weight: 800, anchor: 'middle', fill: '#FCA5A5' });

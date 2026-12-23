@@ -142,7 +142,7 @@ scene('cyclotron', S => {
     ['(a) SELECT', '**v = E/B = (4.0×10⁴)/0.20 = 2.0×10⁵ m s⁻¹**'],
     ['(b) RADIUS', '**r = mv/(qB) = (3.984×10⁻²¹)/(3.20×10⁻²⁰)**'],
     ['VALUE r', '**r = 0.1245 m ≈ 0.125 m (12.5 cm)**'],
-    ['DETECTOR', 'Strikes plate at **diameter 2r = 25.0 cm**!'],
+    ['DETECTOR', 'Strikes plate at **diameter 2r = 24.9 cm**!'],
   ], { w: 720, stroke: IBPHY.emerald });
 
   // 5. Uniform E-Field (Parabola) vs Uniform B-Field (Circle) Showdown ('evsb1')

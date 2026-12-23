@@ -1,3 +1,5 @@
+import type { DrillItem } from "./types.ts";
+
 // Formatting helpers for drill authors. Everything returns markdown-lite /
 // {{maths}} strings so prompts and solutions render as real maths.
 
@@ -134,4 +136,36 @@ export function sample<T>(items: readonly T[], k: number, rnd: () => number): T[
     [a[i], a[j]] = [a[j], a[i]];
   }
   return a.slice(0, k);
+}
+
+/** A number written with all its significant figures: showSigFigs(0.6) → "0.600", showSigFigs(12) → "12.0". */
+export function showSigFigs(n: number, sig = 3): string {
+  if (n === 0) return "0";
+  const r = clean(Number(Math.abs(n).toPrecision(sig)));
+  const dp = Math.max(0, sig - 1 - Math.floor(Math.log10(r) + 1e-9));
+  return (n < 0 ? "−" : "") + r.toFixed(dp);
+}
+
+/**
+ * When a question asks for 3 significant figures, its answer is shown with all three (0.6 → 0.600), both in the
+ * answer and at the end of the working, and a tolerance never lets in anything more than 3% away.
+ */
+export function withSigFigs(item: DrillItem): DrillItem {
+  const a = item.answer;
+  const asked = /(\d) ?(?:significant figures|s\.f\.)/.exec(item.prompt);
+  if (a.type !== "number" || !asked || a.value === 0) return item;
+  const short = num(a.value);
+  const full = showSigFigs(a.value, Number(asked[1]));
+  const swap = (s: string, last: boolean): string => {
+    const i = last ? s.lastIndexOf(short) : s.indexOf(short);
+    if (i < 0 || full.length <= short.length || /[\d.]/.test(s[i - 1] ?? "") || /^(?:\d|\.\d)/.test(s.slice(i + short.length))) return s;
+    return s.slice(0, i) + full + s.slice(i + short.length);
+  };
+  const lines = item.solution;
+  const tolerance = a.tolerance === undefined ? undefined : Math.min(a.tolerance, clean(Math.abs(a.value) * 0.03));
+  return {
+    ...item,
+    answer: { ...a, tolerance, display: swap(a.display ?? short, false) },
+    solution: lines.map((l, k) => (k === lines.length - 1 ? swap(l, true) : l)),
+  };
 }

@@ -64,7 +64,7 @@ scene('nucleus', S => {
   // 2. Strong-Force Deviation Graph ('dev1')
   const devG = G(d.fg);
   E('rect', { x: -355, y: -220, width: 710, height: 440, rx: 22, fill: 'rgba(15,23,42,0.96)', stroke: IBPHY.rose, 'stroke-width': 4 }, devG);
-  T(devG, 0, -176, 'E.1 [HL] DEVIATIONS FROM RUTHERFORD (~25–30 MeV α)', { size: 19.5, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(devG, 0, -176, 'E.1 [HL] DEVIATIONS FROM RUTHERFORD (GOLD, ~25–30 MeV α)', { size: 19.5, weight: 800, anchor: 'middle', fill: '#FFE45C' });
 
   // Axes
   E('line', { x1: -245, y1: 88, x2: 288, y2: 88, stroke: '#94A3B8', 'stroke-width': 3 }, devG);
@@ -82,7 +82,7 @@ scene('nucleus', S => {
 
   // Deviation callout
   E('rect', { x: -322, y: 136, width: 644, height: 64, rx: 12, fill: 'rgba(239,68,68,0.14)', stroke: '#FF6B6B', 'stroke-width': 2.5 }, devG);
-  T(devG, 0, 174, 'Within ~10⁻¹⁵ m, attractive SHORT-RANGE strong nuclear force alters scattering!', { size: 16.5, weight: 800, anchor: 'middle', fill: '#FFE45C', font: FB });
+  T(devG, 0, 174, 'Within ~10⁻¹⁵ m of the nucleus, the SHORT-RANGE strong force acts too!', { size: 16.5, weight: 800, anchor: 'middle', fill: '#FFE45C', font: FB });
 
   // 3. Electron Diffraction Nuclear Sizing ('ediff1')
   const edG = G(d.fg);
@@ -185,10 +185,10 @@ scene('nucleus', S => {
 
   // Left: concentric quantized radii r_n proportional to n^2 (n=1, n=2)
   const bcx = -190, bcy = -12;
-  E('circle', { cx: bcx, cy: bcy, r: 30, fill: 'none', stroke: '#FFE45C', 'stroke-width': 2.5, 'stroke-dasharray': '5 4' }, bohrG);
+  E('circle', { cx: bcx, cy: bcy, r: 25, fill: 'none', stroke: '#FFE45C', 'stroke-width': 2.5, 'stroke-dasharray': '5 4' }, bohrG);
   E('circle', { cx: bcx, cy: bcy, r: 100, fill: 'none', stroke: '#38BDF8', 'stroke-width': 3 }, bohrG);
   E('circle', { cx: bcx, cy: bcy, r: 10, fill: '#EF4444', stroke: '#FFFFFF', 'stroke-width': 1.5 }, bohrG);
-  T(bohrG, bcx, bcy - 36, 'n = 1', { size: 13.5, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(bohrG, bcx, bcy - 32, 'n = 1', { size: 13.5, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   T(bohrG, bcx, bcy - 108, 'n = 2  (r₂ = 4 r₁)', { size: 14, weight: 800, anchor: 'middle', fill: '#38BDF8' });
   const bohrE = E('circle', { r: 8, fill: '#56D69B', stroke: '#FFFFFF', 'stroke-width': 2 }, bohrG);
   T(bohrG, bcx, 118, 'r_n ∝ n²  (stable orbits)', { size: 15, weight: 800, anchor: 'middle', fill: '#BAE6FD' });

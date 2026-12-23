@@ -12,7 +12,7 @@
       ],
       [
         "Chord ratio (R = V/I)",
-        "Resistance at any I–V point equals V/I, never inverse tangent slope"
+        "Resistance at any I–V point equals V/I; on a curve, not the inverse tangent slope"
       ],
       [
         "Parallel reciprocal",
